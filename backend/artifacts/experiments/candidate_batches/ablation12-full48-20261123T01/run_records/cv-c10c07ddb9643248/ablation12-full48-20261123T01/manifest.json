@@ -1,0 +1,122 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "cv-c10c07ddb9643248",
+  "completion_timestamp_utc": "2026-11-22T19:07:34.021990Z",
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "duration_ms": 231902.9698000013,
+  "failed_configurations": [
+    "B2"
+  ],
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "2640db775f40d4d95cfbe522685343cc7a8ea6a2bcda22c349d3a0fee5587100",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "064141ce1f8785cf3c31b8df154c917853d13a0a087e35146414dc5b8400ccda",
+  "manifest_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-c10c07ddb9643248\\ablation12-full48-20261123T01\\manifest.json",
+  "metadata": {
+    "cv_sha256": "c10c07ddb9643248797fe4798b91d08d6ea1c2753c9c202501221c77f509a2fe",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-c10c07ddb9643248",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 4563.25,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "1ac00d6c7d599e2775d20a0229a638ba1c9a76fc510beff4482c5cd734a0522f"
+      }
+    ]
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "partial": true,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "records": [
+    {
+      "configuration_id": "B0",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": null,
+      "okb_snapshot_id": null,
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-c10c07ddb9643248\\ablation12-full48-20261123T01\\B0.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "B2",
+      "error_type": "ValidationError",
+      "execution_status": "validation_failure",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-c10c07ddb9643248\\ablation12-full48-20261123T01\\B2.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "B3",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-c10c07ddb9643248\\ablation12-full48-20261123T01\\B3.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "F",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "unavailable",
+      "first_pass_verification_status": "REVISE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-c10c07ddb9643248\\ablation12-full48-20261123T01\\F.json",
+      "revision_count": 0,
+      "verification_invoked": true,
+      "verification_revision_count": 0
+    }
+  ],
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "source_state_fingerprint": "2ebe2c59a54804f1e054d530fa3e40a9242f8276b030a7792d169d851df18fe5",
+  "start_timestamp_utc": "2026-11-22T19:03:42.119090Z",
+  "successful_configurations": [
+    "B0",
+    "B3",
+    "F"
+  ]
+}

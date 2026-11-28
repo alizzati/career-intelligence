@@ -1,0 +1,466 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-8db1b7206dab6578",
+  "completion_timestamp_utc": "2026-11-22T18:49:19.059423Z",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 11167.611599998054,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "f2f88930fc7782b9f20310e7f463e07b666904632e2f85ff5b531efb87c710b4",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "12a358dfc920fc5866562ea4276fd1da94c51f1d5c715e7ce567f24ed19eb937",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-8db1b7206dab6578",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 5718.23,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-8db1b7206dab6578",
+      "configuration_id": "B2",
+      "duration_ms": 11146.59,
+      "failure_type": null,
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 1,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "9af5d581f0834f5ab01e19cf4d43d1cbf43796b2e2822512a1655efe81e5e06c"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-8db1b7206dab6578",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 5718.23,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B2",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "96",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C02",
+        "C01",
+        "C10",
+        "C08",
+        "C07",
+        "C06",
+        "C05",
+        "C04",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": {
+      "career_id": "C03",
+      "required_skill_status": {
+        "S002": "missing",
+        "S004": "missing",
+        "S011": "missing",
+        "S030": "missing",
+        "S034": "missing",
+        "S035": "missing",
+        "S036": "missing",
+        "S038": "missing",
+        "S040": "matched_evidenced",
+        "S060": "missing",
+        "S061": "missing",
+        "S063": "missing",
+        "S065": "missing",
+        "S075": "missing",
+        "S077": "missing",
+        "S079": "missing",
+        "S085": "matched_evidenced",
+        "S087": "missing"
+      },
+      "unmatched_user_claim_keys": [
+        "mention_id:m0002",
+        "mention_id:m0003"
+      ]
+    },
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+        "version": "sha256:9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B2",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has direct experience with Full Stack Development, React, frontend and backend collaboration, and API integration, aligning closely with Full-Stack Software Engineer requirements."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate specializes in frontend development with React, building responsive user interfaces and holding relevant certifications in React web applications."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate's experience in backend integration during the Dicoding Asah program provides a solid foundation for a backend software engineering path."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has exposure to software development workflows, debugging, and testing concepts within academic and practical projects."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "Holding a CCNA certification and having exposure to networking concepts and system configuration provides foundational alignment for DevOps."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has exposure to machine learning teams, AI concepts, and generative AI productivity tools, making machine learning engineering a viable adjacent path."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Familiarity with AI fundamentals and data synchronization tasks from prior operations background offers some transferable analytical context."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Experience with data synchronization and digital tools during logistics operations provides minor transferable data infrastructure exposure."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Logistics data management and digital tracking experience offer basic entry points into data analysis tasks."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "Networking background via CCNA certification provides minimal foundational touchpoints for cybersecurity."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "career_id": "C03",
+        "claim_evidence": {
+          "S040": [
+            {
+              "evidence_spans": [
+                "React"
+              ],
+              "mention_id": "m0001"
+            }
+          ],
+          "S085": [
+            {
+              "evidence_spans": [
+                "React"
+              ],
+              "mention_id": "m0001"
+            }
+          ]
+        },
+        "claim_matches": {
+          "S040": [
+            "m0001"
+          ],
+          "S085": [
+            "m0001"
+          ]
+        },
+        "evidence_validation_scope": "structural_source_trace_only",
+        "matched_claimed_only": [],
+        "matched_evidenced": [
+          "S040",
+          "S085"
+        ],
+        "missing": [
+          "S065",
+          "S030",
+          "S002",
+          "S075",
+          "S034",
+          "S060",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S061",
+          "S038",
+          "S004",
+          "S063",
+          "S087",
+          "S035"
+        ],
+        "unmatched_user_claims": [
+          "m0002",
+          "m0003"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B2",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has direct experience with Full Stack Development, React, frontend and backend collaboration, and API integration, aligning closely with Full-Stack Software Engineer requirements."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate specializes in frontend development with React, building responsive user interfaces and holding relevant certifications in React web applications."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate's experience in backend integration during the Dicoding Asah program provides a solid foundation for a backend software engineering path."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has exposure to software development workflows, debugging, and testing concepts within academic and practical projects."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "Holding a CCNA certification and having exposure to networking concepts and system configuration provides foundational alignment for DevOps."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has exposure to machine learning teams, AI concepts, and generative AI productivity tools, making machine learning engineering a viable adjacent path."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Familiarity with AI fundamentals and data synchronization tasks from prior operations background offers some transferable analytical context."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Experience with data synchronization and digital tools during logistics operations provides minor transferable data infrastructure exposure."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Logistics data management and digital tracking experience offer basic entry points into data analysis tasks."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "Networking background via CCNA certification provides minimal foundational touchpoints for cybersecurity."
+      }
+    ],
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 96,
+    "verification": null,
+    "verification_completed": false,
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-8db1b7206dab6578\\ablation12-full48-20261123T01\\B2.json",
+  "revision_count": 0,
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "eab6513e2d932d5c20158e17db527f966499d88f2d5b01d8af533ec28627513d",
+  "start_timestamp_utc": "2026-11-22T18:49:07.891804Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

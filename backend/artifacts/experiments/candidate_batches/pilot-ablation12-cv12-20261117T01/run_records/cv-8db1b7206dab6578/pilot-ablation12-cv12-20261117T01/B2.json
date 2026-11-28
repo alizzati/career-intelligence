@@ -1,0 +1,436 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-8db1b7206dab6578",
+  "completion_timestamp_utc": "2026-11-16T18:48:21.187876Z",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 5257.195000001957,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "b769fc45aa43fce79c9898ac87dc73edf977b12f",
+  "git_diff_sha256": "31b4ec50239846f5b116ca553f2f95c3a44bb0033582db8c8fb93e38f6448828",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "1f027414b57f1bb595cdfb0fac4fd146cbdda44e75c1440f06c16d3701d49160",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-8db1b7206dab6578",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 3138.91,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "pilot-ablation12-cv12-20261117T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-8db1b7206dab6578",
+      "configuration_id": "B2",
+      "duration_ms": 4980.37,
+      "failure_type": null,
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "pilot-ablation12-cv12-20261117T01",
+      "system_prompt_sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "b4b74ff1d7a1059cbbdd58d380dd94b5f258262666dcfdbeaaa377313a0e0d96"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "metadata": {
+    "cv_sha256": "8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-8db1b7206dab6578",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 3138.91,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "pilot-ablation12-cv12-20261117T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B2",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "93",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C02",
+        "C01",
+        "C07",
+        "C06",
+        "C04",
+        "C05",
+        "C08",
+        "C10",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": {
+      "career_id": "C03",
+      "required_skill_status": {
+        "S002": "missing",
+        "S004": "missing",
+        "S011": "missing",
+        "S030": "missing",
+        "S034": "missing",
+        "S035": "missing",
+        "S036": "missing",
+        "S038": "missing",
+        "S040": "matched_evidenced",
+        "S060": "missing",
+        "S061": "missing",
+        "S063": "missing",
+        "S065": "missing",
+        "S075": "missing",
+        "S077": "missing",
+        "S079": "missing",
+        "S085": "missing",
+        "S087": "missing"
+      },
+      "unmatched_user_claim_keys": [
+        "mention_id:m0002",
+        "mention_id:m0003"
+      ]
+    },
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "unavailable"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "985a2e4791f66e8c142ad9fa1e7826c39a2857708b6558eb8bca222c506a7d11",
+  "okb_usage": "USED",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+        "version": "sha256:9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B2",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has direct experience and focus in Full Stack Development with React, backend integration, and collaborative software workflows."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The profile strongly highlights frontend development using React and building responsive interfaces."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate has exposure to backend integration and software engineering principles through academic and program experience."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate's exposure to AI-powered applications, machine learning team collaboration, and programming provides a foundation for ML engineering."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate has explored AI and generative AI concepts, which align partially with data science and AI domains."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "Background in information systems and data synchronization during logistics operations provides basic data familiarity."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Experience with data synchronization and warehouse digital tools gives minimal exposure to data operations."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Networking background (CCNA) and technical troubleshooting align partially with infrastructure and DevOps concepts."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Experience in technical environments and coordination provides minor transferable skills toward software testing and quality assurance."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "Networking certification (CCNA) provides a foundational understanding relevant to security, though direct security experience is absent."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "career_id": "C03",
+        "claim_evidence": {
+          "S040": [
+            {
+              "evidence_spans": [
+                "React"
+              ],
+              "mention_id": "m0001"
+            }
+          ]
+        },
+        "claim_matches": {
+          "S040": [
+            "m0001"
+          ]
+        },
+        "evidence_validation_scope": "structural_source_trace_only",
+        "matched_claimed_only": [],
+        "matched_evidenced": [
+          "S040"
+        ],
+        "missing": [
+          "S002",
+          "S004",
+          "S011",
+          "S030",
+          "S034",
+          "S035",
+          "S036",
+          "S038",
+          "S060",
+          "S061",
+          "S063",
+          "S065",
+          "S075",
+          "S077",
+          "S079",
+          "S085",
+          "S087"
+        ],
+        "unmatched_user_claims": [
+          "m0002",
+          "m0003"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B2",
+    "errors": [],
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has direct experience and focus in Full Stack Development with React, backend integration, and collaborative software workflows."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The profile strongly highlights frontend development using React and building responsive interfaces."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate has exposure to backend integration and software engineering principles through academic and program experience."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate's exposure to AI-powered applications, machine learning team collaboration, and programming provides a foundation for ML engineering."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate has explored AI and generative AI concepts, which align partially with data science and AI domains."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "Background in information systems and data synchronization during logistics operations provides basic data familiarity."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Experience with data synchronization and warehouse digital tools gives minimal exposure to data operations."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Networking background (CCNA) and technical troubleshooting align partially with infrastructure and DevOps concepts."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Experience in technical environments and coordination provides minor transferable skills toward software testing and quality assurance."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "Networking certification (CCNA) provides a foundational understanding relevant to security, though direct security experience is absent."
+      }
+    ],
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "user_id": 93,
+    "verification": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\pilot-ablation12-cv12-20261117T01\\run_records\\cv-8db1b7206dab6578\\pilot-ablation12-cv12-20261117T01\\B2.json",
+  "revision_count": 0,
+  "run_id": "pilot-ablation12-cv12-20261117T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "377d7111d428798030c46b14721d6569d4be214fb8ea3e13d9d65b3580ccb414",
+  "start_timestamp_utc": "2026-11-16T18:48:15.930640Z"
+}

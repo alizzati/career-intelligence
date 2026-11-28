@@ -1,0 +1,84 @@
+{
+  "schema_version": "analysis_log/1.0",
+  "analysis_id": "46f10f6c7bb146acb7d35de54262829c",
+  "timestamp": "2026-11-23T03:39:00.799624Z",
+  "user_profile_id": 261,
+  "source": "cv_upload",
+  "model": "gemini-3.5-flash-lite",
+  "model_version": "unavailable (LLM client exposes no separate model version; the model identifier is recorded instead)",
+  "model_details": {
+    "provider": "GeminiClient",
+    "sdk_version": "2.34.0"
+  },
+  "prompt_version_identifier": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "profile_extraction": {
+        "agent": "profile",
+        "version": "sha256:19fd2bebd8bac60376a6723a64598c60dae832ccd04da9a7274a670e850459e4",
+        "sha256": "19fd2bebd8bac60376a6723a64598c60dae832ccd04da9a7274a670e850459e4"
+      }
+    }
+  },
+  "kb_version": "unavailable (Knowledge Base exposes no version identifier)",
+  "agents_executed": [
+    {
+      "agent": "profile",
+      "node": "profile_analysis",
+      "attempts": 1
+    }
+  ],
+  "workflow_trace": {
+    "nodes": [
+      "profile_analysis",
+      "final_result"
+    ]
+  },
+  "agent_outputs": {
+    "profile": {
+      "executed": true,
+      "output": "unavailable (Profile Agent produced no result)"
+    },
+    "career_recommendation": null,
+    "skill_gap": null,
+    "roadmap": null,
+    "verification": null
+  },
+  "verification_result": {
+    "status": "unavailable",
+    "reason": "verification did not execute"
+  },
+  "revision_count": 0,
+  "final_result": {
+    "final_status": "ERROR",
+    "verified": false,
+    "target_career_id": null,
+    "last_stage": "final_result",
+    "revision_limit": 2,
+    "revision_target": null,
+    "errors": [
+      {
+        "stage": "profile_analysis",
+        "error_type": "ConnectError"
+      }
+    ]
+  },
+  "input": {
+    "source": "cv_upload",
+    "document": {
+      "format": "txt",
+      "size_bytes": 2787,
+      "page_count": null,
+      "character_count": 2775
+    },
+    "redaction": {
+      "detected_types": [
+        "email",
+        "phone"
+      ],
+      "replacement_count": 2
+    }
+  }
+}

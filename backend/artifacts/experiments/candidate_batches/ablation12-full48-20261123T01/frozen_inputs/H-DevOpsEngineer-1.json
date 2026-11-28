@@ -1,0 +1,223 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "2019",
+        "issuer": "Amazon Web Services",
+        "name": "AWS Certified Developer - Associate"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "2018",
+        "issuer": "Linux Foundation",
+        "name": "Certified DevOps Engineer"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science",
+        "description": null,
+        "end_date": "2014",
+        "field_of_study": "Computer Science",
+        "institution": "XYZ University",
+        "start_date": "2010"
+      }
+    ],
+    "experience": [
+      {
+        "company": "ABC Company",
+        "description": "Designed and implemented a CI/CD pipeline using Jenkins and Docker, resulting in 30% reduction in deployment time\nSuccessfully deployed a Kubernetes cluster on AWS, improving system scalability and reliability by 25%\nImplemented monitoring and logging using Prometheus and Grafana, increasing system visibility by 40%\nCollaborated with cross-functional teams to design and implement automation using Ansible, reducing manual effort by 50%",
+        "employment_type": null,
+        "end_date": "Present",
+        "role_title": "DevOps Engineer",
+        "start_date": "2018"
+      },
+      {
+        "company": "DEF Company",
+        "description": "Managed and maintained a large-scale Linux environment, ensuring 99.99% uptime and 95% system availability\nImplemented a backup and disaster recovery strategy using Rsync and MySQL, reducing data loss by 80%\nCollaborated with development team to design and implement a deployment process using Docker and Kubernetes, improving system reliability by 25%",
+        "employment_type": null,
+        "end_date": "2018",
+        "role_title": "Senior Systems Administrator",
+        "start_date": "2015"
+      }
+    ],
+    "extracted_cv_text": "Sharon Fitzgerald\r\nDevOps Engineer\r\n\r\nContact Information:\r\n\r\n* Email: [[REDACTED_EMAIL]](mailto:[REDACTED_EMAIL])\r\n* Phone: (123) 456-7890\r\n* LinkedIn: linkedin.com/in/sharonfitzgerald\r\n\r\nProfessional Summary:\r\n\r\nHighly motivated and experienced DevOps Engineer with a strong background in CI/CD, containerization, and orchestration. Proven track record of successfully designing, implementing, and deploying scalable and reliable systems on cloud platforms. Skilled in monitoring tools, automation, and collaboration. Passionate about leveraging technology to drive business growth and improvement.\r\n\r\nTechnical Skills:\r\n\r\n* CI/CD: Jenkins, GitLab CI/CD, CircleCI\r\n* Containerization: Docker, Kubernetes\r\n* Orchestration: Ansible, Terraform\r\n* Monitoring Tools: Prometheus, Grafana, New Relic\r\n* Cloud Platforms: AWS, Azure, Google Cloud\r\n* Operating Systems: Linux, Windows\r\n* Programming Languages: Python, Bash, YAML\r\n\r\nProfessional Experience:\r\n\r\nDevOps Engineer, ABC Company (2018-Present)\r\n\r\n* Designed and implemented a CI/CD pipeline using Jenkins and Docker, resulting in 30% reduction in deployment time\r\n* Successfully deployed a Kubernetes cluster on AWS, improving system scalability and reliability by 25%\r\n* Implemented monitoring and logging using Prometheus and Grafana, increasing system visibility by 40%\r\n* Collaborated with cross-functional teams to design and implement automation using Ansible, reducing manual effort by 50%\r\n\r\nSenior Systems Administrator, DEF Company (2015-2018)\r\n\r\n* Managed and maintained a large-scale Linux environment, ensuring 99.99% uptime and 95% system availability\r\n* Implemented a backup and disaster recovery strategy using Rsync and MySQL, reducing data loss by 80%\r\n* Collaborated with development team to design and implement a deployment process using Docker and Kubernetes, improving system reliability by 25%\r\n\r\nEducation:\r\n\r\n* Bachelor of Science in Computer Science, XYZ University (2010-2014)\r\n\r\nCertifications:\r\n\r\n* AWS Certified Developer - Associate, Amazon Web Services (2019)\r\n* Certified DevOps Engineer, Linux Foundation (2018)\r\n\r\nAchievements:\r\n\r\n* Recipient of the ABC Company's \"\"Best DevOps Engineer\"\" award (2020)\r\n* Speaker at the DEF Company's \"\"DevOps Day\"\" conference (2019)\r\n* Contributor to the open-source project \"\"Kubernetes Ansible\"\" (2018)\r\n\r\nReferences:\r\n\r\nAvailable upon request.\r\n\r\nThis resume structure follows a clear and concise format, highlighting Sharon's technical skills, professional experience, education, and achievements. The professional summary provides a brief overview of Sharon's expertise and experience, while the technical skills section lists her relevant technical skills. The professional experience section provides specific examples of Sharon's accomplishments and achievements, and the education and certifications sections highlight her formal education and certifications.\"",
+    "projects": [],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Jenkins"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Jenkins"
+      },
+      {
+        "evidence_spans": [
+          "GitLab CI/CD"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "GitLab CI/CD"
+      },
+      {
+        "evidence_spans": [
+          "CircleCI"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "CircleCI"
+      },
+      {
+        "evidence_spans": [
+          "Docker"
+        ],
+        "mention_id": "m0004",
+        "proficiency": null,
+        "text": "Docker"
+      },
+      {
+        "evidence_spans": [
+          "Kubernetes"
+        ],
+        "mention_id": "m0005",
+        "proficiency": null,
+        "text": "Kubernetes"
+      },
+      {
+        "evidence_spans": [
+          "Ansible"
+        ],
+        "mention_id": "m0006",
+        "proficiency": null,
+        "text": "Ansible"
+      },
+      {
+        "evidence_spans": [
+          "Terraform"
+        ],
+        "mention_id": "m0007",
+        "proficiency": null,
+        "text": "Terraform"
+      },
+      {
+        "evidence_spans": [
+          "Prometheus"
+        ],
+        "mention_id": "m0008",
+        "proficiency": null,
+        "text": "Prometheus"
+      },
+      {
+        "evidence_spans": [
+          "Grafana"
+        ],
+        "mention_id": "m0009",
+        "proficiency": null,
+        "text": "Grafana"
+      },
+      {
+        "evidence_spans": [
+          "New Relic"
+        ],
+        "mention_id": "m0010",
+        "proficiency": null,
+        "text": "New Relic"
+      },
+      {
+        "evidence_spans": [
+          "AWS"
+        ],
+        "mention_id": "m0011",
+        "proficiency": null,
+        "text": "AWS"
+      },
+      {
+        "evidence_spans": [
+          "Azure"
+        ],
+        "mention_id": "m0012",
+        "proficiency": null,
+        "text": "Azure"
+      },
+      {
+        "evidence_spans": [
+          "Google Cloud"
+        ],
+        "mention_id": "m0013",
+        "proficiency": null,
+        "text": "Google Cloud"
+      },
+      {
+        "evidence_spans": [
+          "Linux"
+        ],
+        "mention_id": "m0014",
+        "proficiency": null,
+        "text": "Linux"
+      },
+      {
+        "evidence_spans": [
+          "Windows"
+        ],
+        "mention_id": "m0015",
+        "proficiency": null,
+        "text": "Windows"
+      },
+      {
+        "evidence_spans": [
+          "Python"
+        ],
+        "mention_id": "m0016",
+        "proficiency": null,
+        "text": "Python"
+      },
+      {
+        "evidence_spans": [
+          "Bash"
+        ],
+        "mention_id": "m0017",
+        "proficiency": null,
+        "text": "Bash"
+      },
+      {
+        "evidence_spans": [
+          "YAML"
+        ],
+        "mention_id": "m0018",
+        "proficiency": null,
+        "text": "YAML"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-22T19:19:19.617651Z",
+  "candidate_id": "H-DevOpsEngineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-DevOpsEngineer-1.txt",
+  "cv_sha256": "03b377468c35040059ee2763995ff721e3e9a93bb034e8c8082a9c796a6d7c5e",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-03b377468c350400",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2974.21,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "d22177225810786e16c4277a512ae8d885aac4f99ba3cecc4c76b9099a7efbb5"
+    }
+  ]
+}

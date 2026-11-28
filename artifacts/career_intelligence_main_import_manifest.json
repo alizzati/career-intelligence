@@ -1,0 +1,161 @@
+{
+  "workbook": "occupational_knowledge_base_verified_v1_0.xlsx",
+  "workbook_sha256": "7f4f95ea9caec51b76cb220772161a50c0efaf95376867d7316938bb703858df",
+  "imported_at_utc": "2026-11-04T12:50:45.940351+00:00",
+  "source_database": "career_intelligence",
+  "target_database": "career_intelligence_main",
+  "workbook_counts": {
+    "SKILL_GROUP": 17,
+    "CAREER": 10,
+    "OCCUPATION": 23,
+    "SKILL": 87,
+    "CAREER_OCCUPATION": 27,
+    "CAREER_SKILL": 155,
+    "SKKNI_STANDARD": 9,
+    "COMPETENCY_UNIT": 146,
+    "OCCUPATION_COMPETENCY": 10,
+    "COMPETENCY_SKILL": 79,
+    "TECHNOLOGY": 120,
+    "TASK": 221,
+    "PROVENANCE": 14,
+    "OCCUPATION_SOURCE_MAPPING": 25,
+    "SKILL_SOURCE_EVIDENCE": 97,
+    "STANDARD_COVERAGE": 9
+  },
+  "database_counts": {
+    "CAREER": 10,
+    "OCCUPATION": 23,
+    "CAREER_OCCUPATION": 27,
+    "SKILL_GROUP": 17,
+    "SKILL": 87,
+    "CAREER_SKILL": 155,
+    "SKKNI_STANDARD": 9,
+    "COMPETENCY_UNIT": 146,
+    "OCCUPATION_COMPETENCY": 10,
+    "COMPETENCY_SKILL": 79,
+    "OCCUPATION_SOURCE_MAPPING": 25,
+    "TECHNOLOGY": 120,
+    "TASK": 221,
+    "PROVENANCE": 14,
+    "SKILL_SOURCE_EVIDENCE": 97,
+    "STANDARD_COVERAGE": 9
+  },
+  "status_count_discrepancies": {
+    "SKILL_SOURCE_EVIDENCE": {
+      "actual": 97,
+      "expected": 99
+    }
+  },
+  "validation": {
+    "SKILL_GROUP": {
+      "workbook": 17,
+      "database": 17,
+      "status": "PASS"
+    },
+    "CAREER": {
+      "workbook": 10,
+      "database": 10,
+      "status": "PASS"
+    },
+    "OCCUPATION": {
+      "workbook": 23,
+      "database": 23,
+      "status": "PASS"
+    },
+    "SKILL": {
+      "workbook": 87,
+      "database": 87,
+      "status": "PASS"
+    },
+    "CAREER_OCCUPATION": {
+      "workbook": 27,
+      "database": 27,
+      "status": "PASS"
+    },
+    "CAREER_SKILL": {
+      "workbook": 155,
+      "database": 155,
+      "status": "PASS"
+    },
+    "SKKNI_STANDARD": {
+      "workbook": 9,
+      "database": 9,
+      "status": "PASS"
+    },
+    "COMPETENCY_UNIT": {
+      "workbook": 146,
+      "database": 146,
+      "status": "PASS"
+    },
+    "OCCUPATION_COMPETENCY": {
+      "workbook": 10,
+      "database": 10,
+      "status": "PASS"
+    },
+    "COMPETENCY_SKILL": {
+      "workbook": 79,
+      "database": 79,
+      "status": "PASS"
+    },
+    "TECHNOLOGY": {
+      "workbook": 120,
+      "database": 120,
+      "status": "PASS"
+    },
+    "TASK": {
+      "workbook": 221,
+      "database": 221,
+      "status": "PASS"
+    },
+    "PROVENANCE": {
+      "workbook": 14,
+      "database": 14,
+      "status": "PASS"
+    },
+    "OCCUPATION_SOURCE_MAPPING": {
+      "workbook": 25,
+      "database": 25,
+      "status": "PASS"
+    },
+    "SKILL_SOURCE_EVIDENCE": {
+      "workbook": 97,
+      "database": 97,
+      "status": "PASS"
+    },
+    "STANDARD_COVERAGE": {
+      "workbook": 9,
+      "database": 9,
+      "status": "PASS"
+    }
+  },
+  "transform_count": 17,
+  "unresolved_provenance": [
+    {
+      "table": "occupation_source_mapping",
+      "record": "OSM002",
+      "reason": "ambiguous or unavailable provenance"
+    },
+    {
+      "table": "occupation_source_mapping",
+      "record": "OSM008",
+      "reason": "ambiguous or unavailable provenance"
+    },
+    {
+      "table": "skill_source_evidence",
+      "record": "SE095",
+      "reason": "ambiguous or unavailable provenance"
+    },
+    {
+      "table": "skill_source_evidence",
+      "record": "SE096",
+      "reason": "ambiguous or unavailable provenance"
+    },
+    {
+      "table": "skill_source_evidence",
+      "record": "SE097",
+      "reason": "ambiguous or unavailable provenance"
+    }
+  ],
+  "schema_validation": "PASS",
+  "transaction": "COMMITTED"
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "stage3_evaluation_metadata/1.0",
+  "case_id": "S3-CV-001",
+  "run_id": "stage3-20261110T040950Z",
+  "annotation_workbook_filename": "Candidate_Profiles_Data.xlsx",
+  "annotation_workbook_sha256": "cbdf15aef3c3cafbd8cf2cecc4e976f2dab30b8b8db88ca7b75dad3134138b32",
+  "annotation_mapping_status": "NOT_MAPPED_NO_FILENAME_MATCH",
+  "written_after_inference": true,
+  "annotation_values_included": false,
+  "formal_metrics_calculated": false
+}

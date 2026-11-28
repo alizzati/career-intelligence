@@ -1,0 +1,372 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-8c22ecdc25dfb6f8",
+  "completion_timestamp_utc": "2026-11-22T19:15:40.902589Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 5923.028400000476,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "de515e528fb5a4ccceb152ba1c4a347e5f9b48c26e7313e77b16e9704ecb6c4f",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "87e0f35b00c9dbfa99f8ba67b97245d2ff4424af38159e52e594f4a17aeb5c34",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-8c22ecdc25dfb6f8",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2954.86,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "d9e75beb19805adf50dfc6b000723bd90cff036eaa2f5bc519f168fcff06067a"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-8c22ecdc25dfb6f8",
+      "configuration_id": "B0",
+      "duration_ms": 5913.89,
+      "failure_type": null,
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "9dc5dd50033882b6962f6b057d3e24f23dd99d78a2790879e39621e7f7f84c9e"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "8c22ecdc25dfb6f86f496820885800c740e3d16a0a60fba77c67d5ee798d74d8",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-8c22ecdc25dfb6f8",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 2954.86,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "d9e75beb19805adf50dfc6b000723bd90cff036eaa2f5bc519f168fcff06067a"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "102",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C05",
+        "C04",
+        "C06",
+        "C07",
+        "C08",
+        "C01",
+        "C03",
+        "C10",
+        "C02",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has over 5 years of direct experience working as a Data Engineer at CMC Sai Gon Technology & Solution, with hands-on responsibilities in database management, ETL using SSIS and ODI tools, and technical design."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate's extensive proficiency in SQL, PL/SQL, MS SQL Server, Oracle, and reporting tools like SSRS, OBIEE, and BI power directly aligns with data analysis and business intelligence reporting tasks."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The profile includes experience working on a Credit Risk Modeling project at Sacombank as a Data Engineer, along with foundational knowledge in Python and strong database skills suitable for data science contexts."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate's involvement in credit risk modeling projects and secondary knowledge in Python provide a baseline for machine learning engineering workflows, building upon their robust data background."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The profile demonstrates experience in maintaining and controlling database systems, server tools, and system tuning, which translates well to operational and infrastructure support roles."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate possesses strong database administration and management skills with SQL, PL/SQL, MS SQL Server, and Oracle, which are foundational backend competencies."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "While primarily focused on data engineering, the candidate has experience supporting web deployment projects and managing databases, offering transferable skills for full-stack environments."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate has extensive experience in system troubleshooting, fixing bugs, testing technical specifications, and resolving system issues within enterprise projects."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate has built dashboards and reports using tools like SSRS, OBIEE, and BI power, which involves working with user interfaces and data visualization layouts."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate's background in handling secure financial institutional data for clients like Sacombank and HoSE provides a context for data security, though cybersecurity is not their primary specialization."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has over 5 years of direct experience working as a Data Engineer at CMC Sai Gon Technology & Solution, with hands-on responsibilities in database management, ETL using SSIS and ODI tools, and technical design."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate's extensive proficiency in SQL, PL/SQL, MS SQL Server, Oracle, and reporting tools like SSRS, OBIEE, and BI power directly aligns with data analysis and business intelligence reporting tasks."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The profile includes experience working on a Credit Risk Modeling project at Sacombank as a Data Engineer, along with foundational knowledge in Python and strong database skills suitable for data science contexts."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate's involvement in credit risk modeling projects and secondary knowledge in Python provide a baseline for machine learning engineering workflows, building upon their robust data background."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The profile demonstrates experience in maintaining and controlling database systems, server tools, and system tuning, which translates well to operational and infrastructure support roles."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate possesses strong database administration and management skills with SQL, PL/SQL, MS SQL Server, and Oracle, which are foundational backend competencies."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "While primarily focused on data engineering, the candidate has experience supporting web deployment projects and managing databases, offering transferable skills for full-stack environments."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate has extensive experience in system troubleshooting, fixing bugs, testing technical specifications, and resolving system issues within enterprise projects."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate has built dashboards and reports using tools like SSRS, OBIEE, and BI power, which involves working with user interfaces and data visualization layouts."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate's background in handling secure financial institutional data for clients like Sacombank and HoSE provides a context for data security, though cybersecurity is not their primary specialization."
+      }
+    ],
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 102,
+    "verification": null,
+    "verification_completed": false,
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-8c22ecdc25dfb6f8\\ablation12-full48-20261123T01\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "5b79767e2d0d6d2e5030fb58914ae4a9d61bff99c064cdfb930e945fe77a45b8",
+  "start_timestamp_utc": "2026-11-22T19:15:34.979564Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

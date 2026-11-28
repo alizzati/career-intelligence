@@ -1,0 +1,372 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-c10c07ddb9643248",
+  "completion_timestamp_utc": "2026-11-22T19:03:54.892247Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 12772.74849999958,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "2640db775f40d4d95cfbe522685343cc7a8ea6a2bcda22c349d3a0fee5587100",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "064141ce1f8785cf3c31b8df154c917853d13a0a087e35146414dc5b8400ccda",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-c10c07ddb9643248",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 4563.25,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "1ac00d6c7d599e2775d20a0229a638ba1c9a76fc510beff4482c5cd734a0522f"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-c10c07ddb9643248",
+      "configuration_id": "B0",
+      "duration_ms": 12750.17,
+      "failure_type": null,
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 1,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "bbdbc1e50fa10de52e7be88daaae5f850d56074a0a2379f34f36daffd9f0e22e"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "c10c07ddb9643248797fe4798b91d08d6ea1c2753c9c202501221c77f509a2fe",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-c10c07ddb9643248",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 4563.25,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "1ac00d6c7d599e2775d20a0229a638ba1c9a76fc510beff4482c5cd734a0522f"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "99",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C01",
+        "C03",
+        "C05",
+        "C08",
+        "C10",
+        "C02",
+        "C04",
+        "C09",
+        "C07",
+        "C06"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has 8 years of professional experience as a Java-Technology Developer, with strong proficiency in Java, Spring Boot, Microservices, and various SQL/NoSQL databases, directly aligning with Backend Software Engineering."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "Throughout multiple projects, the candidate has developed backend logic alongside frontend competencies in HTML, CSS, and JavaScript, making Full-Stack Software Engineer a strong fit."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The profile highlights extensive experience working with databases such as MySQL, OracleDB, PostgreSQL, and MongoDB, alongside database design responsibilities in team lead roles."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has practical working knowledge of DevOps tools and practices, including Jenkins, SonarQube, Git, Git flow, and deployment on Linux and Windows platforms."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "As part of their responsibilities across numerous projects, the candidate frequently performed code reviews for other developers, demonstrating strong software quality assurance competencies."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate possesses foundational knowledge of HTML, CSS, and JavaScript, and has worked on projects involving web pages and UI templates, supporting a frontend alignment at a moderate level."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The profile shows experience in processing statistical reports, generating revenue statistics, and querying database traffic, though data analysis is not the primary focus of their Java development background."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate worked on an SSL Proxy project involving system parameter configuration, user policies, and access logs, but lacks dedicated cybersecurity engineering experience."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "While the candidate has strong backend and microservices skills, there is no direct mention of machine learning frameworks or model development in the profile."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate's profile is strictly focused on enterprise Java software development and system architecture rather than data science research or advanced statistical modeling."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has 8 years of professional experience as a Java-Technology Developer, with strong proficiency in Java, Spring Boot, Microservices, and various SQL/NoSQL databases, directly aligning with Backend Software Engineering."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "Throughout multiple projects, the candidate has developed backend logic alongside frontend competencies in HTML, CSS, and JavaScript, making Full-Stack Software Engineer a strong fit."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The profile highlights extensive experience working with databases such as MySQL, OracleDB, PostgreSQL, and MongoDB, alongside database design responsibilities in team lead roles."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has practical working knowledge of DevOps tools and practices, including Jenkins, SonarQube, Git, Git flow, and deployment on Linux and Windows platforms."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "As part of their responsibilities across numerous projects, the candidate frequently performed code reviews for other developers, demonstrating strong software quality assurance competencies."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate possesses foundational knowledge of HTML, CSS, and JavaScript, and has worked on projects involving web pages and UI templates, supporting a frontend alignment at a moderate level."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The profile shows experience in processing statistical reports, generating revenue statistics, and querying database traffic, though data analysis is not the primary focus of their Java development background."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate worked on an SSL Proxy project involving system parameter configuration, user policies, and access logs, but lacks dedicated cybersecurity engineering experience."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "While the candidate has strong backend and microservices skills, there is no direct mention of machine learning frameworks or model development in the profile."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate's profile is strictly focused on enterprise Java software development and system architecture rather than data science research or advanced statistical modeling."
+      }
+    ],
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 99,
+    "verification": null,
+    "verification_completed": false,
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-c10c07ddb9643248\\ablation12-full48-20261123T01\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "2ebe2c59a54804f1e054d530fa3e40a9242f8276b030a7792d169d851df18fe5",
+  "start_timestamp_utc": "2026-11-22T19:03:42.119511Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

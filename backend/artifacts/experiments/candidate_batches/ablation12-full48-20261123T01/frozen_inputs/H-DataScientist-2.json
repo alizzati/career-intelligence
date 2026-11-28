@@ -1,0 +1,268 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "2018",
+        "issuer": "Data Science Council of America",
+        "name": "Certified Data Scientist"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "2015",
+        "issuer": "Institute for Operations Research and the Management Sciences",
+        "name": "Certified Analytics Professional"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master of Science",
+        "description": "Coursework: Machine Learning, Data Mining, Statistical Computing, and Data Visualization.\nThesis: \"Predicting Customer Churn using Machine Learning Algorithms and Customer Feedback Data.\"",
+        "end_date": "2015",
+        "field_of_study": "Data Science",
+        "institution": "XYZ University",
+        "start_date": null
+      },
+      {
+        "degree": "Bachelor of Science",
+        "description": "Coursework: Algorithms, Data Structures, Computer Systems, and Software Engineering.",
+        "end_date": "2010",
+        "field_of_study": "Computer Science",
+        "institution": "ABC University",
+        "start_date": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "ABC Company",
+        "description": "Developed and deployed predictive models using Python, TensorFlow, and scikit-learn to improve customer segmentation, churn prediction, and revenue forecasting.\nCollaborated with cross-functional teams, including marketing, sales, and product, to integrate data-driven insights into business decisions.\nDesigned and implemented data pipelines using SQL, Apache Beam, and Apache Spark to collect, process, and store large datasets.\nCreated interactive visualizations using Tableau and Power BI to communicate complex analysis results to stakeholders.",
+        "employment_type": null,
+        "end_date": "Present",
+        "role_title": "Data Scientist",
+        "start_date": "2018"
+      },
+      {
+        "company": "DEF Start-up",
+        "description": "Analyzed customer behavior and purchase data to identify trends and opportunities for growth.\nDeveloped and maintained databases using SQL to support business intelligence and reporting needs.\nBuilt and optimized statistical models using R and Python to predict customer churn and recommend personalized marketing campaigns.",
+        "employment_type": null,
+        "end_date": "2018",
+        "role_title": "Data Analyst",
+        "start_date": "2015"
+      }
+    ],
+    "extracted_cv_text": "Bobby Curry\r\nContact Information:\r\n\r\n* Phone: (123) 456-7890\r\n* Email: [[REDACTED_EMAIL]](mailto:[REDACTED_EMAIL])\r\n* LinkedIn: linkedin.com/in/bobbycurry\r\n* GitHub: github.com/bcurry\r\n\r\nSummary:\r\nHighly motivated and detail-oriented Data Scientist with 5+ years of experience in developing and deploying predictive models using machine learning algorithms and programming languages such as Python and SQL. Proven track record of delivering high-quality insights and solutions to drive business growth and improve operational efficiency. Skilled in TensorFlow, scikit-learn, and other popular machine learning libraries.\r\n\r\nProfessional Experience:\r\n\r\n* Data Scientist, ABC Company (2018-Present)\r\n\t+ Developed and deployed predictive models using Python, TensorFlow, and scikit-learn to improve customer segmentation, churn prediction, and revenue forecasting.\r\n\t+ Collaborated with cross-functional teams, including marketing, sales, and product, to integrate data-driven insights into business decisions.\r\n\t+ Designed and implemented data pipelines using SQL, Apache Beam, and Apache Spark to collect, process, and store large datasets.\r\n\t+ Created interactive visualizations using Tableau and Power BI to communicate complex analysis results to stakeholders.\r\n* Data Analyst, DEF Start-up (2015-2018)\r\n\t+ Analyzed customer behavior and purchase data to identify trends and opportunities for growth.\r\n\t+ Developed and maintained databases using SQL to support business intelligence and reporting needs.\r\n\t+ Built and optimized statistical models using R and Python to predict customer churn and recommend personalized marketing campaigns.\r\n\r\nEducation:\r\n\r\n* Master of Science in Data Science, XYZ University (2015)\r\n\t+ Coursework: Machine Learning, Data Mining, Statistical Computing, and Data Visualization.\r\n\t+ Thesis: \"\"Predicting Customer Churn using Machine Learning Algorithms and Customer Feedback Data.\"\"\r\n* Bachelor of Science in Computer Science, ABC University (2010)\r\n\t+ Coursework: Algorithms, Data Structures, Computer Systems, and Software Engineering.\r\n\r\nSkills:\r\n\r\n* Programming languages: Python, R, SQL\r\n* Machine learning libraries: TensorFlow, scikit-learn, pandas, NumPy\r\n* Data visualization tools: Tableau, Power BI, Matplotlib, Seaborn\r\n* Database management: MySQL, PostgreSQL, Apache Cassandra\r\n* Operating systems: Windows, Linux, macOS\r\n* Agile methodologies: Scrum, Kanban\r\n\r\nAchievements:\r\n\r\n* Winner, ABC Company's Data Science Hackathon (2019)\r\n\t+ Developed a winning solution using machine learning and natural language processing to predict customer sentiment and improve customer engagement.\r\n* Featured Speaker, DEF Conference (2018)\r\n\t+ Presented a talk on \"\"Applying Machine Learning to Customer Churn Prediction\"\" to a crowd of industry professionals.\r\n* Published Research Paper, International Journal of Data Science (2017)\r\n\t+ Co-authored a paper on \"\"Predicting Customer Churn using Machine Learning Algorithms and Customer Feedback Data\"\" that was published in a leading data science journal.\r\n\r\nCertifications:\r\n\r\n* Certified Data Scientist, Data Science Council of America (2018)\r\n* Certified Analytics Professional, Institute for Operations Research and the Management Sciences (2015)\r\n\r\nReferences:\r\nAvailable upon request.\r\n\r\nI hope this sample resume helps you! Remember to tailor your resume to the specific job you're applying for, and highlight your most relevant skills and experiences.\"",
+    "projects": [],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "programming languages such as Python",
+          "Python, TensorFlow, and scikit-learn",
+          "R and Python",
+          "Python, R, SQL"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Python"
+      },
+      {
+        "evidence_spans": [
+          "languages such as Python and SQL",
+          "SQL, Apache Beam, and Apache Spark",
+          "using SQL to support business intelligence",
+          "Python, R, SQL"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "SQL"
+      },
+      {
+        "evidence_spans": [
+          "Skilled in TensorFlow, scikit-learn",
+          "Python, TensorFlow, and scikit-learn",
+          "TensorFlow, scikit-learn, pandas, NumPy"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "TensorFlow"
+      },
+      {
+        "evidence_spans": [
+          "Skilled in TensorFlow, scikit-learn",
+          "Python, TensorFlow, and scikit-learn",
+          "TensorFlow, scikit-learn, pandas, NumPy"
+        ],
+        "mention_id": "m0004",
+        "proficiency": null,
+        "text": "scikit-learn"
+      },
+      {
+        "evidence_spans": [
+          "SQL, Apache Beam, and Apache Spark"
+        ],
+        "mention_id": "m0005",
+        "proficiency": null,
+        "text": "Apache Beam"
+      },
+      {
+        "evidence_spans": [
+          "SQL, Apache Beam, and Apache Spark"
+        ],
+        "mention_id": "m0006",
+        "proficiency": null,
+        "text": "Apache Spark"
+      },
+      {
+        "evidence_spans": [
+          "visualizations using Tableau and Power BI",
+          "Tableau, Power BI, Matplotlib, Seaborn"
+        ],
+        "mention_id": "m0007",
+        "proficiency": null,
+        "text": "Tableau"
+      },
+      {
+        "evidence_spans": [
+          "Tableau and Power BI",
+          "Tableau, Power BI, Matplotlib, Seaborn"
+        ],
+        "mention_id": "m0008",
+        "proficiency": null,
+        "text": "Power BI"
+      },
+      {
+        "evidence_spans": [
+          "statistical models using R and Python",
+          "Python, R, SQL"
+        ],
+        "mention_id": "m0009",
+        "proficiency": null,
+        "text": "R"
+      },
+      {
+        "evidence_spans": [
+          "TensorFlow, scikit-learn, pandas, NumPy"
+        ],
+        "mention_id": "m0010",
+        "proficiency": null,
+        "text": "pandas"
+      },
+      {
+        "evidence_spans": [
+          "TensorFlow, scikit-learn, pandas, NumPy"
+        ],
+        "mention_id": "m0011",
+        "proficiency": null,
+        "text": "NumPy"
+      },
+      {
+        "evidence_spans": [
+          "Tableau, Power BI, Matplotlib, Seaborn"
+        ],
+        "mention_id": "m0012",
+        "proficiency": null,
+        "text": "Matplotlib"
+      },
+      {
+        "evidence_spans": [
+          "Tableau, Power BI, Matplotlib, Seaborn"
+        ],
+        "mention_id": "m0013",
+        "proficiency": null,
+        "text": "Seaborn"
+      },
+      {
+        "evidence_spans": [
+          "MySQL, PostgreSQL, Apache Cassandra"
+        ],
+        "mention_id": "m0014",
+        "proficiency": null,
+        "text": "MySQL"
+      },
+      {
+        "evidence_spans": [
+          "MySQL, PostgreSQL, Apache Cassandra"
+        ],
+        "mention_id": "m0015",
+        "proficiency": null,
+        "text": "PostgreSQL"
+      },
+      {
+        "evidence_spans": [
+          "MySQL, PostgreSQL, Apache Cassandra"
+        ],
+        "mention_id": "m0016",
+        "proficiency": null,
+        "text": "Apache Cassandra"
+      },
+      {
+        "evidence_spans": [
+          "Windows, Linux, macOS"
+        ],
+        "mention_id": "m0017",
+        "proficiency": null,
+        "text": "Windows"
+      },
+      {
+        "evidence_spans": [
+          "Windows, Linux, macOS"
+        ],
+        "mention_id": "m0018",
+        "proficiency": null,
+        "text": "Linux"
+      },
+      {
+        "evidence_spans": [
+          "Windows, Linux, macOS"
+        ],
+        "mention_id": "m0019",
+        "proficiency": null,
+        "text": "macOS"
+      },
+      {
+        "evidence_spans": [
+          "Scrum, Kanban"
+        ],
+        "mention_id": "m0020",
+        "proficiency": null,
+        "text": "Scrum"
+      },
+      {
+        "evidence_spans": [
+          "Scrum, Kanban"
+        ],
+        "mention_id": "m0021",
+        "proficiency": null,
+        "text": "Kanban"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-22T19:11:31.080186Z",
+  "candidate_id": "H-DataScientist-2",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-DataScientist-2.txt",
+  "cv_sha256": "e6502af4055b4a33677c2503ad5714557e0f47fe80103efcc4220470843a9689",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-e6502af4055b4a33",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 9182.64,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "32594d8addf84975ab7d194caf39093c84eb97a6e20b0faa42a95664f1913af2"
+    }
+  ]
+}

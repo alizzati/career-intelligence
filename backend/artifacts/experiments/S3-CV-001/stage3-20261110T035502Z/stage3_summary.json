@@ -1,0 +1,460 @@
+{
+  "schema": "stage3_smoke_summary/1.0",
+  "case_id": "S3-CV-001",
+  "run_id": "stage3-20261110T035502Z",
+  "generated_at_utc": "2026-11-10T03:56:17.156824Z",
+  "input": {
+    "file_name": "cv_test_001_CS.pdf",
+    "sha256": "d83fbc43fa1a191b12e272ab5f46ed83aa706f62a257c7a8265acc409f9530a8",
+    "bytes": 33233,
+    "format": "pdf",
+    "page_count": 2,
+    "character_count": 3263
+  },
+  "bundle": {
+    "schema": "frozen_profile_bundle/1.0",
+    "fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+    "reused_from_file": false,
+    "bundle_file": "C:\\Users\\MYTHIN~1\\AppData\\Local\\Temp\\opencode\\stage3_bundle_d83fbc43fa1a191b.json",
+    "skill_mentions": 13,
+    "evidence_spans": 13,
+    "education": 1,
+    "experience": 2,
+    "projects": 0,
+    "certifications": 3
+  },
+  "database": {
+    "name": "career_intelligence_e2e_test",
+    "host": "localhost",
+    "port": 5433,
+    "server_current_database": "career_intelligence_e2e_test"
+  },
+  "llm": {
+    "provider": "Google Gemini (google-genai)",
+    "model": "gemini-3.5-flash-lite",
+    "sdk_version": "2.31.0"
+  },
+  "synthetic_user": {
+    "user_id": 9,
+    "rows_before_run": {
+      "user_skill_evidence": 0,
+      "user_skills": 0,
+      "user_preferences": 0,
+      "user_education": 0,
+      "user_experience": 0,
+      "user_projects": 0,
+      "user_certifications": 0,
+      "user_profiles": 0,
+      "users": 1
+    },
+    "rows_after_run": {
+      "user_skill_evidence": 13,
+      "user_skills": 13,
+      "user_preferences": 0,
+      "user_education": 1,
+      "user_experience": 2,
+      "user_projects": 0,
+      "user_certifications": 3,
+      "user_profiles": 0,
+      "users": 1
+    },
+    "cleanup": {
+      "ok": true,
+      "deleted": {
+        "user_skill_evidence": 13,
+        "user_skills": 13,
+        "user_preferences": 0,
+        "user_education": 1,
+        "user_experience": 2,
+        "user_projects": 0,
+        "user_certifications": 3,
+        "user_profiles": 0,
+        "users": 1
+      },
+      "remaining": {
+        "user_skill_evidence": 0,
+        "user_skills": 0,
+        "user_preferences": 0,
+        "user_education": 0,
+        "user_experience": 0,
+        "user_projects": 0,
+        "user_certifications": 0,
+        "user_profiles": 0,
+        "users": 0
+      }
+    }
+  },
+  "manifest": {
+    "path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\manifest.json",
+    "persisted": true,
+    "partial": true,
+    "successful_configurations": [
+      "B3",
+      "F"
+    ],
+    "failed_configurations": [
+      "B0",
+      "B2"
+    ],
+    "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+    "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+    "git_dirty": true,
+    "git_diff_sha256": "771353b9cc7535cdf2b35def88707d09cfaaf3f49d765bbbbf18432e940fc6f5"
+  },
+  "records": [
+    {
+      "configuration_id": "B0",
+      "configuration_label": "LLM-only baseline",
+      "execution_status": "model_api_failure",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\B0.json",
+      "start_timestamp_utc": "2026-11-10T03:55:18.125031Z",
+      "completion_timestamp_utc": "2026-11-10T03:55:20.963649Z",
+      "duration_ms": 2838.6,
+      "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+      "error_type": "LLMInvalidResponseError",
+      "error_stage": "baseline_inference",
+      "error_message_length": 56,
+      "error_message_sha256": "b319d40979d096b2f3f8412cd4610ebd23a720f9586b0ba99007d6a30994ccfc",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "final_verification_status": "NOT_APPLICABLE",
+      "revision_count": 0,
+      "llm_provider": "GeminiClient",
+      "llm_model": "gemini-3.5-flash-lite",
+      "inference_settings": {
+        "response_format": "json",
+        "max_tokens": "per-agent (existing agent contracts)",
+        "max_revisions": 0,
+        "timeout_seconds": 300.0,
+        "sdk_version": "2.31.0"
+      },
+      "okb_usage": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": null,
+      "okb_counts": null,
+      "capabilities": {
+        "skill_gap": "NOT_APPLICABLE",
+        "roadmap": "NOT_APPLICABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "database_target": "career_intelligence_e2e_test",
+      "database_write_guard": "NOT_APPLICABLE",
+      "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+      "git_dirty": true,
+      "recommendations": [],
+      "skill_gap": null,
+      "roadmap": null,
+      "verification": null
+    },
+    {
+      "configuration_id": "B2",
+      "configuration_label": "LLM with OKB relations",
+      "execution_status": "model_api_failure",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\B2.json",
+      "start_timestamp_utc": "2026-11-10T03:55:21.362201Z",
+      "completion_timestamp_utc": "2026-11-10T03:55:30.813183Z",
+      "duration_ms": 9451.03,
+      "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+      "error_type": "LLMInvalidResponseError",
+      "error_stage": "baseline_inference",
+      "error_message_length": 56,
+      "error_message_sha256": "b319d40979d096b2f3f8412cd4610ebd23a720f9586b0ba99007d6a30994ccfc",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "final_verification_status": "NOT_APPLICABLE",
+      "revision_count": 0,
+      "llm_provider": "GeminiClient",
+      "llm_model": "gemini-3.5-flash-lite",
+      "inference_settings": {
+        "response_format": "json",
+        "max_tokens": "per-agent (existing agent contracts)",
+        "max_revisions": 0,
+        "timeout_seconds": 300.0,
+        "sdk_version": "2.31.0"
+      },
+      "okb_usage": "USED",
+      "okb_snapshot_fingerprint": "afe0518389a236755fca72fd6bada70ca0ab82d27ccb004544aa4614e09077b5",
+      "okb_counts": {
+        "careers": 10,
+        "skills": 87,
+        "career_skills": 155
+      },
+      "capabilities": {
+        "skill_gap": "AVAILABLE",
+        "roadmap": "NOT_APPLICABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "database_target": "career_intelligence_e2e_test",
+      "database_write_guard": "ENFORCED",
+      "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+      "git_dirty": true,
+      "recommendations": [],
+      "skill_gap": null,
+      "roadmap": null,
+      "verification": null
+    },
+    {
+      "configuration_id": "B3",
+      "configuration_label": "System pipeline without verification",
+      "execution_status": "success",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\B3.json",
+      "start_timestamp_utc": "2026-11-10T03:55:31.049107Z",
+      "completion_timestamp_utc": "2026-11-10T03:55:57.494172Z",
+      "duration_ms": 26445.12,
+      "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+      "error_type": null,
+      "error_stage": null,
+      "error_message_length": 0,
+      "error_message_sha256": null,
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "final_verification_status": "NOT_APPLICABLE",
+      "revision_count": 0,
+      "llm_provider": "GeminiClient",
+      "llm_model": "gemini-3.5-flash-lite",
+      "inference_settings": {
+        "response_format": "json",
+        "max_tokens": "per-agent (existing agent contracts)",
+        "max_revisions": 0,
+        "timeout_seconds": 300.0,
+        "sdk_version": "2.31.0"
+      },
+      "okb_usage": "USED",
+      "okb_snapshot_fingerprint": "afe0518389a236755fca72fd6bada70ca0ab82d27ccb004544aa4614e09077b5",
+      "okb_counts": {
+        "careers": 10,
+        "skills": 87,
+        "career_skills": 155
+      },
+      "capabilities": {
+        "skill_gap": "AVAILABLE",
+        "roadmap": "AVAILABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "database_target": "career_intelligence_e2e_test",
+      "database_write_guard": "ENFORCED",
+      "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+      "git_dirty": true,
+      "recommendations": [
+        {
+          "career_id": "C01",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C02",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C03",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C04",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C05",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C06",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C07",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C08",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C09",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C10",
+          "rank": null,
+          "fit_score": 0.0
+        }
+      ],
+      "skill_gap": {
+        "status": "AVAILABLE",
+        "career_id": "C01",
+        "fit_score": 0.0,
+        "categories_present": true,
+        "category_counts": {
+          "matched_evidenced": 0,
+          "matched_claimed_only": 0,
+          "missing": 15,
+          "unmatched_user_claims": 13
+        },
+        "required_skill_total": 15,
+        "category_sets_disjoint": false,
+        "unmatched_claim_count": 13
+      },
+      "roadmap": {
+        "item_count": 15,
+        "grounded_item_count": 15,
+        "expected_skill_count": 15,
+        "covered_skill_count": 15,
+        "coverage_complete": true,
+        "narrative_source": "fallback-template",
+        "llm_error_present": true
+      },
+      "verification": null
+    },
+    {
+      "configuration_id": "F",
+      "configuration_label": "Full hybrid verified multi-agent system",
+      "execution_status": "success",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\F.json",
+      "start_timestamp_utc": "2026-11-10T03:55:57.840430Z",
+      "completion_timestamp_utc": "2026-11-10T03:56:16.682793Z",
+      "duration_ms": 18842.34,
+      "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+      "error_type": null,
+      "error_stage": null,
+      "error_message_length": 0,
+      "error_message_sha256": null,
+      "first_pass_verification_status": "REVISE",
+      "final_verification_status": "REVISE",
+      "revision_count": 0,
+      "llm_provider": "GeminiClient",
+      "llm_model": "gemini-3.5-flash-lite",
+      "inference_settings": {
+        "response_format": "json",
+        "max_tokens": "per-agent (existing agent contracts)",
+        "max_revisions": 2,
+        "timeout_seconds": 300.0,
+        "sdk_version": "2.31.0"
+      },
+      "okb_usage": "USED",
+      "okb_snapshot_fingerprint": "afe0518389a236755fca72fd6bada70ca0ab82d27ccb004544aa4614e09077b5",
+      "okb_counts": {
+        "careers": 10,
+        "skills": 87,
+        "career_skills": 155
+      },
+      "capabilities": {
+        "skill_gap": "AVAILABLE",
+        "roadmap": "AVAILABLE",
+        "verification": "AVAILABLE"
+      },
+      "database_target": "career_intelligence_e2e_test",
+      "database_write_guard": "ENFORCED",
+      "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+      "git_dirty": true,
+      "recommendations": [
+        {
+          "career_id": "C01",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C02",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C03",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C04",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C05",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C06",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C07",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C08",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C09",
+          "rank": null,
+          "fit_score": 0.0
+        },
+        {
+          "career_id": "C10",
+          "rank": null,
+          "fit_score": 0.0
+        }
+      ],
+      "skill_gap": {
+        "status": "AVAILABLE",
+        "career_id": "C01",
+        "fit_score": 0.0,
+        "categories_present": true,
+        "category_counts": {
+          "matched_evidenced": 0,
+          "matched_claimed_only": 0,
+          "missing": 15,
+          "unmatched_user_claims": 13
+        },
+        "required_skill_total": 15,
+        "category_sets_disjoint": false,
+        "unmatched_claim_count": 13
+      },
+      "roadmap": {
+        "item_count": 15,
+        "grounded_item_count": 15,
+        "expected_skill_count": 15,
+        "covered_skill_count": 15,
+        "coverage_complete": true,
+        "narrative_source": "fallback-template",
+        "llm_error_present": true
+      },
+      "verification": {
+        "status": "REVISE",
+        "check_count": 41,
+        "check_status_counts": {
+          "PASS": 40,
+          "REVISE": 1
+        },
+        "unsupported_claim_count": 0,
+        "required_revision": [
+          "Retry or manually complete semantic review of LLM-generated explanations."
+        ]
+      }
+    }
+  ],
+  "shared_input_checks": {
+    "same_case_id": true,
+    "same_bundle_fingerprint": true,
+    "distinct_configuration_ids": [
+      "B0",
+      "B2",
+      "B3",
+      "F"
+    ],
+    "distinct_record_paths": true
+  },
+  "evaluation_metadata_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\stage3_evaluation_metadata.json",
+  "summary_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T035502Z\\stage3_summary.json"
+}

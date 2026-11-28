@@ -1,0 +1,182 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-8c22ecdc25dfb6f8",
+  "completion_timestamp_utc": "2026-11-22T19:15:44.870115Z",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 3880.708600001526,
+  "error_message": "B2 profile mentions cannot be both matched and unmatched",
+  "error_stage": "baseline_inference",
+  "error_type": "ValueError",
+  "evidence_recheck_count": 0,
+  "execution_status": "validation_failure",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "de515e528fb5a4ccceb152ba1c4a347e5f9b48c26e7313e77b16e9704ecb6c4f",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "87e0f35b00c9dbfa99f8ba67b97245d2ff4424af38159e52e594f4a17aeb5c34",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-8c22ecdc25dfb6f8",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2954.86,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "d9e75beb19805adf50dfc6b000723bd90cff036eaa2f5bc519f168fcff06067a"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-8c22ecdc25dfb6f8",
+      "configuration_id": "B2",
+      "duration_ms": 3863.69,
+      "failure_type": null,
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "92a1792a3c15f51d7abfb868966b2e582ea864d2ec22cb5192451fa8f6463dd6"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "8c22ecdc25dfb6f86f496820885800c740e3d16a0a60fba77c67d5ee798d74d8",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-8c22ecdc25dfb6f8",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 2954.86,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "d9e75beb19805adf50dfc6b000723bd90cff036eaa2f5bc519f168fcff06067a"
+      }
+    ]
+  },
+  "normalization_error_message": "baseline_result is missing",
+  "normalization_error_type": "IncompleteOutput",
+  "normalized_evaluation_output": null,
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+        "version": "sha256:9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": null,
+    "configuration_id": "B2",
+    "errors": [
+      {
+        "error_type": "ValueError",
+        "message": "B2 profile mentions cannot be both matched and unmatched",
+        "stage": "baseline_inference"
+      }
+    ],
+    "evidence_recheck_count": 0,
+    "final_status": "ERROR",
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": null,
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "baseline_inference",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 102,
+    "verification": null,
+    "verification_completed": false,
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-8c22ecdc25dfb6f8\\ablation12-full48-20261123T01\\B2.json",
+  "revision_count": 0,
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "5b79767e2d0d6d2e5030fb58914ae4a9d61bff99c064cdfb930e945fe77a45b8",
+  "start_timestamp_utc": "2026-11-22T19:15:40.989406Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

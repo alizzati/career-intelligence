@@ -1,0 +1,180 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "AVAILABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-8db1b7206dab6578",
+  "completion_timestamp_utc": "2026-11-16T18:48:22.172412Z",
+  "configuration_id": "B3",
+  "configuration_label": "System pipeline without verification",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 882.5870000000577,
+  "error_message": "missing required outputs: recommendations, skill_gap, roadmap",
+  "error_stage": "output_validation",
+  "error_type": "IncompleteOutput",
+  "execution_status": "incomplete_output",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "b769fc45aa43fce79c9898ac87dc73edf977b12f",
+  "git_diff_sha256": "31b4ec50239846f5b116ca553f2f95c3a44bb0033582db8c8fb93e38f6448828",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "1f027414b57f1bb595cdfb0fac4fd146cbdda44e75c1440f06c16d3701d49160",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-8db1b7206dab6578",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 3138.91,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "pilot-ablation12-cv12-20261117T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "metadata": {
+    "cv_sha256": "8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-8db1b7206dab6578",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 3138.91,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "pilot-ablation12-cv12-20261117T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B3",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "93",
+    "recommendation": null,
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "unavailable"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B3 verification is NOT_APPLICABLE; no Verification Agent or revision loop ran."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "985a2e4791f66e8c142ad9fa1e7826c39a2857708b6558eb8bca222c506a7d11",
+  "okb_usage": "USED",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "career_reasoning": {
+        "agent": "career_recommendation",
+        "sha256": "0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314",
+        "version": "sha256:0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314"
+      },
+      "roadmap_summary": {
+        "agent": "roadmap",
+        "sha256": "9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687",
+        "version": "sha256:9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687"
+      },
+      "skill_gap_narrative": {
+        "agent": "skill_gap",
+        "sha256": "c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea",
+        "version": "sha256:c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": null,
+    "configuration_id": "B3",
+    "errors": [
+      {
+        "error_type": "IntegrityError",
+        "message": "Profile analysis failed; submitted profile details were omitted.",
+        "stage": "profile_analysis"
+      }
+    ],
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "recommendations": null,
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "user_id": 93,
+    "verification": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\pilot-ablation12-cv12-20261117T01\\run_records\\cv-8db1b7206dab6578\\pilot-ablation12-cv12-20261117T01\\B3.json",
+  "revision_count": 0,
+  "run_id": "pilot-ablation12-cv12-20261117T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "377d7111d428798030c46b14721d6569d4be214fb8ea3e13d9d65b3580ccb414",
+  "start_timestamp_utc": "2026-11-16T18:48:21.289821Z"
+}

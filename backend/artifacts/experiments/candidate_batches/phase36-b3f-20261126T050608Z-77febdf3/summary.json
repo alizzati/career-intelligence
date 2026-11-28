@@ -1,0 +1,946 @@
+{
+  "aggregate_by_configuration_and_annotator": {
+    "B3": {
+      "annotator_1": {
+        "case_count": 1,
+        "config_id": "B3",
+        "failed_case_count": 1,
+        "generated_at": "2026-11-26T05:08:07.079789Z",
+        "metrics": {
+          "career.hit_at_1": {
+            "n": 0,
+            "name": "career.hit_at_1",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.hit_at_3": {
+            "n": 0,
+            "name": "career.hit_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.mrr": {
+            "n": 0,
+            "name": "career.mrr",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.ndcg_at_3": {
+            "n": 0,
+            "name": "career.ndcg_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.stability_at_3": {
+            "n": 0,
+            "name": "career.stability_at_3",
+            "reason": "no profile has at least two usable recommendation runs",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.top1_accuracy": {
+            "n": 0,
+            "name": "career.top1_accuracy",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "operational.failure": {
+            "n": 1,
+            "name": "operational.failure",
+            "reason": null,
+            "skipped": 0,
+            "status": "computed",
+            "unit": "ratio",
+            "value": 1.0
+          }
+        },
+        "profile_count": 1,
+        "profiles": [
+          {
+            "config_id": "B3",
+            "metrics": {
+              "career.hit_at_1": {
+                "n": 0,
+                "name": "career.hit_at_1",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.hit_at_3": {
+                "n": 0,
+                "name": "career.hit_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.mrr": {
+                "n": 0,
+                "name": "career.mrr",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.ndcg_at_3": {
+                "n": 0,
+                "name": "career.ndcg_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.top1_accuracy": {
+                "n": 0,
+                "name": "career.top1_accuracy",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "operational.failure": {
+                "n": 0,
+                "name": "operational.failure",
+                "reason": null,
+                "skipped": 0,
+                "status": "computed",
+                "unit": "ratio",
+                "value": 1.0
+              }
+            },
+            "profile_id": "12",
+            "warnings": [
+              "skill-gap reference labels were not supplied",
+              "knowledge-base reference was not supplied"
+            ]
+          }
+        ],
+        "schema_version": "evaluation/1.0",
+        "warnings": [
+          "12: skill-gap reference labels were not supplied",
+          "12: knowledge-base reference was not supplied"
+        ]
+      },
+      "annotator_2": {
+        "case_count": 1,
+        "config_id": "B3",
+        "failed_case_count": 1,
+        "generated_at": "2026-11-26T05:08:07.080418Z",
+        "metrics": {
+          "career.hit_at_1": {
+            "n": 0,
+            "name": "career.hit_at_1",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.hit_at_3": {
+            "n": 0,
+            "name": "career.hit_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.mrr": {
+            "n": 0,
+            "name": "career.mrr",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.ndcg_at_3": {
+            "n": 0,
+            "name": "career.ndcg_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.stability_at_3": {
+            "n": 0,
+            "name": "career.stability_at_3",
+            "reason": "no profile has at least two usable recommendation runs",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.top1_accuracy": {
+            "n": 0,
+            "name": "career.top1_accuracy",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "operational.failure": {
+            "n": 1,
+            "name": "operational.failure",
+            "reason": null,
+            "skipped": 0,
+            "status": "computed",
+            "unit": "ratio",
+            "value": 1.0
+          }
+        },
+        "profile_count": 1,
+        "profiles": [
+          {
+            "config_id": "B3",
+            "metrics": {
+              "career.hit_at_1": {
+                "n": 0,
+                "name": "career.hit_at_1",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.hit_at_3": {
+                "n": 0,
+                "name": "career.hit_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.mrr": {
+                "n": 0,
+                "name": "career.mrr",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.ndcg_at_3": {
+                "n": 0,
+                "name": "career.ndcg_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.top1_accuracy": {
+                "n": 0,
+                "name": "career.top1_accuracy",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "operational.failure": {
+                "n": 0,
+                "name": "operational.failure",
+                "reason": null,
+                "skipped": 0,
+                "status": "computed",
+                "unit": "ratio",
+                "value": 1.0
+              }
+            },
+            "profile_id": "12",
+            "warnings": [
+              "skill-gap reference labels were not supplied",
+              "knowledge-base reference was not supplied"
+            ]
+          }
+        ],
+        "schema_version": "evaluation/1.0",
+        "warnings": [
+          "12: skill-gap reference labels were not supplied",
+          "12: knowledge-base reference was not supplied"
+        ]
+      }
+    },
+    "F": {
+      "annotator_1": {
+        "case_count": 1,
+        "config_id": "F",
+        "failed_case_count": 1,
+        "generated_at": "2026-11-26T05:08:07.081037Z",
+        "metrics": {
+          "career.hit_at_1": {
+            "n": 0,
+            "name": "career.hit_at_1",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.hit_at_3": {
+            "n": 0,
+            "name": "career.hit_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.mrr": {
+            "n": 0,
+            "name": "career.mrr",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.ndcg_at_3": {
+            "n": 0,
+            "name": "career.ndcg_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.stability_at_3": {
+            "n": 0,
+            "name": "career.stability_at_3",
+            "reason": "no profile has at least two usable recommendation runs",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.top1_accuracy": {
+            "n": 0,
+            "name": "career.top1_accuracy",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "operational.failure": {
+            "n": 1,
+            "name": "operational.failure",
+            "reason": null,
+            "skipped": 0,
+            "status": "computed",
+            "unit": "ratio",
+            "value": 1.0
+          }
+        },
+        "profile_count": 1,
+        "profiles": [
+          {
+            "config_id": "F",
+            "metrics": {
+              "career.hit_at_1": {
+                "n": 0,
+                "name": "career.hit_at_1",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.hit_at_3": {
+                "n": 0,
+                "name": "career.hit_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.mrr": {
+                "n": 0,
+                "name": "career.mrr",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.ndcg_at_3": {
+                "n": 0,
+                "name": "career.ndcg_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.top1_accuracy": {
+                "n": 0,
+                "name": "career.top1_accuracy",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "operational.failure": {
+                "n": 0,
+                "name": "operational.failure",
+                "reason": null,
+                "skipped": 0,
+                "status": "computed",
+                "unit": "ratio",
+                "value": 1.0
+              }
+            },
+            "profile_id": "12",
+            "warnings": [
+              "skill-gap reference labels were not supplied",
+              "knowledge-base reference was not supplied"
+            ]
+          }
+        ],
+        "schema_version": "evaluation/1.0",
+        "warnings": [
+          "12: skill-gap reference labels were not supplied",
+          "12: knowledge-base reference was not supplied"
+        ]
+      },
+      "annotator_2": {
+        "case_count": 1,
+        "config_id": "F",
+        "failed_case_count": 1,
+        "generated_at": "2026-11-26T05:08:07.081503Z",
+        "metrics": {
+          "career.hit_at_1": {
+            "n": 0,
+            "name": "career.hit_at_1",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.hit_at_3": {
+            "n": 0,
+            "name": "career.hit_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.mrr": {
+            "n": 0,
+            "name": "career.mrr",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.ndcg_at_3": {
+            "n": 0,
+            "name": "career.ndcg_at_3",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.stability_at_3": {
+            "n": 0,
+            "name": "career.stability_at_3",
+            "reason": "no profile has at least two usable recommendation runs",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "career.top1_accuracy": {
+            "n": 0,
+            "name": "career.top1_accuracy",
+            "reason": "recommendation prediction is unavailable",
+            "skipped": 1,
+            "status": "unavailable",
+            "unit": "ratio",
+            "value": null
+          },
+          "operational.failure": {
+            "n": 1,
+            "name": "operational.failure",
+            "reason": null,
+            "skipped": 0,
+            "status": "computed",
+            "unit": "ratio",
+            "value": 1.0
+          }
+        },
+        "profile_count": 1,
+        "profiles": [
+          {
+            "config_id": "F",
+            "metrics": {
+              "career.hit_at_1": {
+                "n": 0,
+                "name": "career.hit_at_1",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.hit_at_3": {
+                "n": 0,
+                "name": "career.hit_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.mrr": {
+                "n": 0,
+                "name": "career.mrr",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.ndcg_at_3": {
+                "n": 0,
+                "name": "career.ndcg_at_3",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "career.top1_accuracy": {
+                "n": 0,
+                "name": "career.top1_accuracy",
+                "reason": "recommendation prediction is unavailable",
+                "skipped": 0,
+                "status": "unavailable",
+                "unit": "ratio",
+                "value": null
+              },
+              "operational.failure": {
+                "n": 0,
+                "name": "operational.failure",
+                "reason": null,
+                "skipped": 0,
+                "status": "computed",
+                "unit": "ratio",
+                "value": 1.0
+              }
+            },
+            "profile_id": "12",
+            "warnings": [
+              "skill-gap reference labels were not supplied",
+              "knowledge-base reference was not supplied"
+            ]
+          }
+        ],
+        "schema_version": "evaluation/1.0",
+        "warnings": [
+          "12: skill-gap reference labels were not supplied",
+          "12: knowledge-base reference was not supplied"
+        ]
+      }
+    }
+  },
+  "candidate_count": 1,
+  "cases": [
+    {
+      "candidate_id": "12",
+      "cleanup_completed_at": null,
+      "cleanup_error_type": null,
+      "cleanup_status": "not_applicable",
+      "cleanup_verified": false,
+      "configurations": {
+        "B3": {
+          "capabilities": {
+            "okb_snapshot": "REQUIRED",
+            "roadmap": "unavailable",
+            "verification": "NOT_APPLICABLE"
+          },
+          "error_message": "Exception details omitted to protect CV-derived data.",
+          "error_stage": "bundle_or_inference",
+          "error_type": "UnboundLocalError",
+          "evaluations": {
+            "annotator_1": {
+              "config_id": "B3",
+              "metrics": {
+                "career.hit_at_1": {
+                  "n": 0,
+                  "name": "career.hit_at_1",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.hit_at_3": {
+                  "n": 0,
+                  "name": "career.hit_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.mrr": {
+                  "n": 0,
+                  "name": "career.mrr",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.ndcg_at_3": {
+                  "n": 0,
+                  "name": "career.ndcg_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.top1_accuracy": {
+                  "n": 0,
+                  "name": "career.top1_accuracy",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "operational.failure": {
+                  "n": 0,
+                  "name": "operational.failure",
+                  "reason": null,
+                  "skipped": 0,
+                  "status": "computed",
+                  "unit": "ratio",
+                  "value": 1.0
+                }
+              },
+              "profile_id": "12",
+              "warnings": [
+                "skill-gap reference labels were not supplied",
+                "knowledge-base reference was not supplied"
+              ]
+            },
+            "annotator_2": {
+              "config_id": "B3",
+              "metrics": {
+                "career.hit_at_1": {
+                  "n": 0,
+                  "name": "career.hit_at_1",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.hit_at_3": {
+                  "n": 0,
+                  "name": "career.hit_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.mrr": {
+                  "n": 0,
+                  "name": "career.mrr",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.ndcg_at_3": {
+                  "n": 0,
+                  "name": "career.ndcg_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.top1_accuracy": {
+                  "n": 0,
+                  "name": "career.top1_accuracy",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "operational.failure": {
+                  "n": 0,
+                  "name": "operational.failure",
+                  "reason": null,
+                  "skipped": 0,
+                  "status": "computed",
+                  "unit": "ratio",
+                  "value": 1.0
+                }
+              },
+              "profile_id": "12",
+              "warnings": [
+                "skill-gap reference labels were not supplied",
+                "knowledge-base reference was not supplied"
+              ]
+            }
+          },
+          "execution_status": "failed",
+          "normalized_evaluation_output": null,
+          "record": null
+        },
+        "F": {
+          "capabilities": {
+            "okb_snapshot": "REQUIRED",
+            "roadmap": "unavailable",
+            "verification": "unavailable"
+          },
+          "error_message": "Exception details omitted to protect CV-derived data.",
+          "error_stage": "bundle_or_inference",
+          "error_type": "UnboundLocalError",
+          "evaluations": {
+            "annotator_1": {
+              "config_id": "F",
+              "metrics": {
+                "career.hit_at_1": {
+                  "n": 0,
+                  "name": "career.hit_at_1",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.hit_at_3": {
+                  "n": 0,
+                  "name": "career.hit_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.mrr": {
+                  "n": 0,
+                  "name": "career.mrr",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.ndcg_at_3": {
+                  "n": 0,
+                  "name": "career.ndcg_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.top1_accuracy": {
+                  "n": 0,
+                  "name": "career.top1_accuracy",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "operational.failure": {
+                  "n": 0,
+                  "name": "operational.failure",
+                  "reason": null,
+                  "skipped": 0,
+                  "status": "computed",
+                  "unit": "ratio",
+                  "value": 1.0
+                }
+              },
+              "profile_id": "12",
+              "warnings": [
+                "skill-gap reference labels were not supplied",
+                "knowledge-base reference was not supplied"
+              ]
+            },
+            "annotator_2": {
+              "config_id": "F",
+              "metrics": {
+                "career.hit_at_1": {
+                  "n": 0,
+                  "name": "career.hit_at_1",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.hit_at_3": {
+                  "n": 0,
+                  "name": "career.hit_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.mrr": {
+                  "n": 0,
+                  "name": "career.mrr",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.ndcg_at_3": {
+                  "n": 0,
+                  "name": "career.ndcg_at_3",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "career.top1_accuracy": {
+                  "n": 0,
+                  "name": "career.top1_accuracy",
+                  "reason": "recommendation prediction is unavailable",
+                  "skipped": 0,
+                  "status": "unavailable",
+                  "unit": "ratio",
+                  "value": null
+                },
+                "operational.failure": {
+                  "n": 0,
+                  "name": "operational.failure",
+                  "reason": null,
+                  "skipped": 0,
+                  "status": "computed",
+                  "unit": "ratio",
+                  "value": 1.0
+                }
+              },
+              "profile_id": "12",
+              "warnings": [
+                "skill-gap reference labels were not supplied",
+                "knowledge-base reference was not supplied"
+              ]
+            }
+          },
+          "execution_status": "failed",
+          "normalized_evaluation_output": null,
+          "record": null
+        }
+      },
+      "cv_filename": "12.pdf",
+      "cv_sha256": "8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495",
+      "extraction": {
+        "llm_calls": 0,
+        "status": "reused"
+      },
+      "references": {
+        "annotator_1": {
+          "canonical_name": "Full-Stack Software Engineer",
+          "career_id": "C03",
+          "label": "Full-Stack Software Engineer",
+          "mapping_status": "EXACT"
+        },
+        "annotator_2": {
+          "canonical_name": "Full-Stack Software Engineer",
+          "career_id": "C03",
+          "label": "Full-Stack Software Engineer",
+          "mapping_status": "EXACT"
+        },
+        "source": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\docs\\experiments\\ABLATION_CV_SUBSET_12.csv"
+      }
+    }
+  ],
+  "cleanup_status_counts": {
+    "failed": 0,
+    "not_applicable": 1,
+    "success": 0
+  },
+  "completed_configuration_runs": 0,
+  "configurations": [
+    "B3",
+    "F"
+  ],
+  "database_identity": {
+    "host": "localhost",
+    "name": "career_intelligence_e2e_test",
+    "port": 5433,
+    "server_current_database": "career_intelligence_e2e_test"
+  },
+  "failed_configuration_runs": 2,
+  "failed_or_incomplete": [
+    {
+      "candidate_id": "12",
+      "configuration_id": "B3",
+      "error_stage": "bundle_or_inference",
+      "error_type": "UnboundLocalError",
+      "execution_status": "failed"
+    },
+    {
+      "candidate_id": "12",
+      "configuration_id": "F",
+      "error_stage": "bundle_or_inference",
+      "error_type": "UnboundLocalError",
+      "execution_status": "failed"
+    }
+  ],
+  "generated_at_utc": "2026-11-26T05:08:07.081751Z",
+  "manifest_sha256": "89b8a700bd89c3fc3cf499c9d1d38acc99ab1a894cbab2ad26e7298621c0e48b",
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot_artifact": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\phase36-b3f-20261126T050608Z-77febdf3\\run_records\\_snapshots\\phase36-b3f-20261126T050608Z-77febdf3.json",
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_snapshot_required": true,
+  "planned_configuration_runs": 2,
+  "reference_policy": "Annotator 1 and annotator 2 are evaluated independently; no consensus is inferred.",
+  "run_id": "phase36-b3f-20261126T050608Z-77febdf3",
+  "schema_version": "candidate_batch_report/1.0",
+  "single_label_metric_limit": "Each annotator supplies one positive career label; unlabeled careers are not asserted irrelevant. Precision@K and Recall@K are not reported.",
+  "technology_weight": "UNRESOLVED; no wT is applied by the experiment runner.",
+  "valid_prediction_count": 0
+}

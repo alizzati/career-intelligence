@@ -1,0 +1,25 @@
+* Nama Lengkap: Putri Lestari
+* Lokasi: Medan, Sumatra Utara
+* Kontak: putri.lestari@email.com | +62 822-6789-0123 | [linkedin.com/in/putrilestari-si](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fputrilestari-si)
+
+Ringkasan Profesional
+Mahasiswa Tingkat Akhir S1 Sistem Informasi Universitas Sumatera Utara (Semester 8) yang sedang menyelesaikan tugas akhir di bidang *Business Intelligence*. Aktif dalam asisten laboratorium basis data dan proyek analitik kampus.
+
+Ringkasan Keahlian (Skills Summary)
+
+* Verified / Project-Linked Skills: Data Preparation, Data Visualization, Dashboard Development.
+* Claim-Only Skills: Data Analysis, Database Management.
+* Missing Skills: Statistical Analysis, Analytical Reporting, Data Interpretation, Data Collection.
+
+Pengalaman & Proyek Akademik (Evidence-Linked Experience)
+
+* Asisten Laboratorium Basis Data — Universitas Sumatera Utara (2023 – 2024)
+* Dashboard Development & Data Visualization: Membimbing 60+ mahasiswa dalam merancang dashboard Google Looker Studio untuk data simulasi penjualan ritel.
+* Data Preparation: Mengajarkan teknik pembersihan data *null value* dan agregasi SQL dasar.
+
+* Proyek Tugas Akhir (On-Going): Perancangan Dashboard Visualisasi Performa Akademik Mahasiswa Berbasis Looker Studio di Fasilkom-TI USU.
+
+
+Pendidikan & Sertifikasi
+
+* S1 Sistem Informasi — Universitas Sumatera Utara (IPK 3.72 / 4.00) | 2021 – Sekarang (Target Lulus 2025)

@@ -1,0 +1,33 @@
+Informasi Pribadi & Kontak
+
+* Nama Lengkap: Aditia Pratama, S.Kom.
+* Lokasi: Jakarta Selatan, DKI Jakarta
+* Kontak: aditia.pratama@email.com | +62 812-3456-7890 | [linkedin.com/in/aditiapratama-be](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Faditiapratama-be)
+
+Ringkasan Profesional
+Senior Backend Software Engineer dengan pengalaman 6 tahun dalam merancang arsitektur terdistribusi berskala besar. Ahli dalam implementasi struktur data tingkat lanjut, optimasi kueri basis data relasional, pengujian perangkat lunak otomatis, serta pemantauan aplikasi *real-time*. Memiliki rekam jejak sukses dalam refactoring arsitektur monolithic menjadi microservices yang meningkatkan uptime sistem hingga 99.99%.
+
+
+Ringkasan Keahlian (Skills Summary):
+* Verified / Project-Linked Skills: Programming (Go/Java), Data Structures, Algorithms, Software Architecture, Database Design, OOP, Framework/Library Utilization, Debugging, Software Testing, Code Review, Software Maintenance, Performance Optimization, Application Monitoring, Database Management.
+* Claim-Only Skills: Environment Configuration.
+
+
+Pengalaman Kerja & Pembuktian Proyek (Evidence-Linked Experience):
+* Lead Backend Engineer — PT Bank Mega Teknologi (2022 – Sekarang)
+* Software Architecture & Programming: Merancang arsitektur mikroservis untuk sistem pembayaran menggunakan Go dan Java (Spring Boot) yang menangani 10.000+ RPS.
+* Data Structures & Algorithms: Mengimplementasikan algoritma hashing terdistribusi dan *priority queues* untuk pemrosesan antrean transaksi tanpa kemacetan (*zero bottleneck*).
+* Database Design & Management: Merancang entitas dan skema PostgreSQL terdistribusi serta optimasi indexing yang menurunkan latensi kueri dari 220ms menjadi 110ms.
+* Debugging & Performance Optimization: Menganalisis *memory leaks* dan melakukan *profiling* aplikasi backend, meningkatkan penggunaan CPU sebesar 35%.
+* Software Testing & Code Review: Memimpin pembuatan automated unit/integration test dengan *coverage* 90% serta menyusun pedoman *code review* tim backend.
+* Application Monitoring & Maintenance: Memasang Prometheus dan Grafana untuk *real-time application monitoring* dan menangani pemeliharaan perangkat lunak berkala.
+
+
+* Senior Backend Developer — PT Solusi Digital Nusantara (2020 – 2022)
+* OOP & Framework Utilization: Mengembangkan 10+ modul backend menggunakan prinsip OOP dan framework Gin/Spring Boot.
+* Database Management: Mengelola replikasi master-slave MySQL dan integrasi Redis *caching layer*.
+
+
+Pendidikan & Sertifikasi:
+* S1 Teknik Informatika — Universitas Indonesia (GPA 3.82 / 4.00) | 2016 – 2020
+* Sertifikasi: AWS Certified Solutions Architect (2023), Certified Software Developer (BNSP - SKKNI 282/2016) (2022)

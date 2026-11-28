@@ -1,0 +1,167 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-18e31c8d6d77f8dc",
+  "completion_timestamp_utc": "2026-11-22T19:23:54.879178Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 42336.15750000172,
+  "error_message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "error_stage": "baseline_inference",
+  "error_type": "ServerError",
+  "evidence_recheck_count": 0,
+  "execution_status": "runtime_failure",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "2ff6cd66150d305b0c311c9a8f21185eb068ced7166d222f1dddf94836230136",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "ff31af1c6095769d69a95f4e2c3fe313cdbf7b0d17796a108c722922941be967",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-18e31c8d6d77f8dc",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 6926.96,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "736cc0fde473770bc71cf5b0987423d48709a9ad4d5760985c98f5ff0da094c8"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-18e31c8d6d77f8dc",
+      "configuration_id": "B0",
+      "duration_ms": 42266.09,
+      "failure_type": "ServerError",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "failure",
+      "retry_count": 4,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "7852e494af53634dda8ef450b4367ea94cdfbd488f01d961dd43b9942bf004f6"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "18e31c8d6d77f8dce364f233b5c50a3e984026a53301ea6675fff6e62f857191",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-18e31c8d6d77f8dc",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 6926.96,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "736cc0fde473770bc71cf5b0987423d48709a9ad4d5760985c98f5ff0da094c8"
+      }
+    ]
+  },
+  "normalization_error_message": "baseline_result is missing",
+  "normalization_error_type": "IncompleteOutput",
+  "normalized_evaluation_output": null,
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": null,
+    "configuration_id": "B0",
+    "errors": [
+      {
+        "error_type": "ServerError",
+        "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "stage": "baseline_inference"
+      }
+    ],
+    "evidence_recheck_count": 0,
+    "final_status": "ERROR",
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": null,
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "baseline_inference",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 104,
+    "verification": null,
+    "verification_completed": false,
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-18e31c8d6d77f8dc\\ablation12-full48-20261123T01\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "1c4ecdc27104e84dfad19b0ea950e6a911cd13771fdc86de1a3fc2e175e6389d",
+  "start_timestamp_utc": "2026-11-22T19:23:12.543052Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

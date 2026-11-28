@@ -1,0 +1,431 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-82c9e85cbab2f66a",
+  "completion_timestamp_utc": "2026-11-22T19:28:36.786186Z",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 3860.6378000004042,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "fa909f979578a33f35bfc2e0e85540326d89a2f7",
+  "git_diff_sha256": "aca62242d4f6d84bda8bd5387968bb641f1aff5496b80d29204358b410c2c6f7",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "52e0b97e0d969d2b432dc94e4e94cbf5c7b551c5a986530da8dcc06ad4c2e89c",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-82c9e85cbab2f66a",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 3757.31,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "214c925452338f1bde730de6a4a61fdd78af73f41accfbec29ba0cac764895e0"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-82c9e85cbab2f66a",
+      "configuration_id": "B2",
+      "duration_ms": 3846.56,
+      "failure_type": null,
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "96c92e84dd5ceed71ed7ae664876298f5ae6a25923c649fe86fb4f8f621065a5"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "82c9e85cbab2f66a4c9e0bf2ce372c207426becbf456537c8d94c376077d5a10",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-82c9e85cbab2f66a",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 3757.31,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-full48-20261123T01",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "214c925452338f1bde730de6a4a61fdd78af73f41accfbec29ba0cac764895e0"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B2",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "105",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C04",
+        "C06",
+        "C05",
+        "C07",
+        "C10",
+        "C09",
+        "C03",
+        "C01",
+        "C02",
+        "C08"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": {
+      "career_id": "C04",
+      "required_skill_status": {
+        "S003": "missing",
+        "S014": "missing",
+        "S015": "missing",
+        "S018": "missing",
+        "S021": "missing",
+        "S026": "missing",
+        "S032": "missing",
+        "S035": "missing",
+        "S080": "missing"
+      },
+      "unmatched_user_claim_keys": [
+        "mention_id:m0001",
+        "mention_id:m0002",
+        "mention_id:m0003",
+        "mention_id:m0004",
+        "mention_id:m0005",
+        "mention_id:m0006"
+      ]
+    },
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+        "version": "sha256:9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B2",
+      "recommendations": [
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has background in accounting and data analysis, with direct exposure to quantitative data analysis tools and document management, making Data Analyst the closest analytical fit among available options."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "Data Scientist shares several analytical skills related to data analysis and data preparation, aligning with the candidate's quantitative orientation."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "Data Engineer involves data preparation and database management aspects, overlapping with the candidate's administrative financial data handling experience."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "Machine Learning Engineer requires data analysis and preparation skills, though it is heavily technical and engineering-focused."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "QA / Software Test Engineer involves testing, documentation, and quality evaluation, requiring methodical attention to detail similar to auditing."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "Cybersecurity Engineer/Analyst involves risk assessment and compliance monitoring, which shares a tangential relationship with the candidate's audit background."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Full-Stack Software Engineer requires programming and database management, representing a minor overlap with general data processing tasks."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Backend Software Engineer focuses on programming, database design, and debugging, requiring deep software engineering expertise not evident in an accounting profile."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Frontend Software Engineer centres around UI implementation and web performance, which diverges significantly from the candidate's profile."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "DevOps Engineer requires infrastructure automation, cloud management, and CI/CD pipelines, showing the least alignment with an accounting and administrative background."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "career_id": "C04",
+        "claim_evidence": {},
+        "claim_matches": {},
+        "evidence_validation_scope": "structural_source_trace_only",
+        "matched_claimed_only": [],
+        "matched_evidenced": [],
+        "missing": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S014",
+          "S035"
+        ],
+        "unmatched_user_claims": [
+          "m0001",
+          "m0002",
+          "m0003",
+          "m0004",
+          "m0005",
+          "m0006"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B2",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has background in accounting and data analysis, with direct exposure to quantitative data analysis tools and document management, making Data Analyst the closest analytical fit among available options."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "Data Scientist shares several analytical skills related to data analysis and data preparation, aligning with the candidate's quantitative orientation."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "Data Engineer involves data preparation and database management aspects, overlapping with the candidate's administrative financial data handling experience."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "Machine Learning Engineer requires data analysis and preparation skills, though it is heavily technical and engineering-focused."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "QA / Software Test Engineer involves testing, documentation, and quality evaluation, requiring methodical attention to detail similar to auditing."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "Cybersecurity Engineer/Analyst involves risk assessment and compliance monitoring, which shares a tangential relationship with the candidate's audit background."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Full-Stack Software Engineer requires programming and database management, representing a minor overlap with general data processing tasks."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Backend Software Engineer focuses on programming, database design, and debugging, requiring deep software engineering expertise not evident in an accounting profile."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Frontend Software Engineer centres around UI implementation and web performance, which diverges significantly from the candidate's profile."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "DevOps Engineer requires infrastructure automation, cloud management, and CI/CD pipelines, showing the least alignment with an accounting and administrative background."
+      }
+    ],
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 105,
+    "verification": null,
+    "verification_completed": false,
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-full48-20261123T01\\run_records\\cv-82c9e85cbab2f66a\\ablation12-full48-20261123T01\\B2.json",
+  "revision_count": 0,
+  "run_id": "ablation12-full48-20261123T01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "a9b9b495548a36081bd97a6873a85e598382bd992adc615a7d803a06fdc3eac4",
+  "start_timestamp_utc": "2026-11-22T19:28:32.925571Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

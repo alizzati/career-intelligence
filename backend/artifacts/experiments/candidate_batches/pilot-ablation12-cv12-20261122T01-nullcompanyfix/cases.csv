@@ -1,0 +1,9 @@
+candidate_id,cv_filename,cv_sha256,configuration_id,execution_status,annotator,reference_label,reference_career_id,prediction_valid,top1_career_id,ranking_json,top1_accuracy,hit_at_1,hit_at_3,mrr,ndcg_at_3,model,revision_count,verification_outcome,error_type,error_stage
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,B0,failed,annotator_1,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,B0,failed,annotator_2,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,B2,failed,annotator_1,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,B2,failed,annotator_2,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,B3,failed,annotator_1,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,B3,failed,annotator_2,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,F,failed,annotator_1,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference
+12,12.pdf,8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495,F,failed,annotator_2,Full-Stack Software Engineer,C03,False,,[],,,,,,,,,BatchValidationError,bundle_or_inference

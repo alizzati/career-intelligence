@@ -1,0 +1,109 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "S3-CV-001",
+  "completion_timestamp_utc": "2026-11-10T04:06:26.290365Z",
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "duration_ms": 33733.62050000105,
+  "failed_configurations": [],
+  "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+  "git_diff_sha256": "dcc7064f0e794dc310c6260364eee55f450eae0f4c732133ba3df4570a8f8af5",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+  "manifest_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T040540Z\\manifest.json",
+  "metadata": {
+    "bundle_certification_count": 3,
+    "bundle_education_count": 1,
+    "bundle_evidence_span_count": 13,
+    "bundle_experience_count": 2,
+    "bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+    "bundle_project_count": 0,
+    "bundle_reused_from_file": false,
+    "bundle_schema": "frozen_profile_bundle/1.0",
+    "bundle_skill_mention_count": 13,
+    "career_label_source": "OKB get_all_careers()",
+    "case_id": "S3-CV-001",
+    "cv_character_count": 3263,
+    "cv_format": "pdf",
+    "cv_page_count": 2,
+    "database": {
+      "host": "localhost",
+      "name": "career_intelligence_e2e_test",
+      "port": 5433,
+      "server_current_database": "career_intelligence_e2e_test"
+    },
+    "extraction_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "input_file_bytes": 33233,
+    "input_file_name": "cv_test_001_CS.pdf",
+    "input_file_sha256": "d83fbc43fa1a191b12e272ab5f46ed83aa706f62a257c7a8265acc409f9530a8",
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_provider": "Google Gemini (google-genai)",
+    "smoke_test": true,
+    "stage": "3",
+    "synthetic_user_id": 10
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "partial": false,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "records": [
+    {
+      "configuration_id": "B0",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T040540Z\\B0.json",
+      "revision_count": 0
+    },
+    {
+      "configuration_id": "B2",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T040540Z\\B2.json",
+      "revision_count": 0
+    },
+    {
+      "configuration_id": "B3",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T040540Z\\B3.json",
+      "revision_count": 0
+    },
+    {
+      "configuration_id": "F",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "REVISE",
+      "first_pass_verification_status": "REVISE",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T040540Z\\F.json",
+      "revision_count": 0
+    }
+  ],
+  "run_id": "stage3-20261110T040540Z",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "start_timestamp_utc": "2026-11-10T04:05:52.556730Z",
+  "successful_configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ]
+}

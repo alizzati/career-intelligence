@@ -1,0 +1,324 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "S3-CV-001",
+  "completion_timestamp_utc": "2026-11-10T04:10:01.045638Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 2096.3159000002634,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "49afc0c40b7a6daf6855439c114bb23843f92d02",
+  "git_diff_sha256": "4e95deaf212a44801434b001ebd8b04673839a4fdae5aa5bcbd0e4b6c50e0af6",
+  "git_dirty": true,
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "metadata": {
+    "bundle_certification_count": 3,
+    "bundle_education_count": 1,
+    "bundle_evidence_span_count": 13,
+    "bundle_experience_count": 2,
+    "bundle_fingerprint": "36f4303eb26d568e40707779222c50c6db2073458e45f2a38af23fdbce869b69",
+    "bundle_project_count": 0,
+    "bundle_reused_from_file": false,
+    "bundle_schema": "frozen_profile_bundle/1.0",
+    "bundle_skill_mention_count": 13,
+    "career_label_source": "OKB get_all_careers()",
+    "case_id": "S3-CV-001",
+    "cv_character_count": 3263,
+    "cv_format": "pdf",
+    "cv_page_count": 2,
+    "database": {
+      "host": "localhost",
+      "name": "career_intelligence_e2e_test",
+      "port": 5433,
+      "server_current_database": "career_intelligence_e2e_test"
+    },
+    "extraction_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "input_file_bytes": 33233,
+    "input_file_name": "cv_test_001_CS.pdf",
+    "input_file_sha256": "d83fbc43fa1a191b12e272ab5f46ed83aa706f62a257c7a8265acc409f9530a8",
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_provider": "Google Gemini (google-genai)",
+    "smoke_test": true,
+    "stage": "3",
+    "synthetic_user_id": 11
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "11",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C09",
+        "C08",
+        "C01",
+        "C10",
+        "C03",
+        "C02",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "unavailable"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot fingerprint was computed.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The profile strongly aligns with the Cybersecurity Engineer/Analyst role, showing 8+ years of experience as a Cybersecurity Analyst and Senior Cybersecurity Analyst, alongside certifications like CISSP, CompTIA Security+, and CompTIA PenTest+."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The profile includes extensive experience with network security, cloud security, access control, and collaboration with IT teams to implement security controls."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate holds a Bachelor's Degree in Computer Science and demonstrates a solid understanding of security protocols, encryption, and authentication which apply to backend development concepts."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has a background in conducting risk assessments, penetration testing, and identifying vulnerabilities, which translates well into software testing and quality assurance focusing on security."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "A Computer Science background combined with years of technical experience in analyzing systems provides a foundational skill set that overlaps with full-stack engineering principles."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "While primarily focused on security, the candidate's technical education in Computer Science offers baseline programming knowledge that relates to frontend development tasks."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has experience developing security metrics, reporting, and using tools like Splunk and ELK, which share similarities with data analysis and log monitoring."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Experience with Splunk, ELK, and cloud environments provides transferable skills related to data pipelines, log ingestion, and infrastructure management."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate's analytical and problem-solving skills, along with a Computer Science degree, provide a general analytical foundation despite lacking explicit machine learning mentions."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The profile features strong analytical and research capabilities from a Computer Science background, though the core expertise is strictly in cybersecurity rather than machine learning engineering."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "final_status": "UNVERIFIED",
+    "first_pass_verification_status": null,
+    "recommendations": [
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The profile strongly aligns with the Cybersecurity Engineer/Analyst role, showing 8+ years of experience as a Cybersecurity Analyst and Senior Cybersecurity Analyst, alongside certifications like CISSP, CompTIA Security+, and CompTIA PenTest+."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The profile includes extensive experience with network security, cloud security, access control, and collaboration with IT teams to implement security controls."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate holds a Bachelor's Degree in Computer Science and demonstrates a solid understanding of security protocols, encryption, and authentication which apply to backend development concepts."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has a background in conducting risk assessments, penetration testing, and identifying vulnerabilities, which translates well into software testing and quality assurance focusing on security."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "A Computer Science background combined with years of technical experience in analyzing systems provides a foundational skill set that overlaps with full-stack engineering principles."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "While primarily focused on security, the candidate's technical education in Computer Science offers baseline programming knowledge that relates to frontend development tasks."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has experience developing security metrics, reporting, and using tools like Splunk and ELK, which share similarities with data analysis and log monitoring."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Experience with Splunk, ELK, and cloud environments provides transferable skills related to data pipelines, log ingestion, and infrastructure management."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate's analytical and problem-solving skills, along with a Computer Science degree, provide a general analytical foundation despite lacking explicit machine learning mentions."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The profile features strong analytical and research capabilities from a Computer Science background, though the core expertise is strictly in cybersecurity rather than machine learning engineering."
+      }
+    ],
+    "revision_count": 0,
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "user_id": 11,
+    "verification": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\S3-CV-001\\stage3-20261110T040950Z\\B0.json",
+  "revision_count": 0,
+  "run_id": "stage3-20261110T040950Z",
+  "schema_version": "experiment_run/1.0",
+  "start_timestamp_utc": "2026-11-10T04:09:58.949330Z"
+}

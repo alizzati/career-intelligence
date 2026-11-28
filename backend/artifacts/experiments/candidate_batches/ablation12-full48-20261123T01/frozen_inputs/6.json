@@ -1,0 +1,118 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": null,
+        "name": "Belajar Pengembangan Machine Learning"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": null,
+        "name": "Belajar Analisis Data dengan Python"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": null,
+        "name": "Memulai Pemrograman dengan Python"
+      }
+    ],
+    "education": [
+      {
+        "degree": "S.Kom.",
+        "description": null,
+        "end_date": "Mei 2026",
+        "field_of_study": "Computer Science",
+        "institution": "Universitas Sumatera Utara",
+        "start_date": "2022"
+      },
+      {
+        "degree": null,
+        "description": null,
+        "end_date": "April 2022",
+        "field_of_study": null,
+        "institution": "SMA Sutomo 1",
+        "start_date": "Juli 2019"
+      }
+    ],
+    "experience": [
+      {
+        "company": "PT Victorindo Pratama Mandiri (Victorindo Group)",
+        "description": null,
+        "employment_type": null,
+        "end_date": "Present",
+        "role_title": "IT Staff",
+        "start_date": "April 2026"
+      },
+      {
+        "company": "Coding Camp powered by DBS Foundation",
+        "description": null,
+        "employment_type": null,
+        "end_date": "Juli 2025",
+        "role_title": "Machine Learning Cohort",
+        "start_date": "Februari 2025"
+      }
+    ],
+    "extracted_cv_text": " \n \nHubungi\nwww.linkedin.com/in/satyavira-\nprathama-860a27275 (LinkedIn)\nKeahlian Teratas\nMobile Application Development\nWeb Application Development\nPython (Programming Language)\nCertifications\nBelajar Pengembangan Machine\nLearning\nBelajar Analisis Data dengan Python\nMemulai Pemrograman dengan\nPython\nSatyavira Prathama\nIT Staff at PT Victorindo Pratama Mandiri | Machine Learning\nAlumnus at Coding Camp by DBS Foundation 2025 | Computer\nScience Graduate from Universitas Sumatera Utara\nMedan, Sumatera Utara, Indonesia\nRingkasan\nI am a Computer Science graduate from Universitas Sumatera\nUtara, currently working as an IT Staff at Victorindo Group. I am\nalso an alumnus of the Machine Learning Cohort at Coding Camp\nby DBS Foundation 2025, where I formalized my expertise in\nmachine learning and deep learning models.I have hands-on\nexperience across multiple domains, including web and mobile\napplication development, and applied machine learning. This\nbackground enables me to bridge the gap between traditional\nsoftware systems and applied machine learning solutions.I am\npassionate about utilizing technology to solve real-world problems.\nI am always open to exploring professional collaborations, technical\ndiscussions, or impactful projects in AI, Machine Learning, and\nsoftware engineering.\nPengalaman\nPT Victorindo Pratama Mandiri (Victorindo Group)\nIT Staff\nApril 2026 - Present (8 bulan)\nMedan, Sumatera Utara, Indonesia\nCoding Camp powered by DBS Foundation\nMachine Learning Cohort\nFebruari 2025 - Juli 2025 (6 bulan)\nIndonesia\nPendidikan\nUniversitas Sumatera Utara\nS.Kom., Computer Science · (2022 - Mei 2026)\nSMA Sutomo 1\n \nPage 1 of 2\n\n \n \n · (Juli 2019 - April 2022)\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Mobile Application Development"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Mobile Application Development"
+      },
+      {
+        "evidence_spans": [
+          "Web Application Development"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "Web Application Development"
+      },
+      {
+        "evidence_spans": [
+          "Python (Programming Language)"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "Python"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-22T18:59:17.395467Z",
+  "candidate_id": "6",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "6.pdf",
+  "cv_sha256": "5e80e69cee707314a57df3c0873240214e1e4ff3b1325f017ad7637b6d9f7597",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-5e80e69cee707314",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2346.89,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "21963241318f686ad214e45599dae09a9e4e6dc22c4db369b55e3c1b0be86d2a"
+    }
+  ]
+}

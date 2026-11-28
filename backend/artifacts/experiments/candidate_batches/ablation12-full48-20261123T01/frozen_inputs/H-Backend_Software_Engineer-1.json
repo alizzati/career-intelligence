@@ -1,0 +1,231 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [
+      {
+        "degree": null,
+        "description": "HDSE certificat",
+        "end_date": null,
+        "field_of_study": null,
+        "institution": "FPT – Aptech",
+        "start_date": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Ominext JSC",
+        "description": null,
+        "employment_type": null,
+        "end_date": "Present",
+        "role_title": "Java -Technology Developer",
+        "start_date": "03/2016"
+      },
+      {
+        "company": "INET Corporation",
+        "description": null,
+        "employment_type": null,
+        "end_date": "03/2016",
+        "role_title": "Java -Technology Developer",
+        "start_date": "11/2015"
+      },
+      {
+        "company": "CMC Soft",
+        "description": null,
+        "employment_type": null,
+        "end_date": "11/2014",
+        "role_title": "Java -Technology Developer",
+        "start_date": "05/2014"
+      },
+      {
+        "company": "Ancoti JSC",
+        "description": null,
+        "employment_type": null,
+        "end_date": "03/2014",
+        "role_title": "Java -Technology Developer",
+        "start_date": "11/2012"
+      }
+    ],
+    "extracted_cv_text": "    \n \n \nCURRICULUM  VITAE \n              \n \n \n    \n \nPERSONAL DETAILS \n \n● Name  \nNguyen Van Chung \n● Nationality  \nVietnamese \n● Date of Birth  November 06th, 1992 \n● Place of Birth Hanoi, Vietnam \n● Sex \n \nMale \n● Marital status \nMarried \n● Address \nDuong 2 – Mai Dinh – Soc Son – Ha Noi \n● Phon\n● Email  \n● \nSkype  \nchungnv92 \n \n \n \nOBJECTIVE \n \nDevelop my programming skills, analyze systems and become a solution architect. \n \nPROFESSIONAL SUMMARY \nI have good knowledge in software engineering, experience in professional software companies as Java \n-Technology Developer for 8 years. Good knowledge in Java , Java script, Jquery, SQL... Have \nexperience in Windows and Linux platforms.  \nI also have the ability to learn, research solutions. Always patient, careful and creative. Good skills to \nwork independently, teamwork and communication to solve complex problems. \n \nEDUCATION & CERTIFICATIONS \n \nFrom \nTo \nUniversity \nFPT – Aptech: HDSE certificat\nKINH NGHIỆM LÀM VIỆC \n \nFrom \nTo \nCompany \n03/2016            \nPresent \nCompany: Ominext JSC \nWebsite: \n11/\n/2016 \nCompany: INET Corporation \nWebsite: \n05/\n/2014 \nCompany: CMC Soft \nWebsite: \n11/\n/2014 \nCompany: Ancoti JSC \n \n\nACHIEVEMENTS \n \nYear \nAchievements \n2019 \nOminext JSC: Excellent staff of the year \n \nTECHNOLOGY AND SOFTWARE DEVELOPMENT  SKILLS \n \nLevel: 1-4 Aware (Basic, need to practise more); 5-7 Knowledgeable (Intermediate, can use it at work); 8-10 \nProficient (Advanced, very good to use it at work) \nCompetencies \nLevel \nJava technologies \nProficient, 8/10 \nOthers open source Java-based technologies or frameworks: Struts, \nStruts 2, SpringBoot, Spring MVC, Hibernate, JPA, Firebase và \nGoogle Cloud Functions, GRPC, Microservices \nProficient, 8/10 \nSQL language: MySQL, OracleDB, PostgreSQL, MongoDB … \nProficient, 8/10 \nTools IDE: Eclipse, NetBean, Intellij \nProficient, 8/10  \nHTML, CSS, JavaScript \nKnowledgeable, 7/10 \nSVN, Git, Git flow \nProficient, 8/10 \nWeb Portals: Liferay Portal \nKnowledgeable, 5/10 \nWeb Services \nKnowledgeable, 7/10 \nWeb servers and application servers: Apache Tomcat \nKnowledgeable, 6/10  \nSystem analysis and design \nKnowledgeable, 7/10  \nSoftware Architecture \nKnowledgeable, 7/10  \nOthers: Jenkins, Sonarqube, Jasper report … \nKnowledgeable, 7/10 \n \nLANGUAGES \n \nLanguages \nLevel \nEnglish \nRead and translate documents \n \n \nPROJECTS \n \n1. Project \n (08/2018 – Present) \n \nCompany: \nOminext JSC \nClient: \n \nProject  Description: \n- Create a relationship between doctor (DR) and pharmacist (MR). \n- Manage user information, medical examination information, drugs... \n- Create groups in the hospital, groups outside the hospital and manage the \ngroups. \n- Create meeting frames displayed on the calendar and handle meeting \nschedules between DR and MR \n- Real-time handling of side-menu indicators \n- Processing statistical reports detailing meeting history information \n                                                                                           \nResponsibilities: \n- Teamlead \n\n- Perform detail design and estimate \n- Design database \n- Review other developers’ code. \nProgramming Languages \nand used technologies: \nMongoDB, SpringBoot, Restful API, Firebase, Google Cloud Functions,  \nGoogle Pub/Sub, Jenkins, GRPC, Microservices \nTools \nIntellij, Robo3T \nPlatform, server and \ndatabase \nMongoDB \n \n2. Project PHC - Hospital (03/2017 – 06/2018) \n \nCompany: \nOminext JSC \nClient: \n \nProject  Description: \nManagement of hospital information about the department, doctors, other \nconfiguration information related to the time of admission, book online \nreception. Dealing online with  booking appointments for patients, sending \nemail daily… \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n \nProgramming Languages \nand used technologies: \nJava, SQL, HTML, Javascript, CSS, Ibatis, Spring, Spring MVC, Jasper \nReport, Restful API \nTools \nEclipse, Navicat, Remote Desktop Connection, Ireport \nPlatform, server and \ndatabase \nJava, Windows, PostgreSQL \n \n3. Project IMAGE – HTML5 (11/2016 – 03/2017) \n \nCompany: \nOminext JSC \nClient: \n \nProject  Description: \nBuild web pages using HTML5-Canvas to create templates so that users \ncan add text, images, edit photos, zoom in, crop and save and export to \nPDF, PNG... \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n \nProgramming Languages \nand used technologies: \nHtml5, Canvas, PHP Cake, FabricJS … \nTools \nNetBeans, WinSCP, SSH Secure File Transfer \nPlatform, server and \ndatabase \nJava, Linux \n \n \n\n4. Project Flyout (06/2016 – 11/2016) \n \nCompany: \nOminext JSC \nClient: \n \nProject  Description: \nWebsite for employers finding employees. Include candidate \nmanagement information, job management, education level, candidate's \ndesires, search for candidates, send mail export CV file… \nResponsibilities: \n- Team Lead \n- Design database \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n \nProgramming Languages \nand used technologies: \nJava, SQL, HTML, Javascript, CSS, JSF, Hibernate, Jasper report … \nTools \nEclipse, Navicat, Ireport \nPlatform, server and \ndatabase \nJava, Windows, MySQL \n \n5. Project Y Ba Nha Khoa (03/2016 – 05/2016) \n \nCompany: \nOminext JSC \nClient: \n \nProject  Description: \nPatient information management, dental map display, user statistics \nreport, visitor statistics… \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n \nProgramming Languages \nand used technologies: \nJava, SQL, HTML, Javascript, CSS, Ibatis, Spring, Spring MVC, Jasper \nreport \nTools \nEclipse, Pg Admin, Remote Desktop Connection, Ireport \nPlatform, server and \ndatabase \nJava, Windows, PostgreSQL \n \n6. Project\n(10/2015 – 03/2016) \n \nCompany: \nINET Corporation \nClient: \n \nProject  Description: \nBuilding service management functions, service packages, information \npartners associated with the service. Report revenue statistics, report \nMO-MT, export data to excel file… \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n\n \nProgramming Languages \nand used technologies: \nJava, SQL, HTML, Javascript, CSS, JSF, JDBC, Jasper report \nTools \nNetBeans, Ireport, SSH Secure File Transfer \nPlatform, server and \ndatabase \nJava, Linux, OracleDB \n \n7. Project Backend LiveScore (01/2016 – 03/2016) \n \nCompany: \nINET Corporation \nClient: \n \nProject  Description: \nWrite APIs for communication between the client-server for user \ninformation, charge rates, user registration, and login via facebook… \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n \nProgramming Languages \nand used technologies: \nJava, JDBC, Restful API \nTools \nNetBeans, SSH Secure File Transfer \nPlatform, server and \ndatabase \nJava, Linux, OracleDB \n \n8. Project SSL Proxy (05/2014 – 11/2014) \n \nCompany: \nCMC Soft \nClient: \n \nProject  Description: \nManage the entire system as a proxy, database and hardware. Configure \nhardware, view hardware and hardware status information, and network. \nIt allows administrators to configure system parameters, Query uses \ntraffic information, creates and manages user policies, views access \nlogs ... \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \n- Review other developers’ code. \n \nProgramming Languages \nand used technologies: \nJava, SQL, HTML, Javascript, CSS, Struts 2, Hibernate, Jasper report \n… \nTools \nNetBeans, Ireport \nPlatform, server and \ndatabase \nJava, Linux, MySQL \n \n9. Project APT Travel (11/2012 – 03/2014) \n \n\nCompany: \nAncoti JSC \nClient: \n \nProject  Description: \nBuilding a website introducing tourism products: tours, hotels, cars, \nyachts, etc. Management of product information, orders, statistical \nreports on each product... \nResponsibilities: \n- Support Team Lead to analyze requirements. \n- Perform detailed design. \n- Develop Java, SQL, HTML, Javascript, CSS. \nProgramming Languages \nand used technologies: \nJava, SQL, HTML, Javascript, CSS, Struts, Liferay portal … \nTools \nNetbeans \nPlatform, server and \ndatabase \nJava, Linux, MySQL \n \n \nHOBBIES \nReading books, music, movies, games ...  \n \n",
+    "projects": [
+      {
+        "description": "Create a relationship between doctor (DR) and pharmacist (MR). Manage user information, medical examination information, drugs... Create groups in the hospital, groups outside the hospital and manage the groups. Create meeting frames displayed on the calendar and handle meeting schedules between DR and MR Real-time handling of side-menu indicators Processing statistical reports detailing meeting history information",
+        "role": "Teamlead",
+        "title": "Project",
+        "url": null
+      },
+      {
+        "description": "Management of hospital information about the department, doctors, other configuration information related to the time of admission, book online reception. Dealing online with booking appointments for patients, sending email daily…",
+        "role": null,
+        "title": "Project PHC - Hospital",
+        "url": null
+      },
+      {
+        "description": "Build web pages using HTML5-Canvas to create templates so that users can add text, images, edit photos, zoom in, crop and save and export to PDF, PNG...",
+        "role": null,
+        "title": "Project IMAGE – HTML5",
+        "url": null
+      },
+      {
+        "description": "Website for employers finding employees. Include candidate management information, job management, education level, candidate's desires, search for candidates, send mail export CV file…",
+        "role": "Team Lead",
+        "title": "Project Flyout",
+        "url": null
+      },
+      {
+        "description": "Patient information management, dental map display, user statistics report, visitor statistics…",
+        "role": null,
+        "title": "Project Y Ba Nha Khoa",
+        "url": null
+      },
+      {
+        "description": "Building service management functions, service packages, information partners associated with the service. Report revenue statistics, report MO-MT, export data to excel file…",
+        "role": null,
+        "title": "Project",
+        "url": null
+      },
+      {
+        "description": "Write APIs for communication between the client-server for user information, charge rates, user registration, and login via facebook…",
+        "role": null,
+        "title": "Project Backend LiveScore",
+        "url": null
+      },
+      {
+        "description": "Manage the entire system as a proxy, database and hardware. Configure hardware, view hardware and hardware status information, and network. It allows administrators to configure system parameters, Query uses traffic information, creates and manages user policies, views access logs ...",
+        "role": null,
+        "title": "Project SSL Proxy",
+        "url": null
+      },
+      {
+        "description": "Building a website introducing tourism products: tours, hotels, cars, yachts, etc. Management of product information, orders, statistical reports on each product...",
+        "role": null,
+        "title": "Project APT Travel",
+        "url": null
+      }
+    ],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Java technologies \nProficient, 8/10"
+        ],
+        "mention_id": "m0001",
+        "proficiency": "Proficient, 8/10",
+        "text": "Java technologies"
+      },
+      {
+        "evidence_spans": [
+          "Others open source Java-based technologies or frameworks: Struts, \nStruts 2, SpringBoot, Spring MVC, Hibernate, JPA, Firebase và \nGoogle Cloud Functions, GRPC, Microservices \nProficient, 8/10"
+        ],
+        "mention_id": "m0002",
+        "proficiency": "Proficient, 8/10",
+        "text": "Others open source Java-based technologies or frameworks: Struts, \nStruts 2, SpringBoot, Spring MVC, Hibernate, JPA, Firebase và \nGoogle Cloud Functions, GRPC, Microservices"
+      },
+      {
+        "evidence_spans": [
+          "SQL language: MySQL, OracleDB, PostgreSQL, MongoDB … \nProficient, 8/10"
+        ],
+        "mention_id": "m0003",
+        "proficiency": "Proficient, 8/10",
+        "text": "SQL language: MySQL, OracleDB, PostgreSQL, MongoDB …"
+      },
+      {
+        "evidence_spans": [
+          "Tools IDE: Eclipse, NetBean, Intellij \nProficient, 8/10"
+        ],
+        "mention_id": "m0004",
+        "proficiency": "Proficient, 8/10",
+        "text": "Tools IDE: Eclipse, NetBean, Intellij"
+      },
+      {
+        "evidence_spans": [
+          "HTML, CSS, JavaScript \nKnowledgeable, 7/10"
+        ],
+        "mention_id": "m0005",
+        "proficiency": "Knowledgeable, 7/10",
+        "text": "HTML, CSS, JavaScript"
+      },
+      {
+        "evidence_spans": [
+          "SVN, Git, Git flow \nProficient, 8/10"
+        ],
+        "mention_id": "m0006",
+        "proficiency": "Proficient, 8/10",
+        "text": "SVN, Git, Git flow"
+      },
+      {
+        "evidence_spans": [
+          "Web Portals: Liferay Portal \nKnowledgeable, 5/10"
+        ],
+        "mention_id": "m0007",
+        "proficiency": "Knowledgeable, 5/10",
+        "text": "Web Portals: Liferay Portal"
+      },
+      {
+        "evidence_spans": [
+          "Web Services \nKnowledgeable, 7/10"
+        ],
+        "mention_id": "m0008",
+        "proficiency": "Knowledgeable, 7/10",
+        "text": "Web Services"
+      },
+      {
+        "evidence_spans": [
+          "Web servers and application servers: Apache Tomcat \nKnowledgeable, 6/10"
+        ],
+        "mention_id": "m0009",
+        "proficiency": "Knowledgeable, 6/10",
+        "text": "Web servers and application servers: Apache Tomcat"
+      },
+      {
+        "evidence_spans": [
+          "System analysis and design \nKnowledgeable, 7/10"
+        ],
+        "mention_id": "m0010",
+        "proficiency": "Knowledgeable, 7/10",
+        "text": "System analysis and design"
+      },
+      {
+        "evidence_spans": [
+          "Software Architecture \nKnowledgeable, 7/10"
+        ],
+        "mention_id": "m0011",
+        "proficiency": "Knowledgeable, 7/10",
+        "text": "Software Architecture"
+      },
+      {
+        "evidence_spans": [
+          "Others: Jenkins, Sonarqube, Jasper report … \nKnowledgeable, 7/10"
+        ],
+        "mention_id": "m0012",
+        "proficiency": "Knowledgeable, 7/10",
+        "text": "Others: Jenkins, Sonarqube, Jasper report …"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-22T19:03:26.013710Z",
+  "candidate_id": "H-Backend_Software_Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-Backend_Software_Engineer-1.pdf",
+  "cv_sha256": "c10c07ddb9643248797fe4798b91d08d6ea1c2753c9c202501221c77f509a2fe",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-c10c07ddb9643248",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 4563.25,
+      "failure_type": null,
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-full48-20261123T01",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "1ac00d6c7d599e2775d20a0229a638ba1c9a76fc510beff4482c5cd734a0522f"
+    }
+  ]
+}
