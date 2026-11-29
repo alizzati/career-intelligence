@@ -1,0 +1,177 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": null,
+        "name": "Belajar Dasar Data Science"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": null,
+        "name": "Belajar Dasar AI"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's degree",
+        "description": null,
+        "end_date": "2026",
+        "field_of_study": "Computer Science",
+        "institution": "Universitas Sumatera Utara",
+        "start_date": "2022"
+      }
+    ],
+    "experience": [
+      {
+        "company": "Karirnex by PT Ebiz Karisma Internasional",
+        "description": null,
+        "employment_type": null,
+        "end_date": "September 2026",
+        "role_title": "Bootcamp Data Analyst",
+        "start_date": "September 2026"
+      },
+      {
+        "company": "Generasi Baru Indonesia (GenBI)",
+        "description": "- Mengelola administrasi dan dokumentasi kegiatan Divisi Pengabdian\nMasyarakat, meliputi penyusunan proposal, surat-menyurat, notulen rapat, dan\nlaporan pertanggungjawaban kegiatan. \n- Menjadi Steering Committee pada 5 Program kerja Divisi Pengabdian\nMasyarakat dan GenBI USU.",
+        "employment_type": null,
+        "end_date": "Agustus 2026",
+        "role_title": "Sekretaris Divisi Pengabdian Masyarakat",
+        "start_date": "Agustus 2025"
+      },
+      {
+        "company": "Generasi Baru Indonesia (GenBI)",
+        "description": "- Head Project GenDobar: Memimpin 15 panitia & berkolaborasi dengan PMI\ndan PT Kalbe Farma; sukses menghimpun 70+ peserta donor darah.\n- Koordinator PTT (Peralatan Tempat dan Transportasi) 4 Program Kerja Divisi\nPengabdian Masyarakat.",
+        "employment_type": null,
+        "end_date": "Agustus 2025",
+        "role_title": "Anggota Divisi Pengabdian Masyarakat",
+        "start_date": "Juni 2024"
+      },
+      {
+        "company": "Dinas Komunikasi Dan Informatika Provinsi Sumatera Utara",
+        "description": "- Menyusun 5 Standar Operasional Prosedur (SOP) aplikasi dalam waktu\n2 minggu menggunakan Microsoft Word dan Visio untuk mendukung\nstandardisasi proses kerja. \n- Mengelolah, menganalisis data menggunakan Microsoft Excel, hingga\nmenghasilkan informasi terkait pemantauan dan evaluasi SPBE. \n- Mengembangkan dan menguji website absensi siswa/mahasiswa PKL\nmenggunakan PHP Laravel guna mempermudah pengelolaan data kehadiran\ndan pelaporan. \n- Menyusun notulensi rapat Bidang Aplikasi Informatika sebagai dokumentasi\nkegiatan dan tindak lanjut pekerjaan.",
+        "employment_type": null,
+        "end_date": "Agustus 2025",
+        "role_title": "Student Intern",
+        "start_date": "Juni 2025"
+      },
+      {
+        "company": "Dicoding Indonesia",
+        "description": null,
+        "employment_type": null,
+        "end_date": "Mei 2025",
+        "role_title": "elevAIte with Dicoding - Microsoft AI Training",
+        "start_date": "Februari 2025"
+      },
+      {
+        "company": "Digistar Club by Telkom Indonesia",
+        "description": "- Highly Selective: Lolos seleksi ketat sebagai 500 mentee dari 12.000+\npendaftar.\n- UI/UX Mastery: Pendalaman praktis Design Thinking, UX Research,\nWireframing, dan High-Fidelity Prototyping.\n- Team Collaboration: Bermitra dalam tim (4 anggota) menyelesaikan proyek\nuse case SEO PaDi UMKM hingga tahap pitching.\n- Core Competencies: UX Research • Wireframing • UI Design • Prototyping\n•Product Pitching",
+        "employment_type": null,
+        "end_date": "Oktober 2024",
+        "role_title": "Hipster (UI/UX Designer) - Digistar Class 2024",
+        "start_date": "September 2024"
+      },
+      {
+        "company": "BEM Fasilkom-TI USU",
+        "description": "As a member of the Research and Technology division, I played an active role\nin organizational activities with the following achievements:\n-Successfully gathered over 60 participants for the IT Developers Academy\n(IDA) 2023, exceeding initial participation targets.\n-Improved team collaboration, ensuring each member effectively fulfilled their\nduties and responsibilities, leading to program success.\n-Successfully attracted over 60 participants for the Bootcamp Preparation of\nthe Student Creativity Program (PKM) 2024, fostering high enthusiasm and\nengagement.\n-Gathered more than 50 participants for the 2024 Gemastik Competition\nPreparation, achieving participation goals and laying a strong foundation for\nthe contestants.",
+        "employment_type": null,
+        "end_date": "Agustus 2024",
+        "role_title": "Staff of Research & Technology",
+        "start_date": "Juli 2023"
+      },
+      {
+        "company": "BEM Fasilkom-TI USU",
+        "description": "As a member of the event division for PKKMB (Campus Life Introduction\nProgram for New Students), I played a role in designing and organizing\nthe event flow to introduce new students to campus life. My responsibilities\nincluded event coordination, session scheduling, and ensuring smooth\nexecution of all activities. I was also involved in managing logistics and\ncommunication between the team and participants to provide a positive and\ninformative experience for new students.",
+        "employment_type": null,
+        "end_date": "Agustus 2023",
+        "role_title": "Event Committee Member for PKKMB Fasilkom TI USU",
+        "start_date": "Agustus 2023"
+      },
+      {
+        "company": "IMILKOM USU",
+        "description": "-Successfully Contributed to IMILKOM COMPETITION, an international IT\ncompetition with 27 teams and 63 participants from 3 countries, surpassing\nthe initial target of 10 teams by 170%. I actively participated in planning,\npromotion, and execution, ensuring the event's success and positive feedback\nfrom participants.\n-Facilitated IMILKOM MINI BOOTCAMP, conducted in 8 sessions both offline\nand online. Each session attracted over 55 participants, exceeding the target\nof 50 participants by 10%, with positive feedback regarding the content and\nteaching methods.\n-Contribution to IMILKOM Workshop IT: I actively contributed to the workshop\nwith the theme “Creating Visual Wonders: An AI-Powered Image Generation”.\nThe workshop successfully attracted 30 participants out of 34 registrants,\nreaching the initial target with a satisfaction rate of 9.05/10, indicating overall\nsuccess.\n-Contribution to IMILKOM General Lectures: In IMILKOM General Lecture\nI, I contributed to the planning and execution, which was attended by 199\nparticipants, exceeding the initial target by 298% (target of 50 participants).\nIn IMILKOM General Lecture II, I played a role in achieving the target with\n50 participants. Both sessions successfully featured international lecturers,\noffering significant value to the participants.",
+        "employment_type": null,
+        "end_date": "Juli 2024",
+        "role_title": "Staff of Contemporary Insight Departement",
+        "start_date": "Juli 2023"
+      },
+      {
+        "company": "IMILKOM USU",
+        "description": "As a participant in the Python Programming Bootcamp during the IMILKOM\nMini Bootcamp, I gained practical knowledge and skills in the Python\nprogramming language. The training covered fundamental Python concepts,\nincluding basic syntax, data structures, and advanced programming\ntechniques. This experience broadened my understanding of programming\nand strengthened my technical skills in software development.",
+        "employment_type": null,
+        "end_date": "Mei 2023",
+        "role_title": "Participant in Python Programming Bootcamp - IMILKOM Mini\nBootcamp",
+        "start_date": "Maret 2023"
+      },
+      {
+        "company": "IMILKOM USU",
+        "description": "As an event team member for the Computer Science Anniversary, I\nactively contributed to the planning and design of the event's agenda, from\nconceptualization to execution. My responsibilities included crafting the event\nflow, coordinating with relevant teams, and ensuring the smooth running of\neach session. I also collaborated with various stakeholders to ensure the\nevent's success, focusing on enhancing participant experience and driving\nengagement throughout the program.",
+        "employment_type": null,
+        "end_date": "Desember 2022",
+        "role_title": "member for the 21th Computer Science Anniversary",
+        "start_date": "Oktober 2022"
+      }
+    ],
+    "extracted_cv_text": " \n \nHubungi\nwww.linkedin.com/in/muhammad-\nputra-harifin-pane (LinkedIn)\nKeahlian Teratas\nTeam Collaboration\nLogistical Coordination\nTeam Leadership\nCertifications\nBelajar Dasar Data Science\nBelajar Dasar AI\nMuhammad Putra Harifin Pane\nFreshgraduate Computer Science at Universitas Sumatera Utara |\nBank Indonesia Scholarship Awardee 2024 - 2025\nMedan Kota, Sumatera Utara, Indonesia\nPengalaman\nKarirnex by PT Ebiz Karisma Internasional\nBootcamp Data Analyst \nSeptember 2026 - September 2026 (1 bulan)\nIndonesia\nGenerasi Baru Indonesia (GenBI)\n2 tahun 3 bulan\nSekretaris Divisi Pengabdian Masyarakat\nAgustus 2025 - Agustus 2026 (1 tahun 1 bulan)\nMedan, Sumatera Utara, Indonesia\n- Mengelola administrasi dan dokumentasi kegiatan Divisi Pengabdian\nMasyarakat, meliputi penyusunan proposal, surat-menyurat, notulen rapat, dan\nlaporan pertanggungjawaban kegiatan. \n- Menjadi Steering Committee pada 5 Program kerja Divisi Pengabdian\nMasyarakat dan GenBI USU.\nAnggota Divisi Pengabdian Masyarakat\nJuni 2024 - Agustus 2025 (1 tahun 3 bulan)\n- Head Project GenDobar: Memimpin 15 panitia & berkolaborasi dengan PMI\ndan PT Kalbe Farma; sukses menghimpun 70+ peserta donor darah.\n- Koordinator PTT (Peralatan Tempat dan Transportasi) 4 Program Kerja Divisi\nPengabdian Masyarakat.\nDinas Komunikasi Dan Informatika Provinsi Sumatera Utara\nStudent Intern\nJuni 2025 - Agustus 2025 (3 bulan)\nMedan, Sumatera Utara, Indonesia\n- Menyusun 5 Standar Operasional Prosedur (SOP) aplikasi dalam waktu\n2 minggu menggunakan Microsoft Word dan Visio untuk mendukung\nstandardisasi proses kerja. \n- Mengelolah, menganalisis data menggunakan Microsoft Excel, hingga\nmenghasilkan informasi terkait pemantauan dan evaluasi SPBE. \n \nPage 1 of 4\n\n \n \n- Mengembangkan dan menguji website absensi siswa/mahasiswa PKL\nmenggunakan PHP Laravel guna mempermudah pengelolaan data kehadiran\ndan pelaporan. \n- Menyusun notulensi rapat Bidang Aplikasi Informatika sebagai dokumentasi\nkegiatan dan tindak lanjut pekerjaan.\nDicoding Indonesia \nelevAIte with Dicoding - Microsoft AI Training\nFebruari 2025 - Mei 2025 (4 bulan)\nMedan, Sumatera Utara, Indonesia\nDigistar Club by Telkom Indonesia\nHipster (UI/UX Designer) - Digistar Class 2024\nSeptember 2024 - Oktober 2024 (2 bulan)\n- Highly Selective: Lolos seleksi ketat sebagai 500 mentee dari 12.000+\npendaftar.\n- UI/UX Mastery: Pendalaman praktis Design Thinking, UX Research,\nWireframing, dan High-Fidelity Prototyping.\n- Team Collaboration: Bermitra dalam tim (4 anggota) menyelesaikan proyek\nuse case SEO PaDi UMKM hingga tahap pitching.\n- Core Competencies: UX Research • Wireframing • UI Design • Prototyping\n•Product Pitching\nBEM Fasilkom-TI USU\n1 tahun 2 bulan\nStaff of Research & Technology\nJuli 2023 - Agustus 2024 (1 tahun 2 bulan)\nMedan, Sumatera Utara, Indonesia\nAs a member of the Research and Technology division, I played an active role\nin organizational activities with the following achievements:\n-Successfully gathered over 60 participants for the IT Developers Academy\n(IDA) 2023, exceeding initial participation targets.\n-Improved team collaboration, ensuring each member effectively fulfilled their\nduties and responsibilities, leading to program success.\n-Successfully attracted over 60 participants for the Bootcamp Preparation of\nthe Student Creativity Program (PKM) 2024, fostering high enthusiasm and\nengagement.\n \nPage 2 of 4\n\n \n \n-Gathered more than 50 participants for the 2024 Gemastik Competition\nPreparation, achieving participation goals and laying a strong foundation for\nthe contestants.\nEvent Committee Member for PKKMB Fasilkom TI USU\nAgustus 2023 - Agustus 2023 (1 bulan)\nMedan, Sumatera Utara, Indonesia\nAs a member of the event division for PKKMB (Campus Life Introduction\nProgram for New Students), I played a role in designing and organizing\nthe event flow to introduce new students to campus life. My responsibilities\nincluded event coordination, session scheduling, and ensuring smooth\nexecution of all activities. I was also involved in managing logistics and\ncommunication between the team and participants to provide a positive and\ninformative experience for new students.\nIMILKOM USU\nStaff of Contemporary Insight Departement\nJuli 2023 - Juli 2024 (1 tahun 1 bulan)\nMedan Kota, Sumatera Utara, Indonesia\n-Successfully Contributed to IMILKOM COMPETITION, an international IT\ncompetition with 27 teams and 63 participants from 3 countries, surpassing\nthe initial target of 10 teams by 170%. I actively participated in planning,\npromotion, and execution, ensuring the event's success and positive feedback\nfrom participants.\n-Facilitated IMILKOM MINI BOOTCAMP, conducted in 8 sessions both offline\nand online. Each session attracted over 55 participants, exceeding the target\nof 50 participants by 10%, with positive feedback regarding the content and\nteaching methods.\n-Contribution to IMILKOM Workshop IT: I actively contributed to the workshop\nwith the theme “Creating Visual Wonders: An AI-Powered Image Generation”.\nThe workshop successfully attracted 30 participants out of 34 registrants,\nreaching the initial target with a satisfaction rate of 9.05/10, indicating overall\nsuccess.\n-Contribution to IMILKOM General Lectures: In IMILKOM General Lecture\nI, I contributed to the planning and execution, which was attended by 199\nparticipants, exceeding the initial target by 298% (target of 50 participants).\nIn IMILKOM General Lecture II, I played a role in achieving the target with\n \nPage 3 of 4\n\n \n \n50 participants. Both sessions successfully featured international lecturers,\noffering significant value to the participants.\nIMILKOM USU\nParticipant in Python Programming Bootcamp - IMILKOM Mini\nBootcamp\nMaret 2023 - Mei 2023 (3 bulan)\nMedan, Sumatera Utara, Indonesia\nAs a participant in the Python Programming Bootcamp during the IMILKOM\nMini Bootcamp, I gained practical knowledge and skills in the Python\nprogramming language. The training covered fundamental Python concepts,\nincluding basic syntax, data structures, and advanced programming\ntechniques. This experience broadened my understanding of programming\nand strengthened my technical skills in software development.\nIMILKOM USU\nmember for the 21th Computer Science Anniversary\nOktober 2022 - Desember 2022 (3 bulan)\nMedan, Sumatera Utara, Indonesia\nAs an event team member for the Computer Science Anniversary, I\nactively contributed to the planning and design of the event's agenda, from\nconceptualization to execution. My responsibilities included crafting the event\nflow, coordinating with relevant teams, and ensuring the smooth running of\neach session. I also collaborated with various stakeholders to ensure the\nevent's success, focusing on enhancing participant experience and driving\nengagement throughout the program.\nPendidikan\nUniversitas Sumatera Utara\nBachelor's degree, Computer Science · (2022 - 2026)\n \nPage 4 of 4\n",
+    "projects": [],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Team Collaboration"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Team Collaboration"
+      },
+      {
+        "evidence_spans": [
+          "Logistical Coordination"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "Logistical Coordination"
+      },
+      {
+        "evidence_spans": [
+          "Team Leadership"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "Team Leadership"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-29T19:32:42.332189Z",
+  "candidate_id": "16",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "16.pdf",
+  "cv_sha256": "add5cf1437817b997bd0666d6c18f4cb524589f1287a7716b519acc6e5b53db1",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-add5cf1437817b99",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 4884.95,
+      "failure_type": null,
+      "logical_call_id": "012a0911193740fd92716043a523e8a2",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "22c1da3c311985b65ce373bb18a4edf4daf3437c685bb4e090a7d7db7a55e27e"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "Feb 2026",
+        "issuer": "CSIT UPM",
+        "name": "Gold Award Winner for Software Engineering Track"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "Oct 2026",
+        "issuer": "Huawei ICT Academy",
+        "name": "Artificial Intelligence Fundamental"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "Oct 2026",
+        "issuer": "Coursera",
+        "name": "Introduction to Project Management with ClickUp"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "Oct 2026",
+        "issuer": "Anthropic",
+        "name": "Claude Academy: Building Effective Human-agent Teams (beta)"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "Nov 2024",
+        "issuer": "Huawei ICT Academy",
+        "name": "AI Basic: Overview of AI (CRA Training Program) Completion"
+      }
+    ],
+    "education": [
+      {
+        "degree": null,
+        "description": "Cumulative GPA: 3.89",
+        "end_date": "Present",
+        "field_of_study": "Computer Science",
+        "institution": "Universitas Sumatera Utara",
+        "start_date": "Aug 2023"
+      },
+      {
+        "degree": "Student Exchange Programme",
+        "description": "Student Exchange Programme (Fully Funded)\nCumulative GPA: 3.5",
+        "end_date": "May 2026",
+        "field_of_study": "Computer Science",
+        "institution": "INTI International University",
+        "start_date": "Jan 2026"
+      }
+    ],
+    "experience": [
+      {
+        "company": "I Efficient Hygiene Sdn. Bhd.",
+        "description": "• Analyze & visualizing interactive dashboard for customer retention percentage, with up to 8000+ data. \n• Assisted in analyzing and documenting business requirements, database to collected, cleaned, and validated operational data for reporting purposes.",
+        "employment_type": "Internship",
+        "end_date": "June 2026",
+        "role_title": "Information System Intern",
+        "start_date": "May 2026"
+      },
+      {
+        "company": null,
+        "description": "• Developed responsive UI for 3+ private clients using HTML5 and CSS, ensuring cross-browser compatibility. Delivered projects within agreed timelines with client satisfaction rating 5/5.",
+        "employment_type": "Freelance",
+        "end_date": "Nov 2024",
+        "role_title": "Front-End Developer",
+        "start_date": "Oct 2024"
+      },
+      {
+        "company": null,
+        "description": "• Led a team of 12 members in planning and executing orientation programs for 150+ new students, supervising 3 project timelines simultaneously. \n• Facilitated strategic communications with 4+ guest speakers and technical teams to ensure high-quality event delivery and professional workflow.",
+        "employment_type": null,
+        "end_date": "Sept 2025",
+        "role_title": "Team Leader of Event Division at Computer Science Student Orientation",
+        "start_date": "Aug 2025"
+      },
+      {
+        "company": null,
+        "description": "• Led and managed a team to execute communication strategies, successfully increasing event reach and attract over 50+ participants nationwide. \n• Secured strategic partnerships and media placement deals with 5+ national tech media platforms, expanding the event's promotional impact by 80%.",
+        "employment_type": null,
+        "end_date": "June 2025",
+        "role_title": "Team leader of Public Relation Division at IMITCOMP 2025",
+        "start_date": "May 2025"
+      },
+      {
+        "company": null,
+        "description": "• Facilitated algorithm training bootcamps and acted as competition supervisor, ensuring the smooth execution and integrity of internal programming contests.",
+        "employment_type": null,
+        "end_date": "May 2025",
+        "role_title": "Member of Competitive Programming Division at CodeFest 001",
+        "start_date": "April 2025"
+      },
+      {
+        "company": null,
+        "description": "• Administered internal communications, organizing 10+ meeting and documentation, task tracking systems to streamline organizing committee operations, ssisted in observing and evaluating the event.",
+        "employment_type": null,
+        "end_date": "Sept 2024",
+        "role_title": "Secretary of Event Division at CompScie Student Orientation",
+        "start_date": "Aug 2024"
+      }
+    ],
+    "extracted_cv_text": "NUR ALIZA IZZATI \nMedan, Indonesia | [REDACTED_EMAIL] | [REDACTED_PHONE] | https://linkedin.com/in/nuralizaizzati/| \nhttps://s.id/portfolio_nalizzati \n \nSUMMARY \nHigh-achieving Computer Science student and CSIT-UPM Gold Award Winner in Software Engineering. Strong \nbackground in full-stack mobile and web development with a sharp focus on software quality, security \nvalidation, and system functionality. Experienced in validating data integrity, testing user authentication \nflows, and leading cross-functional teams. Passionate about ensuring high-quality software standards and \nuser experience as a Quality Assurance participant in Ladies in Tech 2026. \nEDUCATION \nUniversitas Sumatera Utara – Computer Science  \nCumulative GPA \n: 3.89 \n \nINTI International University – Computer Science \nStudent Exchange Programme (Fully Funded) \nCumulative GPA \n: 3.5 \nAug 2023 – Present \n \n \n \nJan 2026 – May 2026 \nWORK EXPERIENCE \nInformation System Intern at I Efficient Hygiene Sdn. Bhd. \nMay 2026 – June 2026 \n• Analyze & visualizing interactive dashboard for customer retention percentage, with up to 8000+ data. \n• Assisted in analyzing and documenting business requirements, database to collected, cleaned, and \nvalidated operational data for reporting purposes. \nFront-End Developer, Freelance \nOct 2024 – Nov 2024 \n• Developed responsive UI for 3+ private clients using HTML5 and CSS, ensuring cross-browser \ncompatibility. Delivered projects within agreed timelines with client satisfaction rating 5/5. \nPROJECTS \nSAFEST (Mobile App) \nhttps://github.com/alizzati/SAFEST \nEngineered a full-stack mobile safety application integrating secure backend systems using Java and Kotlin, \nwith structured data management and cross-functional team collaboration, was built using Android Studio. \nImage Encryption-Decryption (Website) \nhttps://github.com/alizzati/cryptography \nDeveloped a data processing web application implementing cryptographic algorithms in Python/ \nJavaScript, focusing on data integrity, transformation logic, and secure information handling. \nSmart Campus Management System  (Website) \nhttps://github.com/alizzati/universityWebsite \nDesigned and implemented secure user authentication and Role-Based Access Control (RBAC) mechanisms \nto manage diverse user identities and access privileges safely across the campus network.  \nAnimVerse (Mobile App) \nhttps://github.com/alizzati/AnimVerse_Izzati \nA cross-platform mobile application using Flutter (Dart) and Firebase (Auth & Firestore), integrating the \nJikan REST API v4 with Provider state management to deliver a seamless anime exploration \nMobile App Temu-Usaha (UI Design) \nhttps://s.id/FigmaTemu-usaha \nDesigned analytics dashboards and data-driven user flows for an AI-powered platform, translating complex \ndata requirements into actionable visual insights for micro-entrepreneurs. \nCERTIFICATION & HONOURS \nGold Award Winner for Software Engineering Track \nCSIT UPM – Feb 2026 \n \nCredential \n\nArtificial Intelligence Fundamental  \nHuawei ICT Academy – Oct  2026 \nCredential \nIntroduction to Project Management with ClickUp \nCoursera – Oct 2026 \nCredential \nClaude Academy: Building Effective Human-agent Teams (beta) \nAnthropic – Oct 2026 \nCredential \nAI Basic: Overview of AI (CRA Training Program) Completion \nHuawei ICT Academy – Nov 2024 \nCredential \nEVENT & ORGANIZATION EXPERIENCE \nTeam Leader of Event Division at Computer Science Student Orientation \nAug 2025 – Sept 2025 \n• Led a team of 12 members in planning and executing orientation programs for 150+ new students, \nsupervising 3 project timelines simultaneously. \n• Facilitated strategic communications with 4+ guest speakers and technical teams to ensure high-quality \nevent delivery and professional workflow. \n \nTeam leader of Public Relation Division at IMITCOMP 2025 \nMay 2025 – June 2025 \n• Led and managed a team to execute communication strategies, successfully increasing event reach and \nattract over 50+ participants nationwide. \n• Secured strategic partnerships and media placement deals with 5+ national tech media platforms, \nexpanding the event's promotional impact by 80%. \n \nMember of Competitive Programming Division at CodeFest 001 \nApril 2025 – May 2025 \n• Facilitated algorithm training bootcamps and acted as competition supervisor, ensuring the smooth \nexecution and integrity of internal programming contests. \n \nSecretary of Event Division at CompScie Student Orientation \nAug 2024 – Sept 2024 \n• Administered internal communications, organizing 10+ meeting and documentation, task tracking \nsystems to streamline organizing committee operations, ssisted in observing and evaluating the event. \nADDITIONAL INFORMATION \n \nSoft Skill \n: Analytical Thinking, Problem-Solving, Leadership, Teamwork, Communication, Time \nManagement, Adaptability \nHard Skill : Programming Language (Python, Java, C#, C/C++, etc), HTML, VS Code, Dart, Kotlin, Android \nStudio, .NET Framework, Figma, Git, Microsoft Office. \nLanguages : - Indonesia (Native) \n \n \n- English (Advance) \n \n \n- Mandarin (Beginner) \n \n",
+    "projects": [
+      {
+        "description": "Engineered a full-stack mobile safety application integrating secure backend systems using Java and Kotlin, with structured data management and cross-functional team collaboration, was built using Android Studio.",
+        "role": null,
+        "title": "SAFEST (Mobile App)",
+        "url": "https://github.com/alizzati/SAFEST"
+      },
+      {
+        "description": "Developed a data processing web application implementing cryptographic algorithms in Python/ JavaScript, focusing on data integrity, transformation logic, and secure information handling.",
+        "role": null,
+        "title": "Image Encryption-Decryption (Website)",
+        "url": "https://github.com/alizzati/cryptography"
+      },
+      {
+        "description": "Designed and implemented secure user authentication and Role-Based Access Control (RBAC) mechanisms to manage diverse user identities and access privileges safely across the campus network.",
+        "role": null,
+        "title": "Smart Campus Management System (Website)",
+        "url": "https://github.com/alizzati/universityWebsite"
+      },
+      {
+        "description": "A cross-platform mobile application using Flutter (Dart) and Firebase (Auth & Firestore), integrating the Jikan REST API v4 with Provider state management to deliver a seamless anime exploration",
+        "role": null,
+        "title": "AnimVerse (Mobile App)",
+        "url": "https://github.com/alizzati/AnimVerse_Izzati"
+      },
+      {
+        "description": "Designed analytics dashboards and data-driven user flows for an AI-powered platform, translating complex data requirements into actionable visual insights for micro-entrepreneurs.",
+        "role": null,
+        "title": "Mobile App Temu-Usaha (UI Design)",
+        "url": "https://s.id/FigmaTemu-usaha"
+      }
+    ],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Analytical Thinking"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Analytical Thinking"
+      },
+      {
+        "evidence_spans": [
+          "Problem-Solving"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "Problem-Solving"
+      },
+      {
+        "evidence_spans": [
+          "Leadership"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "Leadership"
+      },
+      {
+        "evidence_spans": [
+          "Teamwork"
+        ],
+        "mention_id": "m0004",
+        "proficiency": null,
+        "text": "Teamwork"
+      },
+      {
+        "evidence_spans": [
+          "Communication"
+        ],
+        "mention_id": "m0005",
+        "proficiency": null,
+        "text": "Communication"
+      },
+      {
+        "evidence_spans": [
+          "Time Management"
+        ],
+        "mention_id": "m0006",
+        "proficiency": null,
+        "text": "Time Management"
+      },
+      {
+        "evidence_spans": [
+          "Adaptability"
+        ],
+        "mention_id": "m0007",
+        "proficiency": null,
+        "text": "Adaptability"
+      },
+      {
+        "evidence_spans": [
+          "Programming Language (Python, Java, C#, C/C++, etc)"
+        ],
+        "mention_id": "m0008",
+        "proficiency": null,
+        "text": "Programming Language"
+      },
+      {
+        "evidence_spans": [
+          "Python"
+        ],
+        "mention_id": "m0009",
+        "proficiency": null,
+        "text": "Python"
+      },
+      {
+        "evidence_spans": [
+          "Java"
+        ],
+        "mention_id": "m0010",
+        "proficiency": null,
+        "text": "Java"
+      },
+      {
+        "evidence_spans": [
+          "C#"
+        ],
+        "mention_id": "m0011",
+        "proficiency": null,
+        "text": "C#"
+      },
+      {
+        "evidence_spans": [
+          "C/C++"
+        ],
+        "mention_id": "m0012",
+        "proficiency": null,
+        "text": "C/C++"
+      },
+      {
+        "evidence_spans": [
+          "HTML"
+        ],
+        "mention_id": "m0013",
+        "proficiency": null,
+        "text": "HTML"
+      },
+      {
+        "evidence_spans": [
+          "VS Code"
+        ],
+        "mention_id": "m0014",
+        "proficiency": null,
+        "text": "VS Code"
+      },
+      {
+        "evidence_spans": [
+          "Dart"
+        ],
+        "mention_id": "m0015",
+        "proficiency": null,
+        "text": "Dart"
+      },
+      {
+        "evidence_spans": [
+          "Kotlin"
+        ],
+        "mention_id": "m0016",
+        "proficiency": null,
+        "text": "Kotlin"
+      },
+      {
+        "evidence_spans": [
+          "Android Studio"
+        ],
+        "mention_id": "m0017",
+        "proficiency": null,
+        "text": "Android Studio"
+      },
+      {
+        "evidence_spans": [
+          ".NET Framework"
+        ],
+        "mention_id": "m0018",
+        "proficiency": null,
+        "text": ".NET Framework"
+      },
+      {
+        "evidence_spans": [
+          "Figma"
+        ],
+        "mention_id": "m0019",
+        "proficiency": null,
+        "text": "Figma"
+      },
+      {
+        "evidence_spans": [
+          "Git"
+        ],
+        "mention_id": "m0020",
+        "proficiency": null,
+        "text": "Git"
+      },
+      {
+        "evidence_spans": [
+          "Microsoft Office"
+        ],
+        "mention_id": "m0021",
+        "proficiency": null,
+        "text": "Microsoft Office"
+      },
+      {
+        "evidence_spans": [
+          "Indonesia (Native)"
+        ],
+        "mention_id": "m0022",
+        "proficiency": "Native",
+        "text": "Indonesia"
+      },
+      {
+        "evidence_spans": [
+          "English (Advance)"
+        ],
+        "mention_id": "m0023",
+        "proficiency": "Advance",
+        "text": "English"
+      },
+      {
+        "evidence_spans": [
+          "Mandarin (Beginner)"
+        ],
+        "mention_id": "m0024",
+        "proficiency": "Beginner",
+        "text": "Mandarin"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-29T19:47:48.693605Z",
+  "candidate_id": "SoftwareIzz",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "SoftwareIzz.pdf",
+  "cv_sha256": "1dff356021e65da32c3b6a3b3a56e60d66d95033abfac43a4e325557a7866bab",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-1dff356021e65da3",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 5632.79,
+      "failure_type": null,
+      "logical_call_id": "9903e480f4744d3ca516874288744217",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "76ff05e63b6413facfebf0bc3f34da8c63c56aa9cf0af4000a0335160bdc7ccf"
+    }
+  ]
+}

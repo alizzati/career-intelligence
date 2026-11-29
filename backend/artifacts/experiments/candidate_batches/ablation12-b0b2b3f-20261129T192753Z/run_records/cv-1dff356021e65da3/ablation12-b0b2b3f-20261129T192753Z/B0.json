@@ -1,0 +1,383 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-1dff356021e65da3",
+  "completion_timestamp_utc": "2026-11-29T19:47:52.874256Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 3130.126100004418,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "a045c173aa9d5f5c30a309518687ccb88fc6b9d39a8f67dbf0ed93d5de1210b2",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "d0ce6ec92df480e888fba4cce1242673b14435cd7d128a2bd0dc601fe02307e8",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-1dff356021e65da3",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 5632.79,
+      "failure_type": null,
+      "logical_call_id": "9903e480f4744d3ca516874288744217",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "76ff05e63b6413facfebf0bc3f34da8c63c56aa9cf0af4000a0335160bdc7ccf"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-1dff356021e65da3",
+      "configuration_id": "B0",
+      "duration_ms": 3103.72,
+      "failure_type": null,
+      "logical_call_id": "6dc55ff4cd5f481f9355d412423f82f8",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "workflow",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "94e2155943961a8d5dbadfdd7e0c56f32629b15371d491ecfa987a0bd4240ee1"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "1dff356021e65da32c3b6a3b3a56e60d66d95033abfac43a4e325557a7866bab",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-1dff356021e65da3",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 5632.79,
+        "failure_type": null,
+        "logical_call_id": "9903e480f4744d3ca516874288744217",
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+        "stage": "bundle_builder",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "76ff05e63b6413facfebf0bc3f34da8c63c56aa9cf0af4000a0335160bdc7ccf"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "118",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C01",
+        "C02",
+        "C05",
+        "C04",
+        "C07",
+        "C06",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has a strong background in full-stack mobile and web development, highlighted by projects like SAFEST using Java, Kotlin, and Android Studio, as well as experience with secure user authentication and database management."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The profile demonstrates backend capabilities through projects such as Smart Campus Management System featuring Role-Based Access Control (RBAC) and secure user authentication, alongside backend integration work in mobile app development."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate worked as a Freelance Front-End Developer building responsive UIs using HTML5 and CSS for private clients, and designed UI/UX and user flows for platforms using Figma."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "During the Information System Internship at I Efficient Hygiene Sdn. Bhd., the candidate collected, cleaned, and validated operational databases and built interactive dashboards for reporting."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate has experience analyzing and visualizing interactive dashboards for customer retention with over 8000+ data points, and translating data requirements into actionable visual insights."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The profile lists certifications in Artificial Intelligence Fundamentals from Huawei ICT Academy and AI Basic training, alongside data processing work involving cryptographic algorithms in Python."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate applies programming languages like Python and JavaScript to data-focused web applications like Image Encryption-Decryption and holds multiple AI and fundamental tech certifications."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate utilizes Git for version control across multiple projects and has experience deploying full-stack mobile applications and managing secure role-based access control systems."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The summary emphasizes a sharp focus on software quality and security validation, supported by projects featuring cryptographic algorithms, data integrity handling, and secure authentication mechanisms."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The profile highlights a strong focus on software quality standards and user experience as a Quality Assurance participant in Ladies in Tech 2026, alongside testing user authentication flows and validating data integrity."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has a strong background in full-stack mobile and web development, highlighted by projects like SAFEST using Java, Kotlin, and Android Studio, as well as experience with secure user authentication and database management."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The profile demonstrates backend capabilities through projects such as Smart Campus Management System featuring Role-Based Access Control (RBAC) and secure user authentication, alongside backend integration work in mobile app development."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate worked as a Freelance Front-End Developer building responsive UIs using HTML5 and CSS for private clients, and designed UI/UX and user flows for platforms using Figma."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "During the Information System Internship at I Efficient Hygiene Sdn. Bhd., the candidate collected, cleaned, and validated operational databases and built interactive dashboards for reporting."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate has experience analyzing and visualizing interactive dashboards for customer retention with over 8000+ data points, and translating data requirements into actionable visual insights."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The profile lists certifications in Artificial Intelligence Fundamentals from Huawei ICT Academy and AI Basic training, alongside data processing work involving cryptographic algorithms in Python."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate applies programming languages like Python and JavaScript to data-focused web applications like Image Encryption-Decryption and holds multiple AI and fundamental tech certifications."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate utilizes Git for version control across multiple projects and has experience deploying full-stack mobile applications and managing secure role-based access control systems."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The summary emphasizes a sharp focus on software quality and security validation, supported by projects featuring cryptographic algorithms, data integrity handling, and secure authentication mechanisms."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The profile highlights a strong focus on software quality standards and user experience as a Quality Assurance participant in Ladies in Tech 2026, alongside testing user authentication flows and validating data integrity."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 118,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-b0b2b3f-20261129T192753Z\\run_records\\cv-1dff356021e65da3\\ablation12-b0b2b3f-20261129T192753Z\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "1e13c38eca50f4d9ad204b5951fd23c4db3a22b329d0a8f6747b607770875a01",
+  "start_timestamp_utc": "2026-11-29T19:47:49.744140Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

@@ -1,0 +1,383 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-add5cf1437817b99",
+  "completion_timestamp_utc": "2026-11-29T19:32:46.090984Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 2683.6949000135064,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "69153fe4b031036e2a9127da083543e196c794c882b8da82e4389cf81be9a6d6",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "8e4128dc75398f101f785f3d1e662344542bdf5cee6f0b19aaa952081cf1d684",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-add5cf1437817b99",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 4884.95,
+      "failure_type": null,
+      "logical_call_id": "012a0911193740fd92716043a523e8a2",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "22c1da3c311985b65ce373bb18a4edf4daf3437c685bb4e090a7d7db7a55e27e"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-add5cf1437817b99",
+      "configuration_id": "B0",
+      "duration_ms": 2673.68,
+      "failure_type": null,
+      "logical_call_id": "0120018e42f14cde88dfe3933cc73a35",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "workflow",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "4505cfd5cc4fdf761be77c567edd377a452b15569ada8ddf3a5d4f8cbcea4e00"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "add5cf1437817b997bd0666d6c18f4cb524589f1287a7716b519acc6e5b53db1",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-add5cf1437817b99",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 4884.95,
+        "failure_type": null,
+        "logical_call_id": "012a0911193740fd92716043a523e8a2",
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+        "stage": "bundle_builder",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "22c1da3c311985b65ce373bb18a4edf4daf3437c685bb4e090a7d7db7a55e27e"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "110",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C04",
+        "C03",
+        "C01",
+        "C06",
+        "C05",
+        "C07",
+        "C02",
+        "C10",
+        "C08",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate completed a Bootcamp Data Analyst at Karirnex, holds a certification in 'Belajar Dasar Data Science', and has direct experience managing and analyzing data using Microsoft Excel during an internship at Dinas Komunikasi Dan Informatika Provinsi Sumatera Utara."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The profile demonstrates full-stack exposure through developing and testing a student attendance website using PHP Laravel during an internship, coupled with a Bachelor's degree in Computer Science."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate has practical backend and development experience, having built a website using PHP Laravel during an internship and participated in a Python Programming Bootcamp."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The profile includes foundational training in data science with the certification 'Belajar Dasar Data Science' and participation in the Python Programming Bootcamp."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate has experience managing, processing, and analyzing data using Microsoft Excel and creating workflow documentation like SOPs during a government internship."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate holds certifications in 'Belajar Dasar AI', Microsoft AI Training with Dicoding, and has a background in Python programming from a university bootcamp."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate gained specialized training as a UI/UX Designer (Hipster) at Digistar Club by Telkom Indonesia, focusing on UX Research, Wireframing, and Prototyping."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate's internship duties included developing and testing a web application, and they have strong organizational documentation skills such as drafting Standard Operating Procedures (SOPs)."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate has a Computer Science degree and experience standardizing process workflows and drafting SOPs during an IT internship at a regional communications office."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate possesses a foundational background in Computer Science and broad IT involvement through university organizations, though lacking direct security-specific roles."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate completed a Bootcamp Data Analyst at Karirnex, holds a certification in 'Belajar Dasar Data Science', and has direct experience managing and analyzing data using Microsoft Excel during an internship at Dinas Komunikasi Dan Informatika Provinsi Sumatera Utara."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The profile demonstrates full-stack exposure through developing and testing a student attendance website using PHP Laravel during an internship, coupled with a Bachelor's degree in Computer Science."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate has practical backend and development experience, having built a website using PHP Laravel during an internship and participated in a Python Programming Bootcamp."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The profile includes foundational training in data science with the certification 'Belajar Dasar Data Science' and participation in the Python Programming Bootcamp."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate has experience managing, processing, and analyzing data using Microsoft Excel and creating workflow documentation like SOPs during a government internship."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate holds certifications in 'Belajar Dasar AI', Microsoft AI Training with Dicoding, and has a background in Python programming from a university bootcamp."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate gained specialized training as a UI/UX Designer (Hipster) at Digistar Club by Telkom Indonesia, focusing on UX Research, Wireframing, and Prototyping."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate's internship duties included developing and testing a web application, and they have strong organizational documentation skills such as drafting Standard Operating Procedures (SOPs)."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate has a Computer Science degree and experience standardizing process workflows and drafting SOPs during an IT internship at a regional communications office."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate possesses a foundational background in Computer Science and broad IT involvement through university organizations, though lacking direct security-specific roles."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 110,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-b0b2b3f-20261129T192753Z\\run_records\\cv-add5cf1437817b99\\ablation12-b0b2b3f-20261129T192753Z\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "f2c4e22b8c3d5b4c54aab4bbec818cdc248c0f6e6532d48a85949d723fda54e8",
+  "start_timestamp_utc": "2026-11-29T19:32:43.407336Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

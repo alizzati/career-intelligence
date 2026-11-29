@@ -1,0 +1,383 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-18e31c8d6d77f8dc",
+  "completion_timestamp_utc": "2026-11-29T19:43:48.079756Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 2146.5932999853976,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "98bbf6f9d4444a02182a626561149876bfce6cec5899d8adede3d16d724ac5a4",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "ff31af1c6095769d69a95f4e2c3fe313cdbf7b0d17796a108c722922941be967",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-18e31c8d6d77f8dc",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2012.84,
+      "failure_type": null,
+      "logical_call_id": "f754e1b8ac4d414dad5ac3b5df45b23d",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "736cc0fde473770bc71cf5b0987423d48709a9ad4d5760985c98f5ff0da094c8"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-18e31c8d6d77f8dc",
+      "configuration_id": "B0",
+      "duration_ms": 2113.96,
+      "failure_type": null,
+      "logical_call_id": "811378a410a84029a6afa5a2a26dbd19",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "workflow",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "7852e494af53634dda8ef450b4367ea94cdfbd488f01d961dd43b9942bf004f6"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "18e31c8d6d77f8dce364f233b5c50a3e984026a53301ea6675fff6e62f857191",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-18e31c8d6d77f8dc",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 2012.84,
+        "failure_type": null,
+        "logical_call_id": "f754e1b8ac4d414dad5ac3b5df45b23d",
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+        "stage": "bundle_builder",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "736cc0fde473770bc71cf5b0987423d48709a9ad4d5760985c98f5ff0da094c8"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "116",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C10",
+        "C01",
+        "C03",
+        "C02",
+        "C05",
+        "C08",
+        "C04",
+        "C06",
+        "C07",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The profile explicitly establishes Susan Edwards as a Quality Assurance Engineer with 5+ years of experience in automated testing, bug tracking, and performance testing, backed by relevant certifications like CAST and extensive use of Selenium, TestNG, and JIRA."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "Susan possesses a Bachelor of Science in Computer Science, a Certified Java Developer certification, and programming experience in Java and Python, which directly supports backend software engineering tasks."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "With a Computer Science degree, programming skills in Java and Python, and active collaboration with development teams on code reviews and testing, Susan has a strong foundation for full-stack software engineering."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "Susan's background in software engineering, Computer Science education, and development collaboration provides transferable technical skills for frontend software development, though her primary focus has been QA."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "Her experience with performance testing using JMeter, system optimization, and working with Linux operating systems aligns with data engineering infrastructure and performance concepts."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "Susan's experience utilizing Linux, writing automation scripts in Python and Java, and implementing project management tools like JIRA maps partially to DevOps practices."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Although lacking direct data analyst experience, her technical background including Python programming provides a foundational base for data handling."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Susan's Computer Science degree and Python programming skills offer a preliminary link to data science, though her career history is strictly rooted in QA."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "While she programs in Python and Java, she has no direct background in building or deploying machine learning models."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "Susan's experience involves software testing and quality assurance rather than dedicated cybersecurity engineering or threat analysis."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The profile explicitly establishes Susan Edwards as a Quality Assurance Engineer with 5+ years of experience in automated testing, bug tracking, and performance testing, backed by relevant certifications like CAST and extensive use of Selenium, TestNG, and JIRA."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "Susan possesses a Bachelor of Science in Computer Science, a Certified Java Developer certification, and programming experience in Java and Python, which directly supports backend software engineering tasks."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "With a Computer Science degree, programming skills in Java and Python, and active collaboration with development teams on code reviews and testing, Susan has a strong foundation for full-stack software engineering."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "Susan's background in software engineering, Computer Science education, and development collaboration provides transferable technical skills for frontend software development, though her primary focus has been QA."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "Her experience with performance testing using JMeter, system optimization, and working with Linux operating systems aligns with data engineering infrastructure and performance concepts."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "Susan's experience utilizing Linux, writing automation scripts in Python and Java, and implementing project management tools like JIRA maps partially to DevOps practices."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Although lacking direct data analyst experience, her technical background including Python programming provides a foundational base for data handling."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Susan's Computer Science degree and Python programming skills offer a preliminary link to data science, though her career history is strictly rooted in QA."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "While she programs in Python and Java, she has no direct background in building or deploying machine learning models."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "Susan's experience involves software testing and quality assurance rather than dedicated cybersecurity engineering or threat analysis."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 116,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-b0b2b3f-20261129T192753Z\\run_records\\cv-18e31c8d6d77f8dc\\ablation12-b0b2b3f-20261129T192753Z\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "07c06d7535c5b777c4e384a218006df45d944456a5535fb314320e945d4e6ef8",
+  "start_timestamp_utc": "2026-11-29T19:43:45.933162Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

@@ -1,0 +1,442 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-82c9e85cbab2f66a",
+  "completion_timestamp_utc": "2026-11-29T19:45:35.159285Z",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 3032.3265999904834,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "bd27b1b9922f704a0f28485a78ae88847ac134c99d16f710ca8bfdc95fff5857",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "c7cc2ed98a0d26ab023449d8fe0e8e9a0986b7e4adfb358757c7e08cf9ed0066",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-82c9e85cbab2f66a",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 3201.91,
+      "failure_type": null,
+      "logical_call_id": "9668087aa83f4829a816021068f85b7d",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "214c925452338f1bde730de6a4a61fdd78af73f41accfbec29ba0cac764895e0"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-82c9e85cbab2f66a",
+      "configuration_id": "B2",
+      "duration_ms": 3001.47,
+      "failure_type": null,
+      "logical_call_id": "b7e7148a67de40fba2743e2260cd16b8",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "workflow",
+      "system_prompt_sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "322bbffa19121f7a71eb323f79ba1ae544db724c2ded96693a26c070d069016a"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "82c9e85cbab2f66a4c9e0bf2ce372c207426becbf456537c8d94c376077d5a10",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-82c9e85cbab2f66a",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 3201.91,
+        "failure_type": null,
+        "logical_call_id": "9668087aa83f4829a816021068f85b7d",
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+        "stage": "bundle_builder",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "214c925452338f1bde730de6a4a61fdd78af73f41accfbec29ba0cac764895e0"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B2",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "117",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C01",
+        "C03",
+        "C02",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": {
+      "career_id": "C04",
+      "required_skill_status": {
+        "S003": "missing",
+        "S014": "missing",
+        "S015": "missing",
+        "S018": "missing",
+        "S021": "missing",
+        "S026": "missing",
+        "S032": "missing",
+        "S035": "missing",
+        "S080": "missing"
+      },
+      "unmatched_user_claim_keys": [
+        "mention_id:m0001",
+        "mention_id:m0002",
+        "mention_id:m0003",
+        "mention_id:m0004",
+        "mention_id:m0005",
+        "mention_id:m0006"
+      ]
+    },
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6",
+        "version": "sha256:9c2c6aa086786a647a88d0b81b4e5a0d0d0166c830565da68fb1d6dc867095c6"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B2",
+      "recommendations": [
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has a background in Accounting with exposure to quantitative data analysis tools like Microsoft Excel, SPSS 25, and MYOB, aligning well with data-centric administrative and entry-level analytical tasks."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate's internship experience involving data compilation, tracking sheets, and administrative data handling provides a foundational entry point toward data engineering pipelines."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "Analytical training and spreadsheet experience offer some transferable quantitative skills, though advanced modeling and machine learning aspects represent a significant gap."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The profile lacks programming and ML engineering experience, placing this role lower in relevance based on the candidate's current accounting-focused profile."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate has no formal software engineering or coding background, making backend development a distant match."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "Full-stack development requires extensive programming and architecture experience not present in the candidate's accounting background."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Frontend development requires UI programming and web technologies, which do not align with the candidate's financial and administrative skill set."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Infrastructure operations and DevOps require systems administration and cloud platform skills absent from the candidate's profile."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Cybersecurity engineering requires specialized security controls, risk assessment, and technical defense skills not found in the resume."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "Software testing and quality assurance require technical test automation and framework knowledge outside the candidate's scope."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "career_id": "C04",
+        "claim_evidence": {},
+        "claim_matches": {},
+        "evidence_validation_scope": "structural_source_trace_only",
+        "matched_claimed_only": [],
+        "matched_evidenced": [],
+        "missing": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S014",
+          "S035"
+        ],
+        "unmatched_user_claims": [
+          "m0001",
+          "m0002",
+          "m0003",
+          "m0004",
+          "m0005",
+          "m0006"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B2",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has a background in Accounting with exposure to quantitative data analysis tools like Microsoft Excel, SPSS 25, and MYOB, aligning well with data-centric administrative and entry-level analytical tasks."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate's internship experience involving data compilation, tracking sheets, and administrative data handling provides a foundational entry point toward data engineering pipelines."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "Analytical training and spreadsheet experience offer some transferable quantitative skills, though advanced modeling and machine learning aspects represent a significant gap."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The profile lacks programming and ML engineering experience, placing this role lower in relevance based on the candidate's current accounting-focused profile."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate has no formal software engineering or coding background, making backend development a distant match."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "Full-stack development requires extensive programming and architecture experience not present in the candidate's accounting background."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Frontend development requires UI programming and web technologies, which do not align with the candidate's financial and administrative skill set."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Infrastructure operations and DevOps require systems administration and cloud platform skills absent from the candidate's profile."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Cybersecurity engineering requires specialized security controls, risk assessment, and technical defense skills not found in the resume."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "Software testing and quality assurance require technical test automation and framework knowledge outside the candidate's scope."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 117,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-b0b2b3f-20261129T192753Z\\run_records\\cv-82c9e85cbab2f66a\\ablation12-b0b2b3f-20261129T192753Z\\B2.json",
+  "revision_count": 0,
+  "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "c03cc91b0ece27338919acb0ab18765abed7dd266c77ed5c72f819f7fef119f7",
+  "start_timestamp_utc": "2026-11-29T19:45:32.126965Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

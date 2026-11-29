@@ -87,6 +87,7 @@ class CleanupObservability:
     verified: bool = False
     error_type: str | None = None
     completed_at: str | None = None
+    run_id: str | None = None
 
     def to_fields(self) -> dict[str, Any]:
         return {
@@ -94,6 +95,7 @@ class CleanupObservability:
             "cleanup_verified": self.verified,
             "cleanup_error_type": self.error_type,
             "cleanup_completed_at": self.completed_at,
+            "cleanup_run_id": self.run_id,
         }
 
 
@@ -1213,6 +1215,12 @@ class CandidateBatchRunner:
             "completed_configuration_runs": completed_runs,
             "failed_configuration_runs": failed_runs,
             "valid_prediction_count": valid_predictions,
+            "cleanup_run_id": self.run_id,
+            "cleanup_run_ids": sorted({
+                str(case["cleanup_run_id"])
+                for case in candidate_results
+                if case.get("cleanup_run_id") is not None
+            }),
             "cleanup_status_counts": {
                 status: sum(
                     1 for case in candidate_results
@@ -1429,7 +1437,7 @@ class _CleanupObservedScope:
 
 
 def _isolated_user_scope(engine: Any, candidate: CandidateInput, run_id: str):
-    observability = CleanupObservability()
+    observability = CleanupObservability(run_id=run_id)
 
     @contextmanager
     def scope() -> Iterator[int]:

@@ -1,0 +1,192 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "[Insert Date]",
+        "issuer": null,
+        "name": "CompTIA Security+"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "[Insert Date]",
+        "issuer": null,
+        "name": "CompTIA PenTest+"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": "[Insert Date]",
+        "issuer": null,
+        "name": "CISSP"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor's Degree",
+        "description": null,
+        "end_date": "2014",
+        "field_of_study": "Computer Science",
+        "institution": "[Insert University Name]",
+        "start_date": "2010"
+      }
+    ],
+    "experience": [
+      {
+        "company": "XYZ Corporation",
+        "description": "Conducted risk assessments and penetration testing to identify vulnerabilities and prioritize remediation efforts. Implemented and managed SIEM systems to detect and respond to security incidents. Developed and maintained security policies, procedures, and standards to ensure compliance with regulatory requirements. Collaborated with IT teams to implement security controls and reduce risk. Provided security awareness training to employees and contractors.",
+        "employment_type": null,
+        "end_date": "Present",
+        "role_title": "Senior Cybersecurity Analyst",
+        "start_date": "2018"
+      },
+      {
+        "company": "ABC Corporation",
+        "description": "Conducted incident response and threat hunting activities to identify and contain security threats. Developed and implemented security metrics and reporting to measure security posture. Assisted in the development and implementation of security policies and procedures. Conducted security research and analysis to stay current with emerging threats and technologies. Collaborated with IT teams to implement security controls and reduce risk.",
+        "employment_type": null,
+        "end_date": "2018",
+        "role_title": "Cybersecurity Analyst",
+        "start_date": "2015"
+      }
+    ],
+    "extracted_cv_text": "Terri Woodard\r\nContact Information:\r\n\r\n* [REDACTED_ADDRESS]\r\n* Phone: [Insert Phone Number]\r\n* Email: [Insert Email]\r\n* LinkedIn: [Insert LinkedIn Profile]\r\n\r\nProfessional Summary:\r\nHighly motivated and experienced Cybersecurity Analyst with 8+ years of experience in Risk Assessment, Penetration Testing, Network Security, SIEM, and Incident Response. Proven track record of identifying and mitigating security threats, improving security posture, and driving compliance initiatives. Possess strong technical skills, excellent communication skills, and a strong passion for staying up-to-date with the latest security trends and technologies.\r\n\r\nTechnical Summary:\r\n\r\n* Strong expertise in Risk Assessment, Penetration Testing, Network Security, SIEM, and Incident Response\r\n* Proficient in industry-standard tools such as Nmap, Metasploit, Nessus, Splunk, and ELK\r\n* Experience with cloud security, compliance, and regulatory frameworks (HIPAA, PCI-DSS, SOC 2)\r\n* Strong understanding of security protocols, including encryption, access control, and authentication\r\n* Excellent analytical and problem-solving skills, with ability to think critically and outside the box\r\n\r\nProfessional Experience:\r\n\r\n* Senior Cybersecurity Analyst, XYZ Corporation (2018-Present)\r\n+ Conducted risk assessments and penetration testing to identify vulnerabilities and prioritize remediation efforts\r\n+ Implemented and managed SIEM systems to detect and respond to security incidents\r\n+ Developed and maintained security policies, procedures, and standards to ensure compliance with regulatory requirements\r\n+ Collaborated with IT teams to implement security controls and reduce risk\r\n+ Provided security awareness training to employees and contractors\r\n* Cybersecurity Analyst, ABC Corporation (2015-2018)\r\n+ Conducted incident response and threat hunting activities to identify and contain security threats\r\n+ Developed and implemented security metrics and reporting to measure security posture\r\n+ Assisted in the development and implementation of security policies and procedures\r\n+ Conducted security research and analysis to stay current with emerging threats and technologies\r\n+ Collaborated with IT teams to implement security controls and reduce risk\r\n\r\nEducation:\r\n\r\n* Bachelor's Degree in Computer Science, [Insert University Name] (2010-2014)\r\n\r\nCertifications:\r\n\r\n* CompTIA Security+, [Insert Date]\r\n* CompTIA PenTest+, [Insert Date]\r\n* CISSP, [Insert Date]\r\n\r\nAchievements:\r\n\r\n* Recipient of the XYZ Corporation's 2020 Security Excellence Award, recognized for outstanding contributions to the company's security posture\r\n* Published author, published articles on security topics in industry publications (e.g. Cybersecurity Today, Information Security Magazine)\r\n* Presenter, presented on security topics at industry conferences (e.g. Black Hat, RSA Conference)\r\n\r\nSkills:\r\n\r\n* Risk Assessment\r\n* Penetration Testing\r\n* Network Security\r\n* SIEM\r\n* Incident Response\r\n* Cloud Security\r\n* Compliance\r\n* Regulatory Frameworks (HIPAA, PCI-DSS, SOC 2)\r\n* Industry-standard tools (Nmap, Metasploit, Nessus, Splunk, ELK)\r\n* Security protocols (encryption, access control, authentication)\r\n* Security awareness training\r\n* Security metrics and reporting\r\n* Security research and analysis\r\n\r\nReferences:\r\nAvailable upon request.",
+    "projects": [],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Risk Assessment"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Risk Assessment"
+      },
+      {
+        "evidence_spans": [
+          "Penetration Testing"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "Penetration Testing"
+      },
+      {
+        "evidence_spans": [
+          "Network Security"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "Network Security"
+      },
+      {
+        "evidence_spans": [
+          "SIEM"
+        ],
+        "mention_id": "m0004",
+        "proficiency": null,
+        "text": "SIEM"
+      },
+      {
+        "evidence_spans": [
+          "Incident Response"
+        ],
+        "mention_id": "m0005",
+        "proficiency": null,
+        "text": "Incident Response"
+      },
+      {
+        "evidence_spans": [
+          "Cloud Security"
+        ],
+        "mention_id": "m0006",
+        "proficiency": null,
+        "text": "Cloud Security"
+      },
+      {
+        "evidence_spans": [
+          "Compliance"
+        ],
+        "mention_id": "m0007",
+        "proficiency": null,
+        "text": "Compliance"
+      },
+      {
+        "evidence_spans": [
+          "Regulatory Frameworks (HIPAA, PCI-DSS, SOC 2)"
+        ],
+        "mention_id": "m0008",
+        "proficiency": null,
+        "text": "Regulatory Frameworks (HIPAA, PCI-DSS, SOC 2)"
+      },
+      {
+        "evidence_spans": [
+          "Industry-standard tools (Nmap, Metasploit, Nessus, Splunk, ELK)"
+        ],
+        "mention_id": "m0009",
+        "proficiency": null,
+        "text": "Industry-standard tools (Nmap, Metasploit, Nessus, Splunk, ELK)"
+      },
+      {
+        "evidence_spans": [
+          "Security protocols (encryption, access control, authentication)"
+        ],
+        "mention_id": "m0010",
+        "proficiency": null,
+        "text": "Security protocols (encryption, access control, authentication)"
+      },
+      {
+        "evidence_spans": [
+          "Security awareness training"
+        ],
+        "mention_id": "m0011",
+        "proficiency": null,
+        "text": "Security awareness training"
+      },
+      {
+        "evidence_spans": [
+          "Security metrics and reporting"
+        ],
+        "mention_id": "m0012",
+        "proficiency": null,
+        "text": "Security metrics and reporting"
+      },
+      {
+        "evidence_spans": [
+          "Security research and analysis"
+        ],
+        "mention_id": "m0013",
+        "proficiency": null,
+        "text": "Security research and analysis"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-29T19:38:26.600032Z",
+  "candidate_id": "H-CybersecurityAnalyst-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-CybersecurityAnalyst-1.txt",
+  "cv_sha256": "1edcd53fcd476c4bd5e3d10df098f6f62a4f9da8224409e101671b9f4664dc4c",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-1edcd53fcd476c4b",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2611.32,
+      "failure_type": null,
+      "logical_call_id": "479e8221fd69459da1bfb76ef763b58e",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "c0e64db80eeab28995b69a6794618c7959070d7ef4102d2d704e7edcd0437fc9"
+    }
+  ]
+}

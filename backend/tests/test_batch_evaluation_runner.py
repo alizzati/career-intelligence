@@ -717,6 +717,7 @@ def test_isolated_user_scope_records_verified_cleanup_success(tmp_path, monkeypa
     assert cleanup["cleanup_verified"] is True
     assert cleanup["cleanup_error_type"] is None
     assert cleanup["cleanup_completed_at"].endswith("Z")
+    assert cleanup["cleanup_run_id"] == "unit-run"
 
 
 def test_isolated_user_scope_records_failed_cleanup_without_suppressing_it(tmp_path, monkeypatch):

@@ -1,0 +1,383 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-03b377468c350400",
+  "completion_timestamp_utc": "2026-11-29T19:41:41.261424Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 2296.125900000334,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "09299bf75299576fa2dcfbe84cca6cd89285c5116eeb82b097a70a1e335ba159",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "3791d45808c6a0aa248d411ce7438000d6e040a580348b74eb803bc30269a453",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-03b377468c350400",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2724.16,
+      "failure_type": null,
+      "logical_call_id": "a281531b1bd04c2da381580578f80784",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "d22177225810786e16c4277a512ae8d885aac4f99ba3cecc4c76b9099a7efbb5"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-03b377468c350400",
+      "configuration_id": "B0",
+      "duration_ms": 2276.26,
+      "failure_type": null,
+      "logical_call_id": "35383f6f33dd4b8cbed2ff917962ebc8",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "workflow",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "e15876c97cd63057ff193ccc0aac353e942503a3540a15e57002d5493aed4fdf"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "03b377468c35040059ee2763995ff721e3e9a93bb034e8c8082a9c796a6d7c5e",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-03b377468c350400",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 2724.16,
+        "failure_type": null,
+        "logical_call_id": "a281531b1bd04c2da381580578f80784",
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+        "stage": "bundle_builder",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "d22177225810786e16c4277a512ae8d885aac4f99ba3cecc4c76b9099a7efbb5"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "115",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C08",
+        "C01",
+        "C03",
+        "C05",
+        "C10",
+        "C09",
+        "C02",
+        "C04",
+        "C06",
+        "C07"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The profile explicitly shows extensive professional experience as a DevOps Engineer, with strong skills in CI/CD, containerization, orchestration tools like Ansible and Terraform, monitoring tools, and cloud platforms."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate has a background in Computer Science and utilizes programming languages such as Python and Bash, alongside continuous collaboration with development teams."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate has a Computer Science degree and experience working closely with development teams on deployment processes, containerization, and infrastructure."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The profile demonstrates deep expertise in cloud platforms (AWS, Azure, Google Cloud), container orchestration, and infrastructure automation."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "Experience in designing and implementing CI/CD pipelines and deployment processes directly overlaps with deployment testing and quality assurance automation."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has a strong foundation in managing large-scale Linux environments, system reliability, uptime, and secure backup and recovery strategies."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "While primarily focused on backend and infrastructure, the candidate's Computer Science education and general software engineering context provide a foundational overlap."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate has experience with Python and handling databases like MySQL, which are useful for data handling, though analytics is not their primary focus."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Python is listed in the technical skills, and the candidate holds a Computer Science degree, but lacks specific machine learning or data science modeling experience."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The profile includes Python and cloud infrastructure experience, but does not mention machine learning frameworks or model development."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The profile explicitly shows extensive professional experience as a DevOps Engineer, with strong skills in CI/CD, containerization, orchestration tools like Ansible and Terraform, monitoring tools, and cloud platforms."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate has a background in Computer Science and utilizes programming languages such as Python and Bash, alongside continuous collaboration with development teams."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate has a Computer Science degree and experience working closely with development teams on deployment processes, containerization, and infrastructure."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The profile demonstrates deep expertise in cloud platforms (AWS, Azure, Google Cloud), container orchestration, and infrastructure automation."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "Experience in designing and implementing CI/CD pipelines and deployment processes directly overlaps with deployment testing and quality assurance automation."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has a strong foundation in managing large-scale Linux environments, system reliability, uptime, and secure backup and recovery strategies."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "While primarily focused on backend and infrastructure, the candidate's Computer Science education and general software engineering context provide a foundational overlap."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate has experience with Python and handling databases like MySQL, which are useful for data handling, though analytics is not their primary focus."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Python is listed in the technical skills, and the candidate holds a Computer Science degree, but lacks specific machine learning or data science modeling experience."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The profile includes Python and cloud infrastructure experience, but does not mention machine learning frameworks or model development."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 115,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-b0b2b3f-20261129T192753Z\\run_records\\cv-03b377468c350400\\ablation12-b0b2b3f-20261129T192753Z\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "100fb7447178e36dab170a0f346daa93796c6f1950a69be6b160a74f71d0d75d",
+  "start_timestamp_utc": "2026-11-29T19:41:38.965345Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

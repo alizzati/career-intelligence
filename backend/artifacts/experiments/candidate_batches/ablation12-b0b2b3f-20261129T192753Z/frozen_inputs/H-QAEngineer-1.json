@@ -1,0 +1,169 @@
+{
+  "bundle": {
+    "certifications": [
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": "International Software Testing Qualifications Board (ISTQB)",
+        "name": "Certified Associate in Software Testing (CAST)"
+      },
+      {
+        "credential_url": null,
+        "expiry_date": null,
+        "issue_date": null,
+        "issuer": "Oracle Corporation",
+        "name": "Certified Java Developer (OCPJP)"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Science",
+        "description": null,
+        "end_date": "2014",
+        "field_of_study": "Computer Science",
+        "institution": "XYZ University",
+        "start_date": "2010"
+      }
+    ],
+    "experience": [
+      {
+        "company": "ABC Corporation",
+        "description": "Designed and executed automated test scripts using Selenium and Java to ensure high-quality software releases\nCollaborated with development team to identify and prioritize testing needs\nImplemented JIRA for bug tracking and project management\nConducted performance testing using JMeter to identify bottlenecks and optimize system performance\nParticipated in code reviews to ensure adherence to coding standards and best practices",
+        "employment_type": null,
+        "end_date": "Present",
+        "role_title": "QA Engineer",
+        "start_date": "2018"
+      },
+      {
+        "company": "DEF Company",
+        "description": "Created and executed test plans and test cases using TestNG and Selenium\nWorked closely with development team to identify and resolve defects\nTrained junior QA engineers on testing best practices and tools\nContributed to the development of company-wide testing standards and procedures",
+        "employment_type": null,
+        "end_date": "2018",
+        "role_title": "QA Engineer",
+        "start_date": "2015"
+      }
+    ],
+    "extracted_cv_text": "Susan Edwards\r\nQuality Assurance Engineer\r\n\r\nContact Information:\r\n\r\n* [REDACTED_ADDRESS]\r\n* Phone: (555) 555-5555\r\n* Email: [[REDACTED_EMAIL]](mailto:[REDACTED_EMAIL])\r\n* LinkedIn: linkedin.com/in/susanedwardsqa\r\n\r\nProfessional Summary:\r\nHighly motivated and detail-oriented Quality Assurance Engineer with 5+ years of experience in automated testing, bug tracking, and performance testing. Skilled in Selenium, Java, and JIRA. Proven track record of delivering high-quality software products and improving testing efficiency. Passionate about continuous improvement and process automation.\r\n\r\nTechnical Skills:\r\n\r\n* Programming languages: Java, Python\r\n* Testing frameworks: Selenium, TestNG\r\n* Bug tracking tools: JIRA, Bugzilla\r\n* Performance testing tools: JMeter\r\n* Operating Systems: Windows, Linux\r\n* Agile methodologies: Scrum, Kanban\r\n\r\nExperience:\r\n\r\nQA Engineer, ABC Corporation (2018-Present)\r\n\r\n* Designed and executed automated test scripts using Selenium and Java to ensure high-quality software releases\r\n* Collaborated with development team to identify and prioritize testing needs\r\n* Implemented JIRA for bug tracking and project management\r\n* Conducted performance testing using JMeter to identify bottlenecks and optimize system performance\r\n* Participated in code reviews to ensure adherence to coding standards and best practices\r\n\r\nQA Engineer, DEF Company (2015-2018)\r\n\r\n* Created and executed test plans and test cases using TestNG and Selenium\r\n* Worked closely with development team to identify and resolve defects\r\n* Trained junior QA engineers on testing best practices and tools\r\n* Contributed to the development of company-wide testing standards and procedures\r\n\r\nEducation:\r\n\r\n* Bachelor of Science in Computer Science, XYZ University (2010-2014)\r\n\r\nAchievements:\r\n\r\n* Improved test automation efficiency by 30% through process automation and tool optimization\r\n* Reduced defect density by 25% through diligent testing and collaboration with development team\r\n* Successfully implemented JIRA for bug tracking, resulting in 50% reduction in testing cycle time\r\n* Received \"\"QA Engineer of the Year\"\" award in 2019 for outstanding contributions to quality assurance\r\n\r\nCertifications:\r\n\r\n* Certified Associate in Software Testing (CAST), International Software Testing Qualifications Board (ISTQB)\r\n* Certified Java Developer (OCPJP), Oracle Corporation\r\n\r\nProfessional Memberships:\r\n\r\n* Member, International Software Testing Qualifications Board (ISTQB)\r\n* Member, Association for Software Testing (AST)\r\n\r\nReferences:\r\nAvailable upon request.\"",
+    "projects": [],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Java"
+        ],
+        "mention_id": "m0001",
+        "proficiency": null,
+        "text": "Java"
+      },
+      {
+        "evidence_spans": [
+          "Python"
+        ],
+        "mention_id": "m0002",
+        "proficiency": null,
+        "text": "Python"
+      },
+      {
+        "evidence_spans": [
+          "Selenium"
+        ],
+        "mention_id": "m0003",
+        "proficiency": null,
+        "text": "Selenium"
+      },
+      {
+        "evidence_spans": [
+          "TestNG"
+        ],
+        "mention_id": "m0004",
+        "proficiency": null,
+        "text": "TestNG"
+      },
+      {
+        "evidence_spans": [
+          "JIRA"
+        ],
+        "mention_id": "m0005",
+        "proficiency": null,
+        "text": "JIRA"
+      },
+      {
+        "evidence_spans": [
+          "Bugzilla"
+        ],
+        "mention_id": "m0006",
+        "proficiency": null,
+        "text": "Bugzilla"
+      },
+      {
+        "evidence_spans": [
+          "JMeter"
+        ],
+        "mention_id": "m0007",
+        "proficiency": null,
+        "text": "JMeter"
+      },
+      {
+        "evidence_spans": [
+          "Windows"
+        ],
+        "mention_id": "m0008",
+        "proficiency": null,
+        "text": "Windows"
+      },
+      {
+        "evidence_spans": [
+          "Linux"
+        ],
+        "mention_id": "m0009",
+        "proficiency": null,
+        "text": "Linux"
+      },
+      {
+        "evidence_spans": [
+          "Scrum"
+        ],
+        "mention_id": "m0010",
+        "proficiency": null,
+        "text": "Scrum"
+      },
+      {
+        "evidence_spans": [
+          "Kanban"
+        ],
+        "mention_id": "m0011",
+        "proficiency": null,
+        "text": "Kanban"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-29T19:43:44.561998Z",
+  "candidate_id": "H-QAEngineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-QAEngineer-1.txt",
+  "cv_sha256": "18e31c8d6d77f8dce364f233b5c50a3e984026a53301ea6675fff6e62f857191",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-18e31c8d6d77f8dc",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2012.84,
+      "failure_type": null,
+      "logical_call_id": "f754e1b8ac4d414dad5ac3b5df45b23d",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "736cc0fde473770bc71cf5b0987423d48709a9ad4d5760985c98f5ff0da094c8"
+    }
+  ]
+}

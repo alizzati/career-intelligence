@@ -830,6 +830,7 @@ class ExperimentRunner:
             "skill_gap_agent",
             "learning_roadmap_agent",
             "verification_agent",
+            "evidence_gate",
         ):
             client = getattr(getattr(workflow, attribute, None), "llm_client", None)
             if client is not None:
@@ -845,6 +846,7 @@ class ExperimentRunner:
             for attribute in (
                 "baseline_agent", "profile_agent", "career_recommendation_agent",
                 "skill_gap_agent", "learning_roadmap_agent", "verification_agent",
+                "evidence_gate",
             )
         )
         wrappers: dict[int, Any] = {}
@@ -854,7 +856,12 @@ class ExperimentRunner:
             client = getattr(owner, "llm_client", None)
             if client is None or isinstance(client, _ProvenanceLLMClient):
                 continue
-            wrapper = wrappers.setdefault(id(client), recorder.wrap(client))
+            # One logical client must have exactly one wrapper so retries keep
+            # their logical identity and no call is recorded twice.
+            wrapper = wrappers.get(id(client))
+            if wrapper is None:
+                wrapper = recorder.wrap(client)
+                wrappers[id(client)] = wrapper
             try:
                 setattr(owner, "llm_client", wrapper)
             except (AttributeError, TypeError):

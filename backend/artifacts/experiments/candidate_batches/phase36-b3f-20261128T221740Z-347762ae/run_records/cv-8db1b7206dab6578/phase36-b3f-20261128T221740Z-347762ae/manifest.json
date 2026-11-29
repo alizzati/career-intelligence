@@ -1,0 +1,89 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "cv-8db1b7206dab6578",
+  "completion_timestamp_utc": "2026-11-28T22:19:13.201766Z",
+  "configurations": [
+    "B3",
+    "F"
+  ],
+  "duration_ms": 82773.13790000335,
+  "failed_configurations": [],
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "effdc6f4dce82add5ff70f59f40855b6596652a0169f5e62362fe0e6228fbe9c",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "e9e465a40b63d342e62d003f86acf94bafb175c977db6e69e9bc4d066df1dbfe",
+  "manifest_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\phase36-b3f-20261128T221740Z-347762ae\\run_records\\cv-8db1b7206dab6578\\phase36-b3f-20261128T221740Z-347762ae\\manifest.json",
+  "metadata": {
+    "cv_sha256": "8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-8db1b7206dab6578",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 2987.86,
+        "failure_type": null,
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "pilot-ablation12-cv12-20261122T02-phase24fix",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "cef9a5833a3b4ca2dcf058cc53f4657331531b7c9b78d716a07d68dd13567fd8"
+      }
+    ]
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "partial": false,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "records": [
+    {
+      "configuration_id": "B3",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\phase36-b3f-20261128T221740Z-347762ae\\run_records\\cv-8db1b7206dab6578\\phase36-b3f-20261128T221740Z-347762ae\\B3.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "F",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "PASS",
+      "first_pass_verification_status": "PASS",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\phase36-b3f-20261128T221740Z-347762ae\\run_records\\cv-8db1b7206dab6578\\phase36-b3f-20261128T221740Z-347762ae\\F.json",
+      "revision_count": 0,
+      "verification_invoked": true,
+      "verification_revision_count": 0
+    }
+  ],
+  "run_id": "phase36-b3f-20261128T221740Z-347762ae",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "source_state_fingerprint": "a15e4b4a2501120c3a7bd5360249870ab5bf1c6639e779ba7e30c0f1413f5452",
+  "start_timestamp_utc": "2026-11-28T22:17:50.428649Z",
+  "successful_configurations": [
+    "B3",
+    "F"
+  ]
+}

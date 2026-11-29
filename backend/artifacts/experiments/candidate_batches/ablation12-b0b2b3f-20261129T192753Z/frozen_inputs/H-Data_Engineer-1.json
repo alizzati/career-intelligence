@@ -1,0 +1,167 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [
+      {
+        "degree": null,
+        "description": null,
+        "end_date": null,
+        "field_of_study": "Management Information System",
+        "institution": "University Economics and Laws – VNU - HCM",
+        "start_date": null
+      }
+    ],
+    "experience": [
+      {
+        "company": "Gymasys Co., Ltd",
+        "description": "Client : Masan Consumer \n• Build and turning OBIEE. \n• Support customers to build report and dashboard. \n• Reports status and issues.",
+        "employment_type": null,
+        "end_date": "04/2017",
+        "role_title": "BI Consultant",
+        "start_date": "09/2016"
+      },
+      {
+        "company": "CMC Sai Gon Technology & Solution (CMC TSSG)",
+        "description": "Client : Ho Chi Minh Stock Exchange (HoSE) \n• Receipt of new requirements and written documentation. \n• Documents detailed designs. \n• Build and maintain database. \n• ETL data using SSIS tool. \n• Build and maintain reports, dashboard using SSRS. \n• Communicate with customers. \n• Customer support. \n• Reports status and issues.",
+        "employment_type": null,
+        "end_date": "04/2020",
+        "role_title": "Data Engineer",
+        "start_date": "04/2017"
+      },
+      {
+        "company": "CMC Sai Gon Technology & Solution (CMC TSSG)",
+        "description": "Client : Sacombank \n• ETL data using ODI tool. \n• Documents detailed designs: Datamart, Technical Spec. \n• Support team to resolve issues. \n• Communicate with customers. \n• Reports status and issues.",
+        "employment_type": null,
+        "end_date": "Now",
+        "role_title": "Data Engineer",
+        "start_date": "04/2020"
+      }
+    ],
+    "extracted_cv_text": "• \nFullname : LÊ QUANG SÁNG \n• \nPhone Number: \n• \nDate of birth : 02/10/1993 \n• \nEmail : \n \n \n• \nInstant message: Skype : shinichi_vt99 \nCurrent job position: Data Engineer \nProfessional education level: University Economics and Laws – VNU - HCM (Management \nInformation System) \nGeneral introduction: 5+ years of experience. \n \nAbout me : \n• Ability to work independently with high self-motivation and self-management. \n• Always be proactive at work. High responsibility in work. \n• Not afraid of hard work, not afraid to increase work (Overtime). \n• Ready to help team members. Listening and absorbing knowledge, respect for all people. \n• Sociable and cheerful. \n \nPROFESSIONAL CAPACITY \nMain competencies (forte, specialized, proficient) \n• Language: SQL, PL/SQL. \n• Database: MS SQL Server, Oracle. \n• ETL tool: SQL Server Integration Services (SSIS), ODI. \n• Reports, BI tool: SSRS, OBIEE, BI power. \nSecondary competency: able to do and have knowledge but not proficient \n• Language: Python \n \n \n\nSUMMARIES OF SKILLS \n \n \n \n \nTime \nJob position \nProject Name \nKnowledge and experience gained \n09/2016 \n– \n04/2017 \nBI \nConsultant \n• \nBuild and maintain, turning BI \nsystem. \n• \nSize: 10 members \n• \nExperience in Oracle database, OBIEE, ODI, \nBI administrator tool. \n04/2017 \n– \n04/2020 \nData \nEngineer \n• \nHoSE (Web deployment support \nfor Ho Chi Minh Stock Exchange \nto manage all information and \ndocuments of internal and \nexternal organizations.)  \n• \nSize: 23 members \n• \nExperience in SQL database, SSIS tool, SSRS \ntool. \n• \nIncrease the ability to communicate and explain \nproblems. \n• \nStep by step control the system, fix bugs when \nnecessary. \n• \nFriendly working environment, the members \nare very sociable and happy, helping \nthemselves to have conditions to improve their \ncommunication skills. \n04/2020 \n- Now \nData \nEngineer \n• \nSacombank (Credit Risk \nModeling) \n• \nSize: 22 members \n• \nExperience in Oracle database, ODI tool. \n• \nIncrease the ability to communicate and explain \nproblems. \n• \nFriendly working environment, the members \nare very sociable and happy, helping \nthemselves to have conditions to improve their \ncommunication skills. \n\n \nDETAILED EXPERIENCE AND WORKING PROCESS \n \nTime \nJob \nposition \nCompanies and customers \nWork details in the project \n09/2016 \n– \n04/2017  \nBI \nConsultant \n• Company : Gymasys \nCo., Ltd \n• Client : Masan \nConsumer \n• \nBuild and turning OBIEE. \n• \nSupport customers to build report and dashboard. \n• \nReports status and issues. \n04/2017 \n– \n04/2020  \nData \nEngineer \n• Company :  CMC Sai \nGon Technology & \nSolution (CMC TSSG) \n• Client :  Ho Chi Minh \nStock Exchange (HoSE) \n• \nReceipt of new requirements and written documentation. \n• \nDocuments detailed designs. \n• \nBuild and maintain database.  \n• \nETL data using SSIS tool. \n• \nBuild and maintain reports, dashboard using SSRS. \n• \nCommunicate with customers. \n• \nCustomer support. \n• \nReports status and issues. \n04/2020 \n- Now \nData \nEngineer \n• Company : CMC Sai \nGon Technology & \nSolution (CMC TSSG) \n• Client : Sacombank \n• \nETL data using ODI tool. \n• \nDocuments detailed designs: Datamart, Technical Spec. \n• \nSupport team to resolve issues. \n• \nCommunicate with customers. \n• \nReports status and issues. \n",
+    "projects": [
+      {
+        "description": "Web deployment support for Ho Chi Minh Stock Exchange to manage all information and documents of internal and external organizations.",
+        "role": null,
+        "title": "HoSE",
+        "url": null
+      },
+      {
+        "description": "Credit Risk Modeling",
+        "role": null,
+        "title": "Sacombank",
+        "url": null
+      }
+    ],
+    "skill_mentions": [
+      {
+        "evidence_spans": [
+          "Language: SQL, PL/SQL."
+        ],
+        "mention_id": "m0001",
+        "proficiency": "proficient",
+        "text": "SQL"
+      },
+      {
+        "evidence_spans": [
+          "Language: SQL, PL/SQL."
+        ],
+        "mention_id": "m0002",
+        "proficiency": "proficient",
+        "text": "PL/SQL"
+      },
+      {
+        "evidence_spans": [
+          "Database: MS SQL Server, Oracle."
+        ],
+        "mention_id": "m0003",
+        "proficiency": "proficient",
+        "text": "MS SQL Server"
+      },
+      {
+        "evidence_spans": [
+          "Database: MS SQL Server, Oracle."
+        ],
+        "mention_id": "m0004",
+        "proficiency": "proficient",
+        "text": "Oracle"
+      },
+      {
+        "evidence_spans": [
+          "ETL tool: SQL Server Integration Services (SSIS), ODI."
+        ],
+        "mention_id": "m0005",
+        "proficiency": "proficient",
+        "text": "SQL Server Integration Services (SSIS)"
+      },
+      {
+        "evidence_spans": [
+          "ETL tool: SQL Server Integration Services (SSIS), ODI."
+        ],
+        "mention_id": "m0006",
+        "proficiency": "proficient",
+        "text": "ODI"
+      },
+      {
+        "evidence_spans": [
+          "Reports, BI tool: SSRS, OBIEE, BI power."
+        ],
+        "mention_id": "m0007",
+        "proficiency": "proficient",
+        "text": "SSRS"
+      },
+      {
+        "evidence_spans": [
+          "Reports, BI tool: SSRS, OBIEE, BI power."
+        ],
+        "mention_id": "m0008",
+        "proficiency": "proficient",
+        "text": "OBIEE"
+      },
+      {
+        "evidence_spans": [
+          "Reports, BI tool: SSRS, OBIEE, BI power."
+        ],
+        "mention_id": "m0009",
+        "proficiency": "proficient",
+        "text": "BI power"
+      },
+      {
+        "evidence_spans": [
+          "Language: Python"
+        ],
+        "mention_id": "m0010",
+        "proficiency": null,
+        "text": "Python"
+      }
+    ]
+  },
+  "cached_at_utc": "2026-11-29T19:39:41.759493Z",
+  "candidate_id": "H-Data_Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-Data_Engineer-1.pdf",
+  "cv_sha256": "8c22ecdc25dfb6f86f496820885800c740e3d16a0a60fba77c67d5ee798d74d8",
+  "extractor_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+  "model": "gemini-3.5-flash-lite",
+  "schema_version": "frozen_profile_cache/1.0",
+  "shared_input_llm_calls": [
+    {
+      "call_index": 1,
+      "case_id": "cv-8c22ecdc25dfb6f8",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 2787.95,
+      "failure_type": null,
+      "logical_call_id": "9e305ac3539247de9ba9092f25ae3338",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "d9e75beb19805adf50dfc6b000723bd90cff036eaa2f5bc519f168fcff06067a"
+    }
+  ]
+}

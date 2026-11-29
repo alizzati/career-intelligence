@@ -1,0 +1,383 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "NOT_APPLICABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-5e80e69cee707314",
+  "completion_timestamp_utc": "2026-11-29T19:35:14.648592Z",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 2457.9503999848384,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "d37adfe5ef879bc8154d8408f6efc3744fc69ecc",
+  "git_diff_sha256": "12127d994743de0140a237562e667b431fa25070a6ddb62157b6f37671948cc2",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "9e0a2beb96bb30a93511eca244d6a21c74543650c01741d930fee10f73c573d2",
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-5e80e69cee707314",
+      "configuration_id": "SHARED_INPUT",
+      "duration_ms": 1669.32,
+      "failure_type": null,
+      "logical_call_id": "0a236c5eaf904fb8b7208f614388c724",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "bundle_builder",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "21963241318f686ad214e45599dae09a9e4e6dc22c4db369b55e3c1b0be86d2a"
+    },
+    {
+      "call_index": 1,
+      "case_id": "cv-5e80e69cee707314",
+      "configuration_id": "B0",
+      "duration_ms": 2431.69,
+      "failure_type": null,
+      "logical_call_id": "773df3be204d40fa9116ea783923c2cb",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+      "stage": "workflow",
+      "system_prompt_sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "1b3e269a45ecabc0fbdad7d4b8337e654a636fdd7230ea74db61ab34e643c265"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "5e80e69cee707314a57df3c0873240214e1e4ff3b1325f017ad7637b6d9f7597",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "reference_source": "evaluator_only_crosswalk",
+    "shared_input_llm_calls": [
+      {
+        "call_index": 1,
+        "case_id": "cv-5e80e69cee707314",
+        "configuration_id": "SHARED_INPUT",
+        "duration_ms": 1669.32,
+        "failure_type": null,
+        "logical_call_id": "0a236c5eaf904fb8b7208f614388c724",
+        "max_tokens": 8192,
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "success",
+        "retry_count": 0,
+        "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+        "stage": "bundle_builder",
+        "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+        "temperature": null,
+        "top_k": null,
+        "top_p": null,
+        "user_prompt_sha256": "21963241318f686ad214e45599dae09a9e4e6dc22c4db369b55e3c1b0be86d2a"
+      }
+    ]
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "111",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C07",
+        "C06",
+        "C05",
+        "C04",
+        "C03",
+        "C02",
+        "C01",
+        "C08",
+        "C10",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE for this configuration."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d",
+        "version": "sha256:b5fd957e071b4122c5b28326335a1bda3def8e8a825033a94eb00df3db75a33d"
+      }
+    }
+  },
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The profile explicitly highlights experience in the Machine Learning Cohort at Coding Camp by DBS Foundation 2025 and certifications such as Belajar Pengembangan Machine Learning, along with a focus on machine learning and deep learning models."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate has formal background in machine learning and applied AI as well as Python programming, which aligns strongly with data science roles."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "Python programming skills and data analysis certifications such as Belajar Analisis Data dengan Python provide a foundational fit for data engineering tasks."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The profile includes the 'Belajar Analisis Data dengan Python' certification and Python proficiency, matching data analysis competencies."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The profile mentions hands-on experience in both web application development and mobile application development, bridging traditional software systems."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate's expertise includes web application development and mobile application development, supporting frontend engineering capabilities."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "As a Computer Science graduate working in an IT Staff role with software development exposure, backend engineering is a viable path based on general software fundamentals."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate works as an IT Staff at PT Victorindo Pratama Mandiri, which involves general IT operations that overlap with foundational DevOps duties."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "A Computer Science background and IT Staff experience involve testing and deploying software systems, providing a basic alignment with QA roles."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "While the profile does not explicitly mention cybersecurity expertise, general IT Staff experience and a Computer Science degree offer a baseline technical context."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "reason": "B0 has no occupational requirements and does not perform skill-gap analysis.",
+        "status": "NOT_APPLICABLE"
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The profile explicitly highlights experience in the Machine Learning Cohort at Coding Camp by DBS Foundation 2025 and certifications such as Belajar Pengembangan Machine Learning, along with a focus on machine learning and deep learning models."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate has formal background in machine learning and applied AI as well as Python programming, which aligns strongly with data science roles."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "Python programming skills and data analysis certifications such as Belajar Analisis Data dengan Python provide a foundational fit for data engineering tasks."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The profile includes the 'Belajar Analisis Data dengan Python' certification and Python proficiency, matching data analysis competencies."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The profile mentions hands-on experience in both web application development and mobile application development, bridging traditional software systems."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate's expertise includes web application development and mobile application development, supporting frontend engineering capabilities."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "As a Computer Science graduate working in an IT Staff role with software development exposure, backend engineering is a viable path based on general software fundamentals."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate works as an IT Staff at PT Victorindo Pratama Mandiri, which involves general IT operations that overlap with foundational DevOps duties."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "A Computer Science background and IT Staff experience involve testing and deploying software systems, providing a basic alignment with QA roles."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "While the profile does not explicitly mention cybersecurity expertise, general IT Staff experience and a Computer Science degree offer a baseline technical context."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 111,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation12-b0b2b3f-20261129T192753Z\\run_records\\cv-5e80e69cee707314\\ablation12-b0b2b3f-20261129T192753Z\\B0.json",
+  "revision_count": 0,
+  "run_id": "ablation12-b0b2b3f-20261129T192753Z",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "569b558289704f3a983cbafa746eeea2ff30d8c26bf86ead11aa310eb17d0836",
+  "start_timestamp_utc": "2026-11-29T19:35:12.190672Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

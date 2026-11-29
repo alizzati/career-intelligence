@@ -18,14 +18,10 @@ import threading
 import pytest
 
 
-DRIVER = pathlib.Path(
-    os.environ.get(
-        "PHASE36_DRIVER_PATH",
-        r"C:\Users\My Thinkpad\AppData\Local\Temp\opencode\phase36_live_driver.py",
-    )
-)
-if not DRIVER.is_file():  # pragma: no cover - environment-specific driver
-    pytest.skip("temporary Phase 3.6 driver is not available", allow_module_level=True)
+CANONICAL_DRIVER = pathlib.Path(__file__).resolve().parents[1] / "scripts/phase36_live_driver.py"
+DRIVER = pathlib.Path(os.environ.get("PHASE36_DRIVER_PATH", str(CANONICAL_DRIVER)))
+if not DRIVER.is_file():  # pragma: no cover - explicit override may be unavailable
+    pytest.skip("canonical Phase 3.6 driver is not available", allow_module_level=True)
 NEEDED_DEFINITIONS = {
     "ObservedScope",
     "missing_record_warning",
@@ -38,13 +34,22 @@ NEEDED_DEFINITIONS = {
     "capture_artifact_state",
     "evaluate_prior_run_integrity",
     "load_reference_label_values",
+    "_path_segments",
+    "_infer_lineage_from_path",
+    "_effective_lineage",
+    "_lineage_from_attempt",
+    "_lineage_from_observation",
     "find_reference_label_keys",
     "_finding_is_unknown",
+    "_finding_lineage",
+    "_expected_stage_lineage",
     "_is_correlated_call",
     "LabelLeakObservingClient",
     "evaluate_reference_label_isolation",
     "evaluate_cleanup_integrity",
     "evaluate_driver_completion",
+    "resolve_provider_case_id",
+    "configuration_run_lists",
 }
 
 
@@ -68,6 +73,23 @@ def _load_driver_definitions() -> dict:
         "pathlib": pathlib,
         "re": re,
         "threading": threading,
+        "PRE_PREDICTION_LINEAGE": "pre_prediction_inference_input",
+        "POST_PREDICTION_LINEAGE": "post_prediction_inference_context",
+        "EVALUATOR_ONLY_LINEAGE": "evaluator_only_metadata",
+        "UNKNOWN_LINEAGE": "unknown_lineage",
+        "_EVALUATOR_ONLY_MARKERS": frozenset({
+            "evaluator_only", "annotator_reference", "reference_metadata",
+            "evaluator_metadata",
+        }),
+        "_POST_PREDICTION_MARKERS": frozenset({
+            "target_career_id", "recommendations", "normalized_evaluation_output",
+            "raw_structured_output", "verification", "skill_gap", "roadmap",
+            "final_result",
+        }),
+        "_PRE_PREDICTION_MARKERS": frozenset({
+            "frozen_bundle", "provider_payload", "input_profile_bundle",
+            "system", "user", "prompt",
+        }),
     }
     exec(compile(module, str(DRIVER), "exec"), namespace)
     return namespace
@@ -75,6 +97,38 @@ def _load_driver_definitions() -> dict:
 
 RUN_ID = "run-current"
 CASE_ID = "12"
+PROVIDER_CASE_ID = "cv-8db1b7206dab6578"
+
+
+def test_canonical_driver_is_repository_owned():
+    """The offline suite must exercise the manual entry point in the repository."""
+    assert DRIVER.resolve() == CANONICAL_DRIVER.resolve()
+    source = DRIVER.read_text(encoding="utf-8")
+    assert r"AppData\Local\Temp\opencode" not in source
+    assert 'pathlib.Path(__file__).resolve().parents[1]' in source
+    assert "load_dotenv(BACKEND / \".env\", override=False)" in source
+
+
+def test_canonical_driver_does_not_gate_on_prior_bundle_fingerprint():
+    """The known prior-run discrepancy must not abort the controlled run."""
+    source = DRIVER.read_text(encoding="utf-8")
+    assert "assert bundle_fingerprint == EXPECTED_BUNDLE" not in source
+    assert '"bundle": {"expected": bundle_fingerprint, "actual": bundle_fingerprint}' in source
+
+
+def test_canonical_driver_uses_resolved_provider_case_id_for_label_audit():
+    source = DRIVER.read_text(encoding="utf-8")
+    assert 'provider_case_id = resolve_provider_case_id(results, ("B3", "F"))' in source
+    assert "run_id=run_id, case_id=provider_case_id," in source
+    assert 'case_id=candidate.candidate_id,\n        extraction=case.get("extraction")' not in source
+
+
+def test_canonical_driver_emits_configuration_run_id_lists():
+    source = DRIVER.read_text(encoding="utf-8")
+    assert '"completed_configuration_runs": completed_configuration_runs,' in source
+    assert '"failed_configuration_runs": failed_configuration_runs,' in source
+    assert '"completed_configuration_runs": report["completed_configuration_runs"],' not in source
+    assert '"failed_configuration_runs": report["failed_configuration_runs"],' not in source
 
 
 def _successful_record(configuration_id: str, *, run_id=RUN_ID, case_id=CASE_ID) -> dict:
@@ -203,6 +257,7 @@ def _completion_inputs(tmp_path, *, run_id=RUN_ID, case_id=CASE_ID):
         "cleanup_verified": True,
         "cleanup_error_type": None,
         "cleanup_completed_at": "2026-11-27T00:00:00Z",
+        "cleanup_run_id": run_id,
         "cleanup_synthetic_user_ids": [4242],
         "configurations": {
             configuration: {
@@ -214,6 +269,8 @@ def _completion_inputs(tmp_path, *, run_id=RUN_ID, case_id=CASE_ID):
     }
     summary = {
         "cases": [case],
+        "cleanup_run_id": run_id,
+        "cleanup_run_ids": [run_id],
         "cleanup_status_counts": {"success": 1, "failed": 0, "not_applicable": 0},
     }
     execution = {
@@ -260,6 +317,10 @@ def _completion_inputs(tmp_path, *, run_id=RUN_ID, case_id=CASE_ID):
         "verified": True,
         "error_type": None,
         "completed_at": case["cleanup_completed_at"],
+        "run_id": run_id,
+        "case_run_id": case["cleanup_run_id"],
+        "summary_run_id": summary["cleanup_run_id"],
+        "summary_run_ids": summary["cleanup_run_ids"],
         "synthetic_user_ids": [4242],
     }
     artifacts = {
@@ -342,6 +403,32 @@ def test_driver_completion_passes_when_all_required_evidence_exists(tmp_path):
     assert len(outcome["conditions"]) == 12
 
 
+def test_driver_completion_fails_closed_on_integer_run_counts(tmp_path):
+    namespace = _load_driver_definitions()
+    inputs = _completion_inputs(tmp_path)
+    inputs["execution"]["completed_configuration_runs"] = 2
+    inputs["execution"]["failed_configuration_runs"] = 0
+    outcome = _completion_status(namespace, inputs)
+    assert outcome["status"] != "PASS"
+    assert "required_executions_completed" in outcome["failed_conditions"]
+
+
+def test_configuration_run_lists_derive_ids_from_execution_statuses():
+    namespace = _load_driver_definitions()
+    report = {
+        "configurations": ["B3", "F"],
+        "cases": [{
+            "configurations": {
+                "B3": {"execution_status": "success"},
+                "F": {"execution_status": "incomplete_output"},
+            },
+        }],
+    }
+    completed, failed = namespace["configuration_run_lists"](report)
+    assert completed == ["B3"]
+    assert failed == ["F"]
+
+
 def test_driver_completion_rejects_b3_failure(tmp_path):
     namespace = _load_driver_definitions()
     inputs = _completion_inputs(tmp_path)
@@ -407,6 +494,17 @@ def test_driver_completion_rejects_missing_cleanup_evidence(tmp_path):
     namespace = _load_driver_definitions()
     inputs = _completion_inputs(tmp_path)
     inputs["cleanup"] = {}
+    outcome = _completion_status(namespace, inputs)
+    assert "cleanup_verified_for_controlled_b3f" in outcome["failed_conditions"]
+
+
+def test_driver_completion_rejects_stale_cleanup_run_evidence(tmp_path):
+    namespace = _load_driver_definitions()
+    inputs = _completion_inputs(tmp_path)
+    inputs["cleanup"]["run_id"] = "older-run"
+    inputs["case"]["cleanup_run_id"] = "older-run"
+    inputs["summary"]["cleanup_run_id"] = "older-run"
+    inputs["summary"]["cleanup_run_ids"] = ["older-run"]
     outcome = _completion_status(namespace, inputs)
     assert "cleanup_verified_for_controlled_b3f" in outcome["failed_conditions"]
 
@@ -531,7 +629,9 @@ def test_driver_completion_rejects_prior_integrity_failure(tmp_path):
 # ------------------------------------------------------------ label isolation
 def test_label_observer_records_attempts_without_payload():
     namespace = _load_driver_definitions()
-    observer = namespace["LabelLeakObservingClient"](RUN_ID, CASE_ID, lambda payload: [])
+    observer = namespace["LabelLeakObservingClient"](
+        RUN_ID, CASE_ID, lambda payload, lineage: []
+    )
     attempt = type(
         "Attempt", (), {
             "logical_call_id": "log-1", "run_id": RUN_ID, "case_id": CASE_ID,
@@ -542,6 +642,7 @@ def test_label_observer_records_attempts_without_payload():
     observer.observe_attempt(attempt, {"system": "secret prompt", "user": "private CV"})
     assert observer.observations[0]["attempt_index"] == 2
     assert observer.observations[0]["configuration_id"] == "B3"
+    assert observer.observations[0]["input_lineage"] == "post_prediction_inference_context"
     assert "secret prompt" not in json.dumps(observer.observations)
     assert "private CV" not in json.dumps(observer.observations)
 
@@ -554,6 +655,61 @@ def test_reference_label_isolation_passes_for_clean_b3_and_f_payloads():
         entry = evaluation["configurations"][configuration]
         assert entry["status"] == "PASS"
         assert entry["correspondence"]["status"] == "PASS"
+        assert entry["findings"] == []
+
+
+def test_resolve_provider_case_id_uses_persisted_provenance_case_id():
+    namespace = _load_driver_definitions()
+    results = _label_results(case_id=PROVIDER_CASE_ID)
+    assert namespace["resolve_provider_case_id"](results) == PROVIDER_CASE_ID
+
+
+def test_resolve_provider_case_id_fails_closed_on_conflicting_ids():
+    namespace = _load_driver_definitions()
+    results = _label_results(case_id=PROVIDER_CASE_ID)
+    results["F"]["record"]["llm_call_provenance"][0]["case_id"] = "cv-conflicting"
+    assert namespace["resolve_provider_case_id"](results) is None
+
+
+def test_first_run_case_id_mismatch_reproduces_correspondence_failure():
+    namespace = _load_driver_definitions()
+    results = _label_results(case_id=PROVIDER_CASE_ID)
+    observations = [
+        _observation(configuration, case_id=PROVIDER_CASE_ID)
+        for configuration in ("B3", "F")
+    ]
+    evaluation = namespace["evaluate_reference_label_isolation"](
+        {}, results, observations, ("B3", "F"),
+        run_id=RUN_ID, case_id=CASE_ID, extraction={"status": "reused"},
+    )
+    assert evaluation["status"] == "FAIL"
+    assert evaluation["bundle_findings"] == []
+    for configuration in ("B3", "F"):
+        entry = evaluation["configurations"][configuration]
+        assert entry["status"] == "FAIL"
+        assert entry["reason"] == "correspondence_failure"
+        assert entry["correspondence"]["expected_attempts"] == 0
+        assert any("invalid_correlation" in item for item in entry["findings"])
+
+
+def test_resolved_provider_case_id_restores_exact_correspondence():
+    namespace = _load_driver_definitions()
+    results = _label_results(case_id=PROVIDER_CASE_ID)
+    observations = [
+        _observation(configuration, case_id=PROVIDER_CASE_ID)
+        for configuration in ("B3", "F")
+    ]
+    provider_case_id = namespace["resolve_provider_case_id"](results)
+    evaluation = namespace["evaluate_reference_label_isolation"](
+        {}, results, observations, ("B3", "F"),
+        run_id=RUN_ID, case_id=provider_case_id, extraction={"status": "reused"},
+    )
+    assert evaluation["status"] == "PASS"
+    for configuration in ("B3", "F"):
+        entry = evaluation["configurations"][configuration]
+        assert entry["status"] == "PASS"
+        assert entry["correspondence"]["expected_attempts"] == 1
+        assert entry["correspondence"]["observed_attempts"] == 1
         assert entry["findings"] == []
 
 
@@ -598,13 +754,87 @@ def test_reference_label_detection_covers_nested_and_serialized_payloads():
     assert any("reference_label" in item for item in findings)
 
 
-def test_reference_label_detection_detects_bare_annotator_value_in_provider_input():
+def test_reference_label_injection_into_pre_prediction_provider_input_fails():
     namespace = _load_driver_definitions()
     findings = namespace["find_reference_label_keys"](
-        {"user": "Full-Stack Software Engineer"},
+        {"user": "Evaluate this CV for Full-Stack Software Engineer"},
         reference_values=frozenset({"full-stack software engineer"}),
+        lineage=namespace["PRE_PREDICTION_LINEAGE"],
     )
-    assert any("<reference_value>" in item for item in findings)
+    assert any("<reference_value:pre_prediction>" in item for item in findings)
+
+
+def test_predicted_career_id_in_downstream_skill_gap_context_passes():
+    namespace = _load_driver_definitions()
+    findings = namespace["find_reference_label_keys"](
+        {"target_career_id": "C03", "skill_gap": {"career_id": "C03"}},
+        reference_values=frozenset({"c03"}),
+        lineage=namespace["POST_PREDICTION_LINEAGE"],
+    )
+    assert findings == []
+
+
+def test_predicted_career_name_in_downstream_verification_context_passes():
+    namespace = _load_driver_definitions()
+    findings = namespace["find_reference_label_keys"](
+        {"verification": {"predicted_career": "Data Scientist"}},
+        reference_values=frozenset({"data scientist"}),
+        lineage=namespace["POST_PREDICTION_LINEAGE"],
+    )
+    assert findings == []
+
+
+def test_ground_truth_in_evaluator_only_metadata_passes():
+    namespace = _load_driver_definitions()
+    findings = namespace["find_reference_label_keys"](
+        {"annotator_1": "Data Scientist", "ground_truth": "C03"},
+        "evaluator_only.metadata",
+        reference_values=frozenset({"data scientist", "c03"}),
+        lineage=namespace["EVALUATOR_ONLY_LINEAGE"],
+    )
+    assert findings == []
+
+
+def test_ambiguous_label_origin_is_unknown():
+    namespace = _load_driver_definitions()
+    findings = namespace["find_reference_label_keys"](
+        {"payload": "Data Scientist"},
+        reference_values=frozenset({"data scientist"}),
+    )
+    assert any("<reference_value:unknown>" in item for item in findings)
+    assert all(namespace["_finding_is_unknown"](item) for item in findings)
+
+
+def test_shared_bundle_construction_leakage_fails():
+    namespace = _load_driver_definitions()
+    results = _label_results()
+    observations = _clean_observations() + [
+        _observation(
+            "SHARED_INPUT", "shared-logical-1", stage="bundle_builder",
+            findings=["frozen_bundle.annotator_1<reference_value:pre_prediction>"],
+        )
+    ]
+    results["B3"]["record"]["llm_call_provenance"].append({
+        "case_id": CASE_ID,
+        "run_id": RUN_ID,
+        "configuration_id": "SHARED_INPUT",
+        "stage": "bundle_builder",
+        "logical_call_id": "shared-logical-1",
+        "retry_count": 0,
+        "call_index": 2,
+    })
+    results["F"]["record"]["llm_call_provenance"].append(
+        dict(results["B3"]["record"]["llm_call_provenance"][-1])
+    )
+    evaluation = _label_evaluation(
+        namespace, observations=observations, results=results,
+        extraction={"status": "success"},
+    )
+    assert evaluation["status"] == "FAIL"
+    assert all(
+        evaluation["configurations"][config]["status"] == "FAIL"
+        for config in ("B3", "F")
+    )
 
 
 def test_reference_label_detection_depth_limit_is_unknown_not_clean():
@@ -770,8 +1000,76 @@ def _cleanup_success_inputs():
 def test_cleanup_integrity_accepts_verified_success():
     namespace = _load_driver_definitions()
     cleanup, case, summary = _cleanup_success_inputs()
-    evaluation = namespace["evaluate_cleanup_integrity"](cleanup, case, summary)
+    cleanup.update({
+        "run_id": RUN_ID,
+        "case_run_id": RUN_ID,
+        "summary_run_id": RUN_ID,
+        "summary_run_ids": [RUN_ID],
+    })
+    case["cleanup_run_id"] = RUN_ID
+    summary.update({"cleanup_run_id": RUN_ID, "cleanup_run_ids": [RUN_ID]})
+    evaluation = namespace["evaluate_cleanup_integrity"](
+        cleanup, case, summary, run_id=RUN_ID
+    )
     assert evaluation["status"] == "PASS"
+
+
+def test_cleanup_integrity_rejects_missing_run_ownership():
+    namespace = _load_driver_definitions()
+    cleanup, case, summary = _cleanup_success_inputs()
+    summary.update({"cleanup_run_id": RUN_ID, "cleanup_run_ids": [RUN_ID]})
+    evaluation = namespace["evaluate_cleanup_integrity"](
+        cleanup, case, summary, run_id=RUN_ID
+    )
+    assert evaluation["status"] == "INCOMPLETE"
+    assert evaluation["reason"] == "missing_cleanup_run_ownership"
+
+
+def test_cleanup_integrity_rejects_stale_run_evidence():
+    namespace = _load_driver_definitions()
+    cleanup, case, summary = _cleanup_success_inputs()
+    cleanup.update({"run_id": "older-run", "case_run_id": "older-run"})
+    case["cleanup_run_id"] = "older-run"
+    summary.update({"cleanup_run_id": "older-run", "cleanup_run_ids": ["older-run"]})
+    evaluation = namespace["evaluate_cleanup_integrity"](
+        cleanup, case, summary, run_id=RUN_ID
+    )
+    assert evaluation["status"] == "FAIL"
+    assert evaluation["reason"] == "stale_cleanup_run_evidence"
+
+
+def test_cleanup_integrity_rejects_contradictory_summary_run_evidence():
+    namespace = _load_driver_definitions()
+    cleanup, case, summary = _cleanup_success_inputs()
+    cleanup.update({
+        "run_id": RUN_ID,
+        "case_run_id": RUN_ID,
+        "summary_run_id": "older-run",
+        "summary_run_ids": [RUN_ID],
+    })
+    case["cleanup_run_id"] = RUN_ID
+    summary.update({"cleanup_run_id": "older-run", "cleanup_run_ids": [RUN_ID]})
+    evaluation = namespace["evaluate_cleanup_integrity"](
+        cleanup, case, summary, run_id=RUN_ID
+    )
+    assert evaluation["status"] == "FAIL"
+    assert evaluation["reason"] == "contradictory_cleanup_run_evidence"
+
+
+def test_cleanup_integrity_rejects_case_run_id_disagreement():
+    namespace = _load_driver_definitions()
+    cleanup, case, summary = _cleanup_success_inputs()
+    cleanup.update({
+        "run_id": RUN_ID, "case_run_id": "older-run",
+        "summary_run_id": RUN_ID, "summary_run_ids": [RUN_ID],
+    })
+    case["cleanup_run_id"] = "older-run"
+    summary.update({"cleanup_run_id": RUN_ID, "cleanup_run_ids": [RUN_ID]})
+    evaluation = namespace["evaluate_cleanup_integrity"](
+        cleanup, case, summary, run_id=RUN_ID
+    )
+    assert evaluation["status"] == "FAIL"
+    assert evaluation["reason"] == "cleanup_run_id_disagrees_with_case"
 
 
 def test_cleanup_integrity_rejects_failed_cleanup():

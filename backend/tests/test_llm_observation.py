@@ -1,6 +1,8 @@
 """Offline tests for provider-attempt observation and provenance correlation."""
 from __future__ import annotations
 
+import json
+import threading
 from types import SimpleNamespace
 from unittest import mock
 
@@ -162,3 +164,70 @@ def test_observer_failure_prevents_sdk_submission():
             client.complete_json("system", "synthetic CV")
 
     assert sdk.models.generate_content.call_count == 0
+
+
+def test_observer_replacement_during_one_logical_call_switches_observation_owner():
+    client, sdk = _gemini()
+    initial = RecordingObserver()
+    replacement = RecordingObserver()
+    client.set_attempt_observer(initial)
+
+    with provider_call_scope(
+        run_id="run-1", case_id="12", configuration_id="F", stage=WORKFLOW_STAGE
+    ) as context:
+        client.complete_json("system", "first submission")
+        client.set_attempt_observer(replacement)
+        client.complete_json("system", "second submission")
+
+    assert sdk.models.generate_content.call_count == 2
+    assert [item.attempt_index for item in initial.attempts] == [1]
+    assert [item.attempt_index for item in replacement.attempts] == [2]
+    assert initial.attempts[0].logical_call_id == context.logical_call_id
+    assert replacement.attempts[0].logical_call_id == context.logical_call_id
+    assert "second submission" not in json.dumps(initial.payloads)
+    assert "second submission" in json.dumps(replacement.payloads)
+
+
+def test_concurrent_provider_scopes_keep_distinct_logical_identity():
+    barrier = threading.Barrier(2)
+    outcomes: dict[str, tuple] = {}
+    errors: list[BaseException] = []
+
+    def observe(configuration_id: str) -> None:
+        try:
+            with provider_call_scope(
+                run_id=f"run-{configuration_id}",
+                case_id="12",
+                configuration_id=configuration_id,
+                stage=WORKFLOW_STAGE,
+            ) as context:
+                barrier.wait(timeout=5)
+                first = next_provider_attempt(model="fake-model")
+                barrier.wait(timeout=5)
+                second = next_provider_attempt(model="fake-model")
+            outcomes[configuration_id] = (context.logical_call_id, first, second)
+        except BaseException as exc:  # pragma: no cover - surfaced below
+            errors.append(exc)
+
+    threads = [
+        threading.Thread(target=observe, args=(configuration_id,))
+        for configuration_id in ("B3", "F")
+    ]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join(timeout=10)
+
+    assert errors == []
+    assert set(outcomes) == {"B3", "F"}
+    b3_id, b3_first, b3_second = outcomes["B3"]
+    f_id, f_first, f_second = outcomes["F"]
+    assert b3_id != f_id
+    for logical_id, first, second, configuration_id in (
+        (b3_id, b3_first, b3_second, "B3"),
+        (f_id, f_first, f_second, "F"),
+    ):
+        assert first.logical_call_id == second.logical_call_id == logical_id
+        assert [first.attempt_index, second.attempt_index] == [1, 2]
+        assert first.configuration_id == second.configuration_id == configuration_id
+        assert first.run_id == second.run_id == f"run-{configuration_id}"
