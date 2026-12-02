@@ -2,6 +2,12 @@
 
 Status: Step 17 experiment design; metric layer implemented, no experiment executed.
 
+**Protocol version:** `ABLATION_DESIGN_SPEC.md` / `ablation14-independent-inputs/1.0`
+
+This document is superseded by the authoritative independent-input protocol for
+input processing. The old shared pre-normalization `FrozenProfileBundle` protocol
+is not used for new runs.
+
 ## 1. Experiment objective
 
 The experiments are designed to compare the complete pipeline against the relevant baselines, while respecting the actual repository architecture. They are not a full benchmark suite and must not be treated as already run.
@@ -22,13 +28,14 @@ B0 must use the LLM-only logic and no OKB access.
 
 Required behavior:
 
-- user CV text or already-structured profile is supplied
-- all configurations consume the same pre-normalization frozen profile bundle
-- the LLM sees only the 10 career IDs/names as output labels and the frozen profile bundle
+- the original PII-redacted CV text is supplied to every configuration
+- B0/B2/F perform their own LLM or Profile Agent extraction; B3 performs deterministic extraction
+- B0/B2 receive only their own configuration-owned extracted input
 - no `retrieval_service` call for `career_skills`, `get_all_careers`, or `get_occupational_context`
 - no deterministic `compute_career_fit()` calculation
-- skill-gap, roadmap, and verification outputs are `NOT_APPLICABLE`; they are not empty predictions
-- B0 contributes to career-ranking metrics only, not skill-gap Macro-F1, roadmap suitability, or verification metrics
+- B0 must return structured LLM-inferred skill-gap output with `generating_method=llm_internal_inference_without_okb`
+- roadmap and verification outputs are `NOT_APPLICABLE`; they are not empty predictions
+- B0 contributes to ranking and internally inferred gap diagnostics, not OKB-grounded gap Macro-F1
 - no Verification Agent
 
 ### B2 configuration
@@ -169,7 +176,7 @@ Required outputs:
 The Step 18 implementation must ensure:
 
 - each run stores a manifest with `user_id`, profile hash, config id, model id, prompt hash, KB fingerprint, and working-tree revision state
-- the same profile is reused across F and B3 for valid comparison
+- the same original CV provenance is used for pairing, but F and B3 do not share an extracted profile
 - B0 and B2 do not accidentally receive the same hidden KB context via a shared prompt builder
 - experiment output is written only to designated paths, never to production tables
 - any model default values are recorded as defaults rather than silently assumed as pinned settings
