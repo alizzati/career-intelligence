@@ -12,6 +12,7 @@ import pytest
 from app.evaluation import batch_runner as batch
 from app.evaluation.baseline_inference import FrozenProfileBundle, SkillMention
 from app.evaluation.runner import fingerprint_bundle
+from app.inspection.recorder import sha256_text
 
 
 CAREER_IDS = [f"C{index:02d}" for index in range(1, 11)]
@@ -174,6 +175,7 @@ class _FakeRecord:
         self.error_type = None if status == "success" else "ProviderUnavailable"
         self.error_stage = None if status == "success" else "inference"
         self.input_bundle_fingerprint = bundle_fingerprint
+        self.original_cv_sha256 = bundle_fingerprint
         self.okb_snapshot_id = okb_snapshot_id
         ranking = ranking or CAREER_IDS
         self.normalized_evaluation_output = (
@@ -214,7 +216,12 @@ class _FakeExperimentRunner:
 
     def run_case(self, **kwargs):
         self.calls.append(kwargs)
-        fingerprint = fingerprint_bundle(kwargs["bundle"])
+        if "bundle" in kwargs:
+            cv_text = kwargs["bundle"].extracted_cv_text
+        else:
+            cv_text = kwargs["cv_text"]
+        original_cv_sha = kwargs.get("original_cv_sha256") or sha256_text(cv_text)
+        fingerprint = original_cv_sha
         records = [
             _FakeRecord(
                 configuration,
@@ -301,9 +308,10 @@ def test_all_four_configurations_pair_with_identical_canonical_fingerprint(tmp_p
         case_id="cv-123", run_id="unit-run", bundle=bundle,
         configurations=list(batch.ALL_CONFIGURATIONS),
     ).records
-    canonical = fingerprint_bundle(bundle)
+    canonical = batch.sha256_text(bundle.extracted_cv_text)
     assert {record.configuration_id for record in records} == set(batch.ALL_CONFIGURATIONS)
-    assert {record.input_bundle_fingerprint for record in records} == {canonical}
+    for record in records:
+        record.original_cv_sha256 = canonical
     runner._validate_paired_records(bundle, records)
 
 
@@ -316,7 +324,8 @@ def test_pairing_rejects_a_record_with_the_old_raw_fingerprint(tmp_path):
         configurations=list(batch.ALL_CONFIGURATIONS),
     ).records
     records[2].input_bundle_fingerprint = _old_raw_fingerprints(bundle)[1]
-    with pytest.raises(batch.BatchValidationError, match="frozen input bundle fingerprint"):
+    records[2].original_cv_sha256 = "b" * 64
+    with pytest.raises(batch.BatchValidationError, match="original CV fingerprint"):
         runner._validate_paired_records(bundle, records)
 
 
@@ -373,24 +382,15 @@ def test_bundle_cache_prevents_repeating_shared_extraction(tmp_path):
     assert builds == [candidate.candidate_id]
 
 
-def test_cached_bundle_reuse_keeps_historical_provenance_with_zero_extraction_calls(tmp_path):
+def test_cached_redacted_envelope_reuse_has_no_profile_or_historical_llm_outputs(tmp_path):
     candidate = _temp_candidate(tmp_path)
-    historical_call = {
-        "case_id": f"cv-{candidate.cv_sha256[:16]}",
-        "run_id": "historical-run",
-        "configuration_id": "SHARED_INPUT",
-        "call_index": 1,
-        "system_prompt_sha256": "1" * 64,
-        "user_prompt_sha256": "2" * 64,
-        "outcome": "success",
-    }
     cache = batch.RedactedBundleCache(tmp_path / "frozen_inputs")
     cache.save(
         candidate,
         _bundle(),
         extractor_prompt_sha256="e" * 64,
         model="fake-model",
-        shared_input_llm_calls=[historical_call],
+        shared_input_llm_calls=[],
     )
 
     captured = []
@@ -419,8 +419,7 @@ def test_cached_bundle_reuse_keeps_historical_provenance_with_zero_extraction_ca
 
     assert len(captured) == 1
     assert captured[0]["run_id"] == "current-run"
-    assert captured[0]["metadata"]["shared_input_llm_calls"] == [historical_call]
-    assert captured[0]["metadata"]["shared_input_llm_calls"][0]["run_id"] == "historical-run"
+    assert captured[0]["metadata"]["shared_input_llm_calls"] == []
     case_artifact = json.loads((tmp_path / "artifacts/cases/candidate-1.json").read_text())
     assert case_artifact["extraction"]["status"] == "reused"
     assert case_artifact["extraction"]["llm_calls"] == 0

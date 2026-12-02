@@ -17,6 +17,34 @@ BUNDLE_INPUT_STAGE = "bundle_builder"
 UNSCOPED_STAGE = "unscoped"
 
 
+class LLMBlockedError(RuntimeError):
+    """Raised when a configuration forbids all LLM provider submissions."""
+
+
+_no_llm_configuration: ContextVar[str | None] = ContextVar(
+    "career_intelligence_no_llm_configuration", default=None
+)
+
+
+@contextmanager
+def forbid_llm(configuration_id: str):
+    """Fail closed if any LLM client is invoked inside this context."""
+    token = _no_llm_configuration.set(configuration_id)
+    try:
+        yield
+    finally:
+        _no_llm_configuration.reset(token)
+
+
+def assert_llm_allowed() -> None:
+    """Reject provider submissions from configurations that forbid LLM use."""
+    configuration_id = _no_llm_configuration.get()
+    if configuration_id is not None:
+        raise LLMBlockedError(
+            f"configuration {configuration_id} forbids direct and indirect LLM calls"
+        )
+
+
 @dataclass
 class ProviderCallContext:
     """Mutable context for one logical provider call and all of its retries."""

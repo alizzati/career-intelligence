@@ -88,6 +88,11 @@ def skill_gap_prediction_from_outputs(output: Any) -> SkillGapPrediction | None:
     career_id = data.get("career_id")
     if not isinstance(career_id, str) or not career_id:
         return None
+    # B0 uses a shared, evaluator-facing LLM-inferred contract rather than
+    # canonical required-skill IDs. It cannot be projected into RequiredSkillStatus
+    # without inventing independent reference IDs, so preserve it as unavailable.
+    if data.get("generating_method") == "llm_internal_inference_without_okb":
+        return None
     statuses: dict[str, str] = {}
     for status in ("matched_evidenced", "matched_claimed_only", "missing"):
         for row in _list(data.get(status)):

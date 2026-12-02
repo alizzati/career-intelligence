@@ -92,7 +92,16 @@ def b0_state() -> dict:
     result = BaselineInferenceResult(
         configuration_id="B0",
         recommendations=ranked(career_labels),
-        skill_gap=B0Capability(reason="B0 has no OKB and no skill-gap analysis."),
+        skill_gap={
+            "career_id": "C01",
+            "career_name": "Career 1",
+            "candidate_skills": ["Python"],
+            "expected_skills": ["Python", "SQL"],
+            "matched_skills": ["Python"],
+            "missing_or_insufficient_skills": ["SQL"],
+            "unmatched_user_claims": [],
+            "evidence_or_explanation": "Python is stated in the supplied CV.",
+        },
         roadmap=B0Capability(reason="B0 does not generate a roadmap."),
         verification=B0Capability(reason="B0 does not run verification."),
     )
@@ -347,9 +356,9 @@ def test_configuration_specific_outputs_are_persisted_separately(tmp_path):
     result = run_all(runner)
     by_config = {record.configuration_id: record for record in result.records}
 
-    assert by_config["B0"].raw_structured_output["baseline_result"]["skill_gap"]["status"] == (
-        "NOT_APPLICABLE"
-    )
+    assert by_config["B0"].raw_structured_output["baseline_result"]["skill_gap"][
+        "generating_method"
+    ] == "llm_internal_inference_without_okb"
     assert by_config["B0"].normalized_evaluation_output["skill_gap"] is None
     assert by_config["B0"].normalized_evaluation_output["recommendation"]["ranking"][0] == "C01"
 
@@ -361,9 +370,14 @@ def test_configuration_specific_outputs_are_persisted_separately(tmp_path):
     ] == {"S01": "matched_evidenced", "S02": "missing"}
 
     assert by_config["B3"].raw_structured_output["verification"] is None
-    assert by_config["B3"].normalized_evaluation_output["roadmap"]["items"][0][
-        "skill_id"
-    ] == "S02"
+    assert by_config["B3"].normalized_evaluation_output["roadmap"]["items"] == [
+        {
+            "skill_id": "S02",
+            "gap_status": "missing",
+            "learning_action": "develop_skill",
+            "knowledge_base_basis": "approved KB relation",
+        }
+    ]
     # B3 verification is NOT_APPLICABLE by configuration design, not unavailable.
     assert by_config["B3"].normalized_evaluation_output["verification"]["status"] == (
         "NOT_APPLICABLE"
@@ -461,7 +475,7 @@ def test_not_applicable_values_are_explicit_not_zero_or_false(tmp_path):
     assert b0.okb_snapshot_fingerprint is None
     assert b0.okb_counts is None
     assert b0.capabilities == {
-        "skill_gap": "NOT_APPLICABLE",
+        "skill_gap": "AVAILABLE",
         "roadmap": "NOT_APPLICABLE",
         "verification": "NOT_APPLICABLE",
     }

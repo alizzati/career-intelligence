@@ -107,7 +107,17 @@ def _baseline_state(configuration_id: str) -> dict:
         for index in range(1, 11)
     ]
     if configuration_id == "B0":
-        gap = {"status": "NOT_APPLICABLE", "reason": "no OKB"}
+        gap = {
+            "career_id": "C01",
+            "career_name": "Career 1",
+            "candidate_skills": ["Python"],
+            "expected_skills": ["Python", "SQL"],
+            "matched_skills": ["Python"],
+            "missing_or_insufficient_skills": ["SQL"],
+            "unmatched_user_claims": [],
+            "evidence_or_explanation": "Python is stated in the supplied CV.",
+            "generating_method": "llm_internal_inference_without_okb",
+        }
     else:
         gap = {
             "career_id": "C01",
@@ -265,7 +275,8 @@ def test_all_frozen_configurations_pass_capability_validation():
     b0, b2, b3, full = (get_configuration(item) for item in ("B0", "B2", "B3", "F"))
 
     assert b0.uses_baseline_inference and not b0.uses_occupational_kb
-    assert not b0.uses_skill_gap and not b0.uses_learning_roadmap
+    assert b0.uses_skill_gap and b0.llm_decides_skill_gap
+    assert not b0.uses_learning_roadmap
     assert not b0.uses_verification_agent and not b0.uses_revision_loop
 
     assert b2.uses_baseline_inference and b2.uses_occupational_kb
@@ -438,10 +449,11 @@ def test_snapshot_retrieval_is_the_only_context_for_b2_llm_decision():
     assert result.skill_gap.missing == ["S02"]
 
 
-def test_b3_deterministic_path_has_no_verification_node():
+def test_b3_deterministic_path_has_roadmap_but_no_verification_node():
     workflow = CareerWorkflow(configuration_id="B3", okb_snapshot=_snapshot())
     nodes = set(workflow.graph.get_graph().nodes)
-    assert "skill_gap_analysis" in nodes and "learning_roadmap" in nodes
+    assert "skill_gap_analysis" in nodes
+    assert "learning_roadmap" in nodes
     assert "verification" not in nodes and "verification_decision" not in nodes
     assert workflow.configuration.uses_deterministic_matching
 
@@ -767,7 +779,7 @@ def test_batch_pairing_validates_bundle_and_snapshot_identity(tmp_path):
     runner.okb_snapshot_id = snapshot.snapshot_id
     runner._validate_paired_records(bundle, valid)
 
-    with pytest.raises(batch.BatchValidationError, match="frozen input bundle"):
+    with pytest.raises(batch.BatchValidationError, match="original CV fingerprint"):
         runner._validate_paired_records(bundle, [record("B0", bundle_fp="b" * 64)])
 
     with pytest.raises(batch.BatchValidationError, match="OKB snapshot"):

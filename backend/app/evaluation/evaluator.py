@@ -5,7 +5,10 @@ from statistics import fmean
 from typing import Iterable, Mapping
 
 from app.evaluation.adapters import reference_skill_status
-from app.evaluation.configurations import get_configuration
+from app.evaluation.configurations import (
+    CANONICAL_SKILL_GAP_CONFIGURATIONS,
+    get_configuration,
+)
 from app.evaluation.metrics import (
     classification_metrics,
     detection_metrics,
@@ -103,13 +106,6 @@ def _evaluate_recommendation(case: EvaluationCase, metrics: dict, warnings: list
 
 
 def _evaluate_skill_gap(case: EvaluationCase, metrics: dict, warnings: list[str]) -> None:
-    reference = case.references.skill_gap if case.references else None
-    if reference is None:
-        warnings.append("skill-gap reference labels were not supplied")
-        return
-    reference_status = {
-        label.skill_id: label.status for label in reference.required_skill_status
-    }
     names = (
         [
             "skill_gap.status_macro_f1",
@@ -128,6 +124,28 @@ def _evaluate_skill_gap(case: EvaluationCase, metrics: dict, warnings: list[str]
         ]
         + ["skill_gap.over_credit_rate", "skill_gap.unmatched_claim_recall"]
     )
+    if case.config_id not in CANONICAL_SKILL_GAP_CONFIGURATIONS:
+        _add_unavailable(
+            metrics,
+            names,
+            (
+                f"E3 canonical skill-gap metrics exclude {case.config_id}: it emits "
+                "non-canonical LLM-inferred skill labels; its raw output is retained "
+                "for separate qualitative evaluation"
+            ),
+        )
+        warnings.append(
+            f"{case.config_id} uses non-canonical skill-gap labels; canonical E3 "
+            "metrics are not applicable"
+        )
+        return
+    reference = case.references.skill_gap if case.references else None
+    if reference is None:
+        warnings.append("skill-gap reference labels were not supplied")
+        return
+    reference_status = {
+        label.skill_id: label.status for label in reference.required_skill_status
+    }
     if not reference_status:
         _add_unavailable(metrics, names, "skill-gap reference labels are empty")
         return

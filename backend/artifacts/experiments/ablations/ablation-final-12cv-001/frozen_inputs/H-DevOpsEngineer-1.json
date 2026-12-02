@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Sharon Fitzgerald\r\nDevOps Engineer\r\n\r\nContact Information:\r\n\r\n* Email: [[REDACTED_EMAIL]](mailto:[REDACTED_EMAIL])\r\n* Phone: (123) 456-7890\r\n* LinkedIn: linkedin.com/in/sharonfitzgerald\r\n\r\nProfessional Summary:\r\n\r\nHighly motivated and experienced DevOps Engineer with a strong background in CI/CD, containerization, and orchestration. Proven track record of successfully designing, implementing, and deploying scalable and reliable systems on cloud platforms. Skilled in monitoring tools, automation, and collaboration. Passionate about leveraging technology to drive business growth and improvement.\r\n\r\nTechnical Skills:\r\n\r\n* CI/CD: Jenkins, GitLab CI/CD, CircleCI\r\n* Containerization: Docker, Kubernetes\r\n* Orchestration: Ansible, Terraform\r\n* Monitoring Tools: Prometheus, Grafana, New Relic\r\n* Cloud Platforms: AWS, Azure, Google Cloud\r\n* Operating Systems: Linux, Windows\r\n* Programming Languages: Python, Bash, YAML\r\n\r\nProfessional Experience:\r\n\r\nDevOps Engineer, ABC Company (2018-Present)\r\n\r\n* Designed and implemented a CI/CD pipeline using Jenkins and Docker, resulting in 30% reduction in deployment time\r\n* Successfully deployed a Kubernetes cluster on AWS, improving system scalability and reliability by 25%\r\n* Implemented monitoring and logging using Prometheus and Grafana, increasing system visibility by 40%\r\n* Collaborated with cross-functional teams to design and implement automation using Ansible, reducing manual effort by 50%\r\n\r\nSenior Systems Administrator, DEF Company (2015-2018)\r\n\r\n* Managed and maintained a large-scale Linux environment, ensuring 99.99% uptime and 95% system availability\r\n* Implemented a backup and disaster recovery strategy using Rsync and MySQL, reducing data loss by 80%\r\n* Collaborated with development team to design and implement a deployment process using Docker and Kubernetes, improving system reliability by 25%\r\n\r\nEducation:\r\n\r\n* Bachelor of Science in Computer Science, XYZ University (2010-2014)\r\n\r\nCertifications:\r\n\r\n* AWS Certified Developer - Associate, Amazon Web Services (2019)\r\n* Certified DevOps Engineer, Linux Foundation (2018)\r\n\r\nAchievements:\r\n\r\n* Recipient of the ABC Company's \"\"Best DevOps Engineer\"\" award (2020)\r\n* Speaker at the DEF Company's \"\"DevOps Day\"\" conference (2019)\r\n* Contributor to the open-source project \"\"Kubernetes Ansible\"\" (2018)\r\n\r\nReferences:\r\n\r\nAvailable upon request.\r\n\r\nThis resume structure follows a clear and concise format, highlighting Sharon's technical skills, professional experience, education, and achievements. The professional summary provides a brief overview of Sharon's expertise and experience, while the technical skills section lists her relevant technical skills. The professional experience section provides specific examples of Sharon's accomplishments and achievements, and the education and certifications sections highlight her formal education and certifications.\"",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T00:29:42.292964Z",
+  "candidate_id": "H-DevOpsEngineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-DevOpsEngineer-1.txt",
+  "cv_sha256": "03b377468c35040059ee2763995ff721e3e9a93bb034e8c8082a9c796a6d7c5e",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "84edc64282396499bab227a8159b08803f3101103a450ae49b3a434a22846dd8",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

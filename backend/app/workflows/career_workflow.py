@@ -2,14 +2,17 @@
 import logging
 import os
 import re
+from contextlib import nullcontext
 from typing import Callable, Literal, NotRequired, TypedDict
 
 from langgraph.graph import END, START, StateGraph
 
 from app.agents.career_recommendation_agent import CareerRecommendationAgent
+from app.agents.deterministic_profile_agent import DeterministicProfileAgent
 from app.agents.learning_roadmap_agent import LearningRoadmapAgent
 from app.agents.llm_client import LLMClient
-from app.agents.profile_agent import ProfileAgent, ProfileAgentResult
+from app.agents.llm_observation import forbid_llm
+from app.agents.profile_agent import EXTRACTION_SYSTEM_PROMPT, ProfileAgent, ProfileAgentResult
 from app.agents.skill_gap_agent import SkillGapAgent
 from app.agents.verification_agent import VerificationAgent
 from app.schemas.career_fit import CareerRecommendationOut
@@ -24,8 +27,14 @@ from app.services.profile_privacy_service import (
 from app.services import retrieval_service as rs
 from app.services import user_service as us
 from app.services.evidence_acceptance_service import EvidenceGate
+from app.inspection.recorder import sha256_text
 from app.evaluation.configurations import (
-    FROZEN_MAX_VERIFICATION_REVISIONS, get_configuration,
+    EXTRACTION_METHOD_DETERMINISTIC,
+    EXTRACTION_METHOD_LLM_B0,
+    EXTRACTION_METHOD_LLM_B2,
+    EXTRACTION_METHOD_PROFILE_AGENT,
+    FROZEN_MAX_VERIFICATION_REVISIONS,
+    get_configuration,
 )
 from app.evaluation.baseline_inference import (
     BaselineInferenceAgent, BaselineInferenceResult, CareerOutputLabel, FrozenProfileBundle,
@@ -189,6 +198,7 @@ class CareerWorkflowState(TypedDict):
     errors: list[WorkflowError]
     baseline_result: NotRequired[BaselineInferenceResult | None]
     input_profile_bundle: NotRequired[FrozenProfileBundle | None]
+    input_extraction: NotRequired[dict]
 
 
 class CareerWorkflow:
@@ -205,6 +215,7 @@ class CareerWorkflow:
         llm_client: LLMClient | None = None,
         max_revisions: int = 2,
         profile_agent: ProfileAgent | None = None,
+        deterministic_profile_agent: DeterministicProfileAgent | None = None,
         career_recommendation_agent: CareerRecommendationAgent | None = None,
         skill_gap_agent: SkillGapAgent | None = None,
         learning_roadmap_agent: LearningRoadmapAgent | None = None,
@@ -222,8 +233,22 @@ class CareerWorkflow:
                 f"{FROZEN_MAX_VERIFICATION_REVISIONS}"
             )
         self.max_revisions = max_revisions
-        self.llm_client = llm_client
         self.configuration = get_configuration(configuration_id)
+        self._is_deterministic_only = self.configuration.config_id == "B3"
+        if self._is_deterministic_only:
+            if llm_client is not None:
+                raise ValueError("B3 must not be constructed with an LLM client")
+            for name, agent in (
+                ("profile_agent", profile_agent),
+                ("career_recommendation_agent", career_recommendation_agent),
+                ("skill_gap_agent", skill_gap_agent),
+                ("learning_roadmap_agent", learning_roadmap_agent),
+                ("verification_agent", verification_agent),
+                ("evidence_gate", evidence_gate),
+            ):
+                if agent is not None and getattr(agent, "llm_client", None) is not None:
+                    raise ValueError(f"B3 injected {name} must not carry an LLM client")
+        self.llm_client = None if self._is_deterministic_only else llm_client
         self.career_labels = career_labels
         if okb_snapshot is not None and not self.configuration.uses_occupational_kb:
             raise ValueError(f"{configuration_id} must not consume an OKB snapshot")
@@ -239,11 +264,20 @@ class CareerWorkflow:
         )
         if self.configuration.uses_baseline_inference and llm_client is None:
             raise ValueError(f"{configuration_id} requires the configured LLM client")
-        self.profile_agent = (
-            profile_agent
-            if profile_agent is not None
-            else ProfileAgent(llm_client) if llm_client is not None else None
-        )
+        if self._is_deterministic_only:
+            self.profile_agent = None
+            self.deterministic_profile_agent = (
+                deterministic_profile_agent
+                if deterministic_profile_agent is not None
+                else DeterministicProfileAgent(retrieval=self.retrieval)
+            )
+        else:
+            self.profile_agent = (
+                profile_agent
+                if profile_agent is not None
+                else ProfileAgent(llm_client) if llm_client is not None else None
+            )
+            self.deterministic_profile_agent = None
         self.career_recommendation_agent = (
             career_recommendation_agent
             if career_recommendation_agent is not None
@@ -260,16 +294,19 @@ class CareerWorkflow:
             else LearningRoadmapAgent(llm_client=llm_client, retrieval=self.retrieval)
         )
         self.verification_agent = (
-            verification_agent
-            if verification_agent is not None
-            else VerificationAgent(llm_client=llm_client, retrieval=self.retrieval)
+            None if self._is_deterministic_only else (
+                verification_agent
+                if verification_agent is not None
+                else VerificationAgent(llm_client=llm_client, retrieval=self.retrieval)
+            )
         )
         self.evidence_gate = (
             evidence_gate if evidence_gate is not None else EvidenceGate(llm_client=llm_client)
         )
         if okb_snapshot is not None:
             for agent in (
-                self.profile_agent, self.career_recommendation_agent, self.skill_gap_agent,
+                self.profile_agent, self.deterministic_profile_agent,
+                self.career_recommendation_agent, self.skill_gap_agent,
                 self.learning_roadmap_agent, self.verification_agent,
             ):
                 if agent is not None:
@@ -309,13 +346,18 @@ class CareerWorkflow:
 
     def _profile_analysis(self, state: CareerWorkflowState) -> dict:
         try:
-            frozen_bundle = state.get("input_profile_bundle")
-            if frozen_bundle is not None:
-                if self.profile_agent is None:
-                    raise RuntimeError("a ProfileAgent is required to normalize the frozen profile bundle")
-                result = self.profile_agent.run_from_bundle(state["user_id"], frozen_bundle)
-                return self._profile_result_update(state, result)
+            if state.get("input_profile_bundle") is not None:
+                raise ValueError(
+                    "a shared FrozenProfileBundle is not accepted by the independent-input protocol"
+                )
             profile_text = state.get("redacted_profile_text")
+            if self._is_deterministic_only:
+                if profile_text is None or not profile_text.strip():
+                    raise ValueError("B3 requires non-empty original CV text")
+                result = self.deterministic_profile_agent.run(state["user_id"], profile_text)
+                update = self._profile_result_update(state, result)
+                update["input_extraction"] = result.extraction_provenance()
+                return update
             if profile_text is not None:
                 if not profile_text.strip():
                     raise ValueError("raw_profile_text must not be empty when supplied")
@@ -324,13 +366,22 @@ class CareerWorkflow:
                         "raw_profile_text requires a ProfileAgent configured with an LLMClient"
                     )
                 result = self.profile_agent.run(state["user_id"], profile_text)
+                extraction = {
+                    "method": EXTRACTION_METHOD_PROFILE_AGENT,
+                    "prompt_sha256": sha256_text(EXTRACTION_SYSTEM_PROMPT),
+                    "llm_model": getattr(self.llm_client, "model", None),
+                    "llm_used": True,
+                }
             else:
                 # Existing user profiles are already parsed/persisted; do not
                 # run profile extraction a second time.
                 result = us.get_user_full_profile(state["user_id"])
                 if result is None:
                     raise ValueError(f"user_id={state['user_id']} does not exist")
-            return self._profile_result_update(state, result)
+                extraction = {"method": "existing_user_profile", "llm_used": False}
+            update = self._profile_result_update(state, result)
+            update["input_extraction"] = extraction
+            return update
         except Exception as exc:
             # Frozen-bundle/profile_text paths carry CV-derived data; keep the
             # user-facing message redacted while preserving non-PII exception
@@ -792,8 +843,16 @@ class CareerWorkflow:
         observer: Callable[[str, dict], None] | None = None,
         profile_bundle: FrozenProfileBundle | dict | None = None,
         career_labels: list[CareerOutputLabel] | None = None,
+        redacted_profile_text: str | None = None,
     ) -> CareerWorkflowState:
-        """Run the compiled graph and return all original outputs plus findings."""
+        """Run the compiled graph from this configuration's own CV input.
+
+        ``raw_profile_text`` is redacted here for ordinary API callers. The
+        experiment runner supplies already-redacted original CV text through
+        ``redacted_profile_text`` so redaction is applied exactly once. A shared
+        ``profile_bundle`` is explicitly rejected; it belongs to the superseded
+        protocol.
+        """
         initial_state: CareerWorkflowState = {
             "user_id": user_id,
             "configuration_id": self.configuration.config_id,
@@ -827,11 +886,34 @@ class CareerWorkflow:
             "errors": [],
             "baseline_result": None,
             "input_profile_bundle": None,
+            "input_extraction": {"method": "not_started", "llm_used": False},
         }
         if not isinstance(user_id, int) or isinstance(user_id, bool) or user_id <= 0:
             initial_state.update(self._error_update(
                 "input_validation",
                 ValueError("user_id must be a positive integer"),
+            ))
+            return initial_state
+        if profile_bundle is not None:
+            initial_state.update(self._error_update(
+                "input_validation",
+                ValueError(
+                    "a shared FrozenProfileBundle is not accepted by the independent-input protocol"
+                ),
+            ))
+            return initial_state
+        if raw_profile_text is not None and redacted_profile_text is not None:
+            initial_state.update(self._error_update(
+                "input_validation",
+                ValueError("supply redacted_profile_text or raw_profile_text, not both"),
+            ))
+            return initial_state
+        if redacted_profile_text is not None and (
+            not isinstance(redacted_profile_text, str) or not redacted_profile_text.strip()
+        ):
+            initial_state.update(self._error_update(
+                "input_validation",
+                ValueError("redacted_profile_text must be a non-empty string when supplied"),
             ))
             return initial_state
         if self.configuration.uses_baseline_inference:
@@ -840,62 +922,49 @@ class CareerWorkflow:
                     "input_validation",
                     ValueError("B0/B2 cannot receive a preselected career or ground-truth label"),
                 )}
-            if profile_bundle is None and raw_profile_text is not None:
-                try:
-                    profile_bundle = self.extract_profile_bundle(raw_profile_text)
-                except Exception as exc:
-                    return {**initial_state, **self._error_update("profile_bundle_extraction", exc)}
-            if profile_bundle is None:
-                return self._error_update(
+            source_text = redacted_profile_text
+            if source_text is None and raw_profile_text is not None:
+                source_text = redact_pii(raw_profile_text).redacted_text
+            if source_text is None:
+                initial_state.update(self._error_update(
                     "input_validation",
-                    ValueError("B0/B2 require the shared pre-normalization profile_bundle"),
-                ) | {
-                    "user_id": user_id,
-                    "configuration_id": self.configuration.config_id,
-                    "first_pass_verification_status": None,
-                    "target_career_id": target_career_id,
-                    "profile_result": None,
-                    "recommendations": None,
-                    "skill_gap": None,
-                    "roadmap": None,
-                    "verification": None,
-                    "verification_invoked": False,
-                    "verification_completed": False,
-                    "verification_status": (
-                        None if self.configuration.uses_verification_agent else "NOT_APPLICABLE"
-                    ),
-                    "verification_unavailable_reason": None,
-                    "verification_revision_count": 0,
-                    "evidence_recheck_count": 0,
-                    "total_revision_count": 0,
-                    "max_verification_revisions": (
-                        self.max_revisions if self.configuration.uses_verification_agent else 0
-                    ),
-                    "verification_history": [],
-                    "first_pass_verification": None,
-                    "revision_guard_snapshot": None,
-                    "revision_guard_violations": [],
-                    "stage": "input_validation",
-                    "revision_count": 0,
-                    "final_status": "ERROR",
-                    "baseline_result": None,
-                    "input_profile_bundle": None,
-                }
+                    ValueError("B0/B2 require original CV text for configuration-owned extraction"),
+                ))
+                return initial_state
+            try:
+                local_bundle = self.extract_profile_bundle(source_text)
+            except Exception as exc:
+                return {**initial_state, **self._error_update("profile_bundle_extraction", exc)}
+            extraction = {
+                "method": (
+                    EXTRACTION_METHOD_LLM_B0
+                    if self.configuration.config_id == "B0"
+                    else EXTRACTION_METHOD_LLM_B2
+                ),
+                "prompt_sha256": sha256_text(FrozenProfileBundleExtractor.SYSTEM),
+                "llm_model": getattr(self.llm_client, "model", None),
+                "llm_used": True,
+                "source_sha256": sha256_text(source_text),
+            }
             try:
                 result = self.baseline_agent.run(
-                    FrozenProfileBundle.model_validate(profile_bundle),
+                    FrozenProfileBundle.model_validate(local_bundle),
                     career_labels=career_labels or self.career_labels,
                 )
                 return {
                     **initial_state,
                     "baseline_result": result,
-                    "input_profile_bundle": None,
                     "recommendations": result.recommendations,
+                    "input_extraction": extraction,
                     "stage": "final_result",
                     "final_status": "UNVERIFIED",
                 }
             except Exception as exc:
-                return {**initial_state, **self._error_update("baseline_inference", exc)}
+                return {
+                    **initial_state,
+                    "input_extraction": extraction,
+                    **self._error_update("baseline_inference", exc),
+                }
         if not self.configuration.uses_verification_agent:
             # The graph's verification and revision nodes are unreachable in B3.
             initial_state["revision_count"] = 0
@@ -915,40 +984,33 @@ class CareerWorkflow:
                 ValueError("raw_profile_text must be a non-empty string when supplied"),
             ))
             return initial_state
-        if profile_bundle is not None:
-            if raw_profile_text is not None:
-                initial_state.update(self._error_update(
-                    "input_validation", ValueError("supply profile_bundle or raw_profile_text, not both")
-                ))
-                return initial_state
-            try:
-                initial_state["input_profile_bundle"] = FrozenProfileBundle.model_validate(profile_bundle)
-            except Exception as exc:
-                initial_state.update(self._error_update("input_validation", exc))
-                return initial_state
-        if raw_profile_text is not None:
+        if redacted_profile_text is not None:
+            initial_state["redacted_profile_text"] = redacted_profile_text
+        elif raw_profile_text is not None:
             initial_state["redacted_profile_text"] = redact_pii(raw_profile_text).redacted_text
         try:
-            if observer is None:
-                result = self.graph.invoke(initial_state)
-            else:
-                result = None
-                for mode, chunk in self.graph.stream(
-                    initial_state, stream_mode=["updates", "values"]
-                ):
-                    if mode == "values":
-                        result = chunk
-                    elif mode == "updates" and isinstance(chunk, dict):
-                        for node, update in chunk.items():
-                            try:
-                                observer("node_update", {"node": node, "update": update})
-                            except Exception as exc:
-                                logger.warning(
-                                    "Workflow inspection observer failed (%s).",
-                                    type(exc).__name__,
-                                )
-                if result is None:
-                    raise RuntimeError("Observed workflow completed without a final state.")
+            guard = forbid_llm("B3") if self._is_deterministic_only else nullcontext()
+            with guard:
+                if observer is None:
+                    result = self.graph.invoke(initial_state)
+                else:
+                    result = None
+                    for mode, chunk in self.graph.stream(
+                        initial_state, stream_mode=["updates", "values"]
+                    ):
+                        if mode == "values":
+                            result = chunk
+                        elif mode == "updates" and isinstance(chunk, dict):
+                            for node, update in chunk.items():
+                                try:
+                                    observer("node_update", {"node": node, "update": update})
+                                except Exception as exc:
+                                    logger.warning(
+                                        "Workflow inspection observer failed (%s).",
+                                        type(exc).__name__,
+                                    )
+                    if result is None:
+                        raise RuntimeError("Observed workflow completed without a final state.")
             result.pop("redacted_profile_text", None)
             result.pop("input_profile_bundle", None)
             return result

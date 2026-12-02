@@ -182,27 +182,127 @@ def test_successful_workflow_skips_profile_parsing_for_existing_user():
 
 
 def test_b3_executes_pipeline_without_verification_or_revision():
+    deterministic_result = SimpleNamespace(
+        user_id=17,
+        extracted={"skills": []},
+        evidence_revise=0,
+    )
+    deterministic_result.extraction_provenance = lambda: {
+        "method": "deterministic_cv_profile/1.0",
+        "llm_used": False,
+    }
+    deterministic_agent = SimpleNamespace(
+        run=lambda user_id, cv_text: deterministic_result,
+    )
     dependencies = {
         "profile_agent": FakeProfileAgent(),
         "career_recommendation_agent": FakeCareerRecommendationAgent(),
         "skill_gap_agent": FakeSkillGapAgent(),
         "learning_roadmap_agent": FakeRoadmapAgent(),
         "verification_agent": FakeVerificationAgent(),
+        "deterministic_profile_agent": deterministic_agent,
     }
     workflow = CareerWorkflow(configuration_id="B3", **dependencies)
-    with mock.patch(
-        "app.workflows.career_workflow.us.get_user_full_profile",
-        return_value=SimpleNamespace(user_id=17),
-    ):
-        result = workflow.run(user_id=17)
+    result = workflow.run(user_id=17, redacted_profile_text="Redacted candidate CV")
 
     assert result["configuration_id"] == "B3"
     assert result["final_status"] == "UNVERIFIED"
     assert result["first_pass_verification_status"] is None
     assert result["revision_count"] == 0
     assert dependencies["skill_gap_agent"].calls == [(17, "C01")]
+    assert dependencies["learning_roadmap_agent"].calls == [result["skill_gap"]]
+    assert result["roadmap"] is not None
+    assert dependencies["verification_agent"].calls == []
+
+
+def test_b3_generates_a_roadmap_without_executing_verification_or_revision():
+    deterministic_result = SimpleNamespace(
+        user_id=17,
+        extracted={"skills": []},
+        evidence_revise=0,
+    )
+    deterministic_result.extraction_provenance = lambda: {
+        "method": "deterministic_cv_profile/1.0",
+        "llm_used": False,
+    }
+    roadmap_agent = FakeRoadmapAgent()
+    verification_agent = FakeVerificationAgent()
+    workflow = CareerWorkflow(
+        configuration_id="B3",
+        deterministic_profile_agent=SimpleNamespace(
+            run=lambda user_id, cv_text: deterministic_result,
+        ),
+        career_recommendation_agent=FakeCareerRecommendationAgent(),
+        skill_gap_agent=FakeSkillGapAgent(),
+        learning_roadmap_agent=roadmap_agent,
+        verification_agent=verification_agent,
+    )
+
+    nodes = set(workflow.graph.get_graph().nodes)
+    assert "learning_roadmap" in nodes
+    assert "verification" not in nodes
+    assert "verification_decision" not in nodes
+
+    result = workflow.run(user_id=17, redacted_profile_text="Redacted candidate CV")
+
+    assert result["final_status"] == "UNVERIFIED"
+    assert result["roadmap"] is not None
+    assert result["roadmap"].skill_gap is result["skill_gap"].skill_gap
+    assert roadmap_agent.calls == [result["skill_gap"]]
+    assert verification_agent.calls == []
+    assert result["revision_count"] == 0
+    assert result["verification_history"] == []
+
+
+def test_b3_real_deterministic_profile_path_makes_zero_provider_submissions(monkeypatch):
+    from app.agents.deterministic_profile_agent import DeterministicProfileAgent
+    from app.agents.llm_client import GeminiClient
+    from app.agents.llm_observation import forbid_llm
+
+    catalog = [
+        {
+            "skill_id": "S01",
+            "canonical_name": "Python",
+        }
+    ]
+    class CatalogRetrieval:
+        def get_all_skills(self):
+            return [SimpleNamespace(model_dump=lambda item=row: item) for row in catalog]
+
+    monkeypatch.setattr(
+        "app.agents.deterministic_profile_agent.us.add_user_skill",
+        lambda *args, **kwargs: None,
+    )
+    deterministic_profile = DeterministicProfileAgent(retrieval=CatalogRetrieval())
+
+    provider_calls = []
+    def provider_spy(self, *args, **kwargs):
+        provider_calls.append((args, kwargs))
+        raise AssertionError("B3 attempted an LLM provider submission")
+
+    monkeypatch.setattr(GeminiClient, "complete_json", provider_spy)
+
+    dependencies = {
+        "deterministic_profile_agent": deterministic_profile,
+        "career_recommendation_agent": FakeCareerRecommendationAgent(),
+        "skill_gap_agent": FakeSkillGapAgent(),
+        "learning_roadmap_agent": FakeRoadmapAgent(),
+        "verification_agent": FakeVerificationAgent(),
+    }
+    workflow = CareerWorkflow(configuration_id="B3", **dependencies)
+    with forbid_llm("B3"):
+        result = workflow.run(
+            user_id=17,
+            redacted_profile_text="Skills: Python",
+        )
+
+    assert provider_calls == []
+    assert result["configuration_id"] == "B3"
+    assert result["roadmap"] is not None
+    assert result["verification"] is None
     assert len(dependencies["learning_roadmap_agent"].calls) == 1
     assert dependencies["verification_agent"].calls == []
+    assert result["revision_count"] == 0
 
 
 @pytest.mark.parametrize("configuration_id", ["B0", "B2"])
@@ -217,6 +317,7 @@ def test_raw_profile_is_analyzed_only_when_supplied():
     result = workflow.run(user_id=17, raw_profile_text="candidate profile text")
     assert result["final_status"] == "VERIFIED"
     assert profile_agent.calls == [(17, "candidate profile text")]
+    assert profile_agent.bundle_calls == []
 
 
 def test_initial_revise_evidence_uses_the_existing_revision_budget():
@@ -237,7 +338,7 @@ def test_initial_revise_evidence_uses_the_existing_revision_budget():
 
 
 @pytest.mark.parametrize("configuration_id", ["B3", "F"])
-def test_deterministic_configurations_accept_the_frozen_pre_normalization_bundle(configuration_id):
+def test_configurations_reject_the_frozen_pre_normalization_bundle(configuration_id):
     from app.evaluation.baseline_inference import FrozenProfileBundle, SkillMention
 
     bundle = FrozenProfileBundle(
@@ -253,8 +354,9 @@ def test_deterministic_configurations_accept_the_frozen_pre_normalization_bundle
         return_value=SimpleNamespace(user_id=17),
     ):
         result = workflow.run(user_id=17, profile_bundle=bundle)
-    assert result["final_status"] == ("UNVERIFIED" if configuration_id == "B3" else "VERIFIED")
-    assert profile_agent.bundle_calls == [(17, bundle)]
+    assert result["final_status"] == "ERROR"
+    assert result["errors"][0]["stage"] == "input_validation"
+    assert profile_agent.bundle_calls == []
     assert result.get("input_profile_bundle") is None
 
 

@@ -119,11 +119,34 @@ class B2SkillGap(BaseModel):
     evidence_validation_scope: Literal["structural_source_trace_only"] = "structural_source_trace_only"
 
 
+class B0SkillGap(BaseModel):
+    """LLM-inferred, explicitly non-OKB skill-gap output."""
+    model_config = {"extra": "forbid"}
+    career_id: str
+    career_name: str
+    candidate_skills: list[str] = Field(default_factory=list)
+    expected_skills: list[str] = Field(default_factory=list)
+    matched_skills: list[str] = Field(default_factory=list)
+    missing_or_insufficient_skills: list[str] = Field(default_factory=list)
+    unmatched_user_claims: list[str] = Field(default_factory=list)
+    evidence_or_explanation: str = ""
+    generating_method: Literal["llm_internal_inference_without_okb"] = (
+        "llm_internal_inference_without_okb"
+    )
+
+    @model_validator(mode="after")
+    def _matched_are_not_missing(self):
+        overlap = set(self.matched_skills) & set(self.missing_or_insufficient_skills)
+        if overlap:
+            raise ValueError("B0 matched and missing skill lists must not overlap")
+        return self
+
+
 class BaselineInferenceResult(BaseModel):
     model_config = {"extra": "forbid"}
     configuration_id: Literal["B0", "B2"]
     recommendations: list[RankedCareer]
-    skill_gap: B2SkillGap | B0Capability
+    skill_gap: B2SkillGap | B0SkillGap | B0Capability
     roadmap: B0Capability
     verification: B0Capability
 
@@ -134,12 +157,10 @@ class BaselineInferenceResult(BaseModel):
         if len(ids) != len(set(ids)) or ranks != list(range(1, len(ranks) + 1)):
             raise ValueError("recommendations must have unique career IDs and contiguous ranks")
         configuration = get_configuration(self.configuration_id)
-        if configuration.uses_skill_gap and not isinstance(self.skill_gap, B2SkillGap):
-            raise ValueError(f"{self.configuration_id} must return structured skill-gap categories")
-        if not configuration.uses_skill_gap and not isinstance(self.skill_gap, B0Capability):
-            raise ValueError(
-                f"{self.configuration_id} skill-gap output must be explicitly NOT_APPLICABLE"
-            )
+        if self.configuration_id == "B0" and not isinstance(self.skill_gap, B0SkillGap):
+            raise ValueError("B0 must return structured LLM-inferred skill-gap output")
+        if self.configuration_id == "B2" and not isinstance(self.skill_gap, B2SkillGap):
+            raise ValueError("B2 must return structured OKB-informed skill-gap output")
         return self
 
 
@@ -167,7 +188,19 @@ class BaselineInferenceAgent:
             "Include exactly 10 recommendations with unique career IDs and ranks 1-10."
         )
         if not configuration.uses_occupational_kb:
-            return system + " Do not infer or return skill gaps or a roadmap."
+            return system + (
+                ' Also include a top-level "skill_gap" object for the top-ranked career, '
+                "using only the LLM's own internal knowledge. Do not claim OKB, database, "
+                "or source grounding. Return skill_gap as "
+                "{career_id:str, career_name:str, candidate_skills:[str], "
+                "expected_skills:[str], matched_skills:[str], "
+                "missing_or_insufficient_skills:[str], unmatched_user_claims:[str], "
+                "evidence_or_explanation:str}. "
+                "Do not invent evidence spans or convert unsupported claims into evidence. "
+                "Candidate skills must come only from the supplied profile; expected skills "
+                "may be inferred internally. Separate matched skills from missing or "
+                "insufficient skills, and do not repeat a skill in both lists."
+            )
         return system + (
             ' Also include a top-level "skill_gap" object for the top-ranked career, '
             "decided from the supplied complete Career-Skill relations and profile. Return "
@@ -262,10 +295,21 @@ class BaselineInferenceAgent:
 
         no_roadmap = B0Capability(reason="This configuration does not generate learning roadmaps.")
         no_verification = B0Capability(reason="This configuration does not run verification.")
-        if not self.configuration.uses_skill_gap:
-            gap: B0Capability | B2SkillGap = B0Capability(
-                reason="B0 has no occupational requirements and does not perform skill-gap analysis."
-            )
+        if self.configuration_id == "B0":
+            gap_data = raw.get("skill_gap") if isinstance(raw, dict) else None
+            gap = B0SkillGap.model_validate(gap_data)
+            if gap.career_id != recommendations[0].career_id:
+                raise ValueError("B0 skill-gap career must match the top-ranked career")
+            candidate_names = {
+                mention.text.strip().casefold()
+                for mention in profile.skill_mentions
+                if mention.text.strip()
+            }
+            if any(
+                skill.strip().casefold() not in candidate_names
+                for skill in gap.candidate_skills
+            ):
+                raise ValueError("B0 candidate_skills must come only from extracted CV mentions")
         else:
             career_id = recommendations[0].career_id
             required = {

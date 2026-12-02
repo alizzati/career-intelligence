@@ -30,6 +30,7 @@ from app.evaluation import (
     validate_configuration_manifest,
     verification_prediction_from_outputs,
 )
+from app.evaluation.configurations import CANONICAL_SKILL_GAP_CONFIGURATIONS
 
 
 def _career_outputs():
@@ -338,9 +339,27 @@ def test_configuration_definitions_match_the_agreed_design():
     assert get_configuration("B2").uses_occupational_kb is True
     assert get_configuration("B2").uses_deterministic_matching is False
     assert get_configuration("B3").uses_deterministic_matching is True
+    assert get_configuration("B3").uses_learning_roadmap is True
     assert get_configuration("B3").uses_verification_agent is False
+    assert get_configuration("B3").uses_revision_loop is False
+    assert get_configuration("F").uses_learning_roadmap is True
     assert get_configuration("F").uses_verification_agent is True
     assert get_configuration("F").uses_revision_loop is True
+
+
+def test_canonical_skill_gap_metrics_exclude_b0():
+    assert CANONICAL_SKILL_GAP_CONFIGURATIONS == frozenset({"B2", "B3", "F"})
+
+    b0 = evaluate_case(_case(config_id="B0"))
+    metric = b0.metrics["skill_gap.status_macro_f1"]
+    assert metric.status == "unavailable"
+    assert "E3 canonical" in metric.reason
+    assert "exclude B0" in metric.reason
+    assert any("non-canonical" in warning for warning in b0.warnings)
+
+    for configuration_id in ("B2", "B3", "F"):
+        profile = evaluate_case(_case(config_id=configuration_id))
+        assert profile.metrics["skill_gap.status_macro_f1"].status == "computed"
 
 
 def test_configuration_manifest_validation():

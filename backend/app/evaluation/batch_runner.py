@@ -28,6 +28,7 @@ from app.evaluation.baseline_inference import (
     FrozenProfileBundleExtractor,
 )
 from app.evaluation.configurations import (
+    CANONICAL_SKILL_GAP_CONFIGURATIONS,
     FROZEN_MAX_VERIFICATION_REVISIONS,
     assert_frozen_revision_limit,
     get_configuration,
@@ -47,6 +48,7 @@ from app.evaluation.schemas import (
     RecommendationPrediction,
     RecommendationReference,
 )
+from app.inspection.recorder import sha256_text
 from app.evaluation.subset_selection import SUBSET_SIZE
 from app.services.cv_text_extraction_service import CVTextExtractor
 from app.services.pii_redaction_service import redact_pii
@@ -54,10 +56,12 @@ from sqlalchemy import text as sql_text
 
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
+REDACTION_PIPELINE_VERSION = "pii_redaction/1.0"
 DEFAULT_CROSSWALK = REPO_ROOT / "docs/experiments/candidate_cv_career_crosswalk_draft.csv"
 DEFAULT_WORKBOOK = REPO_ROOT / "data/ground_truth/Candidate_Profiles_Data.xlsx"
 DEFAULT_CV_ROOT = REPO_ROOT / "frontend/dignostic_testing/input_cvs"
 DEFAULT_OKB_WORKBOOK = REPO_ROOT / "data/occupational_knowledge_base_verified_v1_0.xlsx"
+DEFAULT_SUBSET_CROSSWALK = REPO_ROOT / "docs/experiments/ABLATION_CV_SUBSET_12.csv"
 DEFAULT_SUBSET_MANIFEST = REPO_ROOT / "docs/experiments/ABLATION_CV_SUBSET_12.manifest.json"
 EXPECTED_CANDIDATES = 43
 ANNOTATORS = ("annotator_1", "annotator_2")
@@ -591,7 +595,11 @@ def _atomic_json(path: Path, payload: dict[str, Any]) -> None:
 
 
 class RedactedBundleCache:
-    """Cache the frozen PII-redacted input so interrupted runs do not re-extract."""
+    """Cache the PII-redacted original CV envelope for resume/reproducibility.
+
+    The envelope is not a shared extraction.  B0 and B2 extract independently
+    at execution time, B3 uses deterministic extraction, and F uses ProfileAgent.run().
+    """
 
     def __init__(self, root: str | Path):
         self.root = Path(root)
@@ -606,6 +614,7 @@ class RedactedBundleCache:
         *,
         extractor_prompt_sha256: str,
         model: str,
+        redaction_pipeline_version: str = REDACTION_PIPELINE_VERSION,
     ) -> tuple[FrozenProfileBundle, list[dict[str, Any]]] | None:
         path = self.root / f"{self._key(candidate.candidate_id)}.json"
         if not path.is_file():
@@ -615,16 +624,32 @@ class RedactedBundleCache:
             if (
                 payload.get("candidate_id") != candidate.candidate_id
                 or payload.get("cv_sha256") != candidate.cv_sha256
+                or payload.get("protocol_id") != "ablation14-independent-inputs/1.0"
                 or payload.get("extractor_prompt_sha256") != extractor_prompt_sha256
                 or payload.get("model") != model
+                or payload.get("redaction_pipeline_version") != redaction_pipeline_version
             ):
                 raise BatchValidationError(
-                    f"frozen bundle cache identity mismatch for {candidate.candidate_id}; use a new run ID"
+                    f"independent CV cache identity mismatch for {candidate.candidate_id}; use a new run ID"
                 )
             bundle = FrozenProfileBundle.model_validate(payload["bundle"])
+            if (
+                bundle.skill_mentions
+                or bundle.experience
+                or bundle.education
+                or bundle.projects
+                or bundle.certifications
+            ):
+                raise BatchValidationError(
+                    "independent CV cache must not contain extracted profile or analysis fields"
+                )
+            if payload.get("redacted_cv_sha256") != sha256_text(bundle.extracted_cv_text):
+                raise BatchValidationError(
+                    "independent CV cache redacted-text fingerprint mismatch"
+                )
             calls = payload.get("shared_input_llm_calls", [])
             if not isinstance(calls, list):
-                raise BatchValidationError("cached shared LLM provenance must be a list")
+                raise BatchValidationError("cached shared-input LLM provenance must be a list")
             return bundle, calls
         except (OSError, json.JSONDecodeError, KeyError, TypeError, ValueError) as exc:
             if isinstance(exc, BatchValidationError):
@@ -641,18 +666,30 @@ class RedactedBundleCache:
         extractor_prompt_sha256: str,
         model: str,
         shared_input_llm_calls: list[dict[str, Any]],
+        redaction_pipeline_version: str = REDACTION_PIPELINE_VERSION,
     ) -> Path:
         path = self.root / f"{self._key(candidate.candidate_id)}.json"
+        envelope = FrozenProfileBundle(
+            extracted_cv_text=bundle.extracted_cv_text,
+            skill_mentions=[],
+            experience=[],
+            education=[],
+            projects=[],
+            certifications=[],
+        )
         _atomic_json(path, {
-            "schema_version": "frozen_profile_cache/1.0",
+            "schema_version": "independent_original_cv_cache/1.0",
+            "protocol_id": "ablation14-independent-inputs/1.0",
             "candidate_id": candidate.candidate_id,
             "cv_filename": candidate.workbook_file,
             "cv_sha256": candidate.cv_sha256,
             "extractor_prompt_sha256": extractor_prompt_sha256,
             "model": model,
+            "redaction_pipeline_version": redaction_pipeline_version,
+            "redacted_cv_sha256": sha256_text(envelope.extracted_cv_text),
             "cached_at_utc": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
-            "bundle": bundle.model_dump(mode="json"),
-            "shared_input_llm_calls": shared_input_llm_calls,
+            "bundle": envelope.model_dump(mode="json"),
+            "shared_input_llm_calls": [],
             "contains_redacted_cv_derived_data": True,
         })
         return path
@@ -933,6 +970,18 @@ class CandidateBatchRunner:
         started = time.monotonic()
         bundle, shared_calls, extraction_metadata = self.bundle_builder(candidate)
         bundle = FrozenProfileBundle.model_validate(bundle)
+        # This cache is an immutable redacted-input envelope only. Strip all
+        # profile/extraction fields before both persistence and downstream use;
+        # B0/B2/B3/F execute their own extraction and analysis separately.
+        bundle = FrozenProfileBundle(
+            extracted_cv_text=bundle.extracted_cv_text,
+            skill_mentions=[],
+            experience=[],
+            education=[],
+            projects=[],
+            certifications=[],
+        )
+        shared_calls = []
         path = self.bundle_cache.save(
             candidate,
             bundle,
@@ -948,16 +997,22 @@ class CandidateBatchRunner:
             "cache_path": str(path),
         }
 
-    def _validate_paired_records(self, bundle: FrozenProfileBundle, records: list[Any]) -> None:
-        """Reject mismatched pairing before any record contributes to a metric."""
-        expected_bundle = fingerprint_bundle(bundle)
-        observed_bundles = {
+    def _validate_paired_records(
+        self,
+        bundle: FrozenProfileBundle,
+        records: list[Any],
+        *,
+        original_cv_sha256: str | None = None,
+    ) -> None:
+        """Reject mismatched original-CV pairing before any record contributes to a metric."""
+        expected_cv = original_cv_sha256 or sha256_text(bundle.extracted_cv_text)
+        observed_cvs = {
             value for value in (
-                getattr(record, "input_bundle_fingerprint", None) for record in records
+                getattr(record, "original_cv_sha256", None) for record in records
             ) if value is not None
         }
-        if len(observed_bundles) > 1 or (observed_bundles and expected_bundle not in observed_bundles):
-            raise BatchValidationError("paired records must share the frozen input bundle fingerprint")
+        if len(observed_cvs) > 1 or (observed_cvs and expected_cv not in observed_cvs):
+            raise BatchValidationError("paired records must share the original CV fingerprint")
 
         observed_snapshots = {
             value for value in (
@@ -1090,7 +1145,8 @@ class CandidateBatchRunner:
                     result = self.experiment_runner.run_case(
                         case_id=f"cv-{candidate.cv_sha256[:16]}",
                         run_id=self.run_id,
-                        bundle=bundle,
+                        cv_text=bundle.extracted_cv_text,
+                        original_cv_sha256=candidate.cv_sha256,
                         user_id=user_id,
                         configurations=self.configurations,
                         metadata={
@@ -1104,7 +1160,11 @@ class CandidateBatchRunner:
                         okb_snapshot=self.okb_snapshot,
                     )
                 records = result.records
-                self._validate_paired_records(bundle, records)
+                self._validate_paired_records(
+                    bundle,
+                    records,
+                    original_cv_sha256=candidate.cv_sha256,
+                )
             except BatchSafetyError as exc:
                 cleanup = _cleanup_observability(scope)
                 if cleanup.status == "failed":
@@ -1238,6 +1298,15 @@ class CandidateBatchRunner:
             "single_label_metric_limit": "Each annotator supplies one positive career label; unlabeled careers are not asserted irrelevant. Precision@K and Recall@K are not reported.",
             "technology_weight": "UNRESOLVED; no wT is applied by the experiment runner.",
             "aggregate_by_configuration_and_annotator": aggregates,
+            "canonical_skill_gap_configurations": sorted(CANONICAL_SKILL_GAP_CONFIGURATIONS),
+            "skill_gap_metric_scope": (
+                "E3 canonical skill-gap Macro-F1 and per-category metrics are reported "
+                "only for the OKB-grounded configurations in "
+                "canonical_skill_gap_configurations. B0 emits non-canonical "
+                "LLM-inferred skill labels; its raw skill-gap output is retained in the "
+                "per-case records for separate qualitative or independently annotated "
+                "evaluation."
+            ),
             "cases": serializable_cases,
             "failed_or_incomplete": [
                 {
@@ -1400,18 +1469,23 @@ def _case_csv_rows(cases: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 
 def _live_bundle_builder(client: PacedRetryLLMClient, run_id: str):
-    extractor_prompt = FrozenProfileBundleExtractor.SYSTEM
-    prompt_hash = hashlib.sha256(extractor_prompt.encode("utf-8")).hexdigest()
+    # The independent-input protocol does not pre-extract a bundle.  This
+    # compatibility envelope carries only the redacted original CV; B0/B2/F
+    # each invoke their own extraction path later in the runner.
+    prompt_hash = hashlib.sha256(b"independent-original-cv/1.0").hexdigest()
 
     def build(candidate: CandidateInput):
         extraction = CVTextExtractor().extract(candidate.cv_path.read_bytes(), candidate.workbook_file)
         redacted = redact_pii(extraction.extracted_text).redacted_text
-        recorder = LLMCallProvenance(
-            f"cv-{candidate.cv_sha256[:16]}", run_id, "SHARED_INPUT",
-            stage=BUNDLE_INPUT_STAGE,
+        bundle = FrozenProfileBundle(
+            extracted_cv_text=redacted,
+            skill_mentions=[],
+            experience=[],
+            education=[],
+            projects=[],
+            certifications=[],
         )
-        bundle = FrozenProfileBundleExtractor(recorder.wrap(client)).run(redacted)
-        return bundle, recorder.snapshot(), {
+        return bundle, [], {
             "source_format": extraction.metadata.format,
             "source_size_bytes": extraction.metadata.size_bytes,
             "page_count": extraction.metadata.page_count,
@@ -1519,16 +1593,17 @@ def main(argv: list[str] | None = None) -> int:
     assert_frozen_revision_limit(args.max_revisions)
 
     try:
+        crosswalk = DEFAULT_SUBSET_CROSSWALK if args.subset_manifest else args.crosswalk
         if args.subset_manifest:
             candidates = load_candidate_manifest(
-                args.crosswalk,
+                crosswalk,
                 args.workbook,
                 args.cv_root,
                 expected_count=SUBSET_SIZE,
                 allow_subset=True,
             )
         else:
-            candidates = load_candidate_manifest(args.crosswalk, args.workbook, args.cv_root)
+            candidates = load_candidate_manifest(crosswalk, args.workbook, args.cv_root)
         if args.limit is not None:
             if args.limit <= 0:
                 raise BatchValidationError("--limit must be positive")
@@ -1541,7 +1616,7 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(
                 build_dry_run_plan(
                     candidates, configurations, run_id=run_id,
-                    manifest_source=str(args.crosswalk),
+                    manifest_source=str(crosswalk),
                     workbook_path=args.workbook,
                     subset_manifest_path=(
                         DEFAULT_SUBSET_MANIFEST if args.subset_manifest else None

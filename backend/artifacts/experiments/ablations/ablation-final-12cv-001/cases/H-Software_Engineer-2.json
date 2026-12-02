@@ -1,0 +1,994 @@
+{
+  "candidate_id": "H-Software_Engineer-2",
+  "cleanup_completed_at": null,
+  "cleanup_error_type": null,
+  "cleanup_run_id": null,
+  "cleanup_status": "not_applicable",
+  "cleanup_verified": false,
+  "configurations": {
+    "B0": {
+      "capabilities": {
+        "okb_snapshot": "NOT_APPLICABLE",
+        "roadmap": "NOT_APPLICABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_message": "Exception details omitted to protect CV-derived data.",
+      "error_stage": "bundle_or_inference",
+      "error_type": "CVTextExtractionError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B0",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "skill_gap.matched_claimed_only.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.f1": {
+              "n": 0,
+              "name": "skill_gap.missing.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.precision": {
+              "n": 0,
+              "name": "skill_gap.missing.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.recall": {
+              "n": 0,
+              "name": "skill_gap.missing.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.f1": {
+              "n": 0,
+              "name": "skill_gap.missing_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.precision": {
+              "n": 0,
+              "name": "skill_gap.missing_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.recall": {
+              "n": 0,
+              "name": "skill_gap.missing_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.over_credit_rate": {
+              "n": 0,
+              "name": "skill_gap.over_credit_rate",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_accuracy": {
+              "n": 0,
+              "name": "skill_gap.status_accuracy",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_macro_f1": {
+              "n": 0,
+              "name": "skill_gap.status_macro_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_weighted_f1": {
+              "n": 0,
+              "name": "skill_gap.status_weighted_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.unmatched_claim_recall": {
+              "n": 0,
+              "name": "skill_gap.unmatched_claim_recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "B0 uses non-canonical skill-gap labels; canonical E3 metrics are not applicable",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B0",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "skill_gap.matched_claimed_only.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.f1": {
+              "n": 0,
+              "name": "skill_gap.missing.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.precision": {
+              "n": 0,
+              "name": "skill_gap.missing.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.recall": {
+              "n": 0,
+              "name": "skill_gap.missing.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.f1": {
+              "n": 0,
+              "name": "skill_gap.missing_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.precision": {
+              "n": 0,
+              "name": "skill_gap.missing_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.recall": {
+              "n": 0,
+              "name": "skill_gap.missing_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.over_credit_rate": {
+              "n": 0,
+              "name": "skill_gap.over_credit_rate",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_accuracy": {
+              "n": 0,
+              "name": "skill_gap.status_accuracy",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_macro_f1": {
+              "n": 0,
+              "name": "skill_gap.status_macro_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_weighted_f1": {
+              "n": 0,
+              "name": "skill_gap.status_weighted_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.unmatched_claim_recall": {
+              "n": 0,
+              "name": "skill_gap.unmatched_claim_recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "B0 uses non-canonical skill-gap labels; canonical E3 metrics are not applicable",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "exception_origin": {
+        "exception_module": "app.services.cv_text_extraction_service",
+        "exception_origin_filename": "backend/app/services/cv_text_extraction_service.py",
+        "exception_origin_function": "_extract_pdf",
+        "exception_origin_lineno": 185,
+        "exception_type": "CVTextExtractionError",
+        "execution_stage": "bundle_or_inference"
+      },
+      "execution_status": "failed",
+      "normalized_evaluation_output": null,
+      "record": null
+    },
+    "B2": {
+      "capabilities": {
+        "okb_snapshot": "REQUIRED",
+        "roadmap": "NOT_APPLICABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_message": "Exception details omitted to protect CV-derived data.",
+      "error_stage": "bundle_or_inference",
+      "error_type": "CVTextExtractionError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B2",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B2",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "exception_origin": {
+        "exception_module": "app.services.cv_text_extraction_service",
+        "exception_origin_filename": "backend/app/services/cv_text_extraction_service.py",
+        "exception_origin_function": "_extract_pdf",
+        "exception_origin_lineno": 185,
+        "exception_type": "CVTextExtractionError",
+        "execution_stage": "bundle_or_inference"
+      },
+      "execution_status": "failed",
+      "normalized_evaluation_output": null,
+      "record": null
+    },
+    "B3": {
+      "capabilities": {
+        "okb_snapshot": "REQUIRED",
+        "roadmap": "unavailable",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_message": "Exception details omitted to protect CV-derived data.",
+      "error_stage": "bundle_or_inference",
+      "error_type": "CVTextExtractionError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B3",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B3",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "exception_origin": {
+        "exception_module": "app.services.cv_text_extraction_service",
+        "exception_origin_filename": "backend/app/services/cv_text_extraction_service.py",
+        "exception_origin_function": "_extract_pdf",
+        "exception_origin_lineno": 185,
+        "exception_type": "CVTextExtractionError",
+        "execution_stage": "bundle_or_inference"
+      },
+      "execution_status": "failed",
+      "normalized_evaluation_output": null,
+      "record": null
+    },
+    "F": {
+      "capabilities": {
+        "okb_snapshot": "REQUIRED",
+        "roadmap": "unavailable",
+        "verification": "unavailable"
+      },
+      "error_message": "Exception details omitted to protect CV-derived data.",
+      "error_stage": "bundle_or_inference",
+      "error_type": "CVTextExtractionError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "F",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "F",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "recommendation prediction is unavailable",
+              "skipped": 0,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 0,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "H-Software_Engineer-2",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "exception_origin": {
+        "exception_module": "app.services.cv_text_extraction_service",
+        "exception_origin_filename": "backend/app/services/cv_text_extraction_service.py",
+        "exception_origin_function": "_extract_pdf",
+        "exception_origin_lineno": 185,
+        "exception_type": "CVTextExtractionError",
+        "execution_stage": "bundle_or_inference"
+      },
+      "execution_status": "failed",
+      "normalized_evaluation_output": null,
+      "record": null
+    }
+  },
+  "cv_filename": "H-Software_Engineer-2.pdf",
+  "cv_sha256": "479cf8bf2739c02d1090d5c4a24f4bca60d95b19aefc094eafca4266d8cdff7b",
+  "extraction": {
+    "status": "not_started"
+  },
+  "references": {
+    "annotator_1": {
+      "canonical_name": "Frontend Software Engineer",
+      "career_id": "C02",
+      "label": "Frontend Software Engineer",
+      "mapping_status": "EXACT"
+    },
+    "annotator_2": {
+      "canonical_name": "Frontend Software Engineer",
+      "career_id": "C02",
+      "label": "Frontend Software Engineer",
+      "mapping_status": "EXACT"
+    },
+    "source": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\docs\\experiments\\candidate_cv_career_crosswalk_draft.csv"
+  }
+}

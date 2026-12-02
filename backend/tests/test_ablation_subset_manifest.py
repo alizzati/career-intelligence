@@ -150,6 +150,39 @@ def test_cli_subset_dry_run_plans_48_without_live_dependencies(monkeypatch, caps
     assert plan["database_operations"] == 0
 
 
+def test_cli_subset_mode_uses_subset_crosswalk_and_normal_mode_keeps_default(
+    monkeypatch, capsys
+):
+    monkeypatch.setattr(batch, "resolve_isolated_engine", lambda: pytest.fail("dry-run touched DB"))
+    monkeypatch.setattr(batch, "GeminiClient", lambda: pytest.fail("dry-run constructed an LLM"))
+    real_loader = batch.load_candidate_manifest
+    seen: list[Path] = []
+
+    def recording_loader(crosswalk_path=batch.DEFAULT_CROSSWALK, *args, **kwargs):
+        seen.append(Path(crosswalk_path))
+        return real_loader(crosswalk_path, *args, **kwargs)
+
+    # --subset-manifest selects the frozen 12-row crosswalk without --crosswalk.
+    monkeypatch.setattr(batch, "load_candidate_manifest", recording_loader)
+    assert batch.main(["--subset-manifest", "--dry-run"]) == 0
+    subset_plan = json.loads(capsys.readouterr().out)
+    assert seen == [SUBSET_CSV]
+    assert subset_plan["candidate_count"] == 12
+    assert Path(subset_plan["manifest_source"]) == SUBSET_CSV
+
+    # Normal mode still selects the original 43-row crosswalk.
+    def normal_loader(crosswalk_path=batch.DEFAULT_CROSSWALK, *args, **kwargs):
+        seen.append(Path(crosswalk_path))
+        return []
+
+    monkeypatch.setattr(batch, "load_candidate_manifest", normal_loader)
+    assert batch.main(["--dry-run"]) == 0
+    normal_plan = json.loads(capsys.readouterr().out)
+    assert seen == [SUBSET_CSV, SOURCE_CROSSWALK]
+    assert len(_rows(SOURCE_CROSSWALK)) == 43
+    assert Path(normal_plan["manifest_source"]) == SOURCE_CROSSWALK
+
+
 def test_cli_subset_dry_run_records_actual_workbook_hash_without_changing_manifest(monkeypatch, capsys):
     monkeypatch.setattr(batch, "resolve_isolated_engine", lambda: pytest.fail("dry-run touched DB"))
     monkeypatch.setattr(batch, "GeminiClient", lambda: pytest.fail("dry-run constructed an LLM"))

@@ -31,6 +31,12 @@ RUN_SCHEMA_VERSION = "experiment_run/1.0"
 MANIFEST_SCHEMA_VERSION = "experiment_manifest/1.0"
 _SAFE_COMPONENT = re.compile(r"[^A-Za-z0-9._-]")
 
+# Independent-input protocol adopted from backend/artifacts/experiments/
+# ABLATION_DESIGN_SPEC.md. Historical shared-bundle runs keep the legacy value.
+INDEPENDENT_INPUTS_PROTOCOL = "ablation14-independent-inputs/1.0"
+INDEPENDENT_INPUTS_RUN_PREFIX = "ablation14-independent-inputs-"
+LEGACY_SHARED_BUNDLE_PROTOCOL = "legacy-shared-frozen-bundle/1.0"
+
 
 class ExperimentPersistenceError(RuntimeError):
     """Raised when an experiment record cannot be written atomically."""
@@ -54,6 +60,16 @@ class ExperimentRunRecord(BaseModel):
     configuration_label: str
     input_bundle_fingerprint: str
     bundle_fingerprint_algorithm: Literal["sha256"] = "sha256"
+
+    # Independent-input protocol fields. ``input_bundle_fingerprint`` remains
+    # required for historical record compatibility; in new records it is the
+    # original CV fingerprint, not a shared frozen-bundle digest.
+    protocol_id: str = LEGACY_SHARED_BUNDLE_PROTOCOL
+    input_cv_fingerprint: str | None = None
+    original_cv_sha256: str | None = None
+    redacted_cv_sha256: str | None = None
+    configuration_extraction_method: str | None = None
+    input_extraction_provenance: dict[str, Any] = Field(default_factory=dict)
 
     start_timestamp_utc: str
     completion_timestamp_utc: str
@@ -124,6 +140,13 @@ class ExperimentRunRecord(BaseModel):
     def _fingerprint(cls, value: str) -> str:
         if not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value):
             raise ValueError("input_bundle_fingerprint must be a 64-character lowercase sha256")
+        return value
+
+    @field_validator("input_cv_fingerprint", "original_cv_sha256", "redacted_cv_sha256")
+    @classmethod
+    def _optional_fingerprint(cls, value: str | None) -> str | None:
+        if value is not None and not re.fullmatch(r"[0-9a-f]{64}", value):
+            raise ValueError("CV fingerprints must be lowercase sha256 digests")
         return value
 
     @field_validator("okb_snapshot_fingerprint")
@@ -198,6 +221,13 @@ class ExperimentManifest(BaseModel):
     input_bundle_fingerprint: str
     bundle_fingerprint_algorithm: Literal["sha256"] = "sha256"
 
+    # Independent-input protocol fields; see ExperimentRunRecord above.
+    protocol_id: str = LEGACY_SHARED_BUNDLE_PROTOCOL
+    input_cv_fingerprint: str | None = None
+    original_cv_sha256: str | None = None
+    redacted_cv_sha256: str | None = None
+    configuration_extraction_methods: dict[str, str] = Field(default_factory=dict)
+
     start_timestamp_utc: str
     completion_timestamp_utc: str
     duration_ms: float = Field(ge=0)
@@ -234,6 +264,13 @@ class ExperimentManifest(BaseModel):
     def _fingerprint(cls, value: str) -> str:
         if not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value):
             raise ValueError("input_bundle_fingerprint must be a 64-character lowercase sha256")
+        return value
+
+    @field_validator("input_cv_fingerprint", "original_cv_sha256", "redacted_cv_sha256")
+    @classmethod
+    def _optional_fingerprint(cls, value: str | None) -> str | None:
+        if value is not None and not re.fullmatch(r"[0-9a-f]{64}", value):
+            raise ValueError("CV fingerprints must be lowercase sha256 digests")
         return value
 
     @model_validator(mode="after")

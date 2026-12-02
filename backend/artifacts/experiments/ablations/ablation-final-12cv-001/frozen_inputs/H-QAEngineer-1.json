@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Susan Edwards\r\nQuality Assurance Engineer\r\n\r\nContact Information:\r\n\r\n* [REDACTED_ADDRESS]\r\n* Phone: (555) 555-5555\r\n* Email: [[REDACTED_EMAIL]](mailto:[REDACTED_EMAIL])\r\n* LinkedIn: linkedin.com/in/susanedwardsqa\r\n\r\nProfessional Summary:\r\nHighly motivated and detail-oriented Quality Assurance Engineer with 5+ years of experience in automated testing, bug tracking, and performance testing. Skilled in Selenium, Java, and JIRA. Proven track record of delivering high-quality software products and improving testing efficiency. Passionate about continuous improvement and process automation.\r\n\r\nTechnical Skills:\r\n\r\n* Programming languages: Java, Python\r\n* Testing frameworks: Selenium, TestNG\r\n* Bug tracking tools: JIRA, Bugzilla\r\n* Performance testing tools: JMeter\r\n* Operating Systems: Windows, Linux\r\n* Agile methodologies: Scrum, Kanban\r\n\r\nExperience:\r\n\r\nQA Engineer, ABC Corporation (2018-Present)\r\n\r\n* Designed and executed automated test scripts using Selenium and Java to ensure high-quality software releases\r\n* Collaborated with development team to identify and prioritize testing needs\r\n* Implemented JIRA for bug tracking and project management\r\n* Conducted performance testing using JMeter to identify bottlenecks and optimize system performance\r\n* Participated in code reviews to ensure adherence to coding standards and best practices\r\n\r\nQA Engineer, DEF Company (2015-2018)\r\n\r\n* Created and executed test plans and test cases using TestNG and Selenium\r\n* Worked closely with development team to identify and resolve defects\r\n* Trained junior QA engineers on testing best practices and tools\r\n* Contributed to the development of company-wide testing standards and procedures\r\n\r\nEducation:\r\n\r\n* Bachelor of Science in Computer Science, XYZ University (2010-2014)\r\n\r\nAchievements:\r\n\r\n* Improved test automation efficiency by 30% through process automation and tool optimization\r\n* Reduced defect density by 25% through diligent testing and collaboration with development team\r\n* Successfully implemented JIRA for bug tracking, resulting in 50% reduction in testing cycle time\r\n* Received \"\"QA Engineer of the Year\"\" award in 2019 for outstanding contributions to quality assurance\r\n\r\nCertifications:\r\n\r\n* Certified Associate in Software Testing (CAST), International Software Testing Qualifications Board (ISTQB)\r\n* Certified Java Developer (OCPJP), Oracle Corporation\r\n\r\nProfessional Memberships:\r\n\r\n* Member, International Software Testing Qualifications Board (ISTQB)\r\n* Member, Association for Software Testing (AST)\r\n\r\nReferences:\r\nAvailable upon request.\"",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T00:29:42.858795Z",
+  "candidate_id": "H-QAEngineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-QAEngineer-1.txt",
+  "cv_sha256": "18e31c8d6d77f8dce364f233b5c50a3e984026a53301ea6675fff6e62f857191",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "8e24a2f930b618d55477806fe01b8e4b889835c8dff5f4fd608acc4df4295113",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

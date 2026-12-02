@@ -10,6 +10,19 @@ from app.evaluation.schemas import ConfigId
 # and at the experiment entry points; conflicting overrides are rejected.
 FROZEN_MAX_VERIFICATION_REVISIONS = 2
 
+# Independent-input protocol. Every configuration starts from the same
+# PII-redacted original CV text, but each configuration owns its extraction.
+EXTRACTION_METHOD_LLM_B0 = "llm_cv_profile_extraction_b0/1.0"
+EXTRACTION_METHOD_LLM_B2 = "llm_cv_profile_extraction_b2/1.0"
+EXTRACTION_METHOD_DETERMINISTIC = "deterministic_cv_profile/1.0"
+EXTRACTION_METHOD_PROFILE_AGENT = "profile_agent_run/1.0"
+
+# E3 canonical skill-gap Macro-F1 only covers configurations that emit the
+# repository's OKB-grounded four-status gap schema. B0 produces non-canonical
+# LLM-inferred skill labels (generating_method=llm_internal_inference_without_okb);
+# its raw output is retained for separate qualitative evaluation, not E3.
+CANONICAL_SKILL_GAP_CONFIGURATIONS: frozenset[ConfigId] = frozenset({"B2", "B3", "F"})
+
 
 class ConfigurationDefinition(BaseModel):
     config_id: ConfigId
@@ -22,9 +35,11 @@ class ConfigurationDefinition(BaseModel):
     uses_learning_roadmap: bool
     llm_decides_ranking: bool
     llm_decides_skill_gap: bool
+    extraction_method: str
     description: str
 
     @property
+
     def uses_baseline_inference(self) -> bool:
         """True when ranking is owned by a single LLM baseline decision."""
         return self.llm_decides_ranking and not self.uses_deterministic_matching
@@ -53,14 +68,21 @@ class ConfigurationDefinition(BaseModel):
             raise ValueError("a revision loop requires the Verification Agent")
         if not self.uses_occupational_kb and (
             self.uses_deterministic_matching
-            or self.uses_skill_gap
             or self.uses_learning_roadmap
             or self.uses_verification_agent
             or self.uses_revision_loop
+            or (self.uses_skill_gap and not self.llm_decides_skill_gap)
         ):
             raise ValueError("a configuration without the OKB cannot use OKB-derived capabilities")
         if not self.uses_baseline_inference and not self.uses_standard_graph:
             raise ValueError("a configuration must resolve to exactly one execution path")
+        if self.config_id == "B3":
+            if self.uses_verification_agent or self.uses_revision_loop:
+                raise ValueError("B3 must not run verification or verification-driven revisions")
+            if not self.uses_learning_roadmap:
+                raise ValueError("B3 must generate a learning roadmap")
+            if self.extraction_method != EXTRACTION_METHOD_DETERMINISTIC:
+                raise ValueError("B3 must use deterministic CV extraction")
         return self
 
 
@@ -72,13 +94,15 @@ CONFIGURATION_DEFINITIONS: dict[ConfigId, ConfigurationDefinition] = {
         uses_deterministic_matching=False,
         uses_verification_agent=False,
         uses_revision_loop=False,
-        uses_skill_gap=False,
+        uses_skill_gap=True,
         uses_learning_roadmap=False,
         llm_decides_ranking=True,
-        llm_decides_skill_gap=False,
+        llm_decides_skill_gap=True,
+        extraction_method=EXTRACTION_METHOD_LLM_B0,
         description=(
             "LLM-only baseline with no Occupational Knowledge Base access, no "
-            "deterministic matching/scoring, skill-gap or roadmap generation, and no Verification Agent."
+            "deterministic matching/scoring or verification; the LLM performs "
+            "ranking and internally inferred skill-gap analysis."
         ),
     ),
     "B2": ConfigurationDefinition(
@@ -92,6 +116,7 @@ CONFIGURATION_DEFINITIONS: dict[ConfigId, ConfigurationDefinition] = {
         uses_learning_roadmap=False,
         llm_decides_ranking=True,
         llm_decides_skill_gap=True,
+        extraction_method=EXTRACTION_METHOD_LLM_B2,
         description=(
             "The LLM receives the occupational relationship data and canonical "
             "career/skill space, but performs matching, ranking, and gap "
@@ -100,7 +125,7 @@ CONFIGURATION_DEFINITIONS: dict[ConfigId, ConfigurationDefinition] = {
     ),
     "B3": ConfigurationDefinition(
         config_id="B3",
-        label="System pipeline without verification",
+        label="Deterministic-only pipeline without verification",
         uses_occupational_kb=True,
         uses_deterministic_matching=True,
         uses_verification_agent=False,
@@ -109,10 +134,12 @@ CONFIGURATION_DEFINITIONS: dict[ConfigId, ConfigurationDefinition] = {
         uses_learning_roadmap=True,
         llm_decides_ranking=False,
         llm_decides_skill_gap=False,
+        extraction_method=EXTRACTION_METHOD_DETERMINISTIC,
         description=(
-            "Deterministic system pipeline (retrieval, compute_career_fit, "
-            "classify_skill_gap, roadmap) with the Verification Agent and "
-            "revision loop omitted."
+            "Deterministic-only pipeline: non-LLM CV extraction, catalog-grounded "
+            "normalization, OKB retrieval, compute_career_fit, deterministic "
+            "skill-gap analysis, and deterministic roadmap generation, with no "
+            "verifier or verification-driven revision loop."
         ),
     ),
     "F": ConfigurationDefinition(
@@ -126,6 +153,7 @@ CONFIGURATION_DEFINITIONS: dict[ConfigId, ConfigurationDefinition] = {
         uses_learning_roadmap=True,
         llm_decides_ranking=False,
         llm_decides_skill_gap=False,
+        extraction_method=EXTRACTION_METHOD_PROFILE_AGENT,
         description=(
             "The complete architecture: OKB access, deterministic career-fit "
             "and skill-gap engines, recommendation/roadmap generation, the "

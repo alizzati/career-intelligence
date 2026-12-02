@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nHubungi\nwww.linkedin.com/in/mochamad-\nfahmi-fadillah (LinkedIn)\nabout.me/mochamadfahmi (Blog)\ngithub.com/mochamadfahmifadillah\n(Other)\nmochamad-fahmi-\nfadillah.vercel.app/ (Portfolio)\nKeahlian Teratas\nReact\nGenerative AI\nArtificial Intelligence Productivity\nCertifications\nBelajar Dasar AI\nBelajar Dasar Git dengan Github\nCCNA: Introduction to Networks\nBelajar Dasar Manajemen Proyek\nBelajar Fundamental Aplikasi Web\ndengan React\nMochamad Fahmi Fadillah\nFrontend Developer | Fullstack Developer | Dicoding Asah X\nAccenture Graduate 2025 | Information System Student\nBandung, Jawa Barat, Indonesia\nRingkasan\nI am Mochamad Fahmi Fadillah, an Information Systems student\nat Universitas Komputer Indonesia, transitioning from logistics\noperations into software development.I participated in the Dicoding\nAsah 2025 (Kampus Berdampak Mandiri Program), gaining hands-\non experience in project-based learning, collaborative development,\nand real-world software workflows.Currently, I am focused on Full\nStack Development using React and Next.js, while also exploring\nmobile development and AI-powered applications.I am passionate\nabout building scalable and user-focused applications, and I am\nactively preparing for opportunities in the software development field.\nPengalaman\nPT. Inovasi Dinamika Solusi\nSoftware Developer\nAgustus 2026 - Oktober 2026 (3 bulan)\nBandung, Jawa Barat, Indonesia\nAsah led by Dicoding\nIndependent Impact Campus Program – React & Backend with AI\nCohort\nAgustus 2025 - Januari 2026 (6 bulan)\nBandung, Jawa Barat, Indonesia\nSelected as 1 of 2000 participants.\nDeveloped responsive and user-friendly frontend interfaces using React.\nCollaborated with the Backend and Machine Learning team to integrate APIs\nand related features, while managing project tasks and team coordination.\nUniversitas Komputer Indonesia\nAcademic Coordinator Mobile Programming\nFebruari 2025 - Juli 2025 (6 bulan)\n \nPage 1 of 2\n\n \n \nBandung, Jawa Barat, Indonesia\nCommunicated regularly with lecturers to coordinate the smooth running of the\nMobile Programming course.\nAssisted students in effectively using Android Studio and helped minimize\ntechnical issues during practical sessions.\nDeveloped mentoring, problem-solving, and coordination skills in a technical\neducation environment.\nSICEPAT EKSPRES INDONESIA\nWarehouse Staff\nApril 2020 - Maret 2023 (3 tahun)\nBandung, Jawa Barat, Indonesia\nCollaborated with various teams to ensure smooth and accurate package\nhandling and daily operations.\nCarefully managed package manifests and tracking, utilizing digital tools to\nscan and transfer shipment data between warehouse systems and partners,\nensuring effective data synchronization.\nAdapted quickly to new systems and worked under pressure to meet tight\ndeadlines.\nPendidikan\nUniversitas Komputer Indonesia\n · (September 2023 - September 2027)\nSMAN 1 Margaasih\nSocial Science  · (2016 - 2019)\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T00:29:36.803393Z",
+  "candidate_id": "12",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "12.pdf",
+  "cv_sha256": "8db1b7206dab65785a458b464c39ffabcf3f83c94760c3ef649a294f5156d495",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "a59669954b06d1065fa56b94aeaa585687f749a6826919aaf7fc87f87d65002b",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

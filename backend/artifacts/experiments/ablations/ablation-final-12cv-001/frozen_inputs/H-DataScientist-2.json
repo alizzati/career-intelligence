@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Bobby Curry\r\nContact Information:\r\n\r\n* Phone: (123) 456-7890\r\n* Email: [[REDACTED_EMAIL]](mailto:[REDACTED_EMAIL])\r\n* LinkedIn: linkedin.com/in/bobbycurry\r\n* GitHub: github.com/bcurry\r\n\r\nSummary:\r\nHighly motivated and detail-oriented Data Scientist with 5+ years of experience in developing and deploying predictive models using machine learning algorithms and programming languages such as Python and SQL. Proven track record of delivering high-quality insights and solutions to drive business growth and improve operational efficiency. Skilled in TensorFlow, scikit-learn, and other popular machine learning libraries.\r\n\r\nProfessional Experience:\r\n\r\n* Data Scientist, ABC Company (2018-Present)\r\n\t+ Developed and deployed predictive models using Python, TensorFlow, and scikit-learn to improve customer segmentation, churn prediction, and revenue forecasting.\r\n\t+ Collaborated with cross-functional teams, including marketing, sales, and product, to integrate data-driven insights into business decisions.\r\n\t+ Designed and implemented data pipelines using SQL, Apache Beam, and Apache Spark to collect, process, and store large datasets.\r\n\t+ Created interactive visualizations using Tableau and Power BI to communicate complex analysis results to stakeholders.\r\n* Data Analyst, DEF Start-up (2015-2018)\r\n\t+ Analyzed customer behavior and purchase data to identify trends and opportunities for growth.\r\n\t+ Developed and maintained databases using SQL to support business intelligence and reporting needs.\r\n\t+ Built and optimized statistical models using R and Python to predict customer churn and recommend personalized marketing campaigns.\r\n\r\nEducation:\r\n\r\n* Master of Science in Data Science, XYZ University (2015)\r\n\t+ Coursework: Machine Learning, Data Mining, Statistical Computing, and Data Visualization.\r\n\t+ Thesis: \"\"Predicting Customer Churn using Machine Learning Algorithms and Customer Feedback Data.\"\"\r\n* Bachelor of Science in Computer Science, ABC University (2010)\r\n\t+ Coursework: Algorithms, Data Structures, Computer Systems, and Software Engineering.\r\n\r\nSkills:\r\n\r\n* Programming languages: Python, R, SQL\r\n* Machine learning libraries: TensorFlow, scikit-learn, pandas, NumPy\r\n* Data visualization tools: Tableau, Power BI, Matplotlib, Seaborn\r\n* Database management: MySQL, PostgreSQL, Apache Cassandra\r\n* Operating systems: Windows, Linux, macOS\r\n* Agile methodologies: Scrum, Kanban\r\n\r\nAchievements:\r\n\r\n* Winner, ABC Company's Data Science Hackathon (2019)\r\n\t+ Developed a winning solution using machine learning and natural language processing to predict customer sentiment and improve customer engagement.\r\n* Featured Speaker, DEF Conference (2018)\r\n\t+ Presented a talk on \"\"Applying Machine Learning to Customer Churn Prediction\"\" to a crowd of industry professionals.\r\n* Published Research Paper, International Journal of Data Science (2017)\r\n\t+ Co-authored a paper on \"\"Predicting Customer Churn using Machine Learning Algorithms and Customer Feedback Data\"\" that was published in a leading data science journal.\r\n\r\nCertifications:\r\n\r\n* Certified Data Scientist, Data Science Council of America (2018)\r\n* Certified Analytics Professional, Institute for Operations Research and the Management Sciences (2015)\r\n\r\nReferences:\r\nAvailable upon request.\r\n\r\nI hope this sample resume helps you! Remember to tailor your resume to the specific job you're applying for, and highlight your most relevant skills and experiences.\"",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T00:29:41.420213Z",
+  "candidate_id": "H-DataScientist-2",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-DataScientist-2.txt",
+  "cv_sha256": "e6502af4055b4a33677c2503ad5714557e0f47fe80103efcc4220470843a9689",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "56aa1f9ee9579820fe0c7e83f8d02ae7ebd9ba12f901bdc621577e461cb53fc4",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

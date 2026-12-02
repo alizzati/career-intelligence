@@ -4,6 +4,7 @@ from types import SimpleNamespace
 import pytest
 
 from app.evaluation.baseline_inference import (
+    B0SkillGap,
     BaselineInferenceAgent,
     CareerOutputLabel,
     FrozenProfileBundle,
@@ -56,7 +57,19 @@ def ranked(career_labels):
 
 def test_b0_has_only_label_space_and_never_calls_okb_or_deterministic_components(monkeypatch):
     career_labels = labels()
-    llm = FakeLLM({"recommendations": ranked(career_labels)})
+    llm = FakeLLM({
+        "recommendations": ranked(career_labels),
+        "skill_gap": {
+            "career_id": "C01",
+            "career_name": "Career 1",
+            "candidate_skills": ["Python"],
+            "expected_skills": ["Python", "SQL"],
+            "matched_skills": ["Python"],
+            "missing_or_insufficient_skills": ["SQL"],
+            "unmatched_user_claims": [],
+            "evidence_or_explanation": "Python is mentioned in the supplied CV project.",
+        },
+    })
 
     def forbidden(*args, **kwargs):
         raise AssertionError("B0 prohibited component was called")
@@ -78,7 +91,10 @@ def test_b0_has_only_label_space_and_never_calls_okb_or_deterministic_components
     assert all(label.career_name in prompt and label.career_id in prompt for label in career_labels)
     assert "relations" not in prompt and "career-skill" not in prompt.lower()
     assert "Python" in prompt and "ground_truth" not in prompt
-    assert result.skill_gap.status == "NOT_APPLICABLE"
+    assert isinstance(result.skill_gap, B0SkillGap)
+    assert result.skill_gap.generating_method == "llm_internal_inference_without_okb"
+    assert result.skill_gap.matched_skills == ["Python"]
+    assert result.skill_gap.missing_or_insufficient_skills == ["SQL"]
     assert result.roadmap.status == "NOT_APPLICABLE"
     assert result.verification.status == "NOT_APPLICABLE"
     assert all(row.fit_score is None for row in result.recommendations)
@@ -139,7 +155,19 @@ def test_b0_workflow_accepts_cv_text_and_uses_extracted_bundle_without_okb(monke
     llm = SequenceLLM([
         {"skill_mentions": [{"text": "Python", "evidence_spans": ["Python project"]}],
          "experience": [], "education": []},
-        {"recommendations": ranked(career_labels)},
+        {
+            "recommendations": ranked(career_labels),
+            "skill_gap": {
+                "career_id": "C01",
+                "career_name": "Career 1",
+                "candidate_skills": ["Python"],
+                "expected_skills": ["Python", "SQL"],
+                "matched_skills": ["Python"],
+                "missing_or_insufficient_skills": ["SQL"],
+                "unmatched_user_claims": [],
+                "evidence_or_explanation": "Python is stated in the CV.",
+            },
+        },
     ])
     def forbidden(*args, **kwargs):
         raise AssertionError("B0 workflow must not retrieve OKB records")
@@ -150,7 +178,7 @@ def test_b0_workflow_accepts_cv_text_and_uses_extracted_bundle_without_okb(monke
     result = workflow.run(user_id=101, raw_profile_text="Python project appears in the redacted candidate CV")
     assert result["final_status"] == "UNVERIFIED"
     assert len(llm.calls) == 2
-    assert result["baseline_result"].skill_gap.status == "NOT_APPLICABLE"
+    assert isinstance(result["baseline_result"].skill_gap, B0SkillGap)
 
 
 def test_b0_and_b2_are_executable_workflow_paths_without_verification_or_revision(monkeypatch):
@@ -162,14 +190,38 @@ def test_b0_and_b2_are_executable_workflow_paths_without_verification_or_revisio
             raise AssertionError("baseline must not normalize or persist the shared bundle")
 
     b0_labels = labels()
-    b0_llm = FakeLLM({"recommendations": ranked(b0_labels)})
+    b0_llm = SequenceLLM([
+        {
+            "skill_mentions": [{"text": "Python", "evidence_spans": ["Python used in a project"]}],
+            "experience": [],
+            "education": [],
+            "projects": [],
+            "certifications": [],
+        },
+        {
+            "recommendations": ranked(b0_labels),
+            "skill_gap": {
+                "career_id": "C01",
+                "career_name": "Career 1",
+                "candidate_skills": ["Python"],
+                "expected_skills": ["Python", "SQL"],
+                "matched_skills": ["Python"],
+                "missing_or_insufficient_skills": ["SQL"],
+                "unmatched_user_claims": [],
+                "evidence_or_explanation": "Python is stated in the supplied CV.",
+            },
+        },
+    ])
     b0 = CareerWorkflow(
         configuration_id="B0", llm_client=b0_llm, career_labels=b0_labels,
         profile_agent=ForbiddenAgent(), career_recommendation_agent=ForbiddenAgent(),
         skill_gap_agent=ForbiddenAgent(), learning_roadmap_agent=ForbiddenAgent(),
         verification_agent=ForbiddenAgent(),
     )
-    b0_result = b0.run(user_id=101, profile_bundle=bundle())
+    b0_result = b0.run(
+        user_id=101,
+        raw_profile_text="Python used in a project.",
+    )
     assert b0_result["final_status"] == "UNVERIFIED"
     assert b0_result["revision_count"] == 0
     assert b0_result["verification"] is None
@@ -183,17 +235,29 @@ def test_b0_and_b2_are_executable_workflow_paths_without_verification_or_revisio
     )] for c in careers}
     monkeypatch.setattr("app.evaluation.baseline_inference.rs.get_all_careers", lambda: careers)
     monkeypatch.setattr("app.evaluation.baseline_inference.rs.get_career_skills", lambda cid: relations[cid])
-    b2_llm = FakeLLM({
-        "recommendations": ranked([CareerOutputLabel(career_id=c.career_id, career_name=c.canonical_name) for c in careers]),
-        "skill_gap": {"career_id": "C01", "matched_evidenced": ["S-C01"], "matched_claimed_only": [], "missing": [], "unmatched_user_claims": [], "claim_matches": {"S-C01": ["m0001"]}, "claim_evidence": {"S-C01": [{"mention_id": "m0001", "evidence_spans": ["Python used in a project"]}]}},
-    })
+    b2_llm = SequenceLLM([
+        {
+            "skill_mentions": [{"text": "Python", "evidence_spans": ["Python used in a project"]}],
+            "experience": [],
+            "education": [],
+            "projects": [],
+            "certifications": [],
+        },
+        {
+            "recommendations": ranked([CareerOutputLabel(career_id=c.career_id, career_name=c.canonical_name) for c in careers]),
+            "skill_gap": {"career_id": "C01", "matched_evidenced": ["S-C01"], "matched_claimed_only": [], "missing": [], "unmatched_user_claims": [], "claim_matches": {"S-C01": ["m0001"]}, "claim_evidence": {"S-C01": [{"mention_id": "m0001", "evidence_spans": ["Python used in a project"]}]}},
+        },
+    ])
     b2 = CareerWorkflow(
         configuration_id="B2", llm_client=b2_llm,
         profile_agent=ForbiddenAgent(), career_recommendation_agent=ForbiddenAgent(),
         skill_gap_agent=ForbiddenAgent(), learning_roadmap_agent=ForbiddenAgent(),
         verification_agent=ForbiddenAgent(),
     )
-    b2_result = b2.run(user_id=101, profile_bundle=bundle())
+    b2_result = b2.run(
+        user_id=101,
+        raw_profile_text="Python used in a project.",
+    )
     assert b2_result["final_status"] == "UNVERIFIED"
     assert b2_result["revision_count"] == 0
     assert b2_result["verification"] is None
@@ -425,7 +489,19 @@ def test_b2_rejects_incomplete_or_invented_gap_classification(monkeypatch):
 def test_b0_na_capabilities_project_to_evaluation_without_fake_predictions():
     career_labels = labels()
     result = BaselineInferenceAgent(
-        llm_client=FakeLLM({"recommendations": ranked(career_labels)}),
+        llm_client=FakeLLM({
+            "recommendations": ranked(career_labels),
+            "skill_gap": {
+                "career_id": "C01",
+                "career_name": "Career 1",
+                "candidate_skills": ["Python"],
+                "expected_skills": ["Python", "SQL"],
+                "matched_skills": ["Python"],
+                "missing_or_insufficient_skills": ["SQL"],
+                "unmatched_user_claims": [],
+                "evidence_or_explanation": "Python is stated in the supplied CV.",
+            },
+        }),
         configuration_id="B0",
     ).run(bundle(), career_labels=career_labels)
     case = case_from_analysis_record(
@@ -436,6 +512,8 @@ def test_b0_na_capabilities_project_to_evaluation_without_fake_predictions():
     assert case.recommendation.ranking == [label.career_id for label in career_labels]
     assert case.recommendation.fit_scores == {}
     assert case.skill_gap is None
+    # B0 gap names are deliberately not canonical OKB skill IDs, so the
+    # canonical skill-status adapter cannot fabricate an independent metric.
     assert case.roadmap is None
     # B0 has no verifier; NOT_APPLICABLE must stay distinct from unavailable.
     assert case.verification.status == "NOT_APPLICABLE"

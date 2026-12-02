@@ -14,6 +14,7 @@ from app.agents.llm_errors import (
 )
 from app.agents.llm_observation import (
     ProviderAttemptObserver,
+    assert_llm_allowed,
     next_provider_attempt,
 )
 from app.services.pii_redaction_service import sanitize_provider_payload
@@ -75,8 +76,10 @@ class GeminiClient:
         self, system: str, user: str, max_tokens: int = 2000
     ) -> dict:
         # Central boundary: every provider submission (normal calls, retries,
-        # evidence assessment, and semantic verification) is sanitized here,
-        # immediately before the SDK request is constructed.
+        # evidence assessment, and semantic verification) is rejected for
+        # no-LLM configurations and sanitized immediately before the SDK
+        # request is constructed.
+        assert_llm_allowed()
         safe_payload = sanitize_provider_payload({"system": system, "user": user})
         safe_system = safe_payload.get("system")
         safe_user = safe_payload.get("user")

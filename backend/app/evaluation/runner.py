@@ -7,6 +7,7 @@ import os
 import threading
 import time as _time
 import urllib.parse
+from contextlib import nullcontext
 from dataclasses import dataclass
 from pathlib import Path
 from types import SimpleNamespace
@@ -16,6 +17,8 @@ from pydantic import BaseModel, Field, ValidationError, field_validator
 
 from app.agents.llm_observation import (
     WORKFLOW_STAGE,
+    assert_llm_allowed,
+    forbid_llm,
     provider_call_scope,
 )
 from app.evaluation.adapters import case_from_analysis_record
@@ -29,6 +32,7 @@ from app.evaluation.configurations import (
     get_configuration,
 )
 from app.evaluation.experiment_store import (
+    INDEPENDENT_INPUTS_PROTOCOL,
     ExperimentManifest,
     ExperimentRunRecord,
     ExperimentStore,
@@ -38,6 +42,7 @@ from app.evaluation.experiment_store import (
 from app.evaluation.schemas import ConfigId
 from app.inspection.recorder import clean_str, sha256_text, to_jsonable
 from app.services.analysis_log_service import _model_metadata, _prompt_identifiers
+from app.services.pii_redaction_service import redact_pii
 from app.workflows.career_workflow import CareerWorkflow
 
 
@@ -151,6 +156,7 @@ class _ProvenanceLLMClient:
         return getattr(self._client, name)
 
     def complete_json(self, *args, **kwargs):
+        assert_llm_allowed()
         system = kwargs.get("system", args[0] if args else None)
         user = kwargs.get("user", args[1] if len(args) > 1 else None)
         max_tokens = kwargs.get("max_tokens", args[2] if len(args) > 2 else None)
@@ -239,10 +245,19 @@ class OkbSnapshot(BaseModel):
 class PreparedExperiment:
     case_id: str
     run_id: str
-    bundle: FrozenProfileBundle
-    bundle_fingerprint: str
+    protocol_id: str
+    original_cv_sha256: str | None
+    redacted_cv_sha256: str
+    redacted_cv_text: str
+    input_cv_fingerprint: str
     metadata: dict[str, Any]
     git_provenance: dict[str, Any]
+    deprecated_bundle_fallback: bool = False
+
+    @property
+    def bundle_fingerprint(self) -> str:
+        """Legacy compatibility name for the shared original-CV fingerprint."""
+        return self.input_cv_fingerprint
 
 
 @dataclass
@@ -501,21 +516,72 @@ class ExperimentRunner:
         *,
         case_id: str,
         run_id: str,
-        bundle: FrozenProfileBundle | dict[str, Any],
+        cv_text: str | None,
+        bundle: FrozenProfileBundle | dict[str, Any] | None,
         metadata: dict[str, Any] | None,
+        original_cv_sha256: str | None = None,
     ) -> PreparedExperiment:
+        """Prepare the one redacted original CV shared as raw input only.
+
+        The frozen bundle is not an experiment input. It is accepted only as a
+        deprecated compatibility source for ``extracted_cv_text``; no bundled
+        skill mentions, evidence spans, facts, or prior extraction calls are
+        propagated to configurations.
+        """
         if not isinstance(case_id, str) or not case_id.strip():
             raise SharedInputError("case_id must be a non-empty string")
         if not isinstance(run_id, str) or not run_id.strip():
             raise SharedInputError("run_id must be a non-empty string")
         if metadata is not None and not isinstance(metadata, dict):
             raise SharedInputError("experiment metadata must be a mapping")
+        if cv_text is not None and bundle is not None:
+            raise SharedInputError("supply cv_text or deprecated bundle fallback, not both")
+        deprecated_fallback = False
+        if cv_text is None:
+            if bundle is None:
+                raise SharedInputError("cv_text is required for the independent-input protocol")
+            if isinstance(bundle, FrozenProfileBundle):
+                cv_text = bundle.extracted_cv_text
+            elif isinstance(bundle, dict) and isinstance(bundle.get("extracted_cv_text"), str):
+                cv_text = bundle["extracted_cv_text"]
+            else:
+                raise SharedInputError(
+                    "deprecated bundle fallback requires extracted_cv_text; "
+                    "no shared extracted profile is accepted"
+                )
+            deprecated_fallback = True
+        if not isinstance(cv_text, str) or not cv_text.strip():
+            raise SharedInputError("cv_text must be a non-empty string")
+        try:
+            redaction = redact_pii(cv_text)
+        except Exception as exc:
+            raise SharedInputError(f"CV redaction failed: {exc}") from exc
+        if not redaction.redacted_text.strip():
+            raise SharedInputError("redacted CV text must not be empty")
+        if original_cv_sha256 is not None:
+            if not isinstance(original_cv_sha256, str) or not re.fullmatch(
+                r"[0-9a-f]{64}", original_cv_sha256
+            ):
+                raise SharedInputError("original_cv_sha256 must be a lowercase 64-character SHA-256")
         safe_metadata = dict(metadata or {})
         _reject_ground_truth_keys(safe_metadata)
-        try:
-            validated = FrozenProfileBundle.model_validate(bundle)
-        except Exception as exc:
-            raise SharedInputError(f"invalid frozen profile bundle: {exc}") from exc
+        safe_metadata.pop("shared_input_llm_calls", None)
+        if original_cv_sha256 is not None:
+            original_sha = original_cv_sha256
+        elif deprecated_fallback:
+            original_sha = None
+        else:
+            original_sha = sha256_text(cv_text)
+        redacted_sha = sha256_text(redaction.redacted_text)
+        safe_metadata.update({
+            "protocol_id": INDEPENDENT_INPUTS_PROTOCOL,
+            "input_cv_sha256": original_sha,
+            "redacted_cv_sha256": redacted_sha,
+            "redaction_detected_types": list(redaction.detected_types),
+            "redaction_replacement_count": redaction.replacement_count,
+            "independent_input_provenance": True,
+            "deprecated_bundle_fallback": deprecated_fallback,
+        })
         provenance = (
             self.git_provenance_provider()
             if self.git_provenance_provider is not None
@@ -524,10 +590,14 @@ class ExperimentRunner:
         return PreparedExperiment(
             case_id=case_id.strip(),
             run_id=run_id.strip(),
-            bundle=validated,
-            bundle_fingerprint=fingerprint_bundle(validated),
+            protocol_id=INDEPENDENT_INPUTS_PROTOCOL,
+            original_cv_sha256=original_sha,
+            redacted_cv_sha256=redacted_sha,
+            redacted_cv_text=redaction.redacted_text,
+            input_cv_fingerprint=original_sha or redacted_sha,
             metadata=to_jsonable(safe_metadata, str_limit=4000),
             git_provenance=provenance,
+            deprecated_bundle_fallback=deprecated_fallback,
         )
 
     # ------------------------------------------------------------------ OKB
@@ -599,8 +669,18 @@ class ExperimentRunner:
         configuration = get_configuration(configuration_id)
         if configuration.uses_occupational_kb and self.enforce_database_isolation:
             assert_isolated_database()
+        if configuration.config_id == "B3":
+            # The runner may be shared by all configurations; B3 must not
+            # inherit the LLM client configured for B0/B2/F.
+            return CareerWorkflow(
+                llm_client=None,
+                configuration_id=configuration_id,
+                career_labels=None,
+                max_revisions=self.max_revisions,
+                okb_snapshot=okb_snapshot if configuration.uses_occupational_kb else None,
+            )
         if self.llm_client is None:
-            raise ValueError("real experiment execution requires an LLM client")
+            raise ValueError(f"{configuration_id} requires an LLM client")
         if configuration.uses_baseline_inference and not self.career_labels:
             raise ValueError(f"{configuration_id} requires the fixed 10-career output label list")
         if configuration.uses_occupational_kb and okb_snapshot is None:
@@ -648,6 +728,11 @@ class ExperimentRunner:
             or not record.persisted
             or record.normalized_evaluation_output is None
             or record.normalization_error_type is not None
+            or record.protocol_id != prepared.protocol_id
+            or record.input_cv_fingerprint != prepared.input_cv_fingerprint
+            or record.original_cv_sha256 != prepared.original_cv_sha256
+            or record.redacted_cv_sha256 != prepared.redacted_cv_sha256
+            or record.configuration_extraction_method != configuration.extraction_method
             or record.input_bundle_fingerprint != prepared.bundle_fingerprint
             or record.metadata != prepared.metadata
             or record.okb_snapshot_fingerprint != expected_snapshot
@@ -676,8 +761,9 @@ class ExperimentRunner:
         except (AttributeError, TypeError):
             return
         for attribute in (
-            "baseline_agent", "profile_agent", "career_recommendation_agent",
-            "skill_gap_agent", "learning_roadmap_agent", "verification_agent",
+            "baseline_agent", "profile_agent", "deterministic_profile_agent",
+            "career_recommendation_agent", "skill_gap_agent",
+            "learning_roadmap_agent", "verification_agent",
         ):
             agent = getattr(workflow, attribute, None)
             if agent is None:
@@ -712,15 +798,24 @@ class ExperimentRunner:
     ) -> dict[str, Any]:
         kwargs: dict[str, Any] = {
             "user_id": user_id,
-            "profile_bundle": prepared.bundle,
+            "redacted_profile_text": prepared.redacted_cv_text,
         }
         if get_configuration(configuration_id).uses_baseline_inference:
             kwargs["career_labels"] = self.career_labels
+
+        def execute() -> dict[str, Any]:
+            if configuration_id == "B3":
+                # ContextVars do not cross into the timeout worker thread, so
+                # the runtime LLM guard is installed inside the actual call.
+                with forbid_llm("B3"):
+                    return workflow.run(**kwargs)
+            return workflow.run(**kwargs)
+
         effective_timeout = timeout_seconds if timeout_seconds is not None else self.timeout_seconds
         if effective_timeout is None:
-            return workflow.run(**kwargs)
+            return execute()
         executor = _futures.ThreadPoolExecutor(max_workers=1)
-        future = executor.submit(workflow.run, **kwargs)
+        future = executor.submit(execute)
         try:
             return future.result(timeout=effective_timeout)
         except _futures.TimeoutError as exc:
@@ -770,16 +865,30 @@ class ExperimentRunner:
                 gap = _mapping(baseline.get("skill_gap")) if baseline else {}
                 if not gap or gap.get("status") == "NOT_APPLICABLE":
                     missing.append("baseline_result.skill_gap")
-                elif not all(
-                    key in gap
-                    for key in (
-                        "matched_evidenced",
-                        "matched_claimed_only",
-                        "missing",
-                        "unmatched_user_claims",
-                    )
-                ):
-                    missing.append("baseline_result.skill_gap.categories")
+                elif configuration_id == "B0":
+                    if not all(
+                        key in gap
+                        for key in (
+                            "career_id",
+                            "candidate_skills",
+                            "expected_skills",
+                            "matched_skills",
+                            "missing_or_insufficient_skills",
+                            "generating_method",
+                        )
+                    ):
+                        missing.append("baseline_result.skill_gap.b0_contract")
+                else:
+                    if not all(
+                        key in gap
+                        for key in (
+                            "matched_evidenced",
+                            "matched_claimed_only",
+                            "missing",
+                            "unmatched_user_claims",
+                        )
+                    ):
+                        missing.append("baseline_result.skill_gap.categories")
             return missing
 
         if not state.get("recommendations"):
@@ -798,9 +907,7 @@ class ExperimentRunner:
         if configuration.uses_baseline_inference:
             baseline = _mapping(state.get("baseline_result"))
             if not configuration.uses_skill_gap:
-                status = _mapping(baseline.get("skill_gap")).get("status")
-                if status != "NOT_APPLICABLE":
-                    return f"{configuration_id} skill_gap must be explicitly NOT_APPLICABLE"
+                return f"{configuration_id} must not disable skill-gap analysis"
             for key, flag in (
                 ("roadmap", configuration.uses_learning_roadmap),
                 ("verification", configuration.uses_verification_agent),
@@ -821,7 +928,12 @@ class ExperimentRunner:
         return None
 
     # --------------------------------------------------------------- metadata
-    def _resolve_llm_client(self, workflow: Any) -> Any | None:
+    def _resolve_llm_client(self, workflow: Any, configuration_id: ConfigId | None = None) -> Any | None:
+        resolved_configuration = configuration_id or getattr(
+            getattr(workflow, "configuration", None), "config_id", None
+        )
+        if resolved_configuration == "B3":
+            return None
         if self.llm_client is not None:
             return self.llm_client
         for attribute in (
@@ -1073,7 +1185,7 @@ class ExperimentRunner:
         duration_ms: float,
     ) -> ExperimentRunRecord:
         configuration = get_configuration(configuration_id)
-        client = self._resolve_llm_client(workflow)
+        client = self._resolve_llm_client(workflow, configuration_id)
         model_metadata = self._model_metadata(client)
         first_pass, final = self._verification_values(configuration_id, state)
         revision_count = self._revision_count(state)
@@ -1144,8 +1256,7 @@ class ExperimentRunner:
             )
         if not configuration.uses_skill_gap:
             notes.append(
-                "Skill-gap analysis, roadmap, and verification are NOT_APPLICABLE "
-                "for this configuration."
+                "Roadmap and verification are NOT_APPLICABLE for this configuration."
             )
         elif not configuration.uses_learning_roadmap:
             notes.append(
@@ -1182,21 +1293,40 @@ class ExperimentRunner:
                 "avoid duplicating CV-derived personal data."
             )
 
-        shared_calls = prepared.metadata.get("shared_input_llm_calls", [])
-        current_shared_calls, historical_shared_calls = split_shared_input_provenance(
-            shared_calls, case_id=prepared.case_id, run_id=prepared.run_id
+        notes.append(
+            f"Input protocol {prepared.protocol_id}: all configurations receive the same "
+            "PII-redacted original CV text and perform configuration-owned extraction."
         )
-        if historical_shared_calls:
+        if prepared.deprecated_bundle_fallback:
             notes.append(
-                "Historical frozen-bundle extraction provenance is retained in "
-                "historical_shared_input_provenance and excluded from llm_call_provenance; "
-                "reusing the bundle executed no new extraction LLM calls."
+                "A deprecated bundle fallback supplied only extracted_cv_text; no shared "
+                "bundle fields or extraction provenance were propagated."
+            )
+        if configuration_id == "B0":
+            notes.append(
+                "B0's LLM-inferred skill-gap output is retained for separate qualitative "
+                "or independently annotated evaluation; it is excluded from E3 canonical "
+                "skill-gap Macro-F1 because its labels are not OKB-grounded."
+            )
+        if configuration_id == "B3":
+            notes.append(
+                "B3 used deterministic catalog-grounded extraction with zero LLM calls, "
+                "generated a deterministic roadmap, and ran no Verification Agent or "
+                "verification-driven revision."
             )
         return ExperimentRunRecord(
             case_id=prepared.case_id,
             run_id=prepared.run_id,
             configuration_id=configuration_id,
             configuration_label=configuration.label,
+            protocol_id=prepared.protocol_id,
+            input_cv_fingerprint=prepared.input_cv_fingerprint,
+            original_cv_sha256=prepared.original_cv_sha256,
+            redacted_cv_sha256=prepared.redacted_cv_sha256,
+            configuration_extraction_method=configuration.extraction_method,
+            input_extraction_provenance=(
+                _mapping(state.get("input_extraction")) if state else {}
+            ),
             input_bundle_fingerprint=prepared.bundle_fingerprint,
             start_timestamp_utc=started_at,
             completion_timestamp_utc=completed_at,
@@ -1223,8 +1353,8 @@ class ExperimentRunner:
             llm_provider=model_metadata.get("provider"),
             llm_model=model_metadata.get("model"),
             prompt_identifiers=self._prompt_identifiers(configuration_id),
-            llm_call_provenance=[*current_shared_calls, *llm_calls],
-            historical_shared_input_provenance=historical_shared_calls,
+            llm_call_provenance=llm_calls,
+            historical_shared_input_provenance=[],
             inference_settings={
                 **self._inference_settings(configuration_id, client, timeout_seconds),
                 "sdk_version": model_metadata.get("sdk_version"),
@@ -1289,15 +1419,19 @@ class ExperimentRunner:
                 execution_status = "retrieval_failure"
         else:
             try:
-                workflow = self._factory(configuration_id, okb_snapshot)
-                self._instrument_workflow_llm_calls(workflow, call_recorder)
-                state = self._invoke(
-                    workflow,
-                    configuration_id=configuration_id,
-                    prepared=prepared,
-                    user_id=user_id,
-                    timeout_seconds=timeout_seconds,
+                guard = (
+                    forbid_llm("B3") if configuration_id == "B3" else nullcontext()
                 )
+                with guard:
+                    workflow = self._factory(configuration_id, okb_snapshot)
+                    self._instrument_workflow_llm_calls(workflow, call_recorder)
+                    state = self._invoke(
+                        workflow,
+                        configuration_id=configuration_id,
+                        prepared=prepared,
+                        user_id=user_id,
+                        timeout_seconds=timeout_seconds,
+                    )
                 execution_status, error_type, error_message, error_stage = self._interpret_state(
                     configuration_id, state
                 )
@@ -1345,18 +1479,21 @@ class ExperimentRunner:
         case_id: str,
         run_id: str,
         configuration_id: str,
-        bundle: FrozenProfileBundle | dict[str, Any],
+        cv_text: str | None = None,
+        bundle: FrozenProfileBundle | dict[str, Any] | None = None,
         user_id: int,
         metadata: dict[str, Any] | None = None,
+        original_cv_sha256: str | None = None,
         timeout_seconds: float | None = None,
         okb_snapshot: OkbSnapshot | dict[str, Any] | None = None,
     ) -> ExperimentRunRecord:
-        """Execute one configuration and persist its isolated record."""
+        """Execute one configuration from the original CV text."""
         configuration = get_configuration(configuration_id)
         if not isinstance(user_id, int) or isinstance(user_id, bool) or user_id <= 0:
             raise SharedInputError("user_id must be a positive integer")
         prepared = self._prepare(
-            case_id=case_id, run_id=run_id, bundle=bundle, metadata=metadata
+            case_id=case_id, run_id=run_id, cv_text=cv_text, bundle=bundle, metadata=metadata,
+            original_cv_sha256=original_cv_sha256,
         )
         if not configuration.uses_occupational_kb:
             snapshot, okb_error = None, None
@@ -1378,15 +1515,17 @@ class ExperimentRunner:
         *,
         case_id: str,
         run_id: str,
-        bundle: FrozenProfileBundle | dict[str, Any],
+        cv_text: str | None = None,
+        bundle: FrozenProfileBundle | dict[str, Any] | None = None,
         user_id: int,
         metadata: dict[str, Any] | None = None,
         configurations: Iterable[str] | None = None,
         timeout_seconds: float | None = None,
         resume: bool = True,
         okb_snapshot: OkbSnapshot | dict[str, Any] | None = None,
+        original_cv_sha256: str | None = None,
     ) -> PairedExperimentResult:
-        """Execute one frozen bundle under all four configurations sequentially."""
+        """Execute one original CV under all four configurations sequentially."""
         selected = list(configurations or ALL_CONFIGURATIONS)
         if not selected:
             raise SharedInputError("at least one configuration must be requested")
@@ -1398,7 +1537,8 @@ class ExperimentRunner:
             raise SharedInputError("user_id must be a positive integer")
 
         prepared = self._prepare(
-            case_id=case_id, run_id=run_id, bundle=bundle, metadata=metadata
+            case_id=case_id, run_id=run_id, cv_text=cv_text, bundle=bundle, metadata=metadata,
+            original_cv_sha256=original_cv_sha256,
         )
         started_at = _dt.datetime.now(_dt.timezone.utc).isoformat().replace("+00:00", "Z")
         started_monotonic = _time.monotonic()
@@ -1461,6 +1601,14 @@ class ExperimentRunner:
         manifest = ExperimentManifest(
             case_id=prepared.case_id,
             run_id=prepared.run_id,
+            protocol_id=prepared.protocol_id,
+            input_cv_fingerprint=prepared.input_cv_fingerprint,
+            original_cv_sha256=prepared.original_cv_sha256,
+            redacted_cv_sha256=prepared.redacted_cv_sha256,
+            configuration_extraction_methods={
+                configuration_id: get_configuration(configuration_id).extraction_method
+                for configuration_id in selected
+            },
             input_bundle_fingerprint=prepared.bundle_fingerprint,
             start_timestamp_utc=started_at,
             completion_timestamp_utc=completed_at,
