@@ -1,0 +1,18 @@
+{
+  "case_count": 12,
+  "completed_candidates": [],
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "manifest_sha256": "065a628cae9960eff5d33fa5366fb8d007528d3e4c059ed737be663418e7091e",
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "run_id": "ablation-final-12cv-002",
+  "schema_version": "candidate_batch_checkpoint/1.0",
+  "updated_at_utc": "2026-12-02T08:48:57.981474Z"
+}

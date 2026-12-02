@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Clarissa Oktaviani, S.Kom.\r\n\r\nJakarta Barat, DKI Jakarta | [REDACTED_EMAIL] | [REDACTED_PHONE] | [github.com/clarissa-qa](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fclarissa-qa) | [linkedin.com/in/clarissaoktaviani](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fclarissaoktaviani)\r\n\r\nRingkasan Profesional\r\n\r\nLulusan baru S1 Ilmu Komputer dengan pengalaman magang selama 1 tahun sebagai Quality Assurance Engineer di perusahaan fintech dan e-commerce. Menguasai perancangan *Test Plan* dan *Test Case*, pengujian otomatis (*automated testing*) web dan API menggunakan Playwright, Cypress, dan Postman, serta pengujian beban (*performance testing*).\r\n\r\nPengalaman Kerja & Magang\r\n\r\n* QA Automation Engineer Intern — PT DANA Finansial Indonesia (Januari 2026 – Juni 2026)\r\n* Mengembangkan dan memelihara lebih dari 150 skrip *end-to-end automated testing* menggunakan Playwright (TypeScript) dan PyTest, meningkatkan cakupan regresi otomatis sebesar 45%.\r\n* Melakukan pengujian API RESTful secara otomatis menggunakan Postman/Newman yang terintegrasi ke dalam pipeline CI/CD GitLab.\r\n* Melakukan *debugging* log eror bersama tim developer dan mendokumentasikan laporan *bug* secara terstruktur di Jira.\r\n\r\n\r\n* Software Quality Assurance Intern (MSIB) — PT Shopee Internasional Indonesia (Agustus 2025 – Desember 2025)\r\n* Menyusun *Master Test Plan*, *Test Scenario*, dan *Test Case* untuk fitur keranjang belanja pada aplikasi web dan mobile.\r\n* Melaksanakan *integration testing*, *regression testing*, dan pengujian kompatibilitas lintas peramban (*platform compatibility*).\r\n\r\n\r\n\r\nProyek Pilihan\r\n\r\n* Framework Otomasi Pengujian E-Commerce Berbasis Page Object Model (Skripsi / Tugas Akhir, 2026): Merancang arsitektur pengujian otomatis menggunakan Cypress dan Cucumber (BDD) serta pengujian performa API menggunakan Apache JMeter.\r\n\r\nPendidikan & Sertifikasi\r\n\r\n* S1 Ilmu Komputer — Universitas Indonesia (IPK 3.85 / 4.00) | 2022 – 2026\r\n* Sertifikasi: ISTQB Certified Tester Foundation Level / CTFL (2026), Certified Software Quality Assurance (BNSP - SKKNI, 2025), Postman API Fundamentals Student Expert (2024).\r\n\r\nKeahlian Teknis\r\n\r\nPlaywright, Cypress, Selenium, PyTest, Postman, Newman, Apache JMeter, Jira, TestRail, SQL, Git, JavaScript/TypeScript, Python, BDD (Cucumber), CI/CD Integration.",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T08:48:57.210173Z",
+  "candidate_id": "A-QA_Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-QA_Engineer-1.txt",
+  "cv_sha256": "1ababeaaf71592e3cd5a59c70f0fca65adc149f05c571703db81d4d6115c8db2",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "03dca64db7fdae5c92fb9ffce3c644dfb53fdc4035956f54b301414cac07aa68",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

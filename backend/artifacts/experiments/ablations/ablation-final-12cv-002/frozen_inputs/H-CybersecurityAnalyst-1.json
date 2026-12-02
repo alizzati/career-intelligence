@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Terri Woodard\r\nContact Information:\r\n\r\n* [REDACTED_ADDRESS]\r\n* Phone: [Insert Phone Number]\r\n* Email: [Insert Email]\r\n* LinkedIn: [Insert LinkedIn Profile]\r\n\r\nProfessional Summary:\r\nHighly motivated and experienced Cybersecurity Analyst with 8+ years of experience in Risk Assessment, Penetration Testing, Network Security, SIEM, and Incident Response. Proven track record of identifying and mitigating security threats, improving security posture, and driving compliance initiatives. Possess strong technical skills, excellent communication skills, and a strong passion for staying up-to-date with the latest security trends and technologies.\r\n\r\nTechnical Summary:\r\n\r\n* Strong expertise in Risk Assessment, Penetration Testing, Network Security, SIEM, and Incident Response\r\n* Proficient in industry-standard tools such as Nmap, Metasploit, Nessus, Splunk, and ELK\r\n* Experience with cloud security, compliance, and regulatory frameworks (HIPAA, PCI-DSS, SOC 2)\r\n* Strong understanding of security protocols, including encryption, access control, and authentication\r\n* Excellent analytical and problem-solving skills, with ability to think critically and outside the box\r\n\r\nProfessional Experience:\r\n\r\n* Senior Cybersecurity Analyst, XYZ Corporation (2018-Present)\r\n+ Conducted risk assessments and penetration testing to identify vulnerabilities and prioritize remediation efforts\r\n+ Implemented and managed SIEM systems to detect and respond to security incidents\r\n+ Developed and maintained security policies, procedures, and standards to ensure compliance with regulatory requirements\r\n+ Collaborated with IT teams to implement security controls and reduce risk\r\n+ Provided security awareness training to employees and contractors\r\n* Cybersecurity Analyst, ABC Corporation (2015-2018)\r\n+ Conducted incident response and threat hunting activities to identify and contain security threats\r\n+ Developed and implemented security metrics and reporting to measure security posture\r\n+ Assisted in the development and implementation of security policies and procedures\r\n+ Conducted security research and analysis to stay current with emerging threats and technologies\r\n+ Collaborated with IT teams to implement security controls and reduce risk\r\n\r\nEducation:\r\n\r\n* Bachelor's Degree in Computer Science, [Insert University Name] (2010-2014)\r\n\r\nCertifications:\r\n\r\n* CompTIA Security+, [Insert Date]\r\n* CompTIA PenTest+, [Insert Date]\r\n* CISSP, [Insert Date]\r\n\r\nAchievements:\r\n\r\n* Recipient of the XYZ Corporation's 2020 Security Excellence Award, recognized for outstanding contributions to the company's security posture\r\n* Published author, published articles on security topics in industry publications (e.g. Cybersecurity Today, Information Security Magazine)\r\n* Presenter, presented on security topics at industry conferences (e.g. Black Hat, RSA Conference)\r\n\r\nSkills:\r\n\r\n* Risk Assessment\r\n* Penetration Testing\r\n* Network Security\r\n* SIEM\r\n* Incident Response\r\n* Cloud Security\r\n* Compliance\r\n* Regulatory Frameworks (HIPAA, PCI-DSS, SOC 2)\r\n* Industry-standard tools (Nmap, Metasploit, Nessus, Splunk, ELK)\r\n* Security protocols (encryption, access control, authentication)\r\n* Security awareness training\r\n* Security metrics and reporting\r\n* Security research and analysis\r\n\r\nReferences:\r\nAvailable upon request.",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T08:48:57.837838Z",
+  "candidate_id": "H-CybersecurityAnalyst-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "H-CybersecurityAnalyst-1.txt",
+  "cv_sha256": "1edcd53fcd476c4bd5e3d10df098f6f62a4f9da8224409e101671b9f4664dc4c",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "f04874de8abac9a606203d5f94da1a14fce1cad1ad2241ab2d6dcd43e3a2ab2e",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

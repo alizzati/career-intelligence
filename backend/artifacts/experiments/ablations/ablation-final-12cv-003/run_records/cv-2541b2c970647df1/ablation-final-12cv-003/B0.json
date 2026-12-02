@@ -1,0 +1,445 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-2541b2c970647df1",
+  "completion_timestamp_utc": "2026-12-02T09:53:13.751007Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 6433.780799998203,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "4c6408832529e97a54d644595dc27900a38f5d4a",
+  "git_diff_sha256": "3a741d9c594c375225e2beeaa463a3666db8c9123083d18b8a0d4f41336326db",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "2541b2c970647df137b831fddcc709d8d2277b52db82a2aba970292422101511",
+  "input_cv_fingerprint": "2541b2c970647df137b831fddcc709d8d2277b52db82a2aba970292422101511",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "c3967c08ff91764931a77fffc76ad1e12620a10b397eaf2efd309d86ff5c9b81"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-2541b2c970647df1",
+      "configuration_id": "B0",
+      "duration_ms": 3491.63,
+      "failure_type": null,
+      "logical_call_id": "05d8a95b3ada463f8b267c6012e65274",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-final-12cv-003",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "3b47b459aedd204f7ed79eb234a407f81a9c11b408c1ce6fdb0fba15f2531957"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-2541b2c970647df1",
+      "configuration_id": "B0",
+      "duration_ms": 2932.13,
+      "failure_type": null,
+      "logical_call_id": "73fb7296177d4723ad02d0700871d7af",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-final-12cv-003",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "e446a88e2e0ea9e7ba7d4086b590767623593bc07f89242dff354829be1eb7e0"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "2541b2c970647df137b831fddcc709d8d2277b52db82a2aba970292422101511",
+    "deprecated_bundle_fallback": false,
+    "independent_input_provenance": true,
+    "input_cv_sha256": "2541b2c970647df137b831fddcc709d8d2277b52db82a2aba970292422101511",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "c3967c08ff91764931a77fffc76ad1e12620a10b397eaf2efd309d86ff5c9b81",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_crosswalk"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "161",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C01",
+        "C02",
+        "C05",
+        "C08",
+        "C10",
+        "C04",
+        "C07",
+        "C06",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "2541b2c970647df137b831fddcc709d8d2277b52db82a2aba970292422101511",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has 1 year of hands-on experience as a Full-Stack Software Engineer intern working with Next.js, Node.js, Express, React, and PostgreSQL, perfectly matching the requirements of a Full-Stack Software Engineer."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate has extensive backend experience building REST APIs, managing PostgreSQL databases with Prisma ORM, and working with Node.js, Express, and FastAPI."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate possesses strong frontend development skills including React.js, Next.js, Tailwind CSS, and experience with UI implementation and performance optimization."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has solid database management skills using PostgreSQL, schema design, query optimization, caching with Redis, and containerization using Docker."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate holds an AWS Certified Developer – Associate certification, uses Docker, Git, and has experience with deployment cloud environments and performance optimization."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has practical experience implementing unit testing and integration testing using Jest and Playwright with high code coverage."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has a strong computer science background, Python skills, and experience building analytic dashboards, which are useful for data analysis."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate knows Python and has a strong foundation in data structures and algorithms, though lacking deep machine learning frameworks."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate has a Computer Science degree (S.Kom) and Python proficiency, but lacks specialized statistical modeling and data science tooling experience."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate has a general software engineering background with web security exposure, but lacks specialized cybersecurity analysis or penetration testing experience."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "Python",
+          "React.js",
+          "Next.js",
+          "Node.js",
+          "Express.js",
+          "FastAPI",
+          "PostgreSQL",
+          "Prisma ORM",
+          "Redis",
+          "Tailwind CSS",
+          "Docker",
+          "Git",
+          "Jest",
+          "Playwright",
+          "Data Structures & Algorithms"
+        ],
+        "career_id": "C03",
+        "career_name": "Full-Stack Software Engineer",
+        "evidence_or_explanation": "The candidate strongly matches the Full-Stack Software Engineer role with demonstrated proficiency in TypeScript, React.js, Node.js, PostgreSQL, and Git through internships and projects. Minor gaps include advanced CI/CD pipelines and formal large-scale system design, though foundational experience is present.",
+        "expected_skills": [
+          "TypeScript",
+          "React.js",
+          "Node.js",
+          "PostgreSQL",
+          "RESTful API Architecture",
+          "Git",
+          "CI/CD",
+          "System Design"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "TypeScript",
+          "React.js",
+          "Node.js",
+          "PostgreSQL",
+          "Git"
+        ],
+        "missing_or_insufficient_skills": [
+          "CI/CD",
+          "System Design"
+        ],
+        "unmatched_user_claims": [
+          "Python",
+          "Next.js",
+          "Express.js",
+          "FastAPI",
+          "Prisma ORM",
+          "Redis",
+          "Tailwind CSS",
+          "Docker",
+          "Jest",
+          "Playwright",
+          "Data Structures & Algorithms"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "c3967c08ff91764931a77fffc76ad1e12620a10b397eaf2efd309d86ff5c9b81"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has 1 year of hands-on experience as a Full-Stack Software Engineer intern working with Next.js, Node.js, Express, React, and PostgreSQL, perfectly matching the requirements of a Full-Stack Software Engineer."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate has extensive backend experience building REST APIs, managing PostgreSQL databases with Prisma ORM, and working with Node.js, Express, and FastAPI."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate possesses strong frontend development skills including React.js, Next.js, Tailwind CSS, and experience with UI implementation and performance optimization."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has solid database management skills using PostgreSQL, schema design, query optimization, caching with Redis, and containerization using Docker."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate holds an AWS Certified Developer – Associate certification, uses Docker, Git, and has experience with deployment cloud environments and performance optimization."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has practical experience implementing unit testing and integration testing using Jest and Playwright with high code coverage."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has a strong computer science background, Python skills, and experience building analytic dashboards, which are useful for data analysis."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate knows Python and has a strong foundation in data structures and algorithms, though lacking deep machine learning frameworks."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate has a Computer Science degree (S.Kom) and Python proficiency, but lacks specialized statistical modeling and data science tooling experience."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate has a general software engineering background with web security exposure, but lacks specialized cybersecurity analysis or penetration testing experience."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 161,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\ablations\\ablation-final-12cv-003\\run_records\\cv-2541b2c970647df1\\ablation-final-12cv-003\\B0.json",
+  "redacted_cv_sha256": "c3967c08ff91764931a77fffc76ad1e12620a10b397eaf2efd309d86ff5c9b81",
+  "revision_count": 0,
+  "run_id": "ablation-final-12cv-003",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "5033cf8dcca2f26545d8fad216a0bc6e7745721070907badb4669152d5899c36",
+  "start_timestamp_utc": "2026-12-02T09:53:07.317257Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

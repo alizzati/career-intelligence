@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "* Nama Lengkap: Putri Lestari\r\n* Lokasi: Medan, Sumatra Utara\r\n* Kontak: [REDACTED_EMAIL] | [REDACTED_PHONE] | [linkedin.com/in/putrilestari-si](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fputrilestari-si)\r\n\r\nRingkasan Profesional\r\nMahasiswa Tingkat Akhir S1 Sistem Informasi Universitas Sumatera Utara (Semester 8) yang sedang menyelesaikan tugas akhir di bidang *Business Intelligence*. Aktif dalam asisten laboratorium basis data dan proyek analitik kampus.\r\n\r\nRingkasan Keahlian (Skills Summary)\r\n\r\n* Verified / Project-Linked Skills: Data Preparation, Data Visualization, Dashboard Development.\r\n* Claim-Only Skills: Data Analysis, Database Management.\r\n* Missing Skills: Statistical Analysis, Analytical Reporting, Data Interpretation, Data Collection.\r\n\r\nPengalaman & Proyek Akademik (Evidence-Linked Experience)\r\n\r\n* Asisten Laboratorium Basis Data — Universitas Sumatera Utara (2023 – 2024)\r\n* Dashboard Development & Data Visualization: Membimbing 60+ mahasiswa dalam merancang dashboard Google Looker Studio untuk data simulasi penjualan ritel.\r\n* Data Preparation: Mengajarkan teknik pembersihan data *null value* dan agregasi SQL dasar.\r\n\r\n* Proyek Tugas Akhir (On-Going): Perancangan Dashboard Visualisasi Performa Akademik Mahasiswa Berbasis Looker Studio di Fasilkom-TI USU.\r\n\r\n\r\nPendidikan & Sertifikasi\r\n\r\n* S1 Sistem Informasi — Universitas Sumatera Utara (IPK 3.72 / 4.00) | 2021 – Sekarang (Target Lulus 2025)\r\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T09:43:13.001460Z",
+  "candidate_id": "A-Data_Analyst-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Data_Analyst-1.txt",
+  "cv_sha256": "51a538c289fdff189894f2f93ab062f2efad105f4e720756f75da76ced554675",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "278b62ecd9959a2cec4d6b18d5c2e7bea4259edccb86a247db134acc6fb43067",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

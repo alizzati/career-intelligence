@@ -1,0 +1,35 @@
+Daffa Alfarizi, S.Kom.
+
+Jakarta Selatan, DKI Jakarta | daffa.alfarizi@email.com | +62 812-5566-7788 | [github.com/daffaalfarizi-fs](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdaffaalfarizi-fs) | [linkedin.com/in/daffaalfarizi](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fdaffaalfarizi)
+
+Ringkasan Profesional
+
+Lulusan baru S1 Ilmu Komputer dengan pengalaman magang selama 1 tahun sebagai Full-Stack Software Engineer. Menguasai pengembangan aplikasi web *end-to-end* menggunakan TypeScript, React.js, Next.js, Node.js, dan PostgreSQL. Terampil dalam merancang arsitektur RESTful API, pemodelan basis data relasional, optimasi performa web, serta pengujian perangkat lunak otomatis.
+
+Pengalaman Kerja & Magang
+
+* Full-Stack Software Engineer Intern — PT Traveloka Teknologi Indonesia (Januari 2026 – Juni 2026)
+* Merancang dan membangun fitur manajemen pemesanan korporat menggunakan Next.js (frontend) dan Node.js/Express (backend) dengan arsitektur berbasis OOP dan modular.
+* Merancang skema basis data PostgreSQL (*database design*) dan mengoptimalkan kueri SQL melalui Prisma ORM, berhasil menurunkan waktu respons API sebesar 35%.
+* Mengimplementasikan *unit testing* dan *integration testing* menggunakan Jest dan Playwright dengan *code coverage* 85%, serta aktif melakukan *code review* harian.
+
+
+* Full-Stack Web Developer Intern (MSIB) — PT Mandiri Digital Inovasi (Agustus 2025 – Desember 2025)
+* Mengembangkan antarmuka dashboard analitik responsif (*UI implementation* & *platform compatibility*) menggunakan React.js dan Tailwind CSS.
+* Melakukan *web performance optimization* (*lazy loading* & *caching* Redis) serta *debugging* isu produksi pada layanan REST API.
+
+
+
+Proyek Pilihan
+
+* EduConnect LMS Platform (Skripsi / Tugas Akhir, 2026): Membangun sistem manajemen pembelajaran berskala penuh menggunakan Next.js, FastAPI (Python), PostgreSQL, dan Docker dengan penerapan struktur data dan algoritma pencarian efisien.
+* TemuUsaha UMKM Marketplace (Finalis GEMASTIK Divisi Pengembangan Perangkat Lunak, 2025): Mengembangkan aplikasi web marketplace dari perancangan basis data hingga antarmuka responsif dan deployment cloud.
+
+Pendidikan & Sertifikasi
+
+* S1 Ilmu Komputer — Universitas Indonesia (IPK 3.86 / 4.00) | 2022 – 2026
+* Sertifikasi: Meta Full-Stack Engineer Certificate (Coursera, 2025), AWS Certified Developer – Associate (2026), Certified Web Developer (BNSP - SKKNI, 2025).
+
+Keahlian Teknis
+
+TypeScript, JavaScript (ES6+), Python, React.js, Next.js, Node.js, Express.js, FastAPI, PostgreSQL, Prisma ORM, Redis, Tailwind CSS, Docker, Git, Jest, Playwright, Data Structures & Algorithms.

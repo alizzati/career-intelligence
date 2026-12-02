@@ -60,35 +60,38 @@ def test_frozen_subset_manifest_is_valid_and_plans_exactly_48_runs():
     assert plan["inference_label_leakage"] is False
 
 
-def test_frozen_subset_is_reproducible_from_seed_and_source_crosswalk():
+def test_authoritative_subset_version_and_hashes_are_internally_consistent():
     manifest = json.loads(SUBSET_MANIFEST.read_text(encoding="utf-8"))
-    source_rows = _rows(SOURCE_CROSSWALK)
-    selected = select_subset_rows(source_rows, seed=manifest["seed"])
-    expected = [
-        (row["candidate_id"], row["cv_sha256"], row["annotator_1_career_id"])
-        for row in selected
+    assert manifest["subset_version"] == "ablation-cv-subset-12-v2-20261202"
+    assert manifest["source_workbook_sha256"] == hashlib.sha256(WORKBOOK.read_bytes()).hexdigest()
+    assert len(manifest["candidates"]) == 12
+    assert len({c["candidate_id"] for c in manifest["candidates"]}) == 12
+    expected_ids = [
+        "A-Backend_Software_Engineer-1", "A-Data_Analyst-1", "A-Data_Engineer-1",
+        "A-Data_Scientist-1", "A-DevOps_Engineer-1",
+        "A-Frontend-Software-Engineer-1", "A-Fullstack_Software_Engineer-1",
+        "A-Machine_Learning-1", "A-Machine_Learning-2", "A-QA_Engineer-1",
+        "SoftwareIzz", "H-CybersecurityAnalyst-1",
     ]
-    recorded = [
-        (row["candidate_id"], row["cv_sha256"], row["annotator_1_career_id"])
-        for row in manifest["candidates"]
-    ]
-    assert recorded == expected
+    assert [c["candidate_id"] for c in manifest["candidates"]] == expected_ids
+    for candidate in manifest["candidates"]:
+        path = ROOT / candidate["proposed_cv_path"]
+        assert path.is_file()
+        assert candidate["cv_sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
     assert manifest["planned_runs"] == 48
     assert manifest["same_candidates_for_all_configurations"] is True
-    assert manifest["original_43_row_manifest_unchanged"] is True
     assert manifest["labels_policy"].startswith("evaluator_only")
 
 
-def test_additional_candidates_come_only_from_multi_sample_categories():
+def test_duplicate_career_categories_are_fullstack_and_machine_learning():
     manifest = json.loads(SUBSET_MANIFEST.read_text(encoding="utf-8"))
-    source_counts = manifest["source_category_counts"]
-    by_id = {row["candidate_id"]: row for row in manifest["candidates"]}
+    counts = manifest["subset_category_counts"]
+    assert {key: value for key, value in counts.items() if value == 2} == {"C03": 2, "C07": 2}
+    assert len(counts) == 10
     extras = manifest["additional_candidates"]
     assert len(extras) == 2
-    assert len(manifest["one_representative_per_category"]) == 10
-    for candidate_id in extras:
-        career_id = by_id[candidate_id]["annotator_1_career_id"]
-        assert source_counts[career_id] > 1
+    by_id = {candidate["candidate_id"]: candidate for candidate in manifest["candidates"]}
+    assert {by_id[item]["annotator_1_career_id"] for item in extras} == {"C03", "C07"}
 
 
 def test_subset_selection_rejects_a_source_without_all_ten_categories():

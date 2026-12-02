@@ -1,0 +1,35 @@
+Arif Budiman, S.Kom.
+
+Jakarta Selatan, DKI Jakarta | arif.budiman@email.com | +62 812-3344-5566 | [github.com/arifbudiman-ops](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Farifbudiman-ops) | [linkedin.com/in/arifbudiman-devops](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Farifbudiman-devops)
+
+Ringkasan Profesional
+
+Lulusan baru S1 Teknik Informatika dengan pengalaman magang selama 1 tahun di bidang DevOps dan Cloud Engineering. Memiliki keahlian praktis dalam merancang pipeline CI/CD otomatis, manajemen kontainer menggunakan Docker dan Kubernetes, serta pengelolaan infrastruktur cloud berbasis Infrastructure-as-Code (Terraform) di AWS.
+
+Pengalaman Kerja & Magang
+
+* DevOps Engineer Intern — PT Blibli Digital Nusantara (Januari 2026 – Juni 2026)
+* Merancang dan memelihara pipeline CI/CD menggunakan GitHub Actions dan Jenkins untuk 8 layanan mikro, memangkas waktu deployment dari 25 menit menjadi 6 menit.
+* Mengelola orkestrasi kontainer pada kluster AWS EKS (Kubernetes) serta melakukan *environment configuration* untuk tahap *staging* dan *production*.
+* Mengimplementasikan *application monitoring* dan *logging* terpusat menggunakan Prometheus, Grafana, dan ELK Stack untuk mendeteksi anomali latensi secara *real-time*.
+
+
+* Cloud Infrastructure Intern (MSIB) — PT Telkom Sigma (Agustus 2025 – Desember 2025)
+* Mengotomatisasi penyediaan server virtual (EC2), jaringan (VPC), dan penyimpanan (S3) di AWS menggunakan Terraform (*Infrastructure as Code*).
+* Melakukan *debugging* kegagalan skrip deployment Bash/Python dan memastikan keamanan akses IAM serta konfigurasi SSL/TLS.
+
+
+
+Proyek Pilihan
+
+* AutoScale Microservices Deployment (Skripsi / Tugas Akhir, 2026): Membangun arsitektur *auto-scaling* berbasis Kubernetes Horizontal Pod Autoscaler (HPA) dengan pengujian beban otomatis menggunakan k6 dan pemantauan metrik Grafana.
+* Self-Hosted GitOps Pipeline (2025): Mengimplementasikan alur Continuous Delivery menggunakan ArgoCD dan Docker Compose pada server Linux Ubuntu.
+
+Pendidikan & Sertifikasi
+
+* S1 Teknik Informatika — Institut Teknologi Sepuluh Nopember (IPK 3.81 / 4.00) | 2022 – 2026
+* Sertifikasi: AWS Certified SysOps Administrator – Associate (2026), Certified Kubernetes Application Developer / CKAD (2025), HashiCorp Certified: Terraform Associate (2025).
+
+Keahlian Teknis
+
+Linux (Ubuntu/CentOS), Docker, Kubernetes, AWS (EC2, EKS, S3, RDS, IAM), Terraform, GitHub Actions, Jenkins, ArgoCD, Prometheus, Grafana, Nginx, Bash Scripting, Python, Git.

@@ -1,0 +1,33 @@
+Naufal Hakim, S.Kom.
+
+Jakarta Selatan, DKI Jakarta | naufal.hakim@email.com | +62 812-4455-8899 | [github.com/naufalhakim-fe](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fnaufalhakim-fe) | [linkedin.com/in/naufalhakim](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fnaufalhakim)
+
+Ringkasan Profesional
+
+Lulusan baru S1 Ilmu Komputer dengan pengalaman magang selama 1 tahun sebagai Frontend Engineer Intern dan pemenang kompetisi pengembangan web nasional. Memiliki keahlian kuat dalam membangun antarmuka aplikasi web modern menggunakan React.js, Next.js, dan TypeScript, serta berfokus pada optimasi performa web dan pengujian komponen otomatis.
+
+Pengalaman Kerja & Magang
+
+* Frontend Engineer Intern — PT Tokopedia Digital (Januari 2026 – Juni 2026)
+* Mengembangkan komponen antarmuka fitur promo interaktif menggunakan React.js, TypeScript, dan Tailwind CSS yang diakses oleh ratusan ribu pengguna.
+* Melakukan *web performance optimization* melalui teknik *code-splitting* dan *lazy loading*, berhasil meningkatkan skor Google Lighthouse dari 68 menjadi 91.
+* Menulis unit test dan integration test menggunakan Jest dan React Testing Library dengan tingkat *code coverage* 85%, serta aktif berpartisipasi dalam *code review* mingguan.
+
+
+* Web Developer Intern (MSIB) — PT Telkom Indonesia (Agustus 2025 – Desember 2025)
+* Mengimplementasikan *user interface* dashboard pemantauan jaringan berbasis Next.js dan memastikan *platform compatibility* di berbagai browser (Chrome, Safari, Firefox) serta perangkat seluler.
+* Melakukan *debugging* dan *software maintenance* pada modul antarmuka portal internal.
+
+
+Proyek Pilihan
+* CampusEvent Hub (Skripsi / Tugas Akhir, 2026): Membangun platform manajemen acara kampus menggunakan arsitektur komponen terstruktur (OOP & modular design) dengan React, Vite, dan Sentry untuk *application monitoring* eror runtime.
+* FinTrack UI Kit (Juara 2 Web Design & Dev Competition, 2025): Merancang dan mengodekan pustaka komponen UI responsif menggunakan Storybook dan CSS Modules.
+
+
+Pendidikan & Sertifikasi
+* S1 Ilmu Komputer — Universitas Indonesia (IPK 3.84 / 4.00) | 2022 – 2026
+* Sertifikasi: Meta Front-End Developer Professional Certificate (Coursera, 2025), Junior Web Developer (BNSP - SKKNI, 2025), Dicoding Menjadi Front-End Web Developer Expert (2024).
+
+
+Keahlian Teknis
+JavaScript (ES6+), TypeScript, React.js, Next.js, HTML5, CSS3, Tailwind CSS, Redux Toolkit, Jest, React Testing Library, Git, Vite, Sentry, Algorithm & Data Structures.

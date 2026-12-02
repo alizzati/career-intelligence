@@ -1543,17 +1543,17 @@ def _isolated_user_scope(engine: Any, candidate: CandidateInput, run_id: str):
             if ok:
                 observability.status = "success"
                 observability.verified = True
-                return
-            observability.status = "failed"
-            observability.verified = False
-            observability.error_type = _safe_cleanup_error_type()
-            remaining = details.get("remaining") if isinstance(details, dict) else "unknown"
-            cleanup_error = BatchSafetyError(
-                "synthetic user cleanup could not be verified "
-                f"(error_type={observability.error_type}; remaining={remaining})"
-            )
-            setattr(cleanup_error, "cleanup_observability", observability.to_fields())
-            raise cleanup_error
+            else:
+                observability.status = "failed"
+                observability.verified = False
+                observability.error_type = _safe_cleanup_error_type()
+                remaining = details.get("remaining") if isinstance(details, dict) else "unknown"
+                cleanup_error = BatchSafetyError(
+                    "synthetic user cleanup could not be verified "
+                    f"(error_type={observability.error_type}; remaining={remaining})"
+                )
+                setattr(cleanup_error, "cleanup_observability", observability.to_fields())
+                raise cleanup_error
 
     return _CleanupObservedScope(scope(), observability)
 

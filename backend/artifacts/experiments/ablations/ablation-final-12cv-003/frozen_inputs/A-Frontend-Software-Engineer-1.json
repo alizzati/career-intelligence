@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Naufal Hakim, S.Kom.\r\n\r\nJakarta Selatan, DKI Jakarta | [REDACTED_EMAIL] | [REDACTED_PHONE] | [github.com/naufalhakim-fe](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fnaufalhakim-fe) | [linkedin.com/in/naufalhakim](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fnaufalhakim)\r\n\r\nRingkasan Profesional\r\n\r\nLulusan baru S1 Ilmu Komputer dengan pengalaman magang selama 1 tahun sebagai Frontend Engineer Intern dan pemenang kompetisi pengembangan web nasional. Memiliki keahlian kuat dalam membangun antarmuka aplikasi web modern menggunakan React.js, Next.js, dan TypeScript, serta berfokus pada optimasi performa web dan pengujian komponen otomatis.\r\n\r\nPengalaman Kerja & Magang\r\n\r\n* Frontend Engineer Intern — PT Tokopedia Digital (Januari 2026 – Juni 2026)\r\n* Mengembangkan komponen antarmuka fitur promo interaktif menggunakan React.js, TypeScript, dan Tailwind CSS yang diakses oleh ratusan ribu pengguna.\r\n* Melakukan *web performance optimization* melalui teknik *code-splitting* dan *lazy loading*, berhasil meningkatkan skor Google Lighthouse dari 68 menjadi 91.\r\n* Menulis unit test dan integration test menggunakan Jest dan React Testing Library dengan tingkat *code coverage* 85%, serta aktif berpartisipasi dalam *code review* mingguan.\r\n\r\n\r\n* Web Developer Intern (MSIB) — PT Telkom Indonesia (Agustus 2025 – Desember 2025)\r\n* Mengimplementasikan *user interface* dashboard pemantauan jaringan berbasis Next.js dan memastikan *platform compatibility* di berbagai browser (Chrome, Safari, Firefox) serta perangkat seluler.\r\n* Melakukan *debugging* dan *software maintenance* pada modul antarmuka portal internal.\r\n\r\n\r\nProyek Pilihan\r\n* CampusEvent Hub (Skripsi / Tugas Akhir, 2026): Membangun platform manajemen acara kampus menggunakan arsitektur komponen terstruktur (OOP & modular design) dengan React, Vite, dan Sentry untuk *application monitoring* eror runtime.\r\n* FinTrack UI Kit (Juara 2 Web Design & Dev Competition, 2025): Merancang dan mengodekan pustaka komponen UI responsif menggunakan Storybook dan CSS Modules.\r\n\r\n\r\nPendidikan & Sertifikasi\r\n* S1 Ilmu Komputer — Universitas Indonesia (IPK 3.84 / 4.00) | 2022 – 2026\r\n* Sertifikasi: Meta Front-End Developer Professional Certificate (Coursera, 2025), Junior Web Developer (BNSP - SKKNI, 2025), Dicoding Menjadi Front-End Web Developer Expert (2024).\r\n\r\n\r\nKeahlian Teknis\r\nJavaScript (ES6+), TypeScript, React.js, Next.js, HTML5, CSS3, Tailwind CSS, Redux Toolkit, Jest, React Testing Library, Git, Vite, Sentry, Algorithm & Data Structures.\r\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T09:50:22.528242Z",
+  "candidate_id": "A-Frontend-Software-Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Frontend-Software-Engineer-1.txt",
+  "cv_sha256": "2bde4c264ff3068947484e90df75bcc7eb637e6de3676d47748026a7e909e066",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "c6a12169dd933714de06ae3b94634416e32f658b129ab6bcc5a3e047cb53b000",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

@@ -1,0 +1,34 @@
+Kevin Wijaya, S.Kom.
+
+Jakarta Pusat, DKI Jakarta | kevin.wijaya@email.com | +62 811-8899-0011 | [github.com/kevinwijaya-de](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fkevinwijaya-de) | [linkedin.com/in/kevinwijaya](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fkevinwijaya)
+
+Ringkasan Profesional
+
+Lulusan baru S1 Teknik Informatika dengan pengalaman magang intensif sebagai Data Engineer di perusahaan e-commerce dan teknologi finansial. Memiliki keahlian praktis dalam membangun ETL/ELT pipeline terotomatisasi, pemodelan *data warehouse* di lingkungan cloud (GCP/AWS), serta optimasi kueri basis data berskala besar.
+
+Pengalaman Kerja & Magang
+
+* Data Engineer Intern — PT GoTo Finansial (Januari 2026 – Juni 2026)
+* Merancang dan mengorkestrasi pipeline *data integration* harian menggunakan Apache Airflow dan Python untuk menarik jutaan baris log transaksi ke Google BigQuery (*data warehousing*).
+* Melakukan *data modeling* (Star Schema) dan *database design* guna mendukung kebutuhan tim analis bisnis.
+* Mengimplementasikan pengecekan kualitas data otomatis (*data quality management*) menggunakan pustaka Great Expectations dan mengoptimalkan *partitioning* tabel BigQuery (*performance optimization*), menekan biaya kueri sebesar 25%.
+
+
+* Junior Data Platform Intern — PT Bukalapak Digital (Juli 2025 – Desember 2025)
+* Mengelola penyimpanan objek di AWS S3 (*data storage management*), melakukan pembersihan serta transformasi data mentah (*data preparation*), dan memelihara *infrastructure-as-code* dasar menggunakan Docker.
+
+
+
+Proyek Pilihan
+
+* Real-Time Clickstream Pipeline (Skripsi / Tugas Akhir, 2026): Membangun arsitektur *big data engineering* menggunakan Apache Kafka dan Apache Spark Streaming untuk memproses simulasi aliran klik pengguna ke PostgreSQL secara *real-time*.
+
+Pendidikan & Sertifikasi
+
+* S1 Teknik Informatika — Institut Teknologi Bandung (IPK 3.81 / 4.00) | 2022 – 2026
+* Sertifikasi: Google Cloud Certified: Associate Cloud Engineer (2025), Databricks Certified Data Engineer Associate (2026), AWS Academy Data Engineering Graduate (2025).
+
+Keahlian Teknis
+
+Python, SQL, Apache Airflow, Apache Spark, Kafka, Google BigQuery, AWS (S3, Redshift), PostgreSQL, Docker, dbt, Git, Data Architecture, Data Analysis.
+

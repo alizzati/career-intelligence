@@ -719,6 +719,35 @@ def test_isolated_user_scope_records_verified_cleanup_success(tmp_path, monkeypa
     assert cleanup["cleanup_run_id"] == "unit-run"
 
 
+def test_isolated_user_scope_preserves_workflow_exception_after_verified_cleanup(
+    tmp_path, monkeypatch
+):
+    from app.services import user_service as us
+    from scripts import manual_validation
+
+    monkeypatch.setattr(
+        us, "create_user",
+        lambda email, full_name: SimpleNamespace(user_id=4242),
+    )
+    monkeypatch.setattr(
+        manual_validation, "_cleanup_synthetic_user",
+        lambda engine, user_id: (True, {"remaining": 0}),
+    )
+    scope = batch._isolated_user_scope(object(), _temp_candidate(tmp_path), "unit-run")
+
+    with pytest.raises(RuntimeError, match="workflow failed"):
+        with scope as user_id:
+            assert user_id == 4242
+            raise RuntimeError("workflow failed")
+
+    cleanup = scope.cleanup_observability.to_fields()
+    assert cleanup["cleanup_status"] == "success"
+    assert cleanup["cleanup_verified"] is True
+    assert cleanup["cleanup_error_type"] is None
+    assert cleanup["cleanup_completed_at"].endswith("Z")
+    assert cleanup["cleanup_run_id"] == "unit-run"
+
+
 def test_isolated_user_scope_records_failed_cleanup_without_suppressing_it(tmp_path, monkeypatch):
     from app.services import user_service as us
     from scripts import manual_validation

@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Fadhil Akbar, S.Kom. \nJakarta Pusat, DKI Jakarta | [REDACTED_EMAIL] | [REDACTED_PHONE] | github.com/fadhilakbar-ml | \nlinkedin.com/in/fadhilakbar-mle \nRingkasan Profesional \nLulusan baru S1 Ilmu Komputer dengan pengalaman magang selama 1 tahun di bidang Machine Learning Engineering \ndan MLOps. Berfokus pada rekayasa perangkat lunak untuk sistem AI, pembangunan ML pipeline otomatis, optimasi \ninferensi model (model optimization), serta penyajian model skala produksi (model serving & monitoring). \nPengalaman Kerja & Magang \n• \nMachine Learning Engineer Intern — PT Bukalapak Digital Nusantara (Januari 2026 – Juni 2026) \no \nMerancang arsitektur sistem ML (ML system architecture) dan membangun ML pipeline engineering \notomatis menggunakan Kubeflow dan MLflow untuk sistem rekomendasi produk. \no \nMelakukan model optimization (kuantisasi ONNX dan TensorRT) yang mempercepat latensi model \nserving pada REST/gRPC API (FastAPI & Triton Server) sebesar 40%. \no \nMengimplementasikan model monitoring dan mekanisme model retraining otomatis menggunakan \nPrometheus dan Airflow untuk mendeteksi data drift. \n• \nAI & Data Pipeline Intern (MSIB) — PT Kata.ai Indonesia (Agustus 2025 – Desember 2025) \no \nMembangun data pipeline engineering dan data integration untuk pemrosesan data cleaning, data \npreparation, dan data validation korpus teks bahasa Indonesia. \no \nMelakukan programming berbasis Python terstruktur (software architecture), feature engineering, serta \nmodel deployment menggunakan Docker dan AWS SageMaker. \nProyek Pilihan \n• \nReal-Time Edge Object Detection System (Skripsi / Tugas Akhir, 2026): Mengoptimalkan arsitektur YOLOv8 \n(model optimization & model evaluation) untuk deteksi kendaraan secara real-time pada perangkat terbatas. \nPendidikan & Sertifikasi \n• \nS1 Ilmu Komputer — Universitas Indonesia (IPK 3.85 / 4.00) | 2022 – 2026 \n• \nSertifikasi: AWS Certified Machine Learning – Specialty (2026), Google Cloud Professional Machine Learning \nEngineer (2025), DeepLearning.AI Machine Learning Engineering for Production / MLOps Specialization (2025). \nKeahlian Teknis \nPython, C++, PyTorch, TensorFlow, ONNX, FastAPI, Docker, Kubernetes, MLflow, Kubeflow, Apache Airflow, AWS \nSageMaker, Git, Prometheus, Data Analysis, Model Maintenance. \n \n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T08:48:56.383126Z",
+  "candidate_id": "A-Machine_Learning-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Machine_Learning-1.pdf",
+  "cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

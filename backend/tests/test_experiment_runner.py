@@ -932,3 +932,48 @@ def test_raw_run_diagnostics_include_normalization_candidates_without_claim_text
     assert diagnostic["outcome"] == "unmatched"
     assert diagnostic["fuzzy_candidates"][0]["similarity"] == 0.31
     assert "Sensitive user phrase" not in json.dumps(output)
+
+
+# Regression: the original-CV fingerprint validation in _prepare() must not
+# depend on a missing stdlib import.  These tests exercise the real
+# run_case() -> _prepare() path that failed with NameError in ablation-final-12cv-002.
+def test_run_case_accepts_valid_original_cv_sha256(tmp_path):
+    runner, _, _ = make_runner(tmp_path)
+    valid_sha = "a1" * 32  # 64 lowercase hex characters
+
+    result = runner.run_case(
+        case_id="case-fingerprint",
+        run_id="run-fingerprint-valid",
+        cv_text="Redacted CV: Python used in a project.",
+        original_cv_sha256=valid_sha,
+        user_id=101,
+        configurations=["B0"],
+    )
+
+    record = result.records[0]
+    assert record.execution_status == "success"
+    assert record.original_cv_sha256 == valid_sha
+    assert record.input_cv_fingerprint == valid_sha
+
+
+@pytest.mark.parametrize(
+    "invalid_sha",
+    [
+        "A1" * 32,          # uppercase hex is not canonical
+        "a1" * 31,          # 62 characters
+        "g1" * 32,          # non-hex characters
+        12345,              # not a string
+    ],
+)
+def test_run_case_rejects_invalid_original_cv_sha256(tmp_path, invalid_sha):
+    runner, _, _ = make_runner(tmp_path)
+
+    with pytest.raises(SharedInputError, match="lowercase 64-character SHA-256"):
+        runner.run_case(
+            case_id="case-fingerprint",
+            run_id="run-fingerprint-invalid",
+            cv_text="Redacted CV: Python used in a project.",
+            original_cv_sha256=invalid_sha,
+            user_id=101,
+            configurations=["B0"],
+        )

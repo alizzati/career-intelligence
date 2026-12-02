@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Daffa Alfarizi, S.Kom.\r\n\r\nJakarta Selatan, DKI Jakarta | [REDACTED_EMAIL] | [REDACTED_PHONE] | [github.com/daffaalfarizi-fs](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdaffaalfarizi-fs) | [linkedin.com/in/daffaalfarizi](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fdaffaalfarizi)\r\n\r\nRingkasan Profesional\r\n\r\nLulusan baru S1 Ilmu Komputer dengan pengalaman magang selama 1 tahun sebagai Full-Stack Software Engineer. Menguasai pengembangan aplikasi web *end-to-end* menggunakan TypeScript, React.js, Next.js, Node.js, dan PostgreSQL. Terampil dalam merancang arsitektur RESTful API, pemodelan basis data relasional, optimasi performa web, serta pengujian perangkat lunak otomatis.\r\n\r\nPengalaman Kerja & Magang\r\n\r\n* Full-Stack Software Engineer Intern — PT Traveloka Teknologi Indonesia (Januari 2026 – Juni 2026)\r\n* Merancang dan membangun fitur manajemen pemesanan korporat menggunakan Next.js (frontend) dan Node.js/Express (backend) dengan arsitektur berbasis OOP dan modular.\r\n* Merancang skema basis data PostgreSQL (*database design*) dan mengoptimalkan kueri SQL melalui Prisma ORM, berhasil menurunkan waktu respons API sebesar 35%.\r\n* Mengimplementasikan *unit testing* dan *integration testing* menggunakan Jest dan Playwright dengan *code coverage* 85%, serta aktif melakukan *code review* harian.\r\n\r\n\r\n* Full-Stack Web Developer Intern (MSIB) — PT Mandiri Digital Inovasi (Agustus 2025 – Desember 2025)\r\n* Mengembangkan antarmuka dashboard analitik responsif (*UI implementation* & *platform compatibility*) menggunakan React.js dan Tailwind CSS.\r\n* Melakukan *web performance optimization* (*lazy loading* & *caching* Redis) serta *debugging* isu produksi pada layanan REST API.\r\n\r\n\r\n\r\nProyek Pilihan\r\n\r\n* EduConnect LMS Platform (Skripsi / Tugas Akhir, 2026): Membangun sistem manajemen pembelajaran berskala penuh menggunakan Next.js, FastAPI (Python), PostgreSQL, dan Docker dengan penerapan struktur data dan algoritma pencarian efisien.\r\n* TemuUsaha UMKM Marketplace (Finalis GEMASTIK Divisi Pengembangan Perangkat Lunak, 2025): Mengembangkan aplikasi web marketplace dari perancangan basis data hingga antarmuka responsif dan deployment cloud.\r\n\r\nPendidikan & Sertifikasi\r\n\r\n* S1 Ilmu Komputer — Universitas Indonesia (IPK 3.86 / 4.00) | 2022 – 2026\r\n* Sertifikasi: Meta Full-Stack Engineer Certificate (Coursera, 2025), AWS Certified Developer – Associate (2026), Certified Web Developer (BNSP - SKKNI, 2025).\r\n\r\nKeahlian Teknis\r\n\r\nTypeScript, JavaScript (ES6+), Python, React.js, Next.js, Node.js, Express.js, FastAPI, PostgreSQL, Prisma ORM, Redis, Tailwind CSS, Docker, Git, Jest, Playwright, Data Structures & Algorithms.",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T09:53:02.578977Z",
+  "candidate_id": "A-Fullstack_Software_Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Fullstack_Software_Engineer-1.txt",
+  "cv_sha256": "2541b2c970647df137b831fddcc709d8d2277b52db82a2aba970292422101511",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "c3967c08ff91764931a77fffc76ad1e12620a10b397eaf2efd309d86ff5c9b81",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

@@ -257,11 +257,11 @@ export const DeterministicVerificationSummary = ({
   const passed = status === "PASS";
   return (
     <div className={`alert alert-${passed ? "ok" : "bad"}`} role="status">
-      {/* <Icon name={passed ? "check" : "alert"} className="alert-icon" /> */}
-      {/* <div className="alert-body"> */}
-        {/* <strong className="alert-title">Verification Check: {status}</strong> */}
-        {/* <div className="alert-text">Agent revisions: {revisions}</div> */}
-      {/* </div> */}
+      <Icon name={passed ? "check" : "alert"} className="alert-icon" /> 
+      <div className="alert-body">
+        <strong className="alert-title">Verification Check: {status}</strong>
+        <div className="alert-text">Agent revisions: {revisions}</div>
+      </div>
     </div>
   );
 };

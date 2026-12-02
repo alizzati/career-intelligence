@@ -1,0 +1,451 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-cf346ba22cbf2604",
+  "completion_timestamp_utc": "2026-12-02T09:49:05.494546Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 9716.35360000073,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "4c6408832529e97a54d644595dc27900a38f5d4a",
+  "git_diff_sha256": "4f59f19b56fb07af2af95d33de45e76d92e19204eb103062838ea31038b48806",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "cf346ba22cbf2604b804dad6a1304eb5156cbfa57db822d52d7065997d88bf69",
+  "input_cv_fingerprint": "cf346ba22cbf2604b804dad6a1304eb5156cbfa57db822d52d7065997d88bf69",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "9204af816a8654b9fc3b23c87901010e00c5bb3ac8f74c5d1c6d72ed30130b01"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-cf346ba22cbf2604",
+      "configuration_id": "B0",
+      "duration_ms": 2593.86,
+      "failure_type": null,
+      "logical_call_id": "79f7020be49440ef9d6dc5881c677a3d",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-final-12cv-003",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "110decb0af1cd9e62df56727e53f8e47373770a2f4a69440d194213dc41ec3d0"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-cf346ba22cbf2604",
+      "configuration_id": "B0",
+      "duration_ms": 7086.25,
+      "failure_type": null,
+      "logical_call_id": "d2e90e36f7204e36a3718219cad81b46",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 1,
+      "run_id": "ablation-final-12cv-003",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "6ecba251138b32e53f310d185453d8a74646aca987506a4e1dcc321f6afbdad4"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "cf346ba22cbf2604b804dad6a1304eb5156cbfa57db822d52d7065997d88bf69",
+    "deprecated_bundle_fallback": false,
+    "independent_input_provenance": true,
+    "input_cv_sha256": "cf346ba22cbf2604b804dad6a1304eb5156cbfa57db822d52d7065997d88bf69",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "9204af816a8654b9fc3b23c87901010e00c5bb3ac8f74c5d1c6d72ed30130b01",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_crosswalk"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "159",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C08",
+        "C05",
+        "C01",
+        "C03",
+        "C09",
+        "C02",
+        "C10",
+        "C07",
+        "C06",
+        "C04"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "cf346ba22cbf2604b804dad6a1304eb5156cbfa57db822d52d7065997d88bf69",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has extensive practical experience as a DevOps Engineer Intern, hands-on cloud infrastructure automation skills, and relevant certifications including CKAD, Terraform Associate, and AWS SysOps."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The profile demonstrates strong cloud infrastructure management experience, provision of servers, VPCs, and storage in AWS using Terraform, aligning well with Data/Cloud Engineering roles."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate possesses a degree in Informatics, experience with Python, and backend exposure through microservices deployment and infrastructure management."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate's technical background in Python, Git, Linux, and general software development principles supports full-stack development, though focus is heavily on infrastructure."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "Experience with IAM access security, SSL/TLS configuration, and Linux server administration provides a foundational background for cybersecurity roles."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "While the candidate has a general software engineering background, there is no specific mention of frontend technologies like JavaScript, React, or CSS."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has experience with automated load testing using k6 and script debugging, which translates partially to QA and test engineering automation."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Python knowledge and Kubernetes/Docker skills are useful for machine learning engineering, but there is no explicit mention of ML frameworks or data science coursework."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate knows Python and has strong academic credentials in Informatics, but lacks explicit data science modeling, statistics, or data analysis tool experience."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "Data analysis requires specific statistical and data querying tools (like SQL or BI tools) which are not explicitly highlighted in the candidate's profile."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Linux (Ubuntu/CentOS)",
+          "Docker",
+          "Kubernetes",
+          "AWS (EC2, EKS, S3, RDS, IAM)",
+          "Terraform",
+          "GitHub Actions",
+          "Jenkins",
+          "ArgoCD",
+          "Prometheus",
+          "Grafana",
+          "Nginx",
+          "Bash Scripting",
+          "Python",
+          "Git"
+        ],
+        "career_id": "C08",
+        "career_name": "DevOps Engineer",
+        "evidence_or_explanation": "The candidate has a very strong match for a DevOps Engineer role, already possessing nearly all core technical skills, hands-on internship experience in CI/CD and AWS, and relevant certifications (CKAD, Terraform Associate, AWS SysOps). Minor expected competencies like high-level CI/CD pipeline design and monitoring are already demonstrated in practice.",
+        "expected_skills": [
+          "Linux (Ubuntu/CentOS)",
+          "Docker",
+          "Kubernetes",
+          "AWS (EC2, EKS, S3, RDS, IAM)",
+          "Terraform",
+          "GitHub Actions",
+          "Jenkins",
+          "ArgoCD",
+          "Prometheus",
+          "Grafana",
+          "Nginx",
+          "Bash Scripting",
+          "Python",
+          "Git",
+          "CI/CD Pipelines",
+          "Infrastructure as Code",
+          "Monitoring and Logging",
+          "Container Orchestration"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "Linux (Ubuntu/CentOS)",
+          "Docker",
+          "Kubernetes",
+          "AWS (EC2, EKS, S3, RDS, IAM)",
+          "Terraform",
+          "GitHub Actions",
+          "Jenkins",
+          "ArgoCD",
+          "Prometheus",
+          "Grafana",
+          "Nginx",
+          "Bash Scripting",
+          "Python",
+          "Git"
+        ],
+        "missing_or_insufficient_skills": [
+          "CI/CD Pipelines",
+          "Infrastructure as Code",
+          "Monitoring and Logging",
+          "Container Orchestration"
+        ],
+        "unmatched_user_claims": []
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "9204af816a8654b9fc3b23c87901010e00c5bb3ac8f74c5d1c6d72ed30130b01"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has extensive practical experience as a DevOps Engineer Intern, hands-on cloud infrastructure automation skills, and relevant certifications including CKAD, Terraform Associate, and AWS SysOps."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The profile demonstrates strong cloud infrastructure management experience, provision of servers, VPCs, and storage in AWS using Terraform, aligning well with Data/Cloud Engineering roles."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate possesses a degree in Informatics, experience with Python, and backend exposure through microservices deployment and infrastructure management."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate's technical background in Python, Git, Linux, and general software development principles supports full-stack development, though focus is heavily on infrastructure."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "Experience with IAM access security, SSL/TLS configuration, and Linux server administration provides a foundational background for cybersecurity roles."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "While the candidate has a general software engineering background, there is no specific mention of frontend technologies like JavaScript, React, or CSS."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has experience with automated load testing using k6 and script debugging, which translates partially to QA and test engineering automation."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Python knowledge and Kubernetes/Docker skills are useful for machine learning engineering, but there is no explicit mention of ML frameworks or data science coursework."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate knows Python and has strong academic credentials in Informatics, but lacks explicit data science modeling, statistics, or data analysis tool experience."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "Data analysis requires specific statistical and data querying tools (like SQL or BI tools) which are not explicitly highlighted in the candidate's profile."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 159,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\ablations\\ablation-final-12cv-003\\run_records\\cv-cf346ba22cbf2604\\ablation-final-12cv-003\\B0.json",
+  "redacted_cv_sha256": "9204af816a8654b9fc3b23c87901010e00c5bb3ac8f74c5d1c6d72ed30130b01",
+  "revision_count": 0,
+  "run_id": "ablation-final-12cv-003",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "799c6e8e5fde09a7c0eb08a70e18546f1caa5865ab38cd5f2e3ee5844c06b2ef",
+  "start_timestamp_utc": "2026-12-02T09:48:55.778202Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

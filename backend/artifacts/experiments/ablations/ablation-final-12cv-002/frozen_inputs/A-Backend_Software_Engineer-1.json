@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Informasi Pribadi & Kontak\r\n\r\n* Nama Lengkap: Aditia Pratama, S.Kom.\r\n* Lokasi: Jakarta Selatan, DKI Jakarta\r\n* Kontak: [REDACTED_EMAIL] | [REDACTED_PHONE] | [linkedin.com/in/aditiapratama-be](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Faditiapratama-be)\r\n\r\nRingkasan Profesional\r\nSenior Backend Software Engineer dengan pengalaman 6 tahun dalam merancang arsitektur terdistribusi berskala besar. Ahli dalam implementasi struktur data tingkat lanjut, optimasi kueri basis data relasional, pengujian perangkat lunak otomatis, serta pemantauan aplikasi *real-time*. Memiliki rekam jejak sukses dalam refactoring arsitektur monolithic menjadi microservices yang meningkatkan uptime sistem hingga 99.99%.\r\n\r\n\r\nRingkasan Keahlian (Skills Summary):\r\n* Verified / Project-Linked Skills: Programming (Go/Java), Data Structures, Algorithms, Software Architecture, Database Design, OOP, Framework/Library Utilization, Debugging, Software Testing, Code Review, Software Maintenance, Performance Optimization, Application Monitoring, Database Management.\r\n* Claim-Only Skills: Environment Configuration.\r\n\r\n\r\nPengalaman Kerja & Pembuktian Proyek (Evidence-Linked Experience):\r\n* Lead Backend Engineer — PT Bank Mega Teknologi (2022 – Sekarang)\r\n* Software Architecture & Programming: Merancang arsitektur mikroservis untuk sistem pembayaran menggunakan Go dan Java (Spring Boot) yang menangani 10.000+ RPS.\r\n* Data Structures & Algorithms: Mengimplementasikan algoritma hashing terdistribusi dan *priority queues* untuk pemrosesan antrean transaksi tanpa kemacetan (*zero bottleneck*).\r\n* Database Design & Management: Merancang entitas dan skema PostgreSQL terdistribusi serta optimasi indexing yang menurunkan latensi kueri dari 220ms menjadi 110ms.\r\n* Debugging & Performance Optimization: Menganalisis *memory leaks* dan melakukan *profiling* aplikasi backend, meningkatkan penggunaan CPU sebesar 35%.\r\n* Software Testing & Code Review: Memimpin pembuatan automated unit/integration test dengan *coverage* 90% serta menyusun pedoman *code review* tim backend.\r\n* Application Monitoring & Maintenance: Memasang Prometheus dan Grafana untuk *real-time application monitoring* dan menangani pemeliharaan perangkat lunak berkala.\r\n\r\n\r\n* Senior Backend Developer — PT Solusi Digital Nusantara (2020 – 2022)\r\n* OOP & Framework Utilization: Mengembangkan 10+ modul backend menggunakan prinsip OOP dan framework Gin/Spring Boot.\r\n* Database Management: Mengelola replikasi master-slave MySQL dan integrasi Redis *caching layer*.\r\n\r\n\r\nPendidikan & Sertifikasi:\r\n* S1 Teknik Informatika — Universitas Indonesia (GPA 3.82 / 4.00) | 2016 – 2020\r\n* Sertifikasi: AWS Certified Solutions Architect (2023), Certified Software Developer (BNSP - SKKNI 282/2016) (2022)\r\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-02T08:48:49.425678Z",
+  "candidate_id": "A-Backend_Software_Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Backend_Software_Engineer-1.txt",
+  "cv_sha256": "54bf2265aa8235798ec96d7bc8ba72e92ffaeab40970b5f06944e8101beb246a",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "00f18942d5a07ef28aefbf1997504c9d07a55f8bfabdc455a4dbd27b788ea7cd",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}
