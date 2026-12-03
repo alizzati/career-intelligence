@@ -415,7 +415,10 @@ def test_baseline_system_prompt_is_config_specific_and_hashable():
     b0 = BaselineInferenceAgent.system_prompt("B0")
     b2 = BaselineInferenceAgent.system_prompt("B2")
     assert b0 != b2
-    assert "skill_gap" not in b0
+    # Both baselines emit a skill gap, but each owns a different contract.
+    assert "candidate_skills" in b0
+    assert "claim_evidence" not in b0
+    assert "candidate_skills" not in b2
     assert '"skill_gap"' in b2
     with pytest.raises(ValueError):
         BaselineInferenceAgent.system_prompt("B3")
