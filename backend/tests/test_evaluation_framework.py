@@ -687,3 +687,27 @@ def test_failed_run_ranking_does_not_contribute_to_stability():
     assert stability.status == "unavailable"
     assert stability.n == 0
     assert stability.skipped == 1
+
+
+def test_configurations_with_different_failure_rates_apply_the_same_policy():
+    b0 = evaluate_report([
+        _case(config_id="B0", profile_id="p1"),
+        _case(config_id="B0", profile_id="p2", run_status="failed", recommendation=None),
+    ])
+    b3 = evaluate_report([
+        _case(config_id="B3", profile_id="p1"),
+        _case(config_id="B3", profile_id="p2"),
+    ])
+    # Different coverage, but the denominator is always valid predictions and
+    # the aggregation rule is identical.
+    assert b0.prediction_coverage == pytest.approx(0.5)
+    assert b0.execution_success_rate == pytest.approx(0.5)
+    assert b0.metrics["career.hit_at_1"].n == 1
+    assert b0.metrics["career.hit_at_1"].skipped == 1
+    assert b3.prediction_coverage == pytest.approx(1.0)
+    assert b3.execution_success_rate == pytest.approx(1.0)
+    assert b3.metrics["career.hit_at_1"].n == 2
+    assert b3.metrics["career.hit_at_1"].skipped == 0
+    assert b0.metrics["career.hit_at_1"].value == pytest.approx(
+        b3.metrics["career.hit_at_1"].value
+    )
