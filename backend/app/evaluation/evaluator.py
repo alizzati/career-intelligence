@@ -49,14 +49,29 @@ def _result(
             status="unavailable",
             value=None,
             unit=unit,  # type: ignore[arg-type]
+            n=0,
+            skipped=1,
             reason=reason or "metric is undefined for this case",
         )
-    return MetricResult(name=name, status="computed", value=float(value), unit=unit)  # type: ignore[arg-type]
+    # This result covers exactly one profile, so it contributes one observation.
+    # Aggregation replaces n/skipped with profile counts for the report.
+    return MetricResult(name=name, status="computed", value=float(value), unit=unit, n=1)  # type: ignore[arg-type]
 
 
 def _add_unavailable(metrics: dict[str, MetricResult], names: Iterable[str], reason: str) -> None:
     for name in names:
-        metrics[name] = MetricResult(name=name, status="unavailable", reason=reason)
+        metrics[name] = MetricResult(
+            name=name, status="unavailable", n=0, skipped=1, reason=reason,
+        )
+
+
+def _failed_run_unavailable(metrics: dict[str, MetricResult], names: Iterable[str]) -> None:
+    _add_unavailable(
+        metrics,
+        names,
+        "run failed; prediction is unavailable and prediction metrics are not "
+        "computed for failed runs",
+    )
 
 
 def _evaluate_recommendation(case: EvaluationCase, metrics: dict, warnings: list[str]) -> None:
@@ -71,6 +86,9 @@ def _evaluate_recommendation(case: EvaluationCase, metrics: dict, warnings: list
     ]
     if not relevance:
         _add_unavailable(metrics, names, "recommendation reference labels are empty")
+        return
+    if case.run_status == "failed":
+        _failed_run_unavailable(metrics, [*names, "career.tie_at_3"])
         return
     if case.recommendation is None:
         _add_unavailable(metrics, names, "recommendation prediction is unavailable")
@@ -149,6 +167,9 @@ def _evaluate_skill_gap(case: EvaluationCase, metrics: dict, warnings: list[str]
     if not reference_status:
         _add_unavailable(metrics, names, "skill-gap reference labels are empty")
         return
+    if case.run_status == "failed":
+        _failed_run_unavailable(metrics, names)
+        return
     prediction = case.skill_gap
     if prediction is None:
         _add_unavailable(metrics, names, "skill-gap prediction is unavailable")
@@ -217,6 +238,23 @@ def _evaluate_verification(case: EvaluationCase, metrics: dict, warnings: list[s
     prediction = case.verification
     if prediction is None and reference is None:
         return
+    outcome_names = [
+        "verification.outcome_pass",
+        "verification.revision_triggered",
+        "verification.revision_count",
+        "verification.resolution",
+    ]
+    detection_names = [
+        "verification.detection_recall",
+        "verification.detection_precision",
+        "verification.false_positive_rate",
+    ]
+    if case.run_status == "failed":
+        if prediction is not None:
+            _failed_run_unavailable(metrics, outcome_names)
+        if reference is not None:
+            _failed_run_unavailable(metrics, detection_names)
+        return
     if prediction is not None and prediction.status not in ("unavailable", "NOT_APPLICABLE"):
         metrics["verification.outcome_pass"] = _result(
             "verification.outcome_pass",
@@ -236,6 +274,8 @@ def _evaluate_verification(case: EvaluationCase, metrics: dict, warnings: list[s
                 metrics["verification.resolution"] = MetricResult(
                     name="verification.resolution",
                     status="unavailable",
+                    n=0,
+                    skipped=1,
                     reason="the first pass already passed; no revision was resolvable",
                 )
             else:
@@ -247,11 +287,6 @@ def _evaluate_verification(case: EvaluationCase, metrics: dict, warnings: list[s
     if reference is None:
         warnings.append("verification fault labels were not supplied")
         return
-    detection_names = [
-        "verification.detection_recall",
-        "verification.detection_precision",
-        "verification.false_positive_rate",
-    ]
     if prediction is None:
         _add_unavailable(metrics, detection_names, "verification prediction is unavailable")
         return
@@ -289,6 +324,9 @@ def _evaluate_traceability(case: EvaluationCase, metrics: dict, warnings: list[s
         "traceability.evidence_lineage_rate",
         "traceability.gap_item_lineage_rate",
     ]
+    if case.run_status == "failed":
+        _failed_run_unavailable(metrics, names)
+        return
     if case.recommendation is None:
         _add_unavailable(metrics, names, "recommendation prediction is unavailable")
         return
@@ -310,6 +348,16 @@ def _evaluate_roadmap(case: EvaluationCase, metrics: dict, warnings: list[str]) 
         if case.references and case.references.skill_gap is not None:
             warnings.append("roadmap prediction is unavailable")
         return
+    labels = {
+        "roadmap.coverage": ("coverage", "the deterministic gap has no missing or claimed-only skill"),
+        "roadmap.unsupported_item_rate": ("unsupported_item_rate", "no roadmap item"),
+        "roadmap.grounding_rate": ("grounding_rate", "no roadmap item"),
+        "roadmap.status_consistency": ("status_consistency", "no actionable roadmap item"),
+        "roadmap.action_consistency": ("action_consistency", "no actionable roadmap item"),
+    }
+    if case.run_status == "failed":
+        _failed_run_unavailable(metrics, labels)
+        return
     reference_status = reference_skill_status(
         case.references.skill_gap if case.references else None
     )
@@ -320,13 +368,6 @@ def _evaluate_roadmap(case: EvaluationCase, metrics: dict, warnings: list[str]) 
         warnings.append("no skill-gap status is available for roadmap grounding")
         return
     values = roadmap_metrics(prediction, gap_status)
-    labels = {
-        "roadmap.coverage": ("coverage", "the deterministic gap has no missing or claimed-only skill"),
-        "roadmap.unsupported_item_rate": ("unsupported_item_rate", "no roadmap item"),
-        "roadmap.grounding_rate": ("grounding_rate", "no roadmap item"),
-        "roadmap.status_consistency": ("status_consistency", "no actionable roadmap item"),
-        "roadmap.action_consistency": ("action_consistency", "no actionable roadmap item"),
-    }
     for name, (key, reason) in labels.items():
         metrics[name] = _result(name, values.get(key), reason=reason)
 
@@ -438,7 +479,9 @@ def _stability_metric(cases: list[EvaluationCase]) -> MetricResult:
     """
     grouped: dict[str, list[list[str]]] = {case.profile_id: [] for case in cases}
     for case in cases:
-        if case.recommendation is not None:
+        # A failed run is never a valid prediction, so its ranking must not
+        # contribute to a prediction metric even if one was retained.
+        if case.run_status == "completed" and case.recommendation is not None:
             grouped[case.profile_id].append(case.recommendation.ranking)
     values = [
         value
@@ -484,7 +527,15 @@ def evaluate_report(cases: Iterable[EvaluationCase]) -> EvaluationReport:
     get_configuration(config_id)
 
     profiles = [evaluate_case(case) for case in case_list]
-    failures = sum(1 for case in case_list if case.run_status == "failed")
+    completed = sum(1 for case in case_list if case.run_status == "completed")
+    failures = len(case_list) - completed
+    # A failed run is never a valid prediction. A completed run may still be
+    # invalid when its output is missing or unusable.
+    valid = sum(
+        1 for case in case_list
+        if case.run_status == "completed" and case.recommendation is not None
+    )
+    invalid = completed - valid
     warnings: list[str] = []
     for profile in profiles:
         for warning in profile.warnings:
@@ -493,13 +544,19 @@ def evaluate_report(cases: Iterable[EvaluationCase]) -> EvaluationReport:
     metrics = _aggregate(profiles)
     metrics["career.stability_at_3"] = _stability_metric(case_list)
 
+    case_count = len(case_list)
     return EvaluationReport(
         schema_version=PROFILE_EVALUATION_SCHEMA_VERSION,  # type: ignore[arg-type]
         generated_at=_dt.datetime.now(_dt.timezone.utc).isoformat().replace("+00:00", "Z"),
         config_id=config_id,
-        case_count=len(case_list),
+        case_count=case_count,
         profile_count=len({case.profile_id for case in case_list}),
+        completed_case_count=completed,
         failed_case_count=failures,
+        valid_prediction_count=valid,
+        invalid_prediction_count=invalid,
+        prediction_coverage=valid / case_count,
+        execution_success_rate=completed / case_count,
         metrics=dict(sorted(metrics.items())),
         profiles=profiles,
         warnings=warnings,

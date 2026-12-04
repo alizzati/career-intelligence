@@ -855,11 +855,13 @@ def _make_evaluation_case(
     record: Any | None,
 ) -> EvaluationCase:
     recommendation = _recommendation_prediction(record)
-    valid = recommendation is not None
+    # Record execution success separately from prediction validity. A run that
+    # completed but produced an unusable output is not an execution failure.
+    execution_status = getattr(record, "execution_status", None)
     return EvaluationCase(
         profile_id=candidate.candidate_id,
         config_id=configuration_id,  # type: ignore[arg-type]
-        run_status="completed" if valid else "failed",
+        run_status="completed" if execution_status == "success" else "failed",
         references=EvaluationReferences(recommendation=candidate.reference(annotator)),
         recommendation=recommendation,
     )
@@ -1250,18 +1252,37 @@ class CandidateBatchRunner:
                 aggregates[configuration_id][annotator] = evaluate_report(cases).to_dict()
 
         planned_runs = len(self.candidates) * len(self.configurations)
+        execution_by_configuration: dict[str, dict[str, Any]] = {}
         completed_runs = 0
         valid_predictions = 0
-        for case in candidate_results:
-            for configuration_id in self.configurations:
+        for configuration_id in self.configurations:
+            planned = len(self.candidates)
+            completed = 0
+            valid = 0
+            for case in candidate_results:
                 value = case["configurations"].get(configuration_id)
                 if value is None:
                     continue
-                if value["execution_status"] == "success":
-                    completed_runs += 1
+                source_status = value.get(
+                    "source_execution_status", value.get("execution_status")
+                )
+                if source_status == "success":
+                    completed += 1
                     if value.get("normalized_evaluation_output") is not None:
-                        valid_predictions += 1
+                        valid += 1
+            execution_by_configuration[configuration_id] = {
+                "planned_runs": planned,
+                "completed_runs": completed,
+                "failed_runs": planned - completed,
+                "valid_predictions": valid,
+                "invalid_or_incomplete_predictions": completed - valid,
+                "prediction_coverage": (valid / planned) if planned else 0.0,
+                "execution_success_rate": (completed / planned) if planned else 0.0,
+            }
+            completed_runs += completed
+            valid_predictions += valid
         failed_runs = planned_runs - completed_runs
+        invalid_predictions = completed_runs - valid_predictions
 
         serializable_cases = [self._public_case_result(item) for item in candidate_results]
         report = {
@@ -1275,6 +1296,36 @@ class CandidateBatchRunner:
             "completed_configuration_runs": completed_runs,
             "failed_configuration_runs": failed_runs,
             "valid_prediction_count": valid_predictions,
+            "invalid_or_incomplete_prediction_count": invalid_predictions,
+            "prediction_coverage": (
+                valid_predictions / planned_runs if planned_runs else 0.0
+            ),
+            "execution_success_rate": (
+                completed_runs / planned_runs if planned_runs else 0.0
+            ),
+            "execution_summary_by_configuration": execution_by_configuration,
+            "run_count_definitions": {
+                "planned_configuration_runs": (
+                    "Candidate CVs multiplied by selected configurations."
+                ),
+                "completed_configuration_runs": (
+                    "Runs whose source execution completed successfully, regardless "
+                    "of whether the output was a valid prediction."
+                ),
+                "failed_configuration_runs": (
+                    "Planned runs that did not complete execution successfully."
+                ),
+                "valid_prediction_count": (
+                    "Completed runs that produced a valid, complete prediction. "
+                    "Prediction metrics are computed only over these runs."
+                ),
+                "invalid_or_incomplete_prediction_count": (
+                    "Completed runs whose output was unusable or incomplete; these "
+                    "are not assigned prediction scores."
+                ),
+                "prediction_coverage": "valid predictions / planned runs.",
+                "execution_success_rate": "completed runs / planned runs.",
+            },
             "cleanup_run_id": self.run_id,
             "cleanup_run_ids": sorted({
                 str(case["cleanup_run_id"])
@@ -1390,6 +1441,9 @@ class CandidateBatchRunner:
             raise
 
     def _write_summary_markdown(self, report: dict[str, Any]) -> None:
+        def rate(value: float) -> str:
+            return f"{value:.4f}"
+
         lines = [
             "# Candidate Batch Evaluation Summary",
             "",
@@ -1398,24 +1452,58 @@ class CandidateBatchRunner:
             f"- Configurations: {', '.join(report['configurations'])}",
             "- Labels: annotator reports remain separate; no consensus rule applied.",
             "- Technology weight: unresolved; no `wT` applied.",
+            "- Prediction metrics use valid predictions only. Failed or incomplete "
+            "runs are reported separately and are never assigned a prediction score.",
             "",
-            "| Configuration | Annotator | Top-1 accuracy | Hit@1 | Hit@3 | MRR | nDCG@3 | Failed cases |",
-            "|---|---|---:|---:|---:|---:|---:|---:|",
+            "## Execution and prediction coverage",
+            "",
+            "| Configuration | Planned runs | Completed runs | Failed runs | Valid predictions | Invalid or incomplete | Prediction coverage | Execution success rate |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|",
         ]
+        for configuration_id, summary in report["execution_summary_by_configuration"].items():
+            lines.append(
+                f"| {configuration_id} | {summary['planned_runs']} | "
+                f"{summary['completed_runs']} | {summary['failed_runs']} | "
+                f"{summary['valid_predictions']} | "
+                f"{summary['invalid_or_incomplete_predictions']} | "
+                f"{rate(summary['prediction_coverage'])} | "
+                f"{rate(summary['execution_success_rate'])} |"
+            )
+        lines.extend([
+            "",
+            "## Recommendation metrics over valid predictions",
+            "",
+            "Metric `n` is the number of profiles contributing a value; `skipped` "
+            "counts profiles where the metric applied but could not be computed.",
+            "",
+            "| Configuration | Annotator | Metric n | Skipped | Top-1 accuracy | Hit@1 | Hit@3 | MRR | nDCG@3 |",
+            "|---|---|---:|---:|---:|---:|---:|---:|---:|",
+        ])
         for configuration_id, annotator_reports in report["aggregate_by_configuration_and_annotator"].items():
             for annotator, evaluation in annotator_reports.items():
                 metrics = evaluation["metrics"]
-                value = lambda key: (
-                    f"{metrics[key]['value']:.4f}"
-                    if key in metrics and metrics[key]["status"] == "computed" else "unavailable"
-                )
+                def value(key: str) -> str:
+                    metric = metrics.get(key)
+                    if metric and metric["status"] == "computed":
+                        return f"{metric['value']:.4f}"
+                    return "unavailable"
+                def count(key: str, field: str) -> int:
+                    metric = metrics.get(key)
+                    return int(metric[field]) if metric else 0
                 lines.append(
-                    f"| {configuration_id} | {annotator} | {value('career.top1_accuracy')} | "
+                    f"| {configuration_id} | {annotator} | "
+                    f"{count('career.top1_accuracy', 'n')} | "
+                    f"{count('career.top1_accuracy', 'skipped')} | "
+                    f"{value('career.top1_accuracy')} | "
                     f"{value('career.hit_at_1')} | {value('career.hit_at_3')} | "
-                    f"{value('career.mrr')} | {value('career.ndcg_at_3')} | "
-                    f"{evaluation['failed_case_count']} |"
+                    f"{value('career.mrr')} | {value('career.ndcg_at_3')} |"
                 )
-        lines.extend(["", "Failed or incomplete cases are listed in `summary.json` and `cases.csv`."])
+        lines.extend([
+            "",
+            "Failed or incomplete cases are listed in `summary.json` and `cases.csv`.",
+            "The machine-readable `summary.json` carries the same counts and metric "
+            "values, plus the per-run detail needed to audit coverage.",
+        ])
         path = self.output_dir / "summary.md"
         path.parent.mkdir(parents=True, exist_ok=True)
         temporary = path.with_name(f".{path.name}.{uuid.uuid4().hex}.tmp")

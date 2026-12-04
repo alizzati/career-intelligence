@@ -608,6 +608,52 @@ def test_incomplete_ranking_is_not_counted_as_a_valid_prediction(tmp_path):
     assert config["evaluations"]["annotator_1"]["metrics"]["career.top1_accuracy"]["status"] == "unavailable"
 
 
+def test_summary_reports_completed_but_invalid_predictions_separately(tmp_path):
+    candidate = _temp_candidate(tmp_path)
+    runner = _FakeExperimentRunner(ranking=["C04"])
+    _batch(tmp_path, candidate, runner, lambda item: (_bundle(), [], {})).run()
+    summary = json.loads((tmp_path / "artifacts/summary.json").read_text())
+    assert summary["planned_configuration_runs"] == 4
+    assert summary["completed_configuration_runs"] == 4
+    assert summary["failed_configuration_runs"] == 0
+    assert summary["valid_prediction_count"] == 0
+    assert summary["invalid_or_incomplete_prediction_count"] == 4
+    assert summary["prediction_coverage"] == 0.0
+    assert summary["execution_success_rate"] == 1.0
+    for counts in summary["execution_summary_by_configuration"].values():
+        assert counts["completed_runs"] == 1
+        assert counts["failed_runs"] == 0
+        assert counts["valid_predictions"] == 0
+        assert counts["invalid_or_incomplete_predictions"] == 1
+    markdown = (tmp_path / "artifacts/summary.md").read_text()
+    assert "## Execution and prediction coverage" in markdown
+    assert "Prediction metrics use valid predictions only" in markdown
+    assert "| B0 | annotator_1 | 0 | 1 | unavailable |" in markdown
+
+
+def test_summary_reports_failed_execution_separately_from_invalid_prediction(tmp_path):
+    candidate = _temp_candidate(tmp_path)
+    runner = _FakeExperimentRunner(status="model_api_failure")
+    _batch(tmp_path, candidate, runner, lambda item: (_bundle(), [], {})).run()
+    summary = json.loads((tmp_path / "artifacts/summary.json").read_text())
+    assert summary["completed_configuration_runs"] == 0
+    assert summary["failed_configuration_runs"] == 4
+    assert summary["valid_prediction_count"] == 0
+    assert summary["invalid_or_incomplete_prediction_count"] == 0
+    assert summary["prediction_coverage"] == 0.0
+    assert summary["execution_success_rate"] == 0.0
+    for counts in summary["execution_summary_by_configuration"].values():
+        assert counts["completed_runs"] == 0
+        assert counts["failed_runs"] == 1
+        assert counts["valid_predictions"] == 0
+        assert counts["invalid_or_incomplete_predictions"] == 0
+    aggregate = summary["aggregate_by_configuration_and_annotator"]["B0"]["annotator_1"]
+    assert aggregate["completed_case_count"] == 0
+    assert aggregate["failed_case_count"] == 1
+    assert aggregate["valid_prediction_count"] == 0
+    assert aggregate["metrics"]["career.hit_at_1"]["status"] == "unavailable"
+
+
 def test_cli_dry_run_does_not_initialize_live_dependencies(tmp_path, monkeypatch, capsys):
     candidate = _temp_candidate(tmp_path)
     monkeypatch.setattr(batch, "load_candidate_manifest", lambda *args: [candidate])

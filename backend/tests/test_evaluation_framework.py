@@ -531,6 +531,84 @@ def test_report_counts_profiles_without_a_value_as_skipped():
     assert hit.skipped == 1
 
 
+def test_computed_profile_metric_reports_one_contributing_profile():
+    metrics = evaluate_case(_case()).metrics
+    assert metrics["career.hit_at_1"].n == 1
+    assert metrics["career.hit_at_1"].skipped == 0
+    assert metrics["operational.failure"].n == 1
+
+
+def test_unavailable_profile_metric_reports_zero_contributors_and_one_skip():
+    metrics = evaluate_case(_case(run_status="failed", recommendation=None)).metrics
+    for name in ("career.hit_at_1", "career.mrr", "skill_gap.status_macro_f1"):
+        metric = metrics[name]
+        assert metric.status == "unavailable"
+        assert metric.value is None
+        assert metric.n == 0
+        assert metric.skipped == 1
+
+
+def test_report_separates_execution_success_from_prediction_validity():
+    report = evaluate_report(
+        [
+            _case(profile_id="p1"),
+            _case(profile_id="p2", recommendation=None),
+            _case(profile_id="p3", run_status="failed", recommendation=None),
+        ]
+    )
+    assert report.case_count == 3
+    assert report.completed_case_count == 2
+    assert report.failed_case_count == 1
+    assert report.valid_prediction_count == 1
+    assert report.invalid_prediction_count == 1
+    assert report.prediction_coverage == pytest.approx(1 / 3)
+    assert report.execution_success_rate == pytest.approx(2 / 3)
+    # Only the valid prediction contributes; the incomplete and failed runs are
+    # unavailable rather than being scored as zero.
+    top1 = report.metrics["career.top1_accuracy"]
+    assert top1.status == "computed"
+    assert top1.value == 1.0
+    assert top1.n == 1
+    assert top1.skipped == 2
+
+
+def test_report_does_not_assign_zero_to_a_failed_run():
+    report = evaluate_report([_case(run_status="failed", recommendation=None)])
+    assert report.completed_case_count == 0
+    assert report.failed_case_count == 1
+    assert report.valid_prediction_count == 0
+    assert report.invalid_prediction_count == 0
+    assert report.prediction_coverage == 0.0
+    assert report.execution_success_rate == 0.0
+    assert report.metrics["career.hit_at_1"].status == "unavailable"
+    assert report.metrics["operational.failure"].value == 1.0
+
+
+@pytest.mark.parametrize("configuration_id", ["B0", "B2", "B3", "F"])
+def test_failed_run_policy_is_identical_for_every_configuration(configuration_id):
+    report = evaluate_report(
+        [_case(config_id=configuration_id, run_status="failed", recommendation=None)]
+    )
+    assert report.failed_case_count == 1
+    assert report.valid_prediction_count == 0
+    assert report.metrics["career.top1_accuracy"].status == "unavailable"
+    assert report.metrics["career.hit_at_1"].status == "unavailable"
+    assert report.metrics["operational.failure"].value == 1.0
+
+
+def test_report_json_exposes_coverage_counts_and_metric_coverage():
+    payload = evaluate_report([_case()]).to_dict()
+    assert payload["completed_case_count"] == 1
+    assert payload["failed_case_count"] == 0
+    assert payload["valid_prediction_count"] == 1
+    assert payload["invalid_prediction_count"] == 0
+    assert payload["prediction_coverage"] == 1.0
+    assert payload["execution_success_rate"] == 1.0
+    assert payload["metrics"]["career.hit_at_1"]["n"] == 1
+    assert payload["profiles"][0]["metrics"]["career.hit_at_1"]["n"] == 1
+    assert json.loads(json.dumps(payload)) == payload
+
+
 def test_report_reports_all_profiles_skipped_as_unavailable():
     report = evaluate_report([
         _case(profile_id="p1", references=None),
@@ -596,3 +674,16 @@ def test_report_stability_is_unavailable_for_single_runs():
     stability = report.metrics["career.stability_at_3"]
     assert stability.status == "unavailable"
     assert stability.skipped == 2
+
+
+def test_failed_run_ranking_does_not_contribute_to_stability():
+    # The failed case retains a ranking object, but a failed run is not a
+    # valid prediction and must not pair with the completed run.
+    report = evaluate_report([
+        _case_with_ranking("p1", ["C1", "C2"]),
+        _case(profile_id="p1", run_status="failed"),
+    ])
+    stability = report.metrics["career.stability_at_3"]
+    assert stability.status == "unavailable"
+    assert stability.n == 0
+    assert stability.skipped == 1

@@ -29,7 +29,17 @@ runner (or a test) supplies.
   `case_count` counts cases; `profile_count` counts distinct profiles;
   `MetricResult.n` is the number of profiles that contributed a value, and
   `MetricResult.skipped` is the number of profiles where the metric applied but
-  could not be computed.
+  could not be computed. A computed profile-level metric therefore carries
+  `n=1`; an unavailable profile-level metric carries `n=0, skipped=1`.
+
+The report also separates execution from prediction validity:
+`completed_case_count`, `failed_case_count`, `valid_prediction_count`,
+`invalid_prediction_count`, `prediction_coverage`, and
+`execution_success_rate`. A failed run is never counted as a valid prediction,
+and a completed run with missing or unusable output is invalid rather than
+failed. Prediction metrics are always computed over valid predictions only;
+the rates use all cases in the report as their denominator. Failed-run
+prediction metrics are `unavailable`, not zero.
 
 A report must contain cases from exactly one configuration. Mixed
 configurations and an empty batch raise `ValueError`. In addition to the
@@ -229,7 +239,12 @@ Every unavailable metric carries a human-readable `reason`.
   "config_id": "F",
   "case_count": 1,
   "profile_count": 1,
+  "completed_case_count": 1,
   "failed_case_count": 0,
+  "valid_prediction_count": 1,
+  "invalid_prediction_count": 0,
+  "prediction_coverage": 1.0,
+  "execution_success_rate": 1.0,
   "metrics": {
     "career.hit_at_1": {
       "name": "career.hit_at_1",
