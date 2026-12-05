@@ -1596,6 +1596,73 @@ Focused 11-file ablation regression set: **175 passed, 2 skipped, 1 warning in
 repository is consistent with `ablation14-independent-inputs/1.0`, subject to the
 documented pre-run conditions.
 
+## Stage 5–6 — Pre-Ablation Ground-Truth and Subset Alignment (2026-12-06)
+
+Full detail: `docs/audits/PRE_ABLATION_ALIGNMENT_20261206.md`.
+
+* The researcher-approved workbook `data/ground_truth/Candidate_Profiles_Data.xlsx`
+  has SHA-256 `34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386`
+  and 52 candidate rows. It is user-owned and was not modified or committed.
+  All 12 subset candidate IDs and labels were validated against it.
+* The 12-CV subset is researcher-defined (`ablation-cv-subset-12-v3-20261206`),
+  not an algorithmic subset of the 43-row crosswalk. Misleading
+  `source_crosswalk`, `source_crosswalk_sha256`, `source_candidate_count`,
+  `source_category_counts`, `one_representative_per_category`,
+  `additional_candidates`, and `seed` metadata were removed. The 43-row
+  crosswalk remains a separate historical/supporting artifact.
+* `shared_frozen_bundle_per_candidate` is now `false`, with explicit
+  independent-extraction metadata for B0/B2/B3/F. The freeze script validates
+  the researcher-provided CSV against the workbook and no longer applies the
+  legacy seed-selection procedure.
+* Formal execution compares the current workbook SHA-256 with the hash recorded
+  in the approved subset manifest and refuses if it changed after approval.
+  Provenance is recorded in `summary.json`, `checkpoint.json`, and per-case
+  experiment metadata. Dry-run mode warns without modifying files.
+* Tests executed from `backend/`: focused subset tests **17 passed**;
+  batch/experiment-runner tests **63 passed, 1 skipped**; independent-extraction
+  and related regression set **150 passed**; full suite **769 passed,
+  47 skipped, 1 warning**. Safe `--subset-manifest --dry-run` planned 48 runs
+  with zero LLM calls and zero database operations.
+* No formal ablation, live LLM call, or production database operation was
+  performed. Formal execution still requires researcher authorization.
+
+## Stage 5–6 — Single Authoritative Ground-Truth Workbook (2026-12-06)
+
+Full detail: `docs/audits/AUTHORITATIVE_GROUND_TRUTH_20261206.md`.
+
+* The researcher declared `data/ground_truth/Candidate_Profiles_Data.xlsx` the
+  ONLY authoritative ground-truth workbook for the entire ablation.
+  `batch_runner.AUTHORITATIVE_GROUND_TRUTH_WORKBOOK` now defines this path once
+  and `DEFAULT_WORKBOOK` points to it. The SHA-256 was recomputed from the file
+  as `34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386`
+  (52 rows); the prior value was not assumed.
+* Ground-truth loading paths were audited: `load_candidate_manifest`,
+  `build_ground_truth_provenance`, `build_dry_run_plan`, the batch runner guard,
+  and the freeze script all resolve to this one workbook. The OKB workbook
+  (`data/occupational_knowledge_base_verified_v1_0.xlsx`) serves output-vocabulary
+  and OKB records only; `stage3_smoke.py` references the ground-truth filename as
+  a metadata string only.
+* Duplicate-source search found exactly one `Candidate_Profiles_Data.xlsx`. No
+  duplicate/backup copy exists; the only other `.xlsx` is the OKB workbook.
+  Nothing was deleted or renamed.
+* Formal execution now refuses any non-authoritative workbook path (even a
+  byte-identical copy) AND any hash change after manifest approval, before live
+  clients are constructed. The manifest records
+  `is_authoritative_workbook`, `authoritative_workbook`, label columns,
+  per-annotator `subset_label_counts`, and
+  `labels_shared_identically_by_configurations: [B0, B2, B3, F]`.
+* Tests prove all four configurations resolve to identical workbook labels for
+  every subset candidate and both annotators, and that the freeze/execution/CLI
+  paths refuse a duplicate workbook.
+* Tests executed from `backend/`: focused subset tests **23 passed**;
+  batch/experiment-runner **63 passed, 1 skipped**; independent-extraction and
+  related regression **150 passed**; full suite **775 passed, 47 skipped,
+  1 warning**. Safe `--subset-manifest --dry-run` planned 48 runs with
+  `source_workbook_is_authoritative: true`, hash match `true`, zero LLM calls,
+  and zero database operations.
+* No formal ablation, live LLM call, or production database operation was
+  performed. Formal execution still requires explicit researcher authorization.
+
 ## Update Rule
 
 Update this file after each completed development stage. Record actual test results, changed files, unresolved issues, and the next stage. Do not rely solely on conversation history.

@@ -58,7 +58,12 @@ from sqlalchemy import text as sql_text
 REPO_ROOT = Path(__file__).resolve().parents[3]
 REDACTION_PIPELINE_VERSION = "pii_redaction/1.0"
 DEFAULT_CROSSWALK = REPO_ROOT / "docs/experiments/candidate_cv_career_crosswalk_draft.csv"
-DEFAULT_WORKBOOK = REPO_ROOT / "data/ground_truth/Candidate_Profiles_Data.xlsx"
+# Single authoritative ground-truth workbook for the entire ablation. Every
+# configuration's evaluator-only reference labels derive from this one file.
+AUTHORITATIVE_GROUND_TRUTH_WORKBOOK = (
+    REPO_ROOT / "data/ground_truth/Candidate_Profiles_Data.xlsx"
+)
+DEFAULT_WORKBOOK = AUTHORITATIVE_GROUND_TRUTH_WORKBOOK
 DEFAULT_CV_ROOT = REPO_ROOT / "frontend/dignostic_testing/input_cvs"
 DEFAULT_OKB_WORKBOOK = REPO_ROOT / "data/occupational_knowledge_base_verified_v1_0.xlsx"
 DEFAULT_SUBSET_CROSSWALK = REPO_ROOT / "docs/experiments/ABLATION_CV_SUBSET_12.csv"
@@ -494,6 +499,100 @@ def manifest_fingerprint(candidates: Iterable[CandidateInput]) -> str:
     return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
 
 
+def manifest_workbook_sha256(subset_manifest_path: str | Path | None) -> str | None:
+    """Return the ground-truth workbook hash recorded in a subset manifest.
+
+    The nested ``ground_truth_provenance`` block is authoritative. The legacy
+    top-level ``source_workbook_sha256`` key is accepted for older artifacts.
+    """
+    if subset_manifest_path is None:
+        return None
+    path = Path(subset_manifest_path)
+    if not path.is_file():
+        return None
+    try:
+        record = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    if not isinstance(record, dict):
+        return None
+    provenance = record.get("ground_truth_provenance")
+    if isinstance(provenance, dict):
+        value = provenance.get("workbook_sha256")
+        if isinstance(value, str):
+            return value
+    value = record.get("source_workbook_sha256")
+    return value if isinstance(value, str) else None
+
+
+def build_ground_truth_provenance(
+    workbook_path: str | Path,
+    subset_manifest_path: str | Path | None,
+) -> dict[str, Any]:
+    """Build the workbook provenance identity used for execution-time validation."""
+    workbook = Path(workbook_path)
+    try:
+        actual_hash = _sha256_file(workbook)
+        candidate_count = len(_xlsx_sheet_rows(workbook, "Candidates Overview"))
+    except OSError as exc:
+        raise BatchValidationError(
+            f"cannot read ground-truth workbook: {type(exc).__name__}"
+        ) from None
+    expected_hash = manifest_workbook_sha256(subset_manifest_path)
+    try:
+        is_authoritative = workbook.resolve() == AUTHORITATIVE_GROUND_TRUTH_WORKBOOK.resolve()
+    except OSError:
+        is_authoritative = False
+    return {
+        "workbook": str(workbook),
+        "authoritative_workbook": str(AUTHORITATIVE_GROUND_TRUTH_WORKBOOK),
+        "is_authoritative_workbook": is_authoritative,
+        "workbook_sha256_actual": actual_hash,
+        "workbook_sha256_manifest": expected_hash,
+        "workbook_hash_match": (
+            actual_hash == expected_hash if expected_hash is not None else None
+        ),
+        "workbook_candidate_count": candidate_count,
+        "subset_manifest": (
+            str(subset_manifest_path) if subset_manifest_path is not None else None
+        ),
+    }
+
+
+def validate_ground_truth_provenance(provenance: dict[str, Any]) -> None:
+    """Refuse execution unless the single authoritative workbook is used.
+
+    Two independent conditions are enforced:
+
+    1. The workbook must be the one authoritative ground-truth file. A different
+       workbook (a duplicate, legacy copy, or alternative source) is refused even
+       if its hash happens to match the manifest.
+    2. The workbook's SHA-256 must equal the hash recorded in the approved subset
+       manifest. This detects edits made after approval. The comparison is against
+       the manifest-recorded hash, not any historical committed workbook; an
+       intentionally updated workbook is supported by regenerating and
+       re-approving the manifest.
+    """
+    if provenance.get("is_authoritative_workbook") is not True:
+        raise BatchValidationError(
+            "ground-truth workbook is not the single authoritative workbook: "
+            f"expected {AUTHORITATIVE_GROUND_TRUTH_WORKBOOK}, "
+            f"got {provenance.get('workbook')}. Refusing execution."
+        )
+    expected = provenance.get("workbook_sha256_manifest")
+    actual = provenance.get("workbook_sha256_actual")
+    if not isinstance(expected, str) or not re.fullmatch(r"[0-9a-f]{64}", expected):
+        raise BatchValidationError(
+            "subset manifest does not record a valid ground-truth workbook SHA-256"
+        )
+    if actual != expected:
+        raise BatchValidationError(
+            "ground-truth workbook changed after ablation approval: manifest "
+            f"SHA-256 {expected}, current workbook SHA-256 {actual}. Refusing "
+            "execution; regenerate and re-approve the subset manifest before running."
+        )
+
+
 def build_dry_run_plan(
     candidates: list[CandidateInput],
     configurations: Iterable[str] = ALL_CONFIGURATIONS,
@@ -511,26 +610,22 @@ def build_dry_run_plan(
     definitions = [get_configuration(configuration) for configuration in selected]
     workbook_provenance: dict[str, Any] = {}
     if workbook_path is not None:
-        actual_hash = _sha256_file(workbook_path)
-        manifest_hash: str | None = None
-        if subset_manifest_path is not None and subset_manifest_path.is_file():
-            try:
-                manifest_record = json.loads(subset_manifest_path.read_text(encoding="utf-8"))
-            except (OSError, json.JSONDecodeError):
-                manifest_hash = None
-            else:
-                value = manifest_record.get("source_workbook_sha256")
-                manifest_hash = value if isinstance(value, str) else None
-        matches = manifest_hash == actual_hash if manifest_hash is not None else None
+        provenance = build_ground_truth_provenance(workbook_path, subset_manifest_path)
+        actual_hash = provenance["workbook_sha256_actual"]
+        manifest_hash = provenance["workbook_sha256_manifest"]
+        matches = provenance["workbook_hash_match"]
         workbook_provenance = {
-            "source_workbook": str(workbook_path),
+            "source_workbook": provenance["workbook"],
+            "source_workbook_is_authoritative": provenance["is_authoritative_workbook"],
             "source_workbook_sha256_actual": actual_hash,
             "source_workbook_sha256_manifest": manifest_hash,
             "source_workbook_hash_match": matches,
             "source_workbook_hash_warning": (
                 None if matches else (
-                    "Frozen manifest source_workbook_sha256 does not match the workbook "
-                    "read during this run; frozen labels were not altered."
+                    "The current ground-truth workbook does not match the SHA-256 "
+                    "recorded in the approved subset manifest; formal execution will "
+                    "refuse until the manifest is regenerated and re-approved. "
+                    "Frozen labels were not altered."
                 )
             ),
         }
@@ -936,6 +1031,8 @@ class CandidateBatchRunner:
         extractor_prompt_sha256: str,
         database_identity: dict[str, Any] | None = None,
         reference_source: str = "docs/experiments/candidate_cv_career_crosswalk_draft.csv",
+        ground_truth_workbook: str | Path | None = None,
+        subset_manifest_path: str | Path | None = None,
     ):
         self.candidates = candidates
         self.configurations = list(configurations)
@@ -953,6 +1050,17 @@ class CandidateBatchRunner:
         self.extractor_prompt_sha256 = extractor_prompt_sha256
         self.database_identity = database_identity
         self.reference_source = reference_source
+        if (ground_truth_workbook is None) != (subset_manifest_path is None):
+            raise BatchValidationError(
+                "ground_truth_workbook and subset_manifest_path must be supplied together"
+            )
+        self.ground_truth_workbook = (
+            Path(ground_truth_workbook) if ground_truth_workbook is not None else None
+        )
+        self.subset_manifest_path = (
+            Path(subset_manifest_path) if subset_manifest_path is not None else None
+        )
+        self.ground_truth_provenance: dict[str, Any] | None = None
         self._evaluation_cases: dict[tuple[str, str, str], EvaluationCase] = {}
         self.okb_snapshot: Any | None = None
         self.okb_snapshot_id: str | None = None
@@ -961,6 +1069,23 @@ class CandidateBatchRunner:
         configured_revisions = getattr(experiment_runner, "max_revisions", None)
         if configured_revisions is not None:
             assert_frozen_revision_limit(configured_revisions)
+
+    def _approved_workbook_sha256(self) -> str | None:
+        if self.ground_truth_provenance is None:
+            return None
+        value = self.ground_truth_provenance.get("workbook_sha256_manifest")
+        return value if isinstance(value, str) else None
+
+    def _evaluation_workbook_metadata(self) -> dict[str, Any]:
+        if self.ground_truth_provenance is None:
+            return {}
+        return {
+            "evaluation_workbook_sha256": self._approved_workbook_sha256(),
+            "evaluation_workbook_candidate_count": self.ground_truth_provenance.get(
+                "workbook_candidate_count"
+            ),
+            "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+        }
 
     def _bundle_for(self, candidate: CandidateInput):
         cached = self.bundle_cache.load(
@@ -1097,6 +1222,11 @@ class CandidateBatchRunner:
     def run(self) -> dict[str, Any]:
         checkpoint_path = self.output_dir / "checkpoint.json"
         fingerprint = manifest_fingerprint(self.candidates)
+        if self.ground_truth_workbook is not None and self.subset_manifest_path is not None:
+            self.ground_truth_provenance = build_ground_truth_provenance(
+                self.ground_truth_workbook, self.subset_manifest_path
+            )
+            validate_ground_truth_provenance(self.ground_truth_provenance)
         needs_snapshot = any(
             get_configuration(configuration_id).uses_occupational_kb
             for configuration_id in self.configurations
@@ -1129,6 +1259,8 @@ class CandidateBatchRunner:
                 or prior.get("model") != self.model
                 or prior.get("extractor_prompt_sha256") != self.extractor_prompt_sha256
                 or prior.get("okb_snapshot_id") != self.okb_snapshot_id
+                or prior.get("ground_truth_workbook_sha256")
+                != self._approved_workbook_sha256()
             ):
                 raise BatchValidationError("checkpoint identity changed; choose a new run ID")
 
@@ -1156,9 +1288,14 @@ class CandidateBatchRunner:
                         metadata={
                             "cv_sha256": candidate.cv_sha256,
                             "shared_input_llm_calls": shared_calls,
-                            "reference_source": "evaluator_only_crosswalk",
+                            "reference_source": (
+                                "evaluator_only_researcher_defined_subset"
+                                if self.ground_truth_provenance is not None
+                                else "evaluator_only_crosswalk"
+                            ),
                             "okb_snapshot_id": self.okb_snapshot_id,
                             "okb_snapshot_fingerprint": self.okb_snapshot_fingerprint,
+                            **self._evaluation_workbook_metadata(),
                         },
                         resume=True,
                         okb_snapshot=self.okb_snapshot,
@@ -1346,6 +1483,7 @@ class CandidateBatchRunner:
             "okb_snapshot_fingerprint": self.okb_snapshot_fingerprint,
             "okb_snapshot_artifact": self.okb_snapshot_path,
             "database_identity": self.database_identity,
+            "ground_truth_provenance": self.ground_truth_provenance,
             "model": self.model,
             "reference_policy": "Annotator 1 and annotator 2 are evaluated independently; no consensus is inferred.",
             "single_label_metric_limit": "Each annotator supplies one positive career label; unlabeled careers are not asserted irrelevant. Precision@K and Recall@K are not reported.",
@@ -1415,6 +1553,7 @@ class CandidateBatchRunner:
             "extractor_prompt_sha256": self.extractor_prompt_sha256,
             "okb_snapshot_id": self.okb_snapshot_id,
             "okb_snapshot_fingerprint": self.okb_snapshot_fingerprint,
+            "ground_truth_workbook_sha256": self._approved_workbook_sha256(),
             "completed_candidates": completed,
             "case_count": len(results),
             "updated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
@@ -1725,6 +1864,13 @@ def main(argv: list[str] | None = None) -> int:
         if args.minimum_request_interval < 0 or args.max_retries < 0 or args.backoff_base_seconds < 0:
             raise BatchValidationError("pacing and retry values must be non-negative")
 
+        if args.subset_manifest:
+            # Refuse before constructing a model client if the researcher's
+            # workbook changed after the subset manifest was approved.
+            validate_ground_truth_provenance(
+                build_ground_truth_provenance(args.workbook, DEFAULT_SUBSET_MANIFEST)
+            )
+
         needs_database = any(configuration != "B0" for configuration in configurations)
         engine = None
         identity = None
@@ -1768,7 +1914,11 @@ def main(argv: list[str] | None = None) -> int:
             model=base_client.model,
             extractor_prompt_sha256=prompt_hash,
             database_identity=identity,
-            reference_source=str(args.crosswalk),
+            reference_source=str(crosswalk),
+            ground_truth_workbook=args.workbook if args.subset_manifest else None,
+            subset_manifest_path=(
+                DEFAULT_SUBSET_MANIFEST if args.subset_manifest else None
+            ),
         )
         report = batch.run()
         print(json.dumps({

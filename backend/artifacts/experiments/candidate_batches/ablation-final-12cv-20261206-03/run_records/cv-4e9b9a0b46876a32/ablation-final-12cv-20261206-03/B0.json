@@ -1,0 +1,447 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-4e9b9a0b46876a32",
+  "completion_timestamp_utc": "2026-12-05T22:21:01.988969Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 9749.520699999266,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "63c2b77ed128f9131afc711038b5e26ed3c95de2",
+  "git_diff_sha256": "94776b3871d34788eb48735891886141e4b259884c70b02228c08ef718d347c5",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "input_cv_fingerprint": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-4e9b9a0b46876a32",
+      "configuration_id": "B0",
+      "duration_ms": 5831.99,
+      "failure_type": null,
+      "logical_call_id": "65b59e7be5c84609971ed261adfd1d49",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-final-12cv-20261206-03",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "69509ab0dad5f96c0ebbd110dcaa9be69935551ab6b35703c59e66dcf53605b6"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-4e9b9a0b46876a32",
+      "configuration_id": "B0",
+      "duration_ms": 3899.92,
+      "failure_type": null,
+      "logical_call_id": "3253b2de524f4e91904390c23af4d183",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-final-12cv-20261206-03",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "61d8a3b3a44e6194f86f559f03d1d9a6e58641edd922bc33b3966b9e132a03c1"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 52,
+    "evaluation_workbook_sha256": "34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "199",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C07",
+        "C06",
+        "C05",
+        "C01",
+        "C03",
+        "C08",
+        "C04",
+        "C10",
+        "C02",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has extensive internship experience specifically as a Machine Learning Engineer, building automated ML pipelines, optimizing models, and handling model deployment and monitoring."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate's Computer Science degree, feature engineering experience, and data analysis skills strongly align with data science roles."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate has direct experience building data pipelines, performing data cleaning, preparation, and integration during their AI & Data Pipeline internship."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has strong programming skills in Python and C++, and experience developing REST/gRPC APIs using FastAPI."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate's background combines backend API development with data pipeline and infrastructure work, fitting full-stack concepts closely tied to software systems."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has hands-on experience with containerization, orchestration, and monitoring tools like Docker, Kubernetes, Prometheus, and Apache Airflow."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate explicitly lists Data Analysis as a technical skill and has experience handling data cleaning, validation, and preparation."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate's experience with model evaluation, data validation, and monitoring can translate to software testing and quality assurance paradigms."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "While the candidate has a strong software engineering foundation, there is no explicit mention of frontend technologies like JavaScript, React, or CSS."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The profile is heavily specialized in ML engineering, data pipelines, and backend APIs rather than cybersecurity domains."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Python",
+          "C++",
+          "PyTorch",
+          "TensorFlow",
+          "ONNX",
+          "FastAPI",
+          "Docker",
+          "Kubernetes",
+          "MLflow",
+          "Kubeflow",
+          "Apache Airflow",
+          "AWS SageMaker",
+          "Git",
+          "Prometheus",
+          "Data Analysis",
+          "Model Maintenance"
+        ],
+        "career_id": "C07",
+        "career_name": "Machine Learning Engineer",
+        "evidence_or_explanation": "The candidate demonstrates a strong profile for a Machine Learning Engineer, possessing core competencies in Python, PyTorch, TensorFlow, Docker, and Kubernetes, with only minor gaps like formal CI/CD pipeline implementation.",
+        "expected_skills": [
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "Machine Learning",
+          "MLOps",
+          "Model Optimization",
+          "Docker",
+          "Kubernetes",
+          "CI/CD"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "Python",
+          "PyTorch",
+          "TensorFlow",
+          "Docker",
+          "Kubernetes"
+        ],
+        "missing_or_insufficient_skills": [
+          "CI/CD"
+        ],
+        "unmatched_user_claims": [
+          "C++",
+          "ONNX",
+          "FastAPI",
+          "MLflow",
+          "Kubeflow",
+          "Apache Airflow",
+          "AWS SageMaker",
+          "Git",
+          "Prometheus",
+          "Data Analysis",
+          "Model Maintenance"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has extensive internship experience specifically as a Machine Learning Engineer, building automated ML pipelines, optimizing models, and handling model deployment and monitoring."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate's Computer Science degree, feature engineering experience, and data analysis skills strongly align with data science roles."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate has direct experience building data pipelines, performing data cleaning, preparation, and integration during their AI & Data Pipeline internship."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has strong programming skills in Python and C++, and experience developing REST/gRPC APIs using FastAPI."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate's background combines backend API development with data pipeline and infrastructure work, fitting full-stack concepts closely tied to software systems."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has hands-on experience with containerization, orchestration, and monitoring tools like Docker, Kubernetes, Prometheus, and Apache Airflow."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate explicitly lists Data Analysis as a technical skill and has experience handling data cleaning, validation, and preparation."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate's experience with model evaluation, data validation, and monitoring can translate to software testing and quality assurance paradigms."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "While the candidate has a strong software engineering foundation, there is no explicit mention of frontend technologies like JavaScript, React, or CSS."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The profile is heavily specialized in ML engineering, data pipelines, and backend APIs rather than cybersecurity domains."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 199,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation-final-12cv-20261206-03\\run_records\\cv-4e9b9a0b46876a32\\ablation-final-12cv-20261206-03\\B0.json",
+  "redacted_cv_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2",
+  "revision_count": 0,
+  "run_id": "ablation-final-12cv-20261206-03",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "c5cadf92a63431ebc97c6fc149bc52c2b498b92632012f6f0e27bd591e8ef20f",
+  "start_timestamp_utc": "2026-12-05T22:20:52.239461Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

@@ -1,0 +1,122 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "cv-4e9b9a0b46876a32",
+  "completion_timestamp_utc": "2026-12-05T22:21:59.229995Z",
+  "configuration_extraction_methods": {
+    "B0": "llm_cv_profile_extraction_b0/1.0",
+    "B2": "llm_cv_profile_extraction_b2/1.0",
+    "B3": "deterministic_cv_profile/1.0",
+    "F": "profile_agent_run/1.0"
+  },
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "duration_ms": 66990.76559999958,
+  "failed_configurations": [],
+  "git_commit": "63c2b77ed128f9131afc711038b5e26ed3c95de2",
+  "git_diff_sha256": "94776b3871d34788eb48735891886141e4b259884c70b02228c08ef718d347c5",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "input_cv_fingerprint": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "manifest_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation-final-12cv-20261206-03\\run_records\\cv-4e9b9a0b46876a32\\ablation-final-12cv-20261206-03\\manifest.json",
+  "metadata": {
+    "cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 52,
+    "evaluation_workbook_sha256": "34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "original_cv_sha256": "4e9b9a0b46876a3271c9ca28cc5d2583ff0ad4eba998bde83cc0f2988dda835e",
+  "partial": false,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "records": [
+    {
+      "configuration_id": "B0",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": null,
+      "okb_snapshot_id": null,
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation-final-12cv-20261206-03\\run_records\\cv-4e9b9a0b46876a32\\ablation-final-12cv-20261206-03\\B0.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "B2",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation-final-12cv-20261206-03\\run_records\\cv-4e9b9a0b46876a32\\ablation-final-12cv-20261206-03\\B2.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "B3",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation-final-12cv-20261206-03\\run_records\\cv-4e9b9a0b46876a32\\ablation-final-12cv-20261206-03\\B3.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "F",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "PASS",
+      "first_pass_verification_status": "PASS",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence\\backend\\artifacts\\experiments\\candidate_batches\\ablation-final-12cv-20261206-03\\run_records\\cv-4e9b9a0b46876a32\\ablation-final-12cv-20261206-03\\F.json",
+      "revision_count": 0,
+      "verification_invoked": true,
+      "verification_revision_count": 0
+    }
+  ],
+  "redacted_cv_sha256": "10516f63f21e209398bc1766f1e9372d48643a8c1971660be1efd624617878f2",
+  "run_id": "ablation-final-12cv-20261206-03",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "source_state_fingerprint": "c5cadf92a63431ebc97c6fc149bc52c2b498b92632012f6f0e27bd591e8ef20f",
+  "start_timestamp_utc": "2026-12-05T22:20:52.239305Z",
+  "successful_configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ]
+}

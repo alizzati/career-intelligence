@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Kevin Wijaya, S.Kom.\r\n\r\nJakarta Pusat, DKI Jakarta | [REDACTED_EMAIL] | [REDACTED_PHONE] | [github.com/kevinwijaya-de](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fkevinwijaya-de) | [linkedin.com/in/kevinwijaya](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fkevinwijaya)\r\n\r\nRingkasan Profesional\r\n\r\nLulusan baru S1 Teknik Informatika dengan pengalaman magang intensif sebagai Data Engineer di perusahaan e-commerce dan teknologi finansial. Memiliki keahlian praktis dalam membangun ETL/ELT pipeline terotomatisasi, pemodelan *data warehouse* di lingkungan cloud (GCP/AWS), serta optimasi kueri basis data berskala besar.\r\n\r\nPengalaman Kerja & Magang\r\n\r\n* Data Engineer Intern — PT GoTo Finansial (Januari 2026 – Juni 2026)\r\n* Merancang dan mengorkestrasi pipeline *data integration* harian menggunakan Apache Airflow dan Python untuk menarik jutaan baris log transaksi ke Google BigQuery (*data warehousing*).\r\n* Melakukan *data modeling* (Star Schema) dan *database design* guna mendukung kebutuhan tim analis bisnis.\r\n* Mengimplementasikan pengecekan kualitas data otomatis (*data quality management*) menggunakan pustaka Great Expectations dan mengoptimalkan *partitioning* tabel BigQuery (*performance optimization*), menekan biaya kueri sebesar 25%.\r\n\r\n\r\n* Junior Data Platform Intern — PT Bukalapak Digital (Juli 2025 – Desember 2025)\r\n* Mengelola penyimpanan objek di AWS S3 (*data storage management*), melakukan pembersihan serta transformasi data mentah (*data preparation*), dan memelihara *infrastructure-as-code* dasar menggunakan Docker.\r\n\r\n\r\n\r\nProyek Pilihan\r\n\r\n* Real-Time Clickstream Pipeline (Skripsi / Tugas Akhir, 2026): Membangun arsitektur *big data engineering* menggunakan Apache Kafka dan Apache Spark Streaming untuk memproses simulasi aliran klik pengguna ke PostgreSQL secara *real-time*.\r\n\r\nPendidikan & Sertifikasi\r\n\r\n* S1 Teknik Informatika — Institut Teknologi Bandung (IPK 3.81 / 4.00) | 2022 – 2026\r\n* Sertifikasi: Google Cloud Certified: Associate Cloud Engineer (2025), Databricks Certified Data Engineer Associate (2026), AWS Academy Data Engineering Graduate (2025).\r\n\r\nKeahlian Teknis\r\n\r\nPython, SQL, Apache Airflow, Apache Spark, Kafka, Google BigQuery, AWS (S3, Redshift), PostgreSQL, Docker, dbt, Git, Data Architecture, Data Analysis.\r\n\r\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-05T22:12:48.596455Z",
+  "candidate_id": "A-Data_Engineer-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Data_Engineer-1.txt",
+  "cv_sha256": "5faa8abc8047b5f8b7f79137482df78680c75d935ca44608853a5c01ca6fc053",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "16036042449192cc28dd0f5037458e34a0358c5711a5d5befd60447724aac92e",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}
