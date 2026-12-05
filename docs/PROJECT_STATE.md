@@ -1518,6 +1518,151 @@ as `UNAVAILABLE` and never counted as detection or correction.
 Await explicit authorization for a controlled live verification test. Do not
 start formal experiments, B2 remediation, or a full suite in this stage.
 
+## Stage 5–6 — Ablation Regression and Documentation Record (2026-12-05)
+
+Full detail: `docs/audits/STAGE_5_6_ABLATION_REMEDIATION.md`.
+
+### Scope and protocol
+
+Offline regression/integration verification and final documentation review for the
+B0/B2/B3/F ablation under `ablation14-independent-inputs/1.0`. No new ablation, live
+LLM call, or production-database access was performed; the historical artifact
+`ablation-final-12cv-003` was read only and not modified.
+
+All four configurations start from the same PII-redacted original CV text and own
+their extraction. The only shared per-candidate input is the redacted original-CV
+text envelope; no extracted profile bundle or skill/evidence content is shared.
+
+| Configuration | Extraction | Ranking | OKB | Skill gap | Roadmap | Verification |
+|---|---|---|---|---|---|---|
+| B0 | LLM | LLM | No | LLM-inferred | No | No |
+| B2 | LLM | LLM | Yes | LLM-decided | No | No |
+| B3 | Deterministic | Deterministic | Yes | Deterministic | Yes | No |
+| F | Profile Agent | Deterministic | Yes | Deterministic | Yes | Yes, max 2 revisions |
+
+### Genuine defects corrected
+
+* `_deterministic_snapshot()` now handles dict-shaped `skill_gap`/`roadmap` state in
+  addition to attribute-shaped objects, keeping the verification revision guard
+  correct for both.
+* B3 resume no longer inherits B0/B2/F LLM provider/model/inference metadata.
+* The batch dry-run plan now reports shared original-CV input
+  (`shared_frozen_bundle_per_candidate: false`) instead of claiming a shared bundle.
+
+### Historical artifact classification (read-only)
+
+`ablation-final-12cv-003`: 48 planned configuration runs / 96 annotator case rows;
+36 completed and 12 failed configuration runs; 24 non-success case rows
+(B0: 3 runs/6 rows; B2: 9 runs/18 rows); 4 F verification-FAIL runs (8 rows).
+That is 16 distinct problematic candidate × configuration pairs. The earlier "27
+historical failures" figure cannot be re-derived from `summary.json`/`cases.csv` and
+is superseded by these counts. The artifact was not re-executed.
+
+### Tests updated and added
+
+Retired shared-bundle assumptions were corrected in ten test files. A dedicated
+offline cross-configuration independence test
+(`test_experiment_runner.py::test_each_configuration_performs_independent_extraction_from_same_original_cv`)
+asserts one extraction per configuration, identical redacted original-CV input, no
+forwarded bundle, and distinct configuration-owned extraction provenance.
+
+### Tests executed (actual results)
+
+From `backend/`:
+
+```text
+.\.venv\Scripts\python.exe -m pytest -q --tb=short
+```
+
+Result: **760 passed, 47 skipped, 1 warning in 121.07 s**. Zero failures.
+
+Focused 11-file ablation regression set: **175 passed, 2 skipped, 1 warning in
+41.69 s**. The warning is the existing LangGraph deprecation notice.
+
+### Remaining limitations
+
+* No formal ablation, live LLM call, or production-database access was performed;
+  execution still needs the isolated database, OKB target, paced provider access,
+  and researcher approval.
+* Historical B0/B2 execution failures and F verification failures were not re-run.
+* The protected `career_intelligence_main` database remains unreachable by design;
+  real-DB smoke tests skip when no safe database is configured.
+* Local CV hash drift is handled by a conditional skip; user-owned data was not
+  modified.
+
+### Decision
+
+**READY FOR FORMAL ABLATION EXECUTION** — offline validation is complete and the
+repository is consistent with `ablation14-independent-inputs/1.0`, subject to the
+documented pre-run conditions.
+
+## Stage 5–6 — Pre-Ablation Ground-Truth and Subset Alignment (2026-12-06)
+
+Full detail: `docs/audits/PRE_ABLATION_ALIGNMENT_20261206.md`.
+
+* The researcher-approved workbook `data/ground_truth/Candidate_Profiles_Data.xlsx`
+  has SHA-256 `34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386`
+  and 52 candidate rows. It is user-owned and was not modified or committed.
+  All 12 subset candidate IDs and labels were validated against it.
+* The 12-CV subset is researcher-defined (`ablation-cv-subset-12-v3-20261206`),
+  not an algorithmic subset of the 43-row crosswalk. Misleading
+  `source_crosswalk`, `source_crosswalk_sha256`, `source_candidate_count`,
+  `source_category_counts`, `one_representative_per_category`,
+  `additional_candidates`, and `seed` metadata were removed. The 43-row
+  crosswalk remains a separate historical/supporting artifact.
+* `shared_frozen_bundle_per_candidate` is now `false`, with explicit
+  independent-extraction metadata for B0/B2/B3/F. The freeze script validates
+  the researcher-provided CSV against the workbook and no longer applies the
+  legacy seed-selection procedure.
+* Formal execution compares the current workbook SHA-256 with the hash recorded
+  in the approved subset manifest and refuses if it changed after approval.
+  Provenance is recorded in `summary.json`, `checkpoint.json`, and per-case
+  experiment metadata. Dry-run mode warns without modifying files.
+* Tests executed from `backend/`: focused subset tests **17 passed**;
+  batch/experiment-runner tests **63 passed, 1 skipped**; independent-extraction
+  and related regression set **150 passed**; full suite **769 passed,
+  47 skipped, 1 warning**. Safe `--subset-manifest --dry-run` planned 48 runs
+  with zero LLM calls and zero database operations.
+* No formal ablation, live LLM call, or production database operation was
+  performed. Formal execution still requires researcher authorization.
+
+## Stage 5–6 — Single Authoritative Ground-Truth Workbook (2026-12-06)
+
+Full detail: `docs/audits/AUTHORITATIVE_GROUND_TRUTH_20261206.md`.
+
+* The researcher declared `data/ground_truth/Candidate_Profiles_Data.xlsx` the
+  ONLY authoritative ground-truth workbook for the entire ablation.
+  `batch_runner.AUTHORITATIVE_GROUND_TRUTH_WORKBOOK` now defines this path once
+  and `DEFAULT_WORKBOOK` points to it. The SHA-256 was recomputed from the file
+  as `34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386`
+  (52 rows); the prior value was not assumed.
+* Ground-truth loading paths were audited: `load_candidate_manifest`,
+  `build_ground_truth_provenance`, `build_dry_run_plan`, the batch runner guard,
+  and the freeze script all resolve to this one workbook. The OKB workbook
+  (`data/occupational_knowledge_base_verified_v1_0.xlsx`) serves output-vocabulary
+  and OKB records only; `stage3_smoke.py` references the ground-truth filename as
+  a metadata string only.
+* Duplicate-source search found exactly one `Candidate_Profiles_Data.xlsx`. No
+  duplicate/backup copy exists; the only other `.xlsx` is the OKB workbook.
+  Nothing was deleted or renamed.
+* Formal execution now refuses any non-authoritative workbook path (even a
+  byte-identical copy) AND any hash change after manifest approval, before live
+  clients are constructed. The manifest records
+  `is_authoritative_workbook`, `authoritative_workbook`, label columns,
+  per-annotator `subset_label_counts`, and
+  `labels_shared_identically_by_configurations: [B0, B2, B3, F]`.
+* Tests prove all four configurations resolve to identical workbook labels for
+  every subset candidate and both annotators, and that the freeze/execution/CLI
+  paths refuse a duplicate workbook.
+* Tests executed from `backend/`: focused subset tests **23 passed**;
+  batch/experiment-runner **63 passed, 1 skipped**; independent-extraction and
+  related regression **150 passed**; full suite **775 passed, 47 skipped,
+  1 warning**. Safe `--subset-manifest --dry-run` planned 48 runs with
+  `source_workbook_is_authoritative: true`, hash match `true`, zero LLM calls,
+  and zero database operations.
+* No formal ablation, live LLM call, or production database operation was
+  performed. Formal execution still requires explicit researcher authorization.
+
 ## Update Rule
 
 Update this file after each completed development stage. Record actual test results, changed files, unresolved issues, and the next stage. Do not rely solely on conversation history.

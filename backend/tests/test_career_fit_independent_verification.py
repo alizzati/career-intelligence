@@ -93,7 +93,11 @@ def test_recommendation_scores_match_independent_calculation_for_each_candidate(
         SimpleNamespace(skill_id="S5", evidence_status="none", proficiency="basic"),
         SimpleNamespace(skill_id=None, evidence_status="none", proficiency="expert"),
     ]
-    monkeypatch.setattr(us, "get_user_full_profile", lambda user_id: SimpleNamespace(skills=user_skills))
+    monkeypatch.setattr(
+        us,
+        "get_user_full_profile",
+        lambda user_id: SimpleNamespace(skills=user_skills, effective_skills=[]),
+    )
     monkeypatch.setattr(rs, "get_all_careers", lambda: careers)
     monkeypatch.setattr(rs, "get_career_skills", lambda career_id: candidate_requirements[career_id])
 

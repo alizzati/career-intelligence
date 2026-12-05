@@ -304,17 +304,44 @@ class ProfileEvaluation(BaseModel):
 
 
 class EvaluationReport(BaseModel):
-    """Aggregated, JSON-serializable evaluation output for one configuration."""
+    """Aggregated, JSON-serializable evaluation output for one configuration.
+
+    ``completed_case_count`` counts cases whose run completed successfully;
+    ``valid_prediction_count`` counts completed cases that produced a usable
+    prediction. A completed run with an invalid or incomplete output is not a
+    valid prediction, and a failed run is never counted as either one. The
+    two rates use the full case set as their denominator.
+    """
 
     schema_version: Literal["evaluation/1.0"] = "evaluation/1.0"
     generated_at: str
     config_id: ConfigId
     case_count: int
     profile_count: int
+    completed_case_count: int
     failed_case_count: int
+    valid_prediction_count: int
+    invalid_prediction_count: int
+    prediction_coverage: float
+    execution_success_rate: float
     metrics: dict[str, MetricResult] = Field(default_factory=dict)
     profiles: list[ProfileEvaluation] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _coverage_counts_are_consistent(self) -> "EvaluationReport":
+        if self.completed_case_count + self.failed_case_count != self.case_count:
+            raise ValueError("completed_case_count + failed_case_count must equal case_count")
+        if self.valid_prediction_count + self.invalid_prediction_count != self.completed_case_count:
+            raise ValueError(
+                "valid_prediction_count + invalid_prediction_count must equal "
+                "completed_case_count"
+            )
+        if not 0.0 <= self.prediction_coverage <= 1.0:
+            raise ValueError("prediction_coverage must be between 0 and 1")
+        if not 0.0 <= self.execution_success_rate <= 1.0:
+            raise ValueError("execution_success_rate must be between 0 and 1")
+        return self
 
     def to_dict(self) -> dict:
         """Return a JSON-serializable dict (Pydantic handles nested models)."""

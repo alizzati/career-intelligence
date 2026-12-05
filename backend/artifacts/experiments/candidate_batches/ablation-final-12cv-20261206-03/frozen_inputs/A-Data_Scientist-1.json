@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Keisha Ramadhani, S.Stat. \nJakarta Selatan, DKI Jakarta | [REDACTED_EMAIL] | [REDACTED_PHONE] | github.com/keisharamadhani-ds | \nlinkedin.com/in/keisharamadhani \nRingkasan Profesional \nLulusan baru S1 Statistika dengan pengalaman magang selama 1 tahun di bidang Data Science dan riset komputasi. \nMemiliki keahlian kuat dalam formulasi masalah bisnis menjadi solusi prediktif, feature engineering, pemrosesan bahasa \nalami (NLP), serta penyebaran dan pemeliharaan model machine learning ke lingkungan produksi. \nPengalaman Kerja & Magang \n• \nData Scientist Intern — PT GoTo Gojek Tokopedia (Januari 2026 – Juni 2026) \no \nMelakukan business problem formulation dan membangun model predictive modeling berbasis XGBoost \nuntuk memprediksi potensi customer churn, meningkatkan retensi pengguna aktif sebesar 12%. \no \nMelaksanakan data collection, data cleaning, data validation, dan feature engineering pada jutaan baris \nlog transaksi menggunakan Python (Pandas, PySpark) dan SQL. \no \nMelakukan model evaluation (ROC-AUC, F1-Score) serta membantu model deployment dan model \nmaintenance via REST API (FastAPI & Docker). \n• \nAsisten Peneliti Laboratorium Statistika Komputasi — Institut Pertanian Bogor (Agustus 2025 – Desember \n2025) \no \nMengembangkan modul NLP (analisis sentimen berbasis IndoBERT) serta melakukan data mining dan \nstatistical analysis pada dataset opini publik. \no \nMenyusun analytical reporting, data interpretation, dan data visualization interaktif menggunakan \nSeaborn dan Streamlit untuk publikasi jurnal ilmiah. \nProyek Pilihan \n• \nSistem Deteksi Anomali Transaksi Keuangan (Skripsi / Tugas Akhir, 2026): Menerapkan algoritma Isolation \nForest dan data modeling relasional untuk mendeteksi transaksi mencurigakan dengan presisi 91%. \n• \nIndonesia Weather & Crop Yield Forecasting (Juara 1 Data Science Competition, 2025): Melakukan data \npreparation dan data integration multi-sumber (BMKG & BPS) untuk memprediksi hasil panen komoditas \npangan. \nPendidikan & Sertifikasi \n• \nS1 Statistika dan Sains Data — IPB University (IPK 3.88 / 4.00) | 2022 – 2026 \n• \nSertifikasi: IBM Data Science Professional Certificate (Coursera, 2025), Certified Associate Data Scientist (BNSP - \nSKKNI, 2025), TensorFlow Developer Certificate (2025). \nKeahlian Teknis \nPython, R, SQL, Scikit-Learn, XGBoost, PyTorch, HuggingFace (NLP), Pandas, NumPy, PySpark, FastAPI, Docker, Git, \nStreamlit, Tableau, Data Labeling, Data Modeling. \n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-05T22:13:43.665468Z",
+  "candidate_id": "A-Data_Scientist-1",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Data_Scientist-1.pdf",
+  "cv_sha256": "b87fd06a7fcc5b6648e502cf3854c54384a03076a68dbc03d5ff30ddcd97324d",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "5c48a2aa8066d7c3fc4c0ea1a893b13782d57d3a774d1df69be61d048c48e2c1",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}
