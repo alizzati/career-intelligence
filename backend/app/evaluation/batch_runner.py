@@ -559,7 +559,9 @@ def build_dry_run_plan(
             item.config_id for item in definitions if item.uses_verification_agent
         ],
         "max_verification_revisions": FROZEN_MAX_VERIFICATION_REVISIONS,
-        "shared_frozen_bundle_per_candidate": True,
+        "shared_original_cv_input_per_candidate": True,
+        "shared_frozen_bundle_per_candidate": False,
+        "independent_original_cv_per_configuration": True,
         "labels_evaluator_only": True,
         "candidate_inputs": [
             {

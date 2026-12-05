@@ -1518,6 +1518,84 @@ as `UNAVAILABLE` and never counted as detection or correction.
 Await explicit authorization for a controlled live verification test. Do not
 start formal experiments, B2 remediation, or a full suite in this stage.
 
+## Stage 5–6 — Ablation Regression and Documentation Record (2026-12-05)
+
+Full detail: `docs/audits/STAGE_5_6_ABLATION_REMEDIATION.md`.
+
+### Scope and protocol
+
+Offline regression/integration verification and final documentation review for the
+B0/B2/B3/F ablation under `ablation14-independent-inputs/1.0`. No new ablation, live
+LLM call, or production-database access was performed; the historical artifact
+`ablation-final-12cv-003` was read only and not modified.
+
+All four configurations start from the same PII-redacted original CV text and own
+their extraction. The only shared per-candidate input is the redacted original-CV
+text envelope; no extracted profile bundle or skill/evidence content is shared.
+
+| Configuration | Extraction | Ranking | OKB | Skill gap | Roadmap | Verification |
+|---|---|---|---|---|---|---|
+| B0 | LLM | LLM | No | LLM-inferred | No | No |
+| B2 | LLM | LLM | Yes | LLM-decided | No | No |
+| B3 | Deterministic | Deterministic | Yes | Deterministic | Yes | No |
+| F | Profile Agent | Deterministic | Yes | Deterministic | Yes | Yes, max 2 revisions |
+
+### Genuine defects corrected
+
+* `_deterministic_snapshot()` now handles dict-shaped `skill_gap`/`roadmap` state in
+  addition to attribute-shaped objects, keeping the verification revision guard
+  correct for both.
+* B3 resume no longer inherits B0/B2/F LLM provider/model/inference metadata.
+* The batch dry-run plan now reports shared original-CV input
+  (`shared_frozen_bundle_per_candidate: false`) instead of claiming a shared bundle.
+
+### Historical artifact classification (read-only)
+
+`ablation-final-12cv-003`: 48 planned configuration runs / 96 annotator case rows;
+36 completed and 12 failed configuration runs; 24 non-success case rows
+(B0: 3 runs/6 rows; B2: 9 runs/18 rows); 4 F verification-FAIL runs (8 rows).
+That is 16 distinct problematic candidate × configuration pairs. The earlier "27
+historical failures" figure cannot be re-derived from `summary.json`/`cases.csv` and
+is superseded by these counts. The artifact was not re-executed.
+
+### Tests updated and added
+
+Retired shared-bundle assumptions were corrected in ten test files. A dedicated
+offline cross-configuration independence test
+(`test_experiment_runner.py::test_each_configuration_performs_independent_extraction_from_same_original_cv`)
+asserts one extraction per configuration, identical redacted original-CV input, no
+forwarded bundle, and distinct configuration-owned extraction provenance.
+
+### Tests executed (actual results)
+
+From `backend/`:
+
+```text
+.\.venv\Scripts\python.exe -m pytest -q --tb=short
+```
+
+Result: **760 passed, 47 skipped, 1 warning in 121.07 s**. Zero failures.
+
+Focused 11-file ablation regression set: **175 passed, 2 skipped, 1 warning in
+41.69 s**. The warning is the existing LangGraph deprecation notice.
+
+### Remaining limitations
+
+* No formal ablation, live LLM call, or production-database access was performed;
+  execution still needs the isolated database, OKB target, paced provider access,
+  and researcher approval.
+* Historical B0/B2 execution failures and F verification failures were not re-run.
+* The protected `career_intelligence_main` database remains unreachable by design;
+  real-DB smoke tests skip when no safe database is configured.
+* Local CV hash drift is handled by a conditional skip; user-owned data was not
+  modified.
+
+### Decision
+
+**READY FOR FORMAL ABLATION EXECUTION** — offline validation is complete and the
+repository is consistent with `ablation14-independent-inputs/1.0`, subject to the
+documented pre-run conditions.
+
 ## Update Rule
 
 Update this file after each completed development stage. Record actual test results, changed files, unresolved issues, and the next stage. Do not rely solely on conversation history.

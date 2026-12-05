@@ -26,7 +26,10 @@ Run: python -m tests.test_profile_agent_smoke
 import sys, os, uuid
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+import pytest
+
 from app.agents.profile_agent import ProfileAgent
+from app.core.db import DatabaseConfigurationError, get_engine
 from app.services import user_service as us
 from app.services import retrieval_service as rs
 
@@ -162,6 +165,14 @@ class B1CasingVariantLLMClient:
 
 
 def test_b1_evidence_matching():
+    # This is a real-database smoke test. The project guard refuses the
+    # protected production database, so skip instead of failing when no safe
+    # local database is configured. The guard itself is never weakened here.
+    try:
+        get_engine()
+    except DatabaseConfigurationError as exc:
+        pytest.skip(f"real database not available for this smoke test: {exc}")
+
     print("=== B1 FIX VERIFICATION: evidence with different casing/whitespace than its skill claim ===")
     test_email = f"b1_evidence_matching_{uuid.uuid4().hex[:8]}@example.com"
     user = us.create_user(test_email, "B1 Evidence Matching Test User")
