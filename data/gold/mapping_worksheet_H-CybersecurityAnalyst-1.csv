@@ -1,0 +1,13 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+H-CybersecurityAnalyst-1,C09,S073,Security Risk Assessment,,false,Skills,Risk Assessment,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S069,Security Controls,,false,Skills,Penetration Testing,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S001,Access Control,,false,Skills,Network Security,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S005,Authentication,,false,Skills,SIEM,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S027,Data Protection,,false,Skills,Incident Response,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S086,Vulnerability Assessment,,false,Skills,Cloud Security,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S071,Security Monitoring,,false,Skills,"Compliance (HIPAA, PCI-DSS, SOC 2)",unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S070,Security Incident Response,,false,Skills,"Security Tools (Nmap, Metasploit, Nessus, Splunk, ELK)",unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S072,Security Policy and Procedure,,false,Evidence,Penetration Testing & Risk Assessment,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S045,Infrastructure Troubleshooting,,false,Evidence,Cybersecurity Certifications,unmapped,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,C09,S004,Application Monitoring,,false,,,,
+H-CybersecurityAnalyst-1,C09,S079,Software Testing,,false,,,,

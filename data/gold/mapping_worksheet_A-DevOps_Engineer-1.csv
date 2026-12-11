@@ -1,0 +1,28 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-DevOps_Engineer-1,C08,S065,Programming,,false,Skills,Linux (Ubuntu/CentOS),unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S079,Software Testing,,false,Skills,Docker,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S077,Software Maintenance,,false,Skills,Kubernetes,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S038,Environment Configuration,,true,Skills,"AWS (EC2, EKS, S3, RDS, IAM)",unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S004,Application Monitoring,,true,Skills,Terraform,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S009,CI/CD,,true,Skills,GitHub Actions,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S044,Infrastructure Provisioning,,false,Skills,Jenkins,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S042,Infrastructure Automation,,false,Skills,ArgoCD,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S013,Containerization,,false,Skills,Prometheus,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S012,Container Orchestration,,false,Skills,Grafana,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S010,Cloud Infrastructure Management,,false,Skills,Nginx,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S043,Infrastructure Monitoring,,false,Skills,Bash Scripting,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S041,High Availability Management,,false,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S006,Backup and Recovery,,false,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,S045,Infrastructure Troubleshooting,,false,Skills,Infrastructure-as-Code,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,Logging,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,ELK Stack,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,SSL/TLS,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,Auto-Scaling,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,Continuous Delivery,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,Docker Compose,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Skills,k6,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Evidence,Kubernetes,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Evidence,Terraform,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Evidence,Auto-Scaling,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Evidence,Continuous Delivery,unmapped,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,C08,,,,,Evidence,"AWS (EC2, EKS, S3, RDS, IAM)",unmapped,no exact canonical name; needs manual mapping

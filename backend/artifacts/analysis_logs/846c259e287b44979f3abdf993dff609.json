@@ -1,0 +1,5243 @@
+{
+  "schema_version": "analysis_log/1.0",
+  "analysis_id": "846c259e287b44979f3abdf993dff609",
+  "timestamp": "2026-12-06T04:33:14.569193Z",
+  "user_profile_id": 206,
+  "source": "cv_upload",
+  "model": "gemini-3.5-flash-lite",
+  "model_version": "unavailable (LLM client exposes no separate model version; the model identifier is recorded instead)",
+  "model_details": {
+    "provider": "GeminiClient",
+    "sdk_version": "2.34.0"
+  },
+  "prompt_version_identifier": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "profile_extraction": {
+        "agent": "profile",
+        "version": "sha256:19fd2bebd8bac60376a6723a64598c60dae832ccd04da9a7274a670e850459e4",
+        "sha256": "19fd2bebd8bac60376a6723a64598c60dae832ccd04da9a7274a670e850459e4"
+      },
+      "career_reasoning": {
+        "agent": "career_recommendation",
+        "version": "sha256:0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314",
+        "sha256": "0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314"
+      },
+      "skill_gap_narrative": {
+        "agent": "skill_gap",
+        "version": "sha256:c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea",
+        "sha256": "c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea"
+      },
+      "roadmap_summary": {
+        "agent": "roadmap",
+        "version": "sha256:9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687",
+        "sha256": "9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687"
+      },
+      "verification_semantic": {
+        "agent": "verification",
+        "version": "sha256:1afa27fffff68d6bc897402e1809f4fd9912229b52090b3b80283fdc47f733dc",
+        "sha256": "1afa27fffff68d6bc897402e1809f4fd9912229b52090b3b80283fdc47f733dc"
+      }
+    }
+  },
+  "kb_version": "unavailable (Knowledge Base exposes no version identifier)",
+  "agents_executed": [
+    {
+      "agent": "profile",
+      "node": "profile_analysis",
+      "attempts": 1
+    },
+    {
+      "agent": "career_recommendation",
+      "node": "career_recommendation",
+      "attempts": 1
+    },
+    {
+      "agent": "skill_gap",
+      "node": "skill_gap_analysis",
+      "attempts": 1
+    },
+    {
+      "agent": "roadmap",
+      "node": "learning_roadmap",
+      "attempts": 1
+    },
+    {
+      "agent": "verification",
+      "node": "verification",
+      "attempts": 1
+    }
+  ],
+  "workflow_trace": {
+    "nodes": [
+      "profile_analysis",
+      "career_recommendation",
+      "skill_gap_analysis",
+      "learning_roadmap",
+      "verification",
+      "verification_decision",
+      "final_result"
+    ]
+  },
+  "agent_outputs": {
+    "profile": {
+      "executed": true,
+      "skills_persisted": 34,
+      "evidence_persisted": 5,
+      "normalizations": [
+        {
+          "mention_id": null,
+          "claim_sha256": "186026883a31f5f7e13950c2ee0c0e771da816c6f1f6e8684cf6126c6583453d",
+          "skill_id": "S008",
+          "normalized_name": "Business Problem Formulation",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S008",
+              "canonical_name": "Business Problem Formulation",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "a3f8a0cf10d9f45639126c81875f1cf66b466488e6a59c7f2cad807997ffa825",
+          "skill_id": "S064",
+          "normalized_name": "Predictive Modeling",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S064",
+              "canonical_name": "Predictive Modeling",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "57a6d339e5166ac6ec4336d3a0158d2fcf7d0f59f0de82341ea707c59614870d",
+          "skill_id": "S039",
+          "normalized_name": "Feature Engineering",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S039",
+              "canonical_name": "Feature Engineering",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "944ac43cb914c15e4e867a711301cbe1796284054f3bbda18257e49124f32b09",
+          "skill_id": "S018",
+          "normalized_name": "Data Collection",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S018",
+              "canonical_name": "Data Collection",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "cbebaf216ae1f10776c78c3fb7996347e1ff7b626df192e79d2aeb27194f5752",
+          "skill_id": "S017",
+          "normalized_name": "Data Cleaning",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S017",
+              "canonical_name": "Data Cleaning",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "fb9c0894367de5496f8a3520a723d6e7b3cb9f3128c945733ed157ef695500c8",
+          "skill_id": "S031",
+          "normalized_name": "Data Validation",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S031",
+              "canonical_name": "Data Validation",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "69eb415cfa1975f92dc8eef71ac6231a83947557b39c763837b258457cd82086",
+          "skill_id": "S053",
+          "normalized_name": "Model Evaluation",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S053",
+              "canonical_name": "Model Evaluation",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "8b6c5a0c10bf65e2f5c786655416a7bb9faffdf86af8ec64f994eef4cfc0dcf1",
+          "skill_id": "S052",
+          "normalized_name": "Model Deployment",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S052",
+              "canonical_name": "Model Deployment",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "ab8cf2da6cdf06ebbfbdfe9df84340b4fd881c5e536c4f2b53917af4623b7f4c",
+          "skill_id": "S054",
+          "normalized_name": "Model Maintenance",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S054",
+              "canonical_name": "Model Maintenance",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "b3782288b3dd220c397069a826fb0b4bbbf47ae9e42d856c1da731616fc5827d",
+          "skill_id": "S059",
+          "normalized_name": "NLP",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S059",
+              "canonical_name": "NLP",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "b01508d05b6a7dcf211e891cedfead2a6534271cae2d2c9f922816755ac199cd",
+          "skill_id": "S023",
+          "normalized_name": "Data Mining",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S023",
+              "canonical_name": "Data Mining",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "635182de7ae255170889b62cb1c969c929a154e8a590aee5865acd855db44092",
+          "skill_id": "S080",
+          "normalized_name": "Statistical Analysis",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S080",
+              "canonical_name": "Statistical Analysis",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "696bf363ef96b21b69d19f5529bf7227b8ca15b2244b67c2b42a1972db769eb7",
+          "skill_id": "S003",
+          "normalized_name": "Analytical Reporting",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S003",
+              "canonical_name": "Analytical Reporting",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "9df3096a0f1c47bf6c1c28f88f5cac8e2b5a865d8d44451d1f770fb88f34caa7",
+          "skill_id": "S021",
+          "normalized_name": "Data Interpretation",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S021",
+              "canonical_name": "Data Interpretation",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "0ce35f7d00d80024a31857071c36481d666770f9ed1ba64895ae6403bb99d889",
+          "skill_id": "S032",
+          "normalized_name": "Data Visualization",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S032",
+              "canonical_name": "Data Visualization",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "54c81234fe13f4c15aa3e5c6deb21fa74afc65dd55583dde5b72076eed27d502",
+          "skill_id": "S024",
+          "normalized_name": "Data Modeling",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S024",
+              "canonical_name": "Data Modeling",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "c541ffb3a070f1197fcda9d8eb2e827c34d709619efbd4f0ce8a857bc44dd7fa",
+          "skill_id": "S026",
+          "normalized_name": "Data Preparation",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S026",
+              "canonical_name": "Data Preparation",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "b53a91ccef86c4f6a9591485c022b1beb3ac12ef35bce2e12ce2845d607e14ee",
+          "skill_id": "S020",
+          "normalized_name": "Data Integration",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S020",
+              "canonical_name": "Data Integration",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "18885f27b5af9012df19e496460f9294d5ab76128824c6f993787004f6d9a7db",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S005",
+              "canonical_name": "Authentication",
+              "similarity": 0.4,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S027",
+              "canonical_name": "Data Protection",
+              "similarity": 0.38095238095238093,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S026",
+              "canonical_name": "Data Preparation",
+              "similarity": 0.36363636363636365,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S033",
+              "canonical_name": "Data Warehousing",
+              "similarity": 0.36363636363636365,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S065",
+              "canonical_name": "Programming",
+              "similarity": 0.35294117647058826,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "8c2574892063f995fdf756bce07f46c1a5193e54cd52837ed91e32008ccf41ac",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S002",
+              "canonical_name": "Algorithms",
+              "similarity": 0.18181818181818182,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S011",
+              "canonical_name": "Code Review",
+              "similarity": 0.16666666666666666,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S065",
+              "canonical_name": "Programming",
+              "similarity": 0.16666666666666666,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S058",
+              "canonical_name": "Model Serving",
+              "similarity": 0.14285714285714285,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S001",
+              "canonical_name": "Access Control",
+              "similarity": 0.13333333333333333,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "a7056a455639d1c7deec82ee787db24a0c1878e2792b4597709f0facf7cc7b35",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S059",
+              "canonical_name": "NLP",
+              "similarity": 0.3333333333333333,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S066",
+              "canonical_name": "QA Planning",
+              "similarity": 0.2857142857142857,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S084",
+              "canonical_name": "Test Planning",
+              "similarity": 0.25,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S001",
+              "canonical_name": "Access Control",
+              "similarity": 0.23529411764705882,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S069",
+              "canonical_name": "Security Controls",
+              "similarity": 0.2,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "8fad35c37bbd03c1f2beb006718024085f99d18b23acff31515d561c608b5238",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S048",
+              "canonical_name": "Machine Learning",
+              "similarity": 0.5,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S074",
+              "canonical_name": "Security Testing",
+              "similarity": 0.42857142857142855,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S085",
+              "canonical_name": "UI Implementation",
+              "similarity": 0.41379310344827586,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S017",
+              "canonical_name": "Data Cleaning",
+              "similarity": 0.4,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S071",
+              "canonical_name": "Security Monitoring",
+              "similarity": 0.3870967741935484,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "24564f4f168ee406e5f86d690ade31f0a00341530cf7fc04d01f729ceb05f817",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S060",
+              "canonical_name": "OOP",
+              "similarity": 0.4,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S002",
+              "canonical_name": "Algorithms",
+              "similarity": 0.35294117647058826,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S068",
+              "canonical_name": "Regression Testing",
+              "similarity": 0.32,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S014",
+              "canonical_name": "Dashboard Development",
+              "similarity": 0.2857142857142857,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S012",
+              "canonical_name": "Container Orchestration",
+              "similarity": 0.26666666666666666,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "03312bee2e657c9ed7249268b32925e7997647c62ffb3ce56d1cc6e61404fa41",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S067",
+              "canonical_name": "Quality Metrics",
+              "similarity": 0.36363636363636365,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S002",
+              "canonical_name": "Algorithms",
+              "similarity": 0.35294117647058826,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S047",
+              "canonical_name": "ML System Architecture",
+              "similarity": 0.3448275862068966,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S063",
+              "canonical_name": "Platform Compatibility",
+              "similarity": 0.3448275862068966,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S012",
+              "canonical_name": "Container Orchestration",
+              "similarity": 0.3333333333333333,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "3e53dab4fb8d360d4183389428b27d40f8e486f5398de8a35573d19276f9ce49",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S036",
+              "canonical_name": "Debugging",
+              "similarity": 0.46153846153846156,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S001",
+              "canonical_name": "Access Control",
+              "similarity": 0.3870967741935484,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S042",
+              "canonical_name": "Infrastructure Automation",
+              "similarity": 0.38095238095238093,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S010",
+              "canonical_name": "Cloud Infrastructure Management",
+              "similarity": 0.375,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S019",
+              "canonical_name": "Data Infrastructure Management",
+              "similarity": 0.3404255319148936,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "c4e0ecf5b345196d4d5574b877544b94f0782731043b0aed132f669b52513775",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S015",
+              "canonical_name": "Data Analysis",
+              "similarity": 0.42105263157894735,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S065",
+              "canonical_name": "Programming",
+              "similarity": 0.35294117647058826,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S066",
+              "canonical_name": "QA Planning",
+              "similarity": 0.35294117647058826,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S006",
+              "canonical_name": "Backup and Recovery",
+              "similarity": 0.32,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S062",
+              "canonical_name": "Performance Testing",
+              "similarity": 0.32,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "20f3bd11a0565a60adc35f9199e889c70eb841db6935eb8143827978bdba316a",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S059",
+              "canonical_name": "NLP",
+              "similarity": 0.5,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S085",
+              "canonical_name": "UI Implementation",
+              "similarity": 0.2727272727272727,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S060",
+              "canonical_name": "OOP",
+              "similarity": 0.25,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S015",
+              "canonical_name": "Data Analysis",
+              "similarity": 0.2222222222222222,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S063",
+              "canonical_name": "Platform Compatibility",
+              "similarity": 0.2222222222222222,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "79d656dde953b432444ff49ad3a298bec430700e6b3e6866db71320508426aba",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S026",
+              "canonical_name": "Data Preparation",
+              "similarity": 0.34782608695652173,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S004",
+              "canonical_name": "Application Monitoring",
+              "similarity": 0.27586206896551724,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S047",
+              "canonical_name": "ML System Architecture",
+              "similarity": 0.27586206896551724,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S079",
+              "canonical_name": "Software Testing",
+              "similarity": 0.2608695652173913,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S065",
+              "canonical_name": "Programming",
+              "similarity": 0.2222222222222222,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "2dd9eb7d9f0c11864fe058aaa0f3fbae5b1887555c9bc1f9ff84877d75f446a5",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S027",
+              "canonical_name": "Data Protection",
+              "similarity": 0.45454545454545453,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S023",
+              "canonical_name": "Data Mining",
+              "similarity": 0.4444444444444444,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S026",
+              "canonical_name": "Data Preparation",
+              "similarity": 0.43478260869565216,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S079",
+              "canonical_name": "Software Testing",
+              "similarity": 0.43478260869565216,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S015",
+              "canonical_name": "Data Analysis",
+              "similarity": 0.4,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "e6169e958b37ce8662817b0f3e0bf450a174742fafc527800e67f430738b4b63",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S011",
+              "canonical_name": "Code Review",
+              "similarity": 0.35294117647058826,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S016",
+              "canonical_name": "Data Architecture",
+              "similarity": 0.34782608695652173,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S083",
+              "canonical_name": "Test Documentation",
+              "similarity": 0.3333333333333333,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S006",
+              "canonical_name": "Backup and Recovery",
+              "similarity": 0.32,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S017",
+              "canonical_name": "Data Cleaning",
+              "similarity": 0.3157894736842105,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "b949c922b6ef9ffbf41eb853b99578624ca6f6475c4f13abe2995484b0348e5c",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S002",
+              "canonical_name": "Algorithms",
+              "similarity": 0.46153846153846156,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S036",
+              "canonical_name": "Debugging",
+              "similarity": 0.3333333333333333,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S065",
+              "canonical_name": "Programming",
+              "similarity": 0.2857142857142857,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S068",
+              "canonical_name": "Regression Testing",
+              "similarity": 0.2857142857142857,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S009",
+              "canonical_name": "CI/CD",
+              "similarity": 0.25,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "fcb6ba129fad1670124a452db2dbcd3cc72b228b03fc52a49400c5d3a4f2e1e3",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S077",
+              "canonical_name": "Software Maintenance",
+              "similarity": 0.4827586206896552,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S075",
+              "canonical_name": "Software Architecture",
+              "similarity": 0.4666666666666667,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S078",
+              "canonical_name": "Software Quality Evaluation",
+              "similarity": 0.4444444444444444,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S029",
+              "canonical_name": "Data Storage Management",
+              "similarity": 0.4375,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S031",
+              "canonical_name": "Data Validation",
+              "similarity": 0.4166666666666667,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "e86755d376aa8ebe9a236a2d5783c46ef5ca2437a9fafe90001d4df7b278e8cd",
+          "skill_id": null,
+          "normalized_name": null,
+          "method": "unmatched",
+          "score": null,
+          "outcome": "unmatched",
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S017",
+              "canonical_name": "Data Cleaning",
+              "similarity": 0.5,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S022",
+              "canonical_name": "Data Labeling",
+              "similarity": 0.4,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S035",
+              "canonical_name": "Database Management",
+              "similarity": 0.38461538461538464,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S018",
+              "canonical_name": "Data Collection",
+              "similarity": 0.36363636363636365,
+              "meets_threshold": false
+            },
+            {
+              "skill_id": "S031",
+              "canonical_name": "Data Validation",
+              "similarity": 0.36363636363636365,
+              "meets_threshold": false
+            }
+          ]
+        },
+        {
+          "mention_id": null,
+          "claim_sha256": "e1fd9ccd999efd1c37b4bf4c56bd6b578202341d68a33511d87b589bfe8dc25d",
+          "skill_id": "S022",
+          "normalized_name": "Data Labeling",
+          "method": "exact-deterministic",
+          "score": 1.0,
+          "outcome": "matched",
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "skill_id": "S022",
+              "canonical_name": "Data Labeling",
+              "similarity": 1.0,
+              "meets_threshold": true
+            }
+          ]
+        }
+      ]
+    },
+    "career_recommendation": [
+      {
+        "career_id": "C06",
+        "canonical_name": "Data Scientist",
+        "domain": "Data & AI",
+        "fit_score": 0.8095,
+        "score_breakdown": {
+          "total_weight": 21.0,
+          "total_contribution": 17.0,
+          "core_required_count": 21,
+          "supporting_required_count": 0,
+          "matched_linked_count": 15,
+          "matched_claimed_only_count": 4,
+          "missing_count": 2,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [
+          {
+            "skill_id": "S026",
+            "canonical_name": "Data Preparation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S032",
+            "canonical_name": "Data Visualization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S080",
+            "canonical_name": "Statistical Analysis",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S003",
+            "canonical_name": "Analytical Reporting",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S018",
+            "canonical_name": "Data Collection",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S064",
+            "canonical_name": "Predictive Modeling",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S053",
+            "canonical_name": "Model Evaluation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S052",
+            "canonical_name": "Model Deployment",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S054",
+            "canonical_name": "Model Maintenance",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S039",
+            "canonical_name": "Feature Engineering",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S023",
+            "canonical_name": "Data Mining",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S059",
+            "canonical_name": "NLP",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S008",
+            "canonical_name": "Business Problem Formulation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S020",
+            "canonical_name": "Data Integration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S024",
+            "canonical_name": "Data Modeling",
+            "evidence_class": "CORE"
+          }
+        ],
+        "claimed_only_skills": [
+          {
+            "skill_id": "S021",
+            "canonical_name": "Data Interpretation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S017",
+            "canonical_name": "Data Cleaning",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S031",
+            "canonical_name": "Data Validation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S022",
+            "canonical_name": "Data Labeling",
+            "evidence_class": "CORE"
+          }
+        ],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S015",
+            "canonical_name": "Data Analysis",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S048",
+            "canonical_name": "Machine Learning",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You achieved a strong fit score of 0.81 for the Data Scientist role within the Data & AI domain due to your extensive evidenced skills, including Data Preparation, Data Visualization, Statistical Analysis, Analytical Reporting, Data Collection, Predictive Modeling, Model Evaluation, Model Deployment, Model Maintenance, Feature Engineering, Data Mining, NLP, Business Problem Formulation, Data Integration, and Data Modeling. You also claim additional competencies in Data Interpretation, Data Cleaning, Data Validation, and Data Labeling that are awaiting evidence. To further improve your alignment with this career, you will need to address the missing skills of Data Analysis and Machine Learning.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C04",
+        "canonical_name": "Data Analyst",
+        "domain": "Data",
+        "fit_score": 0.6111,
+        "score_breakdown": {
+          "total_weight": 7.649999999999999,
+          "total_contribution": 4.675,
+          "core_required_count": 9,
+          "supporting_required_count": 0,
+          "matched_linked_count": 5,
+          "matched_claimed_only_count": 1,
+          "missing_count": 3,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [
+          {
+            "skill_id": "S026",
+            "canonical_name": "Data Preparation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S032",
+            "canonical_name": "Data Visualization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S080",
+            "canonical_name": "Statistical Analysis",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S003",
+            "canonical_name": "Analytical Reporting",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S018",
+            "canonical_name": "Data Collection",
+            "evidence_class": "CORE"
+          }
+        ],
+        "claimed_only_skills": [
+          {
+            "skill_id": "S021",
+            "canonical_name": "Data Interpretation",
+            "evidence_class": "CORE"
+          }
+        ],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S015",
+            "canonical_name": "Data Analysis",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S014",
+            "canonical_name": "Dashboard Development",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S035",
+            "canonical_name": "Database Management",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You achieved a fit score of 0.611 for the Data Analyst role because you have demonstrated strong evidence in essential areas like Data Preparation, Data Visualization, Statistical Analysis, Analytical Reporting, and Data Collection. You also claim proficiency in Data Interpretation, though additional evidence is needed to verify it. To further improve your alignment with this career in Data, you will need to develop expertise in missing skills such as Data Analysis, Dashboard Development, and Database Management.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C07",
+        "canonical_name": "Machine Learning Engineer",
+        "domain": "AI/ML",
+        "fit_score": 0.4286,
+        "score_breakdown": {
+          "total_weight": 8.924999999999999,
+          "total_contribution": 3.8249999999999993,
+          "core_required_count": 0,
+          "supporting_required_count": 21,
+          "matched_linked_count": 8,
+          "matched_claimed_only_count": 2,
+          "missing_count": 11,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [
+          {
+            "skill_id": "S026",
+            "canonical_name": "Data Preparation",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S064",
+            "canonical_name": "Predictive Modeling",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S053",
+            "canonical_name": "Model Evaluation",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S039",
+            "canonical_name": "Feature Engineering",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S052",
+            "canonical_name": "Model Deployment",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S054",
+            "canonical_name": "Model Maintenance",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S020",
+            "canonical_name": "Data Integration",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S024",
+            "canonical_name": "Data Modeling",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          }
+        ],
+        "claimed_only_skills": [
+          {
+            "skill_id": "S017",
+            "canonical_name": "Data Cleaning",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S031",
+            "canonical_name": "Data Validation",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          }
+        ],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S065",
+            "canonical_name": "Programming",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S075",
+            "canonical_name": "Software Architecture",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S015",
+            "canonical_name": "Data Analysis",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S048",
+            "canonical_name": "Machine Learning",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S025",
+            "canonical_name": "Data Pipeline Engineering",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S046",
+            "canonical_name": "ML Pipeline Engineering",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S055",
+            "canonical_name": "Model Monitoring",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S057",
+            "canonical_name": "Model Retraining",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S058",
+            "canonical_name": "Model Serving",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S047",
+            "canonical_name": "ML System Architecture",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          },
+          {
+            "skill_id": "S056",
+            "canonical_name": "Model Optimization",
+            "evidence_class": "SUPPORTING/COMPOSITE"
+          }
+        ],
+        "reasoning": "You achieved a fit score of 0.429 for the Machine Learning Engineer role in the AI/ML domain due to your demonstrated strength in matched skills like Data Preparation, Predictive Modeling, Model Evaluation, Feature Engineering, Model Deployment, Model Maintenance, Data Integration, and Data Modeling. Additionally, you have claimed skills such as Data Cleaning and Data Validation that lack evidence so far. To fully qualify, you will need to address missing skills including Programming, Software Architecture, Data Analysis, Machine Learning, Data Pipeline Engineering, ML Pipeline Engineering, Model Monitoring, Model Retraining, Model Serving, ML System Architecture, and Model Optimization.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C05",
+        "canonical_name": "Data Engineer",
+        "domain": "Data",
+        "fit_score": 0.2,
+        "score_breakdown": {
+          "total_weight": 15.0,
+          "total_contribution": 3.0,
+          "core_required_count": 15,
+          "supporting_required_count": 0,
+          "matched_linked_count": 3,
+          "matched_claimed_only_count": 0,
+          "missing_count": 12,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [
+          {
+            "skill_id": "S020",
+            "canonical_name": "Data Integration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S024",
+            "canonical_name": "Data Modeling",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S026",
+            "canonical_name": "Data Preparation",
+            "evidence_class": "CORE"
+          }
+        ],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S016",
+            "canonical_name": "Data Architecture",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S033",
+            "canonical_name": "Data Warehousing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S007",
+            "canonical_name": "Big Data Engineering",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S051",
+            "canonical_name": "Metadata Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S050",
+            "canonical_name": "Master/Reference Data Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S028",
+            "canonical_name": "Data Quality Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S029",
+            "canonical_name": "Data Storage Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S019",
+            "canonical_name": "Data Infrastructure Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S035",
+            "canonical_name": "Database Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S034",
+            "canonical_name": "Database Design",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S061",
+            "canonical_name": "Performance Optimization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S015",
+            "canonical_name": "Data Analysis",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You achieved a fit score of 0.2 for the Data Engineer career because you currently have evidenced skills in Data Integration, Data Modeling, and Data Preparation. However, bridging this gap requires developing proficiency in essential missing skills such as Data Architecture, Data Warehousing, Big Data Engineering, Metadata Management, Master/Reference Data Management, Data Quality Management, Data Storage Management, Data Infrastructure Management, Database Management, Database Design, Performance Optimization, and Data Analysis.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C01",
+        "canonical_name": "Backend Software Engineer",
+        "domain": "Software Engineering",
+        "fit_score": 0.0,
+        "score_breakdown": {
+          "total_weight": 15.0,
+          "total_contribution": 0.0,
+          "core_required_count": 15,
+          "supporting_required_count": 0,
+          "matched_linked_count": 0,
+          "matched_claimed_only_count": 0,
+          "missing_count": 15,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S065",
+            "canonical_name": "Programming",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S030",
+            "canonical_name": "Data Structures",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S002",
+            "canonical_name": "Algorithms",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S075",
+            "canonical_name": "Software Architecture",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S034",
+            "canonical_name": "Database Design",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S060",
+            "canonical_name": "OOP",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S040",
+            "canonical_name": "Framework/Library Utilization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S036",
+            "canonical_name": "Debugging",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S079",
+            "canonical_name": "Software Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S011",
+            "canonical_name": "Code Review",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S077",
+            "canonical_name": "Software Maintenance",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S061",
+            "canonical_name": "Performance Optimization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S038",
+            "canonical_name": "Environment Configuration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S004",
+            "canonical_name": "Application Monitoring",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S035",
+            "canonical_name": "Database Management",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You currently have a fit score of 0.0 for the Backend Software Engineer role within Software Engineering because there are no matched or claimed skills with evidence in your profile. To improve your fit for this career, you will need to develop and provide evidence for missing essential skills such as Programming, Data Structures, Algorithms, Software Architecture, and Database Design.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C02",
+        "canonical_name": "Frontend Software Engineer",
+        "domain": "Software Engineering",
+        "fit_score": 0.0,
+        "score_breakdown": {
+          "total_weight": 14.0,
+          "total_contribution": 0.0,
+          "core_required_count": 14,
+          "supporting_required_count": 0,
+          "matched_linked_count": 0,
+          "matched_claimed_only_count": 0,
+          "missing_count": 14,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S065",
+            "canonical_name": "Programming",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S002",
+            "canonical_name": "Algorithms",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S075",
+            "canonical_name": "Software Architecture",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S060",
+            "canonical_name": "OOP",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S040",
+            "canonical_name": "Framework/Library Utilization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S085",
+            "canonical_name": "UI Implementation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S036",
+            "canonical_name": "Debugging",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S079",
+            "canonical_name": "Software Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S011",
+            "canonical_name": "Code Review",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S077",
+            "canonical_name": "Software Maintenance",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S063",
+            "canonical_name": "Platform Compatibility",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S087",
+            "canonical_name": "Web Performance Optimization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S038",
+            "canonical_name": "Environment Configuration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S004",
+            "canonical_name": "Application Monitoring",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You currently have a fit score of 0.0 for the Frontend Software Engineer role within Software Engineering because you do not yet possess or have not provided evidence for any of the required skills. To build compatibility for this career, you will need to develop foundational proficiencies in areas such as Programming, Algorithms, UI Implementation, and Software Architecture, among other missing requirements. Providing evidence for these missing skills will be essential for improving your overall fit score.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C03",
+        "canonical_name": "Full-Stack Software Engineer",
+        "domain": "Software Engineering",
+        "fit_score": 0.0,
+        "score_breakdown": {
+          "total_weight": 15.299999999999995,
+          "total_contribution": 0.0,
+          "core_required_count": 18,
+          "supporting_required_count": 0,
+          "matched_linked_count": 0,
+          "matched_claimed_only_count": 0,
+          "missing_count": 18,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S065",
+            "canonical_name": "Programming",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S030",
+            "canonical_name": "Data Structures",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S002",
+            "canonical_name": "Algorithms",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S075",
+            "canonical_name": "Software Architecture",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S034",
+            "canonical_name": "Database Design",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S060",
+            "canonical_name": "OOP",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S040",
+            "canonical_name": "Framework/Library Utilization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S036",
+            "canonical_name": "Debugging",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S079",
+            "canonical_name": "Software Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S011",
+            "canonical_name": "Code Review",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S077",
+            "canonical_name": "Software Maintenance",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S061",
+            "canonical_name": "Performance Optimization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S038",
+            "canonical_name": "Environment Configuration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S004",
+            "canonical_name": "Application Monitoring",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S085",
+            "canonical_name": "UI Implementation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S063",
+            "canonical_name": "Platform Compatibility",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S087",
+            "canonical_name": "Web Performance Optimization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S035",
+            "canonical_name": "Database Management",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "Your fit score for the Full-Stack Software Engineer career in Software Engineering is 0.0 because you currently have no evidenced matching skills. You have not provided any claimed-only skills yet. To improve your fit score, you will need to develop essential missing skills such as Programming, Data Structures, Algorithms, Software Architecture, and Database Design.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C08",
+        "canonical_name": "DevOps Engineer",
+        "domain": "Infrastructure/Operations",
+        "fit_score": 0.0,
+        "score_breakdown": {
+          "total_weight": 12.749999999999996,
+          "total_contribution": 0.0,
+          "core_required_count": 15,
+          "supporting_required_count": 0,
+          "matched_linked_count": 0,
+          "matched_claimed_only_count": 0,
+          "missing_count": 15,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S065",
+            "canonical_name": "Programming",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S079",
+            "canonical_name": "Software Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S077",
+            "canonical_name": "Software Maintenance",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S038",
+            "canonical_name": "Environment Configuration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S004",
+            "canonical_name": "Application Monitoring",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S009",
+            "canonical_name": "CI/CD",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S044",
+            "canonical_name": "Infrastructure Provisioning",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S042",
+            "canonical_name": "Infrastructure Automation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S013",
+            "canonical_name": "Containerization",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S012",
+            "canonical_name": "Container Orchestration",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S010",
+            "canonical_name": "Cloud Infrastructure Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S043",
+            "canonical_name": "Infrastructure Monitoring",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S041",
+            "canonical_name": "High Availability Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S006",
+            "canonical_name": "Backup and Recovery",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S045",
+            "canonical_name": "Infrastructure Troubleshooting",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You currently have a fit score of 0.0 for the DevOps Engineer career in the Infrastructure/Operations domain because no matching or evidenced skills were found in your profile. To qualify for this role, you will need to develop critical missing skills such as CI/CD, Containerization, Infrastructure Automation, and Cloud Infrastructure Management. Providing evidence for your claimed skills or acquiring these missing competencies will be essential to improving your alignment with this career path.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C09",
+        "canonical_name": "Cybersecurity Engineer/Analyst",
+        "domain": "Cybersecurity",
+        "fit_score": 0.0,
+        "score_breakdown": {
+          "total_weight": 12.0,
+          "total_contribution": 0.0,
+          "core_required_count": 12,
+          "supporting_required_count": 0,
+          "matched_linked_count": 0,
+          "matched_claimed_only_count": 0,
+          "missing_count": 12,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S073",
+            "canonical_name": "Security Risk Assessment",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S069",
+            "canonical_name": "Security Controls",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S001",
+            "canonical_name": "Access Control",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S005",
+            "canonical_name": "Authentication",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S027",
+            "canonical_name": "Data Protection",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S086",
+            "canonical_name": "Vulnerability Assessment",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S071",
+            "canonical_name": "Security Monitoring",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S070",
+            "canonical_name": "Security Incident Response",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S072",
+            "canonical_name": "Security Policy and Procedure",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S045",
+            "canonical_name": "Infrastructure Troubleshooting",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S004",
+            "canonical_name": "Application Monitoring",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S079",
+            "canonical_name": "Software Testing",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "Your fit score for the Cybersecurity Engineer/Analyst role in the Cybersecurity domain is 0.0 because there is currently no evidence of matched or claimed-only skills. To improve your readiness, you will need to develop foundational competencies in missing areas such as Security Risk Assessment, Security Controls, and Vulnerability Assessment. Addressing these gaps is essential for qualifying for this career path.",
+        "reasoning_source": "llm"
+      },
+      {
+        "career_id": "C10",
+        "canonical_name": "QA / Software Test Engineer",
+        "domain": "Software Quality",
+        "fit_score": 0.0,
+        "score_breakdown": {
+          "total_weight": 15.0,
+          "total_contribution": 0.0,
+          "core_required_count": 15,
+          "supporting_required_count": 0,
+          "matched_linked_count": 0,
+          "matched_claimed_only_count": 0,
+          "missing_count": 15,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_skills": [],
+        "claimed_only_skills": [],
+        "missing_skills_preview": [
+          {
+            "skill_id": "S079",
+            "canonical_name": "Software Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S066",
+            "canonical_name": "QA Planning",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S084",
+            "canonical_name": "Test Planning",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S082",
+            "canonical_name": "Test Case Design",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S049",
+            "canonical_name": "Manual Software Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S081",
+            "canonical_name": "Test Automation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S068",
+            "canonical_name": "Regression Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S037",
+            "canonical_name": "Defect Management",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S067",
+            "canonical_name": "Quality Metrics",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S078",
+            "canonical_name": "Software Quality Evaluation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S083",
+            "canonical_name": "Test Documentation",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S076",
+            "canonical_name": "Software Compatibility Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S062",
+            "canonical_name": "Performance Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S074",
+            "canonical_name": "Security Testing",
+            "evidence_class": "CORE"
+          },
+          {
+            "skill_id": "S011",
+            "canonical_name": "Code Review",
+            "evidence_class": "CORE"
+          }
+        ],
+        "reasoning": "You received a fit score of 0.0 for the QA / Software Test Engineer career in the Software Quality domain because you currently have no evidenced or claimed skills matching the requirements. To qualify for this role, you will need to develop critical missing skills such as Software Testing, QA Planning, Test Case Design, Test Automation, and Defect Management, among others. Providing evidence or documentation for these required competencies will be essential to improving your future fit score.",
+        "reasoning_source": "llm"
+      }
+    ],
+    "skill_gap": {
+      "skill_gap": {
+        "user_id": 206,
+        "career_id": "C06",
+        "canonical_name": "Data Scientist",
+        "domain": "Data & AI",
+        "fit_score": 0.8095,
+        "total_weight": 21.0,
+        "total_contribution": 17.0,
+        "score_breakdown": {
+          "total_weight": 21.0,
+          "total_contribution": 17.0,
+          "core_required_count": 21,
+          "supporting_required_count": 0,
+          "matched_linked_count": 15,
+          "matched_claimed_only_count": 4,
+          "missing_count": 2,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_evidenced": [
+          {
+            "skill_id": "S026",
+            "canonical_name": "Data Preparation",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data preparation",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 135,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S026",
+                "source_type": "project",
+                "source_table": "user_projects",
+                "source_id": 162,
+                "claimed_skill": "data preparation"
+              }
+            ]
+          },
+          {
+            "skill_id": "S032",
+            "canonical_name": "Data Visualization",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data visualization",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 133,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S032",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "data visualization"
+              }
+            ]
+          },
+          {
+            "skill_id": "S080",
+            "canonical_name": "Statistical Analysis",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "statistical analysis",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 131,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S080",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "statistical analysis"
+              }
+            ]
+          },
+          {
+            "skill_id": "S003",
+            "canonical_name": "Analytical Reporting",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "analytical reporting",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 132,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S003",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "analytical reporting"
+              }
+            ]
+          },
+          {
+            "skill_id": "S018",
+            "canonical_name": "Data Collection",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data collection",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 125,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S018",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "data collection"
+              }
+            ]
+          },
+          {
+            "skill_id": "S064",
+            "canonical_name": "Predictive Modeling",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "predictive modeling",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 124,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S064",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "predictive modeling"
+              }
+            ]
+          },
+          {
+            "skill_id": "S053",
+            "canonical_name": "Model Evaluation",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "model evaluation",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 126,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S053",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "model evaluation"
+              }
+            ]
+          },
+          {
+            "skill_id": "S052",
+            "canonical_name": "Model Deployment",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "model deployment",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 127,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S052",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "model deployment"
+              }
+            ]
+          },
+          {
+            "skill_id": "S054",
+            "canonical_name": "Model Maintenance",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "model maintenance",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 128,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S054",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "model maintenance"
+              }
+            ]
+          },
+          {
+            "skill_id": "S039",
+            "canonical_name": "Feature Engineering",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "feature engineering",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 138,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S039",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "feature engineering"
+              }
+            ]
+          },
+          {
+            "skill_id": "S023",
+            "canonical_name": "Data Mining",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data mining",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 130,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S023",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "data mining"
+              }
+            ]
+          },
+          {
+            "skill_id": "S059",
+            "canonical_name": "NLP",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "NLP",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 129,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S059",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "NLP"
+              }
+            ]
+          },
+          {
+            "skill_id": "S008",
+            "canonical_name": "Business Problem Formulation",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "business problem formulation",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 123,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S008",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "business problem formulation"
+              }
+            ]
+          },
+          {
+            "skill_id": "S020",
+            "canonical_name": "Data Integration",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data integration",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 136,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S020",
+                "source_type": "project",
+                "source_table": "user_projects",
+                "source_id": 162,
+                "claimed_skill": "data integration"
+              }
+            ]
+          },
+          {
+            "skill_id": "S024",
+            "canonical_name": "Data Modeling",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data modeling",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 134,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S024",
+                "source_type": "project",
+                "source_table": "user_projects",
+                "source_id": 161,
+                "claimed_skill": "data modeling"
+              }
+            ]
+          }
+        ],
+        "matched_claimed_only": [
+          {
+            "skill_id": "S021",
+            "canonical_name": "Data Interpretation",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "data interpretation",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S017",
+            "canonical_name": "Data Cleaning",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "data cleaning",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S031",
+            "canonical_name": "Data Validation",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "data validation",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S022",
+            "canonical_name": "Data Labeling",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "Data Labeling",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          }
+        ],
+        "missing": [
+          {
+            "skill_id": "S015",
+            "canonical_name": "Data Analysis",
+            "status": "missing",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.0,
+            "matched_user_claim": null,
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S048",
+            "canonical_name": "Machine Learning",
+            "status": "missing",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.0,
+            "matched_user_claim": null,
+            "accepted_evidence": []
+          }
+        ],
+        "unmatched_user_claims": [
+          {
+            "user_skill_id": 1377,
+            "claimed_skill": "Python",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1378,
+            "claimed_skill": "R",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1379,
+            "claimed_skill": "SQL",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1380,
+            "claimed_skill": "Scikit-Learn",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1381,
+            "claimed_skill": "XGBoost",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1382,
+            "claimed_skill": "PyTorch",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1383,
+            "claimed_skill": "HuggingFace (NLP)",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1384,
+            "claimed_skill": "Pandas",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1385,
+            "claimed_skill": "NumPy",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1386,
+            "claimed_skill": "PySpark",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1387,
+            "claimed_skill": "FastAPI",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1388,
+            "claimed_skill": "Docker",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1389,
+            "claimed_skill": "Git",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1390,
+            "claimed_skill": "Streamlit",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1391,
+            "claimed_skill": "Tableau",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          }
+        ]
+      },
+      "narrative": {
+        "summary": "This evaluation assesses the alignment between the user's profile and the Data Scientist career, resulting in a career-fit percentage of 81.0%. The profile demonstrates multiple matched evidenced skills alongside several claimed competencies and notable gaps. Additionally, a number of user claims could not be directly mapped to the knowledge base requirements.",
+        "strengths": [
+          {
+            "skill_ids": [
+              "S026",
+              "S032",
+              "S080",
+              "S003",
+              "S018",
+              "S064",
+              "S053",
+              "S052",
+              "S054",
+              "S039",
+              "S023",
+              "S059",
+              "S008",
+              "S020",
+              "S024"
+            ],
+            "text": "The user has demonstrated proficiency with linked evidence across fifteen core areas including Data Preparation, Data Visualization, Statistical Analysis, Analytical Reporting, Data Collection, Predictive Modeling, Model Evaluation, Model Deployment, Model Maintenance, Feature Engineering, Data Mining, NLP, Business Problem Formulation, Data Integration, and Data Modeling."
+          }
+        ],
+        "claimed_only_observations": [
+          {
+            "skill_ids": [
+              "S021",
+              "S017",
+              "S031",
+              "S022"
+            ],
+            "text": "Data Interpretation, Data Cleaning, Data Validation, and Data Labeling are reported by the user but are not yet supported by linked evidence."
+          }
+        ],
+        "missing_skill_observations": [
+          {
+            "skill_ids": [
+              "S015",
+              "S048"
+            ],
+            "text": "Data Analysis and Machine Learning are required by the career but have no corresponding canonical skill in the profile."
+          }
+        ],
+        "unmatched_claim_observations": [
+          {
+            "user_skill_ids": [
+              1377,
+              1378,
+              1379,
+              1380,
+              1381,
+              1382,
+              1383,
+              1384,
+              1385,
+              1386,
+              1387,
+              1388,
+              1389,
+              1390,
+              1391
+            ],
+            "text": "The user submitted fifteen additional claims that could not be mapped to the knowledge base requirements; these are not missing requirements and do not indicate a lack of skill."
+          }
+        ],
+        "conclusion": "The user exhibits a solid foundation of evidenced capabilities for the Data Scientist role. Addressing the unverified claims and missing requirements will provide a clearer picture of overall readiness."
+      },
+      "narrative_source": "llm",
+      "llm_error": null,
+      "validation_notes": []
+    },
+    "roadmap": {
+      "skill_gap": {
+        "user_id": 206,
+        "career_id": "C06",
+        "canonical_name": "Data Scientist",
+        "domain": "Data & AI",
+        "fit_score": 0.8095,
+        "total_weight": 21.0,
+        "total_contribution": 17.0,
+        "score_breakdown": {
+          "total_weight": 21.0,
+          "total_contribution": 17.0,
+          "core_required_count": 21,
+          "supporting_required_count": 0,
+          "matched_linked_count": 15,
+          "matched_claimed_only_count": 4,
+          "missing_count": 2,
+          "weights_used": {
+            "core_weight": 1.0,
+            "supporting_weight": 0.5,
+            "claim_only_multiplier": 0.5,
+            "confidence_multiplier": {
+              "high": 1.0,
+              "medium": 0.85,
+              "low": 0.7
+            },
+            "proficiency_modifier": 0.1
+          }
+        },
+        "matched_evidenced": [
+          {
+            "skill_id": "S026",
+            "canonical_name": "Data Preparation",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data preparation",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 135,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S026",
+                "source_type": "project",
+                "source_table": "user_projects",
+                "source_id": 162,
+                "claimed_skill": "data preparation"
+              }
+            ]
+          },
+          {
+            "skill_id": "S032",
+            "canonical_name": "Data Visualization",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data visualization",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 133,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S032",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "data visualization"
+              }
+            ]
+          },
+          {
+            "skill_id": "S080",
+            "canonical_name": "Statistical Analysis",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "statistical analysis",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 131,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S080",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "statistical analysis"
+              }
+            ]
+          },
+          {
+            "skill_id": "S003",
+            "canonical_name": "Analytical Reporting",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "analytical reporting",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 132,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S003",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "analytical reporting"
+              }
+            ]
+          },
+          {
+            "skill_id": "S018",
+            "canonical_name": "Data Collection",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data collection",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 125,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S018",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "data collection"
+              }
+            ]
+          },
+          {
+            "skill_id": "S064",
+            "canonical_name": "Predictive Modeling",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "predictive modeling",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 124,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S064",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "predictive modeling"
+              }
+            ]
+          },
+          {
+            "skill_id": "S053",
+            "canonical_name": "Model Evaluation",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "model evaluation",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 126,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S053",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "model evaluation"
+              }
+            ]
+          },
+          {
+            "skill_id": "S052",
+            "canonical_name": "Model Deployment",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "model deployment",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 127,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S052",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "model deployment"
+              }
+            ]
+          },
+          {
+            "skill_id": "S054",
+            "canonical_name": "Model Maintenance",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "model maintenance",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 128,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S054",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "model maintenance"
+              }
+            ]
+          },
+          {
+            "skill_id": "S039",
+            "canonical_name": "Feature Engineering",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "feature engineering",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 138,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S039",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "feature engineering"
+              }
+            ]
+          },
+          {
+            "skill_id": "S023",
+            "canonical_name": "Data Mining",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data mining",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 130,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S023",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "data mining"
+              }
+            ]
+          },
+          {
+            "skill_id": "S059",
+            "canonical_name": "NLP",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "NLP",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 129,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S059",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 202,
+                "claimed_skill": "NLP"
+              }
+            ]
+          },
+          {
+            "skill_id": "S008",
+            "canonical_name": "Business Problem Formulation",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "business problem formulation",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 123,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S008",
+                "source_type": "work_experience",
+                "source_table": "user_experience",
+                "source_id": 201,
+                "claimed_skill": "business problem formulation"
+              }
+            ]
+          },
+          {
+            "skill_id": "S020",
+            "canonical_name": "Data Integration",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data integration",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 136,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S020",
+                "source_type": "project",
+                "source_table": "user_projects",
+                "source_id": 162,
+                "claimed_skill": "data integration"
+              }
+            ]
+          },
+          {
+            "skill_id": "S024",
+            "canonical_name": "Data Modeling",
+            "status": "matched_evidenced",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 1.0,
+            "matched_user_claim": {
+              "claimed_skill": "data modeling",
+              "proficiency": null,
+              "evidence_status": "linked",
+              "evidence_count": 1
+            },
+            "accepted_evidence": [
+              {
+                "accepted_evidence_id": 134,
+                "cv_id": "d2fbd0eb916a2cdfd7962cb61cc41055",
+                "skill_id": "S024",
+                "source_type": "project",
+                "source_table": "user_projects",
+                "source_id": 161,
+                "claimed_skill": "data modeling"
+              }
+            ]
+          }
+        ],
+        "matched_claimed_only": [
+          {
+            "skill_id": "S021",
+            "canonical_name": "Data Interpretation",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "data interpretation",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S017",
+            "canonical_name": "Data Cleaning",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "data cleaning",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S031",
+            "canonical_name": "Data Validation",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "data validation",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S022",
+            "canonical_name": "Data Labeling",
+            "status": "matched_claimed_only",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.5,
+            "matched_user_claim": {
+              "claimed_skill": "Data Labeling",
+              "proficiency": null,
+              "evidence_status": "none",
+              "evidence_count": 0
+            },
+            "accepted_evidence": []
+          }
+        ],
+        "missing": [
+          {
+            "skill_id": "S015",
+            "canonical_name": "Data Analysis",
+            "status": "missing",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.0,
+            "matched_user_claim": null,
+            "accepted_evidence": []
+          },
+          {
+            "skill_id": "S048",
+            "canonical_name": "Machine Learning",
+            "status": "missing",
+            "evidence_class": "CORE",
+            "kb_confidence": "high",
+            "weight": 1.0,
+            "contribution": 0.0,
+            "matched_user_claim": null,
+            "accepted_evidence": []
+          }
+        ],
+        "unmatched_user_claims": [
+          {
+            "user_skill_id": 1377,
+            "claimed_skill": "Python",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1378,
+            "claimed_skill": "R",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1379,
+            "claimed_skill": "SQL",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1380,
+            "claimed_skill": "Scikit-Learn",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1381,
+            "claimed_skill": "XGBoost",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1382,
+            "claimed_skill": "PyTorch",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1383,
+            "claimed_skill": "HuggingFace (NLP)",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1384,
+            "claimed_skill": "Pandas",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1385,
+            "claimed_skill": "NumPy",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1386,
+            "claimed_skill": "PySpark",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1387,
+            "claimed_skill": "FastAPI",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1388,
+            "claimed_skill": "Docker",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1389,
+            "claimed_skill": "Git",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1390,
+            "claimed_skill": "Streamlit",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          },
+          {
+            "user_skill_id": 1391,
+            "claimed_skill": "Tableau",
+            "proficiency": null,
+            "evidence_status": "none",
+            "evidence_count": 0,
+            "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill."
+          }
+        ]
+      },
+      "items": [
+        {
+          "skill_id": "S015",
+          "canonical_name": "Data Analysis",
+          "gap_status": "missing",
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "knowledge_base_basis": "SKKNI 299/2020 ",
+          "learning_action": "develop_skill"
+        },
+        {
+          "skill_id": "S021",
+          "canonical_name": "Data Interpretation",
+          "gap_status": "matched_claimed_only",
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "knowledge_base_basis": "SKKNI 299/2020 ",
+          "learning_action": "add_linked_evidence"
+        },
+        {
+          "skill_id": "S017",
+          "canonical_name": "Data Cleaning",
+          "gap_status": "matched_claimed_only",
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "knowledge_base_basis": "SKKNI 299/2020 ",
+          "learning_action": "add_linked_evidence"
+        },
+        {
+          "skill_id": "S031",
+          "canonical_name": "Data Validation",
+          "gap_status": "matched_claimed_only",
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "knowledge_base_basis": "SKKNI 299/2020 ",
+          "learning_action": "add_linked_evidence"
+        },
+        {
+          "skill_id": "S022",
+          "canonical_name": "Data Labeling",
+          "gap_status": "matched_claimed_only",
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "knowledge_base_basis": "SKKNI 299/2020 ",
+          "learning_action": "add_linked_evidence"
+        },
+        {
+          "skill_id": "S048",
+          "canonical_name": "Machine Learning",
+          "gap_status": "missing",
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "knowledge_base_basis": "SKKNI 299/2020 ",
+          "learning_action": "develop_skill"
+        }
+      ],
+      "summary": "The learning focus for Data Scientist follows the supplied skill-gap result: 2 required skill(s) to develop and 4 claimed skill(s) for which linked evidence is not yet recorded. Items are not ranked; the knowledge base does not provide courses, resources, prerequisites, or proficiency targets.",
+      "narrative_source": "fallback-template",
+      "llm_error": "LLM roadmap summary rejected or failed: ValueError: LLM summary mentions a skill or technology outside the roadmap context"
+    },
+    "verification": {
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "recommendation.canonical_careers",
+          "status": "PASS",
+          "reason": "Every canonical knowledge-base career is recommended exactly once.",
+          "source_ids": [
+            "C07",
+            "C03",
+            "C05",
+            "C09",
+            "C10",
+            "C04",
+            "C01",
+            "C02",
+            "C06",
+            "C08"
+          ]
+        },
+        {
+          "check": "recommendation.C06.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C06"
+          ]
+        },
+        {
+          "check": "recommendation.C06.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S017",
+            "S031",
+            "S022",
+            "S048",
+            "S064",
+            "S053",
+            "S052",
+            "S054",
+            "S039",
+            "S023",
+            "S059",
+            "S008",
+            "S020",
+            "S024"
+          ]
+        },
+        {
+          "check": "recommendation.C06.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S017",
+            "S031",
+            "S022",
+            "S048",
+            "S064",
+            "S053",
+            "S052",
+            "S054",
+            "S039",
+            "S023",
+            "S059",
+            "S008",
+            "S020",
+            "S024"
+          ]
+        },
+        {
+          "check": "recommendation.C04.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C04"
+          ]
+        },
+        {
+          "check": "recommendation.C04.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S014",
+            "S035"
+          ]
+        },
+        {
+          "check": "recommendation.C04.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S014",
+            "S035"
+          ]
+        },
+        {
+          "check": "recommendation.C07.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C07"
+          ]
+        },
+        {
+          "check": "recommendation.C07.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S065",
+            "S075",
+            "S015",
+            "S026",
+            "S017",
+            "S031",
+            "S048",
+            "S064",
+            "S053",
+            "S039",
+            "S052",
+            "S054",
+            "S025",
+            "S046",
+            "S055",
+            "S057",
+            "S058",
+            "S047",
+            "S056",
+            "S020",
+            "S024"
+          ]
+        },
+        {
+          "check": "recommendation.C07.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S065",
+            "S075",
+            "S015",
+            "S026",
+            "S017",
+            "S031",
+            "S048",
+            "S064",
+            "S053",
+            "S039",
+            "S052",
+            "S054",
+            "S025",
+            "S046",
+            "S055",
+            "S057",
+            "S058",
+            "S047",
+            "S056",
+            "S020",
+            "S024"
+          ]
+        },
+        {
+          "check": "recommendation.C05.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C05"
+          ]
+        },
+        {
+          "check": "recommendation.C05.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S016",
+            "S020",
+            "S024",
+            "S033",
+            "S007",
+            "S051",
+            "S050",
+            "S028",
+            "S029",
+            "S019",
+            "S035",
+            "S034",
+            "S061",
+            "S015",
+            "S026"
+          ]
+        },
+        {
+          "check": "recommendation.C05.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S016",
+            "S020",
+            "S024",
+            "S033",
+            "S007",
+            "S051",
+            "S050",
+            "S028",
+            "S029",
+            "S019",
+            "S035",
+            "S034",
+            "S061",
+            "S015",
+            "S026"
+          ]
+        },
+        {
+          "check": "recommendation.C01.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C01"
+          ]
+        },
+        {
+          "check": "recommendation.C01.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S065",
+            "S030",
+            "S002",
+            "S075",
+            "S034",
+            "S060",
+            "S040",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S061",
+            "S038",
+            "S004",
+            "S035"
+          ]
+        },
+        {
+          "check": "recommendation.C01.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S065",
+            "S030",
+            "S002",
+            "S075",
+            "S034",
+            "S060",
+            "S040",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S061",
+            "S038",
+            "S004",
+            "S035"
+          ]
+        },
+        {
+          "check": "recommendation.C02.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C02"
+          ]
+        },
+        {
+          "check": "recommendation.C02.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S065",
+            "S002",
+            "S075",
+            "S060",
+            "S040",
+            "S085",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S063",
+            "S087",
+            "S038",
+            "S004"
+          ]
+        },
+        {
+          "check": "recommendation.C02.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S065",
+            "S002",
+            "S075",
+            "S060",
+            "S040",
+            "S085",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S063",
+            "S087",
+            "S038",
+            "S004"
+          ]
+        },
+        {
+          "check": "recommendation.C03.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C03"
+          ]
+        },
+        {
+          "check": "recommendation.C03.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S065",
+            "S030",
+            "S002",
+            "S075",
+            "S034",
+            "S060",
+            "S040",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S061",
+            "S038",
+            "S004",
+            "S085",
+            "S063",
+            "S087",
+            "S035"
+          ]
+        },
+        {
+          "check": "recommendation.C03.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S065",
+            "S030",
+            "S002",
+            "S075",
+            "S034",
+            "S060",
+            "S040",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S061",
+            "S038",
+            "S004",
+            "S085",
+            "S063",
+            "S087",
+            "S035"
+          ]
+        },
+        {
+          "check": "recommendation.C08.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C08"
+          ]
+        },
+        {
+          "check": "recommendation.C08.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S065",
+            "S079",
+            "S077",
+            "S038",
+            "S004",
+            "S009",
+            "S044",
+            "S042",
+            "S013",
+            "S012",
+            "S010",
+            "S043",
+            "S041",
+            "S006",
+            "S045"
+          ]
+        },
+        {
+          "check": "recommendation.C08.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S065",
+            "S079",
+            "S077",
+            "S038",
+            "S004",
+            "S009",
+            "S044",
+            "S042",
+            "S013",
+            "S012",
+            "S010",
+            "S043",
+            "S041",
+            "S006",
+            "S045"
+          ]
+        },
+        {
+          "check": "recommendation.C09.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C09"
+          ]
+        },
+        {
+          "check": "recommendation.C09.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S073",
+            "S069",
+            "S001",
+            "S005",
+            "S027",
+            "S086",
+            "S071",
+            "S070",
+            "S072",
+            "S045",
+            "S004",
+            "S079"
+          ]
+        },
+        {
+          "check": "recommendation.C09.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S073",
+            "S069",
+            "S001",
+            "S005",
+            "S027",
+            "S086",
+            "S071",
+            "S070",
+            "S072",
+            "S045",
+            "S004",
+            "S079"
+          ]
+        },
+        {
+          "check": "recommendation.C10.metadata",
+          "status": "PASS",
+          "reason": "Career name/domain match the canonical record.",
+          "source_ids": [
+            "C10"
+          ]
+        },
+        {
+          "check": "recommendation.C10.skill_categories",
+          "status": "PASS",
+          "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+          "source_ids": [
+            "S079",
+            "S066",
+            "S084",
+            "S082",
+            "S049",
+            "S081",
+            "S068",
+            "S037",
+            "S067",
+            "S078",
+            "S083",
+            "S076",
+            "S062",
+            "S074",
+            "S011"
+          ]
+        },
+        {
+          "check": "recommendation.C10.deterministic_score",
+          "status": "PASS",
+          "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+          "source_ids": [
+            "S079",
+            "S066",
+            "S084",
+            "S082",
+            "S049",
+            "S081",
+            "S068",
+            "S037",
+            "S067",
+            "S078",
+            "S083",
+            "S076",
+            "S062",
+            "S074",
+            "S011"
+          ]
+        },
+        {
+          "check": "recommendation.ranking",
+          "status": "PASS",
+          "reason": "Ranking follows descending deterministic fit score with career_id tie-break.",
+          "source_ids": [
+            "C06",
+            "C04",
+            "C07",
+            "C05",
+            "C01",
+            "C02",
+            "C03",
+            "C08",
+            "C09",
+            "C10"
+          ]
+        },
+        {
+          "check": "skill_gap.canonical_career",
+          "status": "PASS",
+          "reason": "Career identity matches the canonical knowledge-base record.",
+          "source_ids": [
+            "C06"
+          ]
+        },
+        {
+          "check": "skill_gap.deterministic_result",
+          "status": "PASS",
+          "reason": "All four Step 9 categories, skill IDs, evidence data, and scores match the deterministic skill-gap engine.",
+          "source_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S017",
+            "S031",
+            "S022",
+            "S048",
+            "S064",
+            "S053",
+            "S052",
+            "S054",
+            "S039",
+            "S023",
+            "S059",
+            "S008",
+            "S020",
+            "S024"
+          ]
+        },
+        {
+          "check": "user_evidence.candidate_decisions",
+          "status": "PASS",
+          "reason": "Every evidence candidate has a terminal acceptance decision.",
+          "source_ids": []
+        },
+        {
+          "check": "user_evidence.provenance",
+          "status": "PASS",
+          "reason": "Every accepted evidence row carries a CV identity, canonical skill, and source-record provenance.",
+          "source_ids": [
+            "S008",
+            "S064",
+            "S018",
+            "S039",
+            "S053",
+            "S052",
+            "S054",
+            "S059",
+            "S023",
+            "S080",
+            "S003",
+            "S032",
+            "S024",
+            "S026",
+            "S020"
+          ]
+        },
+        {
+          "check": "user_evidence.single_credit",
+          "status": "PASS",
+          "reason": "Each CV and canonical skill contributes at most one accepted evidence credit.",
+          "source_ids": [
+            "S008",
+            "S064",
+            "S018",
+            "S039",
+            "S053",
+            "S052",
+            "S054",
+            "S059",
+            "S023",
+            "S080",
+            "S003",
+            "S032",
+            "S024",
+            "S026",
+            "S020"
+          ]
+        },
+        {
+          "check": "user_evidence.effective_status",
+          "status": "PASS",
+          "reason": "Only skills with accepted evidence are marked 'linked' in the effective profile.",
+          "source_ids": [
+            "S008",
+            "S064",
+            "S018",
+            "S017",
+            "S031",
+            "S039",
+            "S053",
+            "S052",
+            "S054",
+            "S059",
+            "S023",
+            "S080",
+            "S003",
+            "S021",
+            "S032",
+            "S024",
+            "S026",
+            "S020",
+            "S022"
+          ]
+        },
+        {
+          "check": "user_evidence.evidence_only_representation",
+          "status": "PASS",
+          "reason": "Evidence-only skills carry no fabricated user claim.",
+          "source_ids": [
+            "S008",
+            "S064",
+            "S018",
+            "S017",
+            "S031",
+            "S039",
+            "S053",
+            "S052",
+            "S054",
+            "S059",
+            "S023",
+            "S080",
+            "S003",
+            "S021",
+            "S032",
+            "S024",
+            "S026",
+            "S020",
+            "S022"
+          ]
+        },
+        {
+          "check": "user_evidence.accepted_required_for_evidenced",
+          "status": "PASS",
+          "reason": "Every matched_evidenced skill carries accepted evidence provenance.",
+          "source_ids": [
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S018",
+            "S064",
+            "S053",
+            "S052",
+            "S054",
+            "S039",
+            "S023",
+            "S059",
+            "S008",
+            "S020",
+            "S024"
+          ]
+        },
+        {
+          "check": "skill_gap.narrative_categories",
+          "status": "PASS",
+          "reason": "Step 10 narrative IDs are anchored to their matching Step 9 categories.",
+          "source_ids": [
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S018",
+            "S064",
+            "S053",
+            "S052",
+            "S054",
+            "S039",
+            "S023",
+            "S059",
+            "S008",
+            "S020",
+            "S024",
+            "S021",
+            "S017",
+            "S031",
+            "S022",
+            "S015",
+            "S048"
+          ]
+        },
+        {
+          "check": "roadmap.valid_skill_items",
+          "status": "PASS",
+          "reason": "Roadmap items map only to outstanding Step 9 skills and match their KB metadata/evidence.",
+          "source_ids": [
+            "S015",
+            "S021",
+            "S017",
+            "S031",
+            "S022",
+            "S048"
+          ]
+        },
+        {
+          "check": "roadmap.gap_coverage",
+          "status": "PASS",
+          "reason": "Every missing and claimed-only Step 9 skill is covered exactly once.",
+          "source_ids": [
+            "S015",
+            "S017",
+            "S021",
+            "S022",
+            "S031",
+            "S048"
+          ]
+        },
+        {
+          "check": "roadmap.source_skill_gap",
+          "status": "PASS",
+          "reason": "Roadmap embeds the unchanged authoritative Step 9 result.",
+          "source_ids": [
+            "C06"
+          ]
+        },
+        {
+          "check": "evidence.occupational_context",
+          "status": "PASS",
+          "reason": "Occupational context was retrieved for source and provenance checks.",
+          "source_ids": [
+            "C06"
+          ]
+        },
+        {
+          "check": "evidence.provenance_references",
+          "status": "PASS",
+          "reason": "Resolved provenance references are valid; 2 source mapping(s) remain explicitly unavailable/ambiguous and are not treated as evidence.",
+          "source_ids": [
+            "P014",
+            "P007",
+            "P006",
+            "P001"
+          ]
+        },
+        {
+          "check": "semantic.occupational_claims",
+          "status": "PASS",
+          "reason": "No unsupported occupational claims were identified.",
+          "source_ids": []
+        }
+      ],
+      "unsupported_claims": [],
+      "required_revision": [],
+      "llm_error": null,
+      "semantic_review_retry_count": 2,
+      "semantic_review_failure_type": null,
+      "semantic_review_required": true,
+      "semantic_review_completed": true,
+      "semantic_review_status": "COMPLETED"
+    }
+  },
+  "verification_result": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "recommendation.canonical_careers",
+        "status": "PASS",
+        "reason": "Every canonical knowledge-base career is recommended exactly once.",
+        "source_ids": [
+          "C07",
+          "C03",
+          "C05",
+          "C09",
+          "C10",
+          "C04",
+          "C01",
+          "C02",
+          "C06",
+          "C08"
+        ]
+      },
+      {
+        "check": "recommendation.C06.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C06"
+        ]
+      },
+      {
+        "check": "recommendation.C06.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S017",
+          "S031",
+          "S022",
+          "S048",
+          "S064",
+          "S053",
+          "S052",
+          "S054",
+          "S039",
+          "S023",
+          "S059",
+          "S008",
+          "S020",
+          "S024"
+        ]
+      },
+      {
+        "check": "recommendation.C06.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S017",
+          "S031",
+          "S022",
+          "S048",
+          "S064",
+          "S053",
+          "S052",
+          "S054",
+          "S039",
+          "S023",
+          "S059",
+          "S008",
+          "S020",
+          "S024"
+        ]
+      },
+      {
+        "check": "recommendation.C04.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C04"
+        ]
+      },
+      {
+        "check": "recommendation.C04.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S014",
+          "S035"
+        ]
+      },
+      {
+        "check": "recommendation.C04.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S014",
+          "S035"
+        ]
+      },
+      {
+        "check": "recommendation.C07.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C07"
+        ]
+      },
+      {
+        "check": "recommendation.C07.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S065",
+          "S075",
+          "S015",
+          "S026",
+          "S017",
+          "S031",
+          "S048",
+          "S064",
+          "S053",
+          "S039",
+          "S052",
+          "S054",
+          "S025",
+          "S046",
+          "S055",
+          "S057",
+          "S058",
+          "S047",
+          "S056",
+          "S020",
+          "S024"
+        ]
+      },
+      {
+        "check": "recommendation.C07.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S065",
+          "S075",
+          "S015",
+          "S026",
+          "S017",
+          "S031",
+          "S048",
+          "S064",
+          "S053",
+          "S039",
+          "S052",
+          "S054",
+          "S025",
+          "S046",
+          "S055",
+          "S057",
+          "S058",
+          "S047",
+          "S056",
+          "S020",
+          "S024"
+        ]
+      },
+      {
+        "check": "recommendation.C05.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C05"
+        ]
+      },
+      {
+        "check": "recommendation.C05.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S016",
+          "S020",
+          "S024",
+          "S033",
+          "S007",
+          "S051",
+          "S050",
+          "S028",
+          "S029",
+          "S019",
+          "S035",
+          "S034",
+          "S061",
+          "S015",
+          "S026"
+        ]
+      },
+      {
+        "check": "recommendation.C05.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S016",
+          "S020",
+          "S024",
+          "S033",
+          "S007",
+          "S051",
+          "S050",
+          "S028",
+          "S029",
+          "S019",
+          "S035",
+          "S034",
+          "S061",
+          "S015",
+          "S026"
+        ]
+      },
+      {
+        "check": "recommendation.C01.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C01"
+        ]
+      },
+      {
+        "check": "recommendation.C01.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S065",
+          "S030",
+          "S002",
+          "S075",
+          "S034",
+          "S060",
+          "S040",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S061",
+          "S038",
+          "S004",
+          "S035"
+        ]
+      },
+      {
+        "check": "recommendation.C01.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S065",
+          "S030",
+          "S002",
+          "S075",
+          "S034",
+          "S060",
+          "S040",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S061",
+          "S038",
+          "S004",
+          "S035"
+        ]
+      },
+      {
+        "check": "recommendation.C02.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C02"
+        ]
+      },
+      {
+        "check": "recommendation.C02.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S065",
+          "S002",
+          "S075",
+          "S060",
+          "S040",
+          "S085",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S063",
+          "S087",
+          "S038",
+          "S004"
+        ]
+      },
+      {
+        "check": "recommendation.C02.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S065",
+          "S002",
+          "S075",
+          "S060",
+          "S040",
+          "S085",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S063",
+          "S087",
+          "S038",
+          "S004"
+        ]
+      },
+      {
+        "check": "recommendation.C03.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C03"
+        ]
+      },
+      {
+        "check": "recommendation.C03.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S065",
+          "S030",
+          "S002",
+          "S075",
+          "S034",
+          "S060",
+          "S040",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S061",
+          "S038",
+          "S004",
+          "S085",
+          "S063",
+          "S087",
+          "S035"
+        ]
+      },
+      {
+        "check": "recommendation.C03.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S065",
+          "S030",
+          "S002",
+          "S075",
+          "S034",
+          "S060",
+          "S040",
+          "S036",
+          "S079",
+          "S011",
+          "S077",
+          "S061",
+          "S038",
+          "S004",
+          "S085",
+          "S063",
+          "S087",
+          "S035"
+        ]
+      },
+      {
+        "check": "recommendation.C08.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C08"
+        ]
+      },
+      {
+        "check": "recommendation.C08.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S065",
+          "S079",
+          "S077",
+          "S038",
+          "S004",
+          "S009",
+          "S044",
+          "S042",
+          "S013",
+          "S012",
+          "S010",
+          "S043",
+          "S041",
+          "S006",
+          "S045"
+        ]
+      },
+      {
+        "check": "recommendation.C08.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S065",
+          "S079",
+          "S077",
+          "S038",
+          "S004",
+          "S009",
+          "S044",
+          "S042",
+          "S013",
+          "S012",
+          "S010",
+          "S043",
+          "S041",
+          "S006",
+          "S045"
+        ]
+      },
+      {
+        "check": "recommendation.C09.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C09"
+        ]
+      },
+      {
+        "check": "recommendation.C09.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S073",
+          "S069",
+          "S001",
+          "S005",
+          "S027",
+          "S086",
+          "S071",
+          "S070",
+          "S072",
+          "S045",
+          "S004",
+          "S079"
+        ]
+      },
+      {
+        "check": "recommendation.C09.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S073",
+          "S069",
+          "S001",
+          "S005",
+          "S027",
+          "S086",
+          "S071",
+          "S070",
+          "S072",
+          "S045",
+          "S004",
+          "S079"
+        ]
+      },
+      {
+        "check": "recommendation.C10.metadata",
+        "status": "PASS",
+        "reason": "Career name/domain match the canonical record.",
+        "source_ids": [
+          "C10"
+        ]
+      },
+      {
+        "check": "recommendation.C10.skill_categories",
+        "status": "PASS",
+        "reason": "Skill IDs, categories, order, and labels match the deterministic career-fit result.",
+        "source_ids": [
+          "S079",
+          "S066",
+          "S084",
+          "S082",
+          "S049",
+          "S081",
+          "S068",
+          "S037",
+          "S067",
+          "S078",
+          "S083",
+          "S076",
+          "S062",
+          "S074",
+          "S011"
+        ]
+      },
+      {
+        "check": "recommendation.C10.deterministic_score",
+        "status": "PASS",
+        "reason": "Score, breakdown, and configured weights match compute_career_fit().",
+        "source_ids": [
+          "S079",
+          "S066",
+          "S084",
+          "S082",
+          "S049",
+          "S081",
+          "S068",
+          "S037",
+          "S067",
+          "S078",
+          "S083",
+          "S076",
+          "S062",
+          "S074",
+          "S011"
+        ]
+      },
+      {
+        "check": "recommendation.ranking",
+        "status": "PASS",
+        "reason": "Ranking follows descending deterministic fit score with career_id tie-break.",
+        "source_ids": [
+          "C06",
+          "C04",
+          "C07",
+          "C05",
+          "C01",
+          "C02",
+          "C03",
+          "C08",
+          "C09",
+          "C10"
+        ]
+      },
+      {
+        "check": "skill_gap.canonical_career",
+        "status": "PASS",
+        "reason": "Career identity matches the canonical knowledge-base record.",
+        "source_ids": [
+          "C06"
+        ]
+      },
+      {
+        "check": "skill_gap.deterministic_result",
+        "status": "PASS",
+        "reason": "All four Step 9 categories, skill IDs, evidence data, and scores match the deterministic skill-gap engine.",
+        "source_ids": [
+          "S015",
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S017",
+          "S031",
+          "S022",
+          "S048",
+          "S064",
+          "S053",
+          "S052",
+          "S054",
+          "S039",
+          "S023",
+          "S059",
+          "S008",
+          "S020",
+          "S024"
+        ]
+      },
+      {
+        "check": "user_evidence.candidate_decisions",
+        "status": "PASS",
+        "reason": "Every evidence candidate has a terminal acceptance decision.",
+        "source_ids": []
+      },
+      {
+        "check": "user_evidence.provenance",
+        "status": "PASS",
+        "reason": "Every accepted evidence row carries a CV identity, canonical skill, and source-record provenance.",
+        "source_ids": [
+          "S008",
+          "S064",
+          "S018",
+          "S039",
+          "S053",
+          "S052",
+          "S054",
+          "S059",
+          "S023",
+          "S080",
+          "S003",
+          "S032",
+          "S024",
+          "S026",
+          "S020"
+        ]
+      },
+      {
+        "check": "user_evidence.single_credit",
+        "status": "PASS",
+        "reason": "Each CV and canonical skill contributes at most one accepted evidence credit.",
+        "source_ids": [
+          "S008",
+          "S064",
+          "S018",
+          "S039",
+          "S053",
+          "S052",
+          "S054",
+          "S059",
+          "S023",
+          "S080",
+          "S003",
+          "S032",
+          "S024",
+          "S026",
+          "S020"
+        ]
+      },
+      {
+        "check": "user_evidence.effective_status",
+        "status": "PASS",
+        "reason": "Only skills with accepted evidence are marked 'linked' in the effective profile.",
+        "source_ids": [
+          "S008",
+          "S064",
+          "S018",
+          "S017",
+          "S031",
+          "S039",
+          "S053",
+          "S052",
+          "S054",
+          "S059",
+          "S023",
+          "S080",
+          "S003",
+          "S021",
+          "S032",
+          "S024",
+          "S026",
+          "S020",
+          "S022"
+        ]
+      },
+      {
+        "check": "user_evidence.evidence_only_representation",
+        "status": "PASS",
+        "reason": "Evidence-only skills carry no fabricated user claim.",
+        "source_ids": [
+          "S008",
+          "S064",
+          "S018",
+          "S017",
+          "S031",
+          "S039",
+          "S053",
+          "S052",
+          "S054",
+          "S059",
+          "S023",
+          "S080",
+          "S003",
+          "S021",
+          "S032",
+          "S024",
+          "S026",
+          "S020",
+          "S022"
+        ]
+      },
+      {
+        "check": "user_evidence.accepted_required_for_evidenced",
+        "status": "PASS",
+        "reason": "Every matched_evidenced skill carries accepted evidence provenance.",
+        "source_ids": [
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S018",
+          "S064",
+          "S053",
+          "S052",
+          "S054",
+          "S039",
+          "S023",
+          "S059",
+          "S008",
+          "S020",
+          "S024"
+        ]
+      },
+      {
+        "check": "skill_gap.narrative_categories",
+        "status": "PASS",
+        "reason": "Step 10 narrative IDs are anchored to their matching Step 9 categories.",
+        "source_ids": [
+          "S026",
+          "S032",
+          "S080",
+          "S003",
+          "S018",
+          "S064",
+          "S053",
+          "S052",
+          "S054",
+          "S039",
+          "S023",
+          "S059",
+          "S008",
+          "S020",
+          "S024",
+          "S021",
+          "S017",
+          "S031",
+          "S022",
+          "S015",
+          "S048"
+        ]
+      },
+      {
+        "check": "roadmap.valid_skill_items",
+        "status": "PASS",
+        "reason": "Roadmap items map only to outstanding Step 9 skills and match their KB metadata/evidence.",
+        "source_ids": [
+          "S015",
+          "S021",
+          "S017",
+          "S031",
+          "S022",
+          "S048"
+        ]
+      },
+      {
+        "check": "roadmap.gap_coverage",
+        "status": "PASS",
+        "reason": "Every missing and claimed-only Step 9 skill is covered exactly once.",
+        "source_ids": [
+          "S015",
+          "S017",
+          "S021",
+          "S022",
+          "S031",
+          "S048"
+        ]
+      },
+      {
+        "check": "roadmap.source_skill_gap",
+        "status": "PASS",
+        "reason": "Roadmap embeds the unchanged authoritative Step 9 result.",
+        "source_ids": [
+          "C06"
+        ]
+      },
+      {
+        "check": "evidence.occupational_context",
+        "status": "PASS",
+        "reason": "Occupational context was retrieved for source and provenance checks.",
+        "source_ids": [
+          "C06"
+        ]
+      },
+      {
+        "check": "evidence.provenance_references",
+        "status": "PASS",
+        "reason": "Resolved provenance references are valid; 2 source mapping(s) remain explicitly unavailable/ambiguous and are not treated as evidence.",
+        "source_ids": [
+          "P014",
+          "P007",
+          "P006",
+          "P001"
+        ]
+      },
+      {
+        "check": "semantic.occupational_claims",
+        "status": "PASS",
+        "reason": "No unsupported occupational claims were identified.",
+        "source_ids": []
+      }
+    ],
+    "unsupported_claims": [],
+    "required_revision": [],
+    "llm_error": null,
+    "semantic_review_retry_count": 2,
+    "semantic_review_failure_type": null,
+    "semantic_review_required": true,
+    "semantic_review_completed": true,
+    "semantic_review_status": "COMPLETED"
+  },
+  "revision_count": 0,
+  "final_result": {
+    "final_status": "VERIFIED",
+    "verified": true,
+    "target_career_id": "C06",
+    "last_stage": "final_result",
+    "revision_limit": 2,
+    "revision_target": null,
+    "errors": []
+  },
+  "input": {
+    "source": "cv_upload",
+    "document": {
+      "format": "pdf",
+      "size_bytes": 212395,
+      "page_count": 1,
+      "character_count": 2446
+    },
+    "redaction": {
+      "detected_types": [
+        "email",
+        "phone"
+      ],
+      "replacement_count": 2
+    }
+  }
+}

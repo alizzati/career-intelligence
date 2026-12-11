@@ -1,0 +1,16 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Backend_Software_Engineer-1,C01,S065,Programming,,false,Skills,Programming (Go/Java),unmapped,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,C01,S030,Data Structures,,true,Evidence,Software Architecture & Microservices,unmapped,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,C01,S002,Algorithms,,true,Evidence,Database Design & Optimization,unmapped,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,C01,S075,Software Architecture,,true,Evidence,AWS Cloud Architecture,unmapped,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,C01,S034,Database Design,,true,,,,
+A-Backend_Software_Engineer-1,C01,S060,OOP,,true,,,,
+A-Backend_Software_Engineer-1,C01,S040,Framework/Library Utilization,,true,,,,
+A-Backend_Software_Engineer-1,C01,S036,Debugging,,true,,,,
+A-Backend_Software_Engineer-1,C01,S079,Software Testing,,true,,,,
+A-Backend_Software_Engineer-1,C01,S011,Code Review,,true,,,,
+A-Backend_Software_Engineer-1,C01,S077,Software Maintenance,,true,,,,
+A-Backend_Software_Engineer-1,C01,S061,Performance Optimization,,true,,,,
+A-Backend_Software_Engineer-1,C01,S038,Environment Configuration,,true,,,,
+A-Backend_Software_Engineer-1,C01,S004,Application Monitoring,,true,,,,
+A-Backend_Software_Engineer-1,C01,S035,Database Management,,true,,,,

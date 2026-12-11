@@ -1,0 +1,340 @@
+﻿candidate_id,source_sheet,workbook_label,okb_skill_id,mapper,status,reviewer,review_status,notes
+SoftwareIzz,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+SoftwareIzz,Skills,Java,S065,manual-review,mapped,AI-review,approved,review: Java is a programming language; exercises S065 Programming
+SoftwareIzz,Skills,C#,S065,manual-review,mapped,AI-review,approved,review: C# is a programming language; exercises S065 Programming
+SoftwareIzz,Skills,C/C++,S065,manual-review,mapped,AI-review,approved,review: C/C++ are programming languages; exercises S065 Programming
+SoftwareIzz,Skills,Dart,S065,manual-review,mapped,AI-review,approved,review: Dart is a programming language; exercises S065 Programming
+SoftwareIzz,Skills,Kotlin,S065,manual-review,mapped,AI-review,approved,review: Kotlin is a programming language; exercises S065 Programming
+SoftwareIzz,Skills,HTML,S085,manual-review,mapped,AI-review,approved,review: HTML is web UI markup; exercises S085 UI Implementation
+SoftwareIzz,Skills,Android Studio,,,uncertain,AI-review,approved,review: unsupported for gold - IDE/tooling; researcher approved no mapping
+SoftwareIzz,Skills,.NET Framework,S040,manual-review,mapped,AI-review,approved,review: .NET is an application framework; exercises S040 Framework/Library Utilization
+SoftwareIzz,Skills,Figma,,,uncertain,AI-review,approved,"review: unsupported for gold - UI design tool; OKB covers UI implementation, not design tooling"
+SoftwareIzz,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+SoftwareIzz,Skills,Quality Assurance,S078,manual-review,mapped,AI-review,approved,review: quality-assurance practice; exercises S078 Software Quality Evaluation
+H-CybersecurityAnalyst-1,Skills,Risk Assessment,S073,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: security risk assessment; exercises S073 Security Risk Assessment
+H-CybersecurityAnalyst-1,Skills,Penetration Testing,S086,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: penetration testing assesses exploitable vulnerabilities; approved by researcher as S086
+H-CybersecurityAnalyst-1,Skills,Network Security,S069,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: network security controls; exercises S069 Security Controls
+H-CybersecurityAnalyst-1,Skills,SIEM,S071,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: SIEM is security monitoring; exercises S071 Security Monitoring
+H-CybersecurityAnalyst-1,Skills,Incident Response,S070,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: security incident response; exercises S070 Security Incident Response
+H-CybersecurityAnalyst-1,Skills,Cloud Security,S069,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: cloud security controls; exercises S069 Security Controls
+H-CybersecurityAnalyst-1,Skills,"Compliance (HIPAA, PCI-DSS, SOC 2)",S072,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: compliance policy/procedure; exercises S072 Security Policy and Procedure
+H-CybersecurityAnalyst-1,Skills,"Security Tools (Nmap, Metasploit, Nessus, Splunk, ELK)",S086;S071,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: tools cover vulnerability scanning and security monitoring; exercises S086 and S071
+A-Backend_Software_Engineer-1,Skills,Programming (Go/Java),S065,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: names Go/Java programming languages; exercises S065 Programming
+A-Backend_Software_Engineer-1,Skills,Data Structures,S030,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Algorithms,S002,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Software Architecture,S075,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Database Design,S034,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,OOP,S060,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Framework/Library Utilization,S040,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Software Testing,S079,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Code Review,S011,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Software Maintenance,S077,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Performance Optimization,S061,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Application Monitoring,S004,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Database Management,S035,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Backend_Software_Engineer-1,Skills,Environment Configuration,S038,auto-exact-reviewed,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Skills,Data Preparation,S026,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Skills,Data Visualization,S032,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Skills,Dashboard Development,S014,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Skills,Data Analysis,S015,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Skills,Database Management,S035,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Skills,Business Intelligence,S003,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,review: BI is analytical reporting; approved by researcher as S003
+A-Data_Analyst-1,Skills,Google Looker Studio,S032,manual-review,mapped,AI-review,approved,review: Looker Studio is a visualization/reporting tool; exercises S032 Data Visualization
+A-Data_Analyst-1,Skills,SQL,S035,manual-review,mapped,AI-review,approved,review: SQL is the query language for relational databases; exercises S035 Database Management
+A-Data_Engineer-1,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-Data_Engineer-1,Skills,SQL,S035,manual-review,mapped,AI-review,approved,review: SQL is the query language for relational databases; exercises S035 Database Management
+A-Data_Engineer-1,Skills,Apache Airflow,S025,manual-review,mapped,AI-review,approved,review: Airflow orchestrates data pipelines; exercises S025 Data Pipeline Engineering
+A-Data_Engineer-1,Skills,Apache Spark,S007,manual-review,mapped,AI-review,approved,review: Spark is a big-data processing engine; exercises S007 Big Data Engineering
+A-Data_Engineer-1,Skills,Kafka,S020,manual-review,mapped,AI-review,approved,review: Kafka is a streaming data-integration platform; exercises S020 Data Integration
+A-Data_Engineer-1,Skills,Google BigQuery,S033,manual-review,mapped,AI-review,approved,review: BigQuery is a cloud data warehouse; exercises S033 Data Warehousing
+A-Data_Engineer-1,Skills,"AWS (S3, Redshift)",S029;S033,manual-review,mapped,AI-review,approved,review: S3 is object storage and Redshift is a data warehouse; exercises S029 and S033
+A-Data_Engineer-1,Skills,PostgreSQL,S035,manual-review,mapped,AI-review,approved,review: PostgreSQL is a relational database engine; exercises S035 Database Management
+A-Data_Engineer-1,Skills,Docker,S013,manual-review,mapped,AI-review,approved,review: Docker is containerization tooling; exercises S013 Containerization
+A-Data_Engineer-1,Skills,dbt,S025,manual-review,mapped,AI-review,approved,review: dbt transforms data in pipelines; exercises S025 Data Pipeline Engineering
+A-Data_Engineer-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-Data_Engineer-1,Skills,Data Architecture,S016,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Data Analysis,S015,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,ETL/ELT Pipeline,S025,manual-review,mapped,AI-review,approved,review: ETL/ELT is data pipeline engineering; exercises S025 Data Pipeline Engineering
+A-Data_Engineer-1,Skills,Data Warehousing,S033,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Data Integration,S020,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Data Modeling,S024,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Database Design,S034,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Data Quality Management,S028,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Great Expectations,S031,manual-review,mapped,AI-review,approved,review: Great Expectations validates data; exercises S031 Data Validation
+A-Data_Engineer-1,Skills,Performance Optimization,S061,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Data Storage Management,S029,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Data Preparation,S026,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Infrastructure-as-Code,S042,manual-review,mapped,AI-review,approved,review: IaC is infrastructure automation; exercises S042 Infrastructure Automation
+A-Data_Engineer-1,Skills,Big Data Engineering,S007,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Skills,Apache Spark Streaming,S007,manual-review,mapped,AI-review,approved,review: Spark Streaming is big-data stream processing; exercises S007 Big Data Engineering
+A-Data_Scientist-1,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-Data_Scientist-1,Skills,R,S065,manual-review,mapped,AI-review,approved,review: R is a programming language; exercises S065 Programming
+A-Data_Scientist-1,Skills,SQL,S035,manual-review,mapped,AI-review,approved,review: SQL is the query language for relational databases; exercises S035 Database Management
+A-Data_Scientist-1,Skills,Scikit-Learn,S048,manual-review,mapped,AI-review,approved,review: Scikit-Learn is an ML library; exercises S048 Machine Learning
+A-Data_Scientist-1,Skills,XGBoost,S048,manual-review,mapped,AI-review,approved,review: XGBoost is an ML library; exercises S048 Machine Learning
+A-Data_Scientist-1,Skills,PyTorch,S048,manual-review,mapped,AI-review,approved,review: PyTorch is an ML framework; exercises S048 Machine Learning
+A-Data_Scientist-1,Skills,HuggingFace (NLP),S059,manual-review,mapped,AI-review,approved,review: HuggingFace is an NLP library; exercises S059 NLP
+A-Data_Scientist-1,Skills,Pandas,S015,manual-review,mapped,AI-review,approved,review: Pandas is a data-analysis library; exercises S015 Data Analysis
+A-Data_Scientist-1,Skills,NumPy,S015,manual-review,mapped,AI-review,approved,review: NumPy is a numerical/data-analysis library; exercises S015 Data Analysis
+A-Data_Scientist-1,Skills,PySpark,S007,manual-review,mapped,AI-review,approved,review: PySpark is Spark's Python API; exercises S007 Big Data Engineering
+A-Data_Scientist-1,Skills,FastAPI,S040,manual-review,mapped,AI-review,approved,review: FastAPI is a web framework; exercises S040 Framework/Library Utilization
+A-Data_Scientist-1,Skills,Docker,S013,manual-review,mapped,AI-review,approved,review: Docker is containerization tooling; exercises S013 Containerization
+A-Data_Scientist-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-Data_Scientist-1,Skills,Streamlit,S032,manual-review,mapped,AI-review,approved,review: Streamlit builds data/visualization apps; exercises S032 Data Visualization
+A-Data_Scientist-1,Skills,Tableau,S032,manual-review,mapped,AI-review,approved,review: Tableau is a data-visualization tool; exercises S032 Data Visualization
+A-Data_Scientist-1,Skills,Data Labeling,S022,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Modeling,S024,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Business Problem Formulation,S008,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Predictive Modeling,S064,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Collection,S018,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Cleaning,S017,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Validation,S031,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Feature Engineering,S039,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Model Evaluation,S053,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Model Deployment,S052,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Model Maintenance,S054,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,NLP,S059,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Mining,S023,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Statistical Analysis,S080,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Analytical Reporting,S003,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Interpretation,S021,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Visualization,S032,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Seaborn,S032,manual-review,mapped,AI-review,approved,review: Seaborn is a data-visualization library; exercises S032 Data Visualization
+A-Data_Scientist-1,Skills,Data Preparation,S026,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Data Integration,S020,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Skills,Machine Learning,S048,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Skills,Linux (Ubuntu/CentOS),S038,manual-review,mapped,AI-review,approved,review: Linux is an operating-system environment; exercises S038 Environment Configuration
+A-DevOps_Engineer-1,Skills,Docker,S013,manual-review,mapped,AI-review,approved,review: Docker is containerization tooling; exercises S013 Containerization
+A-DevOps_Engineer-1,Skills,Kubernetes,S012,manual-review,mapped,AI-review,approved,review: Kubernetes is container orchestration; exercises S012 Container Orchestration
+A-DevOps_Engineer-1,Skills,"AWS (EC2, EKS, S3, RDS, IAM)",S010,manual-review,mapped,AI-review,approved,review: AWS services are cloud infrastructure; exercises S010 Cloud Infrastructure Management
+A-DevOps_Engineer-1,Skills,Terraform,S044,manual-review,mapped,AI-review,approved,review: Terraform provisions infrastructure; exercises S044 Infrastructure Provisioning
+A-DevOps_Engineer-1,Skills,GitHub Actions,S009,manual-review,mapped,AI-review,approved,review: GitHub Actions is CI/CD tooling; exercises S009 CI/CD
+A-DevOps_Engineer-1,Skills,Jenkins,S009,manual-review,mapped,AI-review,approved,review: Jenkins is CI/CD tooling; exercises S009 CI/CD
+A-DevOps_Engineer-1,Skills,ArgoCD,S009,manual-review,mapped,AI-review,approved,review: ArgoCD is continuous-delivery tooling; exercises S009 CI/CD
+A-DevOps_Engineer-1,Skills,Prometheus,S043,manual-review,mapped,AI-review,approved,review: Prometheus is infrastructure monitoring; exercises S043 Infrastructure Monitoring
+A-DevOps_Engineer-1,Skills,Grafana,S043,manual-review,mapped,AI-review,approved,review: Grafana is monitoring/visualization infrastructure; exercises S043 Infrastructure Monitoring
+A-DevOps_Engineer-1,Skills,Nginx,S044,manual-review,mapped,AI-review,approved,review: Nginx is web-server/reverse-proxy infrastructure; approved by researcher as S044
+A-DevOps_Engineer-1,Skills,Bash Scripting,S065,manual-review,mapped,AI-review,approved,review: Bash is a scripting language; exercises S065 Programming
+A-DevOps_Engineer-1,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-DevOps_Engineer-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-DevOps_Engineer-1,Skills,CI/CD,S009,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Skills,Infrastructure-as-Code,S042,manual-review,mapped,AI-review,approved,review: IaC is infrastructure automation; exercises S042 Infrastructure Automation
+A-DevOps_Engineer-1,Skills,Environment Configuration,S038,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Skills,Application Monitoring,S004,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Skills,Logging,S004,manual-review,mapped,AI-review,approved,review: application logging supports application monitoring; exercises S004 Application Monitoring
+A-DevOps_Engineer-1,Skills,ELK Stack,S043,manual-review,mapped,AI-review,approved,review: ELK is log/monitoring infrastructure; exercises S043 Infrastructure Monitoring
+A-DevOps_Engineer-1,Skills,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Skills,SSL/TLS,S027,manual-review,mapped,AI-review,approved,review: TLS provides transport encryption/data protection; exercises S027 Data Protection
+A-DevOps_Engineer-1,Skills,Auto-Scaling,S041,manual-review,mapped,AI-review,approved,review: auto-scaling supports high availability; exercises S041 High Availability Management
+A-DevOps_Engineer-1,Skills,Continuous Delivery,S009,manual-review,mapped,AI-review,approved,review: continuous delivery is a CI/CD practice; exercises S009 CI/CD
+A-DevOps_Engineer-1,Skills,Docker Compose,S013,manual-review,mapped,AI-review,approved,review: Docker Compose defines multi-container applications; exercises S013 Containerization
+A-DevOps_Engineer-1,Skills,k6,S062,manual-review,mapped,AI-review,approved,review: k6 is a load/performance testing tool; exercises S062 Performance Testing
+A-Fullstack_Software_Engineer-1,Skills,TypeScript,S065,manual-review,mapped,AI-review,approved,review: TypeScript is a programming language; exercises S065 Programming
+A-Fullstack_Software_Engineer-1,Skills,JavaScript (ES6+),S065,manual-review,mapped,AI-review,approved,review: JavaScript is a programming language; exercises S065 Programming
+A-Fullstack_Software_Engineer-1,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-Fullstack_Software_Engineer-1,Skills,React.js,S040,manual-review,mapped,AI-review,approved,review: React is a UI framework/library; exercises S040 Framework/Library Utilization
+A-Fullstack_Software_Engineer-1,Skills,Next.js,S040,manual-review,mapped,AI-review,approved,review: Next.js is a web framework; exercises S040 Framework/Library Utilization
+A-Fullstack_Software_Engineer-1,Skills,Node.js,S040,manual-review,mapped,AI-review,approved,review: Node.js is a runtime/framework; exercises S040 Framework/Library Utilization
+A-Fullstack_Software_Engineer-1,Skills,Express.js,S040,manual-review,mapped,AI-review,approved,review: Express is a web framework; exercises S040 Framework/Library Utilization
+A-Fullstack_Software_Engineer-1,Skills,FastAPI,S040,manual-review,mapped,AI-review,approved,review: FastAPI is a web framework; exercises S040 Framework/Library Utilization
+A-Fullstack_Software_Engineer-1,Skills,PostgreSQL,S035,manual-review,mapped,AI-review,approved,review: PostgreSQL is a relational database engine; exercises S035 Database Management
+A-Fullstack_Software_Engineer-1,Skills,Prisma ORM,S035,manual-review,mapped,AI-review,approved,review: Prisma is a database ORM; exercises S035 Database Management
+A-Fullstack_Software_Engineer-1,Skills,Redis,S035,manual-review,mapped,AI-review,approved,review: Redis is a data store; exercises S035 Database Management
+A-Fullstack_Software_Engineer-1,Skills,Tailwind CSS,S085,manual-review,mapped,AI-review,approved,review: Tailwind CSS is web UI styling; exercises S085 UI Implementation
+A-Fullstack_Software_Engineer-1,Skills,Docker,S013,manual-review,mapped,AI-review,approved,review: Docker is containerization tooling; exercises S013 Containerization
+A-Fullstack_Software_Engineer-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-Fullstack_Software_Engineer-1,Skills,Jest,S081,manual-review,mapped,AI-review,approved,review: Jest is a test-automation framework; exercises S081 Test Automation
+A-Fullstack_Software_Engineer-1,Skills,Playwright,S081,manual-review,mapped,AI-review,approved,review: Playwright is a test-automation tool; exercises S081 Test Automation
+A-Fullstack_Software_Engineer-1,Skills,Data Structures & Algorithms,S002;S030,manual-review,mapped,AI-review,approved,review: names data structures and algorithms
+A-Fullstack_Software_Engineer-1,Skills,RESTful API,S040,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,review: REST API implementation is framework/library use; approved by researcher as S040
+A-Fullstack_Software_Engineer-1,Skills,Database Design,S034,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Skills,OOP,S060,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Skills,Unit Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-Fullstack_Software_Engineer-1,Skills,Integration Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-Fullstack_Software_Engineer-1,Skills,Code Review,S011,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Skills,UI Implementation,S085,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Skills,Platform Compatibility,S063,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Skills,Web Performance Optimization,S087,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Skills,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-Machine_Learning-1,Skills,C++,S065,manual-review,mapped,AI-review,approved,review: C++ is a programming language; exercises S065 Programming
+A-Machine_Learning-1,Skills,PyTorch,S048,manual-review,mapped,AI-review,approved,review: PyTorch is an ML framework; exercises S048 Machine Learning
+A-Machine_Learning-1,Skills,TensorFlow,S048,manual-review,mapped,AI-review,approved,review: TensorFlow is an ML framework; exercises S048 Machine Learning
+A-Machine_Learning-1,Skills,ONNX,,,uncertain,AI-review,approved,review: unsupported for gold - model interchange format; no direct OKB skill
+A-Machine_Learning-1,Skills,FastAPI,S040,manual-review,mapped,AI-review,approved,review: FastAPI is a web framework; exercises S040 Framework/Library Utilization
+A-Machine_Learning-1,Skills,Docker,S013,manual-review,mapped,AI-review,approved,review: Docker is containerization tooling; exercises S013 Containerization
+A-Machine_Learning-1,Skills,Kubernetes,S012,manual-review,mapped,AI-review,approved,review: Kubernetes is container orchestration; exercises S012 Container Orchestration
+A-Machine_Learning-1,Skills,MLflow,S046,manual-review,mapped,AI-review,approved,review: MLflow is an ML pipeline/lifecycle tool; exercises S046 ML Pipeline Engineering
+A-Machine_Learning-1,Skills,Kubeflow,S046,manual-review,mapped,AI-review,approved,review: Kubeflow is an ML pipeline platform; exercises S046 ML Pipeline Engineering
+A-Machine_Learning-1,Skills,Apache Airflow,S025,manual-review,mapped,AI-review,approved,review: Airflow orchestrates data pipelines; exercises S025 Data Pipeline Engineering
+A-Machine_Learning-1,Skills,AWS SageMaker,S046,manual-review,mapped,AI-review,approved,review: SageMaker is an ML pipeline/platform service; exercises S046 ML Pipeline Engineering
+A-Machine_Learning-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-Machine_Learning-1,Skills,Prometheus,S043,manual-review,mapped,AI-review,approved,review: Prometheus is infrastructure monitoring; exercises S043 Infrastructure Monitoring
+A-Machine_Learning-1,Skills,Data Analysis,S015,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Model Maintenance,S054,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,MLOps,S046,manual-review,mapped,AI-review,approved,review: MLOps is ML pipeline/operations practice; exercises S046 ML Pipeline Engineering
+A-Machine_Learning-1,Skills,ML System Architecture,S047,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,ML Pipeline Engineering,S046,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Model Optimization,S056,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,TensorRT,S056,manual-review,mapped,AI-review,approved,review: TensorRT is an inference-optimization runtime; exercises S056 Model Optimization
+A-Machine_Learning-1,Skills,Triton Server,S058,manual-review,mapped,AI-review,approved,review: Triton is a model-serving runtime; exercises S058 Model Serving
+A-Machine_Learning-1,Skills,Model Serving,S058,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Model Monitoring,S055,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Model Retraining,S057,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Data Pipeline Engineering,S025,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Data Integration,S020,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Data Cleaning,S017,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Data Preparation,S026,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Data Validation,S031,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Software Architecture,S075,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Feature Engineering,S039,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Model Deployment,S052,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Skills,Model Evaluation,S053,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-Machine_Learning-2,Skills,PyTorch,S048,manual-review,mapped,AI-review,approved,review: PyTorch is an ML framework; exercises S048 Machine Learning
+A-Machine_Learning-2,Skills,TensorFlow,S048,manual-review,mapped,AI-review,approved,review: TensorFlow is an ML framework; exercises S048 Machine Learning
+A-Machine_Learning-2,Skills,OpenCV,S048,manual-review,mapped,AI-review,approved,review: OpenCV is a computer-vision library used in ML; exercises S048 Machine Learning
+A-Machine_Learning-2,Skills,Scikit-Learn,S048,manual-review,mapped,AI-review,approved,review: Scikit-Learn is an ML library; exercises S048 Machine Learning
+A-Machine_Learning-2,Skills,FastAPI,S040,manual-review,mapped,AI-review,approved,review: FastAPI is a web framework; exercises S040 Framework/Library Utilization
+A-Machine_Learning-2,Skills,Docker,S013,manual-review,mapped,AI-review,approved,review: Docker is containerization tooling; exercises S013 Containerization
+A-Machine_Learning-2,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-Machine_Learning-2,Skills,Linux,S038,manual-review,mapped,AI-review,approved,review: Linux is an operating-system environment; exercises S038 Environment Configuration
+A-Machine_Learning-2,Skills,Data Analysis,S015,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Software Architecture,S075,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Data Modeling,S024,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Machine Learning,S048,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Deep Learning,S048,manual-review,mapped,AI-review,approved,review: deep learning is a machine-learning method; exercises S048 Machine Learning
+A-Machine_Learning-2,Skills,Predictive Modeling,S064,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Data Preparation,S026,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Data Cleaning,S017,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Data Validation,S031,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Feature Engineering,S039,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Model Evaluation,S053,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Model Deployment,S052,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Model Serving,S058,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Skills,Model Optimization,S056,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Skills,Playwright,S081,manual-review,mapped,AI-review,approved,review: Playwright is a test-automation tool; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,Cypress,S081,manual-review,mapped,AI-review,approved,review: Cypress is a test-automation tool; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,Selenium,S081,manual-review,mapped,AI-review,approved,review: Selenium is a test-automation tool; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,PyTest,S081,manual-review,mapped,AI-review,approved,review: PyTest is a test-automation framework; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,Postman,S081,manual-review,mapped,AI-review,approved,review: Postman is an API test-automation tool; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,Newman,S081,manual-review,mapped,AI-review,approved,review: Newman is Postman's automation runner; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,Apache JMeter,S062,manual-review,mapped,AI-review,approved,review: JMeter is a load/performance testing tool; exercises S062 Performance Testing
+A-QA_Engineer-1,Skills,Jira,S037,manual-review,mapped,AI-review,approved,review: Jira is issue/defect tracking; exercises S037 Defect Management
+A-QA_Engineer-1,Skills,TestRail,S083,manual-review,mapped,AI-review,approved,review: TestRail is test-case/results management; exercises S083 Test Documentation
+A-QA_Engineer-1,Skills,SQL,S035,manual-review,mapped,AI-review,approved,review: SQL is the query language for relational databases; exercises S035 Database Management
+A-QA_Engineer-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-QA_Engineer-1,Skills,JavaScript/TypeScript,S065,manual-review,mapped,AI-review,approved,review: JavaScript/TypeScript are programming languages; exercises S065 Programming
+A-QA_Engineer-1,Skills,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-QA_Engineer-1,Skills,BDD (Cucumber),S081,manual-review,mapped,AI-review,approved,review: BDD/Cucumber is test automation; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,CI/CD Integration,S009,manual-review,mapped,AI-review,approved,review: CI/CD integration; exercises S009 CI/CD
+A-QA_Engineer-1,Skills,Test Plan,S084,manual-review,mapped,AI-review,approved,review: test-plan artifact; exercises S084 Test Planning
+A-QA_Engineer-1,Skills,Test Case,S082,manual-review,mapped,AI-review,approved,review: test-case artifact; exercises S082 Test Case Design
+A-QA_Engineer-1,Skills,Test Scenario,S082,manual-review,mapped,AI-review,approved,review: test-scenario artifact; exercises S082 Test Case Design
+A-QA_Engineer-1,Skills,Automated Testing,S081,manual-review,mapped,AI-review,approved,review: names test automation directly; exercises S081 Test Automation
+A-QA_Engineer-1,Skills,Performance Testing,S062,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Skills,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Skills,Integration Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-QA_Engineer-1,Skills,Regression Testing,S068,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Skills,Platform Compatibility,S063;S076,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,review: exact S063 plus QA compatibility-testing sense; approved by researcher as S063;S076
+A-Frontend-Software-Engineer-1,Skills,JavaScript (ES6+),S065,manual-review,mapped,AI-review,approved,review: JavaScript is a programming language; exercises S065 Programming
+A-Frontend-Software-Engineer-1,Skills,TypeScript,S065,manual-review,mapped,AI-review,approved,review: TypeScript is a programming language; exercises S065 Programming
+A-Frontend-Software-Engineer-1,Skills,React.js,S040,manual-review,mapped,AI-review,approved,review: React is a UI framework/library; exercises S040 Framework/Library Utilization
+A-Frontend-Software-Engineer-1,Skills,Next.js,S040,manual-review,mapped,AI-review,approved,review: Next.js is a web framework; exercises S040 Framework/Library Utilization
+A-Frontend-Software-Engineer-1,Skills,HTML5,S085,manual-review,mapped,AI-review,approved,review: HTML5 is web UI markup; exercises S085 UI Implementation
+A-Frontend-Software-Engineer-1,Skills,CSS3,S085,manual-review,mapped,AI-review,approved,review: CSS3 is web UI styling; exercises S085 UI Implementation
+A-Frontend-Software-Engineer-1,Skills,Tailwind CSS,S085,manual-review,mapped,AI-review,approved,review: Tailwind CSS is web UI styling; exercises S085 UI Implementation
+A-Frontend-Software-Engineer-1,Skills,Redux Toolkit,S040,manual-review,mapped,AI-review,approved,review: Redux Toolkit is a state-management library; exercises S040 Framework/Library Utilization
+A-Frontend-Software-Engineer-1,Skills,Jest,S081,manual-review,mapped,AI-review,approved,review: Jest is a test-automation framework; exercises S081 Test Automation
+A-Frontend-Software-Engineer-1,Skills,React Testing Library,S081,manual-review,mapped,AI-review,approved,review: React Testing Library is a test-automation library; exercises S081 Test Automation
+A-Frontend-Software-Engineer-1,Skills,Git,,,uncertain,AI-review,approved,review: unsupported for gold - version-control tooling; no OKB competency for version control
+A-Frontend-Software-Engineer-1,Skills,Vite,S040,manual-review,mapped,AI-review,approved,review: Vite is frontend build tooling; exercises S040 Framework/Library Utilization
+A-Frontend-Software-Engineer-1,Skills,Sentry,S004,manual-review,mapped,AI-review,approved,review: Sentry is application error monitoring; exercises S004 Application Monitoring
+A-Frontend-Software-Engineer-1,Skills,Algorithm & Data Structures,S002;S030,manual-review,mapped,AI-review,approved,review: names algorithms and data structures
+A-Frontend-Software-Engineer-1,Skills,Web Performance Optimization,S087,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,Unit Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-Frontend-Software-Engineer-1,Skills,Integration Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-Frontend-Software-Engineer-1,Skills,Code Review,S011,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,Platform Compatibility,S063,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,Software Maintenance,S077,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,OOP,S060,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,Application Monitoring,S004,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Skills,Storybook,S085,manual-review,mapped,AI-review,approved,review: Storybook develops UI components; exercises S085 UI Implementation
+A-Frontend-Software-Engineer-1,Skills,CSS Modules,S085,manual-review,mapped,AI-review,approved,review: CSS Modules are web UI styling; exercises S085 UI Implementation
+SoftwareIzz,Evidence,Software Engineering & Quality Assurance,S078,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,review: quality-assurance component only; approved by researcher as S078 (no architecture credit)
+SoftwareIzz,Evidence,Full-Stack Mobile Development,S085;S040,manual-review,mapped,AI-review,approved,review: mobile full-stack development combines UI implementation and framework/library use
+SoftwareIzz,Evidence,Data Analysis & Visualization,S015;S032,manual-review,mapped,AI-review,approved,review: names data analysis and data visualization
+H-CybersecurityAnalyst-1,Evidence,Penetration Testing & Risk Assessment,S086;S073,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: penetration testing plus risk assessment; approved by researcher as S086;S073
+H-CybersecurityAnalyst-1,Evidence,Cybersecurity Certifications,,,uncertain,AI-review,approved,"remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); review: unsupported for gold - credential evidence, not a skill"
+A-Backend_Software_Engineer-1,Evidence,Software Architecture & Microservices,S075,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: software architecture and microservices; exercises S075 Software Architecture
+A-Backend_Software_Engineer-1,Evidence,Database Design & Optimization,S034,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: database design; the optimization qualifier is database-specific and is not credited separately
+A-Backend_Software_Engineer-1,Evidence,AWS Cloud Architecture,S010,manual-review,mapped,AI-review,approved,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); review: AWS cloud architecture; exercises S010 Cloud Infrastructure Management
+A-Data_Analyst-1,Evidence,Dashboard Development,S014,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Evidence,Data Visualization,S032,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Evidence,Google Looker Studio,S032,manual-review,mapped,AI-review,approved,review: Looker Studio is a visualization/reporting tool; exercises S032 Data Visualization
+A-Data_Analyst-1,Evidence,Data Preparation,S026,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Analyst-1,Evidence,SQL,S035,manual-review,mapped,AI-review,approved,review: SQL is the query language for relational databases; exercises S035 Database Management
+A-Data_Engineer-1,Evidence,Data Integration,S020,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Apache Airflow,S025,manual-review,mapped,AI-review,approved,review: Airflow orchestrates data pipelines; exercises S025 Data Pipeline Engineering
+A-Data_Engineer-1,Evidence,Python,S065,manual-review,mapped,AI-review,approved,review: Python is a programming language; exercises S065 Programming
+A-Data_Engineer-1,Evidence,Data Warehousing,S033,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Data Modeling,S024,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Database Design,S034,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Data Quality Management,S028,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Data Storage Management,S029,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Big Data Engineering,S007,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Engineer-1,Evidence,Google BigQuery,S033,manual-review,mapped,AI-review,approved,review: BigQuery is a cloud data warehouse; exercises S033 Data Warehousing
+A-Data_Engineer-1,Evidence,ETL/ELT Pipeline,S025,manual-review,mapped,AI-review,approved,review: ETL/ELT is data pipeline engineering; exercises S025 Data Pipeline Engineering
+A-Data_Engineer-1,Evidence,"AWS (S3, Redshift)",S029;S033,manual-review,mapped,AI-review,approved,review: S3 is object storage and Redshift is a data warehouse; exercises S029 and S033
+A-Data_Scientist-1,Evidence,Predictive Modeling,S064,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,Feature Engineering,S039,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,Model Deployment,S052,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,NLP,S059,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,Data Visualization,S032,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,Data Modeling,S024,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,Data Integration,S020,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Data_Scientist-1,Evidence,Machine Learning,S048,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Evidence,CI/CD,S009,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Evidence,Kubernetes,S012,manual-review,mapped,AI-review,approved,review: Kubernetes is container orchestration; exercises S012 Container Orchestration
+A-DevOps_Engineer-1,Evidence,Application Monitoring,S004,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Evidence,Terraform,S044,manual-review,mapped,AI-review,approved,review: Terraform provisions infrastructure; exercises S044 Infrastructure Provisioning
+A-DevOps_Engineer-1,Evidence,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-DevOps_Engineer-1,Evidence,Auto-Scaling,S041,manual-review,mapped,AI-review,approved,review: auto-scaling supports high availability; exercises S041 High Availability Management
+A-DevOps_Engineer-1,Evidence,Continuous Delivery,S009,manual-review,mapped,AI-review,approved,review: continuous delivery is a CI/CD practice; exercises S009 CI/CD
+A-DevOps_Engineer-1,Evidence,"AWS (EC2, EKS, S3, RDS, IAM)",S010,manual-review,mapped,AI-review,approved,review: AWS services are cloud infrastructure; exercises S010 Cloud Infrastructure Management
+A-Fullstack_Software_Engineer-1,Evidence,Next.js,S040,manual-review,mapped,AI-review,approved,review: Next.js is a web framework; exercises S040 Framework/Library Utilization
+A-Fullstack_Software_Engineer-1,Evidence,Database Design,S034,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Evidence,Unit Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-Fullstack_Software_Engineer-1,Evidence,UI Implementation,S085,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Evidence,Web Performance Optimization,S087,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Fullstack_Software_Engineer-1,Evidence,Data Structures & Algorithms,S002;S030,manual-review,mapped,AI-review,approved,review: names data structures and algorithms
+A-Fullstack_Software_Engineer-1,Evidence,RESTful API,S040,manual-review (researcher-confirmed),mapped,AI-review; researcher-confirmed,approved,review: REST API implementation is framework/library use; approved by researcher as S040
+A-Machine_Learning-1,Evidence,ML Pipeline Engineering,S046,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Evidence,Model Optimization,S056,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Evidence,Model Monitoring,S055,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Evidence,Data Pipeline Engineering,S025,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Evidence,Model Deployment,S052,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Evidence,Model Evaluation,S053,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-1,Evidence,MLOps,S046,manual-review,mapped,AI-review,approved,review: MLOps is ML pipeline/operations practice; exercises S046 ML Pipeline Engineering
+A-Machine_Learning-2,Evidence,Predictive Modeling,S064,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Evidence,Feature Engineering,S039,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Evidence,Model Deployment,S052,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Evidence,Model Optimization,S056,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Machine_Learning-2,Evidence,Deep Learning,S048,manual-review,mapped,AI-review,approved,review: deep learning is a machine-learning method; exercises S048 Machine Learning
+A-Machine_Learning-2,Evidence,TensorFlow,S048,manual-review,mapped,AI-review,approved,review: TensorFlow is an ML framework; exercises S048 Machine Learning
+A-QA_Engineer-1,Evidence,Automated Testing,S081,manual-review,mapped,AI-review,approved,review: names test automation directly; exercises S081 Test Automation
+A-QA_Engineer-1,Evidence,CI/CD Integration,S009,manual-review,mapped,AI-review,approved,review: CI/CD integration; exercises S009 CI/CD
+A-QA_Engineer-1,Evidence,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Evidence,Test Plan,S084,manual-review,mapped,AI-review,approved,review: test-plan artifact; exercises S084 Test Planning
+A-QA_Engineer-1,Evidence,Regression Testing,S068,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Evidence,Performance Testing,S062,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-QA_Engineer-1,Evidence,Postman,S081,manual-review,mapped,AI-review,approved,review: Postman is an API test-automation tool; exercises S081 Test Automation
+A-Frontend-Software-Engineer-1,Evidence,React.js,S040,manual-review,mapped,AI-review,approved,review: React is a UI framework/library; exercises S040 Framework/Library Utilization
+A-Frontend-Software-Engineer-1,Evidence,Web Performance Optimization,S087,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Evidence,Unit Testing,S079,manual-review,mapped,AI-review,approved,review: names a software testing type; exercises S079 Software Testing
+A-Frontend-Software-Engineer-1,Evidence,Next.js,S040,manual-review,mapped,AI-review,approved,review: Next.js is a web framework; exercises S040 Framework/Library Utilization
+A-Frontend-Software-Engineer-1,Evidence,Debugging,S036,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Evidence,Application Monitoring,S004,auto-exact-reviewed,mapped,AI-review,approved,review: exact canonical name match re-checked against SKILL and accepted in context
+A-Frontend-Software-Engineer-1,Evidence,Storybook,S085,manual-review,mapped,AI-review,approved,review: Storybook develops UI components; exercises S085 UI Implementation

@@ -1,0 +1,22 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Data_Scientist-1,C06,S015,Data Analysis,,false,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S026,Data Preparation,,true,Skills,R,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S032,Data Visualization,,true,Skills,SQL,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S080,Statistical Analysis,,true,Skills,Scikit-Learn,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S003,Analytical Reporting,,true,Skills,XGBoost,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S021,Data Interpretation,,true,Skills,PyTorch,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S018,Data Collection,,true,Skills,HuggingFace (NLP),unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S017,Data Cleaning,,true,Skills,Pandas,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S031,Data Validation,,true,Skills,NumPy,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S022,Data Labeling,,true,Skills,PySpark,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S048,Machine Learning,,true,Skills,FastAPI,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S064,Predictive Modeling,,true,Skills,Docker,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S053,Model Evaluation,,true,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S052,Model Deployment,,true,Skills,Streamlit,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S054,Model Maintenance,,true,Skills,Tableau,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S039,Feature Engineering,,true,Skills,Seaborn,unmapped,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,C06,S023,Data Mining,,true,,,,
+A-Data_Scientist-1,C06,S059,NLP,,true,,,,
+A-Data_Scientist-1,C06,S008,Business Problem Formulation,,true,,,,
+A-Data_Scientist-1,C06,S020,Data Integration,,true,,,,
+A-Data_Scientist-1,C06,S024,Data Modeling,,true,,,,

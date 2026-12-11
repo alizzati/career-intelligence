@@ -1,0 +1,23 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Frontend-Software-Engineer-1,C02,S065,Programming,,false,Skills,JavaScript (ES6+),unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S002,Algorithms,,false,Skills,TypeScript,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S075,Software Architecture,,false,Skills,React.js,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S060,OOP,,true,Skills,Next.js,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S040,Framework/Library Utilization,,false,Skills,HTML5,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S085,UI Implementation,,false,Skills,CSS3,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S036,Debugging,,true,Skills,Tailwind CSS,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S079,Software Testing,,false,Skills,Redux Toolkit,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S011,Code Review,,true,Skills,Jest,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S077,Software Maintenance,,true,Skills,React Testing Library,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S063,Platform Compatibility,,true,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S087,Web Performance Optimization,,true,Skills,Vite,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S038,Environment Configuration,,false,Skills,Sentry,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,S004,Application Monitoring,,true,Skills,Algorithm & Data Structures,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Skills,Unit Testing,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Skills,Integration Testing,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Skills,Storybook,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Skills,CSS Modules,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Evidence,React.js,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Evidence,Unit Testing,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Evidence,Next.js,unmapped,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,C02,,,,,Evidence,Storybook,unmapped,no exact canonical name; needs manual mapping

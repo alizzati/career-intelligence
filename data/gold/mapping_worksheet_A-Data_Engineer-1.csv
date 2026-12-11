@@ -1,0 +1,21 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Data_Engineer-1,C05,S016,Data Architecture,,true,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S020,Data Integration,,true,Skills,SQL,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S024,Data Modeling,,true,Skills,Apache Airflow,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S033,Data Warehousing,,true,Skills,Apache Spark,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S007,Big Data Engineering,,true,Skills,Kafka,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S051,Metadata Management,,false,Skills,Google BigQuery,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S050,Master/Reference Data Management,,false,Skills,"AWS (S3, Redshift)",unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S028,Data Quality Management,,true,Skills,PostgreSQL,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S029,Data Storage Management,,true,Skills,Docker,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S019,Data Infrastructure Management,,false,Skills,dbt,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S035,Database Management,,false,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S034,Database Design,,true,Skills,ETL/ELT Pipeline,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S061,Performance Optimization,,true,Skills,Great Expectations,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S015,Data Analysis,,true,Skills,Infrastructure-as-Code,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,S026,Data Preparation,,true,Skills,Apache Spark Streaming,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,,,,,Evidence,Apache Airflow,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,,,,,Evidence,Python,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,,,,,Evidence,Google BigQuery,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,,,,,Evidence,ETL/ELT Pipeline,unmapped,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,C05,,,,,Evidence,"AWS (S3, Redshift)",unmapped,no exact canonical name; needs manual mapping

@@ -1,0 +1,19 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+SoftwareIzz,C03,S065,Programming,,false,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S030,Data Structures,,false,Skills,Java,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S002,Algorithms,,false,Skills,C#,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S075,Software Architecture,,false,Skills,C/C++,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S034,Database Design,,false,Skills,Dart,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S060,OOP,,false,Skills,Kotlin,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S040,Framework/Library Utilization,,false,Skills,HTML,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S036,Debugging,,false,Skills,Android Studio,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S079,Software Testing,,false,Skills,.NET Framework,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S011,Code Review,,false,Skills,Figma,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S077,Software Maintenance,,false,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S061,Performance Optimization,,false,Skills,Quality Assurance,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S038,Environment Configuration,,false,Evidence,Software Engineering & Quality Assurance,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S004,Application Monitoring,,false,Evidence,Full-Stack Mobile Development,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S085,UI Implementation,,false,Evidence,Data Analysis & Visualization,unmapped,no exact canonical name; needs manual mapping
+SoftwareIzz,C03,S063,Platform Compatibility,,false,,,,
+SoftwareIzz,C03,S087,Web Performance Optimization,,false,,,,
+SoftwareIzz,C03,S035,Database Management,,false,,,,

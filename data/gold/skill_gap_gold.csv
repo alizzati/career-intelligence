@@ -1,0 +1,195 @@
+﻿candidate_id,career_id,skill_id,canonical_name,status,evidence_labels,skills_labels,derived_by,partial
+A-Backend_Software_Engineer-1,C01,S065,Programming,matched_claimed_only,,Programming (Go/Java),workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S030,Data Structures,matched_claimed_only,,Data Structures,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S002,Algorithms,matched_claimed_only,,Algorithms,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S075,Software Architecture,matched_evidenced,Software Architecture & Microservices,Software Architecture,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S034,Database Design,matched_evidenced,Database Design & Optimization,Database Design,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S060,OOP,matched_claimed_only,,OOP,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S040,Framework/Library Utilization,matched_claimed_only,,Framework/Library Utilization,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S036,Debugging,matched_claimed_only,,Debugging,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S079,Software Testing,matched_claimed_only,,Software Testing,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S011,Code Review,matched_claimed_only,,Code Review,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S077,Software Maintenance,matched_claimed_only,,Software Maintenance,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S061,Performance Optimization,matched_claimed_only,,Performance Optimization,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S038,Environment Configuration,matched_claimed_only,,Environment Configuration,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S004,Application Monitoring,matched_claimed_only,,Application Monitoring,workbook_rule,false
+A-Backend_Software_Engineer-1,C01,S035,Database Management,matched_claimed_only,,Database Management,workbook_rule,false
+A-Data_Analyst-1,C04,S015,Data Analysis,matched_claimed_only,,Data Analysis,workbook_rule,false
+A-Data_Analyst-1,C04,S026,Data Preparation,matched_evidenced,Data Preparation,Data Preparation,workbook_rule,false
+A-Data_Analyst-1,C04,S032,Data Visualization,matched_evidenced,Data Visualization; Google Looker Studio,Data Visualization; Google Looker Studio,workbook_rule,false
+A-Data_Analyst-1,C04,S080,Statistical Analysis,missing,,,workbook_rule,false
+A-Data_Analyst-1,C04,S003,Analytical Reporting,matched_claimed_only,,Business Intelligence,workbook_rule,false
+A-Data_Analyst-1,C04,S021,Data Interpretation,missing,,,workbook_rule,false
+A-Data_Analyst-1,C04,S018,Data Collection,missing,,,workbook_rule,false
+A-Data_Analyst-1,C04,S014,Dashboard Development,matched_evidenced,Dashboard Development,Dashboard Development,workbook_rule,false
+A-Data_Analyst-1,C04,S035,Database Management,matched_evidenced,SQL,Database Management; SQL,workbook_rule,false
+A-Data_Engineer-1,C05,S016,Data Architecture,matched_claimed_only,,Data Architecture,workbook_rule,true
+A-Data_Engineer-1,C05,S020,Data Integration,matched_evidenced,Data Integration,Kafka; Data Integration,workbook_rule,true
+A-Data_Engineer-1,C05,S024,Data Modeling,matched_evidenced,Data Modeling,Data Modeling,workbook_rule,true
+A-Data_Engineer-1,C05,S033,Data Warehousing,matched_evidenced,"Data Warehousing; Google BigQuery; AWS (S3, Redshift)","Google BigQuery; AWS (S3, Redshift); Data Warehousing",workbook_rule,true
+A-Data_Engineer-1,C05,S007,Big Data Engineering,matched_evidenced,Big Data Engineering,Apache Spark; Big Data Engineering; Apache Spark Streaming,workbook_rule,true
+A-Data_Engineer-1,C05,S051,Metadata Management,missing,,,workbook_rule,true
+A-Data_Engineer-1,C05,S050,Master/Reference Data Management,missing,,,workbook_rule,true
+A-Data_Engineer-1,C05,S028,Data Quality Management,matched_evidenced,Data Quality Management,Data Quality Management,workbook_rule,true
+A-Data_Engineer-1,C05,S029,Data Storage Management,matched_evidenced,"Data Storage Management; AWS (S3, Redshift)","AWS (S3, Redshift); Data Storage Management",workbook_rule,true
+A-Data_Engineer-1,C05,S019,Data Infrastructure Management,missing,,,workbook_rule,true
+A-Data_Engineer-1,C05,S035,Database Management,matched_claimed_only,,SQL; PostgreSQL,workbook_rule,true
+A-Data_Engineer-1,C05,S034,Database Design,matched_evidenced,Database Design,Database Design,workbook_rule,true
+A-Data_Engineer-1,C05,S061,Performance Optimization,matched_claimed_only,,Performance Optimization,workbook_rule,true
+A-Data_Engineer-1,C05,S015,Data Analysis,matched_claimed_only,,Data Analysis,workbook_rule,true
+A-Data_Engineer-1,C05,S026,Data Preparation,matched_claimed_only,,Data Preparation,workbook_rule,true
+A-Data_Scientist-1,C06,S015,Data Analysis,matched_claimed_only,,Pandas; NumPy,workbook_rule,true
+A-Data_Scientist-1,C06,S026,Data Preparation,matched_claimed_only,,Data Preparation,workbook_rule,true
+A-Data_Scientist-1,C06,S032,Data Visualization,matched_evidenced,Data Visualization,Streamlit; Tableau; Data Visualization; Seaborn,workbook_rule,true
+A-Data_Scientist-1,C06,S080,Statistical Analysis,matched_claimed_only,,Statistical Analysis,workbook_rule,true
+A-Data_Scientist-1,C06,S003,Analytical Reporting,matched_claimed_only,,Analytical Reporting,workbook_rule,true
+A-Data_Scientist-1,C06,S021,Data Interpretation,matched_claimed_only,,Data Interpretation,workbook_rule,true
+A-Data_Scientist-1,C06,S018,Data Collection,matched_claimed_only,,Data Collection,workbook_rule,true
+A-Data_Scientist-1,C06,S017,Data Cleaning,matched_claimed_only,,Data Cleaning,workbook_rule,true
+A-Data_Scientist-1,C06,S031,Data Validation,matched_claimed_only,,Data Validation,workbook_rule,true
+A-Data_Scientist-1,C06,S022,Data Labeling,matched_claimed_only,,Data Labeling,workbook_rule,true
+A-Data_Scientist-1,C06,S048,Machine Learning,matched_evidenced,Machine Learning,Scikit-Learn; XGBoost; PyTorch; Machine Learning,workbook_rule,true
+A-Data_Scientist-1,C06,S064,Predictive Modeling,matched_evidenced,Predictive Modeling,Predictive Modeling,workbook_rule,true
+A-Data_Scientist-1,C06,S053,Model Evaluation,matched_claimed_only,,Model Evaluation,workbook_rule,true
+A-Data_Scientist-1,C06,S052,Model Deployment,matched_evidenced,Model Deployment,Model Deployment,workbook_rule,true
+A-Data_Scientist-1,C06,S054,Model Maintenance,matched_claimed_only,,Model Maintenance,workbook_rule,true
+A-Data_Scientist-1,C06,S039,Feature Engineering,matched_evidenced,Feature Engineering,Feature Engineering,workbook_rule,true
+A-Data_Scientist-1,C06,S023,Data Mining,matched_claimed_only,,Data Mining,workbook_rule,true
+A-Data_Scientist-1,C06,S059,NLP,matched_evidenced,NLP,HuggingFace (NLP); NLP,workbook_rule,true
+A-Data_Scientist-1,C06,S008,Business Problem Formulation,matched_claimed_only,,Business Problem Formulation,workbook_rule,true
+A-Data_Scientist-1,C06,S020,Data Integration,matched_evidenced,Data Integration,Data Integration,workbook_rule,true
+A-Data_Scientist-1,C06,S024,Data Modeling,matched_evidenced,Data Modeling,Data Modeling,workbook_rule,true
+A-DevOps_Engineer-1,C08,S065,Programming,matched_claimed_only,,Bash Scripting; Python,workbook_rule,true
+A-DevOps_Engineer-1,C08,S079,Software Testing,missing,,,workbook_rule,true
+A-DevOps_Engineer-1,C08,S077,Software Maintenance,missing,,,workbook_rule,true
+A-DevOps_Engineer-1,C08,S038,Environment Configuration,matched_claimed_only,,Linux (Ubuntu/CentOS); Environment Configuration,workbook_rule,true
+A-DevOps_Engineer-1,C08,S004,Application Monitoring,matched_evidenced,Application Monitoring,Application Monitoring; Logging,workbook_rule,true
+A-DevOps_Engineer-1,C08,S009,CI/CD,matched_evidenced,CI/CD; Continuous Delivery,GitHub Actions; Jenkins; ArgoCD; CI/CD; Continuous Delivery,workbook_rule,true
+A-DevOps_Engineer-1,C08,S044,Infrastructure Provisioning,matched_evidenced,Terraform,Terraform; Nginx,workbook_rule,true
+A-DevOps_Engineer-1,C08,S042,Infrastructure Automation,matched_claimed_only,,Infrastructure-as-Code,workbook_rule,true
+A-DevOps_Engineer-1,C08,S013,Containerization,matched_claimed_only,,Docker; Docker Compose,workbook_rule,true
+A-DevOps_Engineer-1,C08,S012,Container Orchestration,matched_evidenced,Kubernetes,Kubernetes,workbook_rule,true
+A-DevOps_Engineer-1,C08,S010,Cloud Infrastructure Management,matched_evidenced,"AWS (EC2, EKS, S3, RDS, IAM)","AWS (EC2, EKS, S3, RDS, IAM)",workbook_rule,true
+A-DevOps_Engineer-1,C08,S043,Infrastructure Monitoring,matched_claimed_only,,Prometheus; Grafana; ELK Stack,workbook_rule,true
+A-DevOps_Engineer-1,C08,S041,High Availability Management,matched_evidenced,Auto-Scaling,Auto-Scaling,workbook_rule,true
+A-DevOps_Engineer-1,C08,S006,Backup and Recovery,missing,,,workbook_rule,true
+A-DevOps_Engineer-1,C08,S045,Infrastructure Troubleshooting,missing,,,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S065,Programming,matched_claimed_only,,JavaScript (ES6+); TypeScript,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S002,Algorithms,matched_claimed_only,,Algorithm & Data Structures,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S075,Software Architecture,missing,,,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S060,OOP,matched_claimed_only,,OOP,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S040,Framework/Library Utilization,matched_evidenced,React.js; Next.js,React.js; Next.js; Redux Toolkit; Vite,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S085,UI Implementation,matched_evidenced,Storybook,HTML5; CSS3; Tailwind CSS; Storybook; CSS Modules,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S036,Debugging,matched_evidenced,Debugging,Debugging,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S079,Software Testing,matched_evidenced,Unit Testing,Unit Testing; Integration Testing,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S011,Code Review,matched_claimed_only,,Code Review,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S077,Software Maintenance,matched_claimed_only,,Software Maintenance,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S063,Platform Compatibility,matched_claimed_only,,Platform Compatibility,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S087,Web Performance Optimization,matched_evidenced,Web Performance Optimization,Web Performance Optimization,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S038,Environment Configuration,missing,,,workbook_rule,true
+A-Frontend-Software-Engineer-1,C02,S004,Application Monitoring,matched_evidenced,Application Monitoring,Sentry; Application Monitoring,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S065,Programming,matched_claimed_only,,TypeScript; JavaScript (ES6+); Python,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S030,Data Structures,matched_evidenced,Data Structures & Algorithms,Data Structures & Algorithms,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S002,Algorithms,matched_evidenced,Data Structures & Algorithms,Data Structures & Algorithms,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S075,Software Architecture,missing,,,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S034,Database Design,matched_evidenced,Database Design,Database Design,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S060,OOP,matched_claimed_only,,OOP,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S040,Framework/Library Utilization,matched_evidenced,Next.js; RESTful API,React.js; Next.js; Node.js; Express.js; FastAPI; RESTful API,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S036,Debugging,matched_claimed_only,,Debugging,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S079,Software Testing,matched_evidenced,Unit Testing,Unit Testing; Integration Testing,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S011,Code Review,matched_claimed_only,,Code Review,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S077,Software Maintenance,missing,,,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S061,Performance Optimization,missing,,,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S038,Environment Configuration,missing,,,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S004,Application Monitoring,missing,,,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S085,UI Implementation,matched_evidenced,UI Implementation,Tailwind CSS; UI Implementation,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S063,Platform Compatibility,matched_claimed_only,,Platform Compatibility,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S087,Web Performance Optimization,matched_evidenced,Web Performance Optimization,Web Performance Optimization,workbook_rule,true
+A-Fullstack_Software_Engineer-1,C03,S035,Database Management,matched_claimed_only,,PostgreSQL; Prisma ORM; Redis,workbook_rule,true
+A-Machine_Learning-1,C07,S065,Programming,matched_claimed_only,,Python; C++,workbook_rule,true
+A-Machine_Learning-1,C07,S075,Software Architecture,matched_claimed_only,,Software Architecture,workbook_rule,true
+A-Machine_Learning-1,C07,S015,Data Analysis,matched_claimed_only,,Data Analysis,workbook_rule,true
+A-Machine_Learning-1,C07,S026,Data Preparation,matched_claimed_only,,Data Preparation,workbook_rule,true
+A-Machine_Learning-1,C07,S017,Data Cleaning,matched_claimed_only,,Data Cleaning,workbook_rule,true
+A-Machine_Learning-1,C07,S031,Data Validation,matched_claimed_only,,Data Validation,workbook_rule,true
+A-Machine_Learning-1,C07,S048,Machine Learning,matched_claimed_only,,PyTorch; TensorFlow,workbook_rule,true
+A-Machine_Learning-1,C07,S064,Predictive Modeling,missing,,,workbook_rule,true
+A-Machine_Learning-1,C07,S053,Model Evaluation,matched_evidenced,Model Evaluation,Model Evaluation,workbook_rule,true
+A-Machine_Learning-1,C07,S039,Feature Engineering,matched_claimed_only,,Feature Engineering,workbook_rule,true
+A-Machine_Learning-1,C07,S052,Model Deployment,matched_evidenced,Model Deployment,Model Deployment,workbook_rule,true
+A-Machine_Learning-1,C07,S054,Model Maintenance,matched_claimed_only,,Model Maintenance,workbook_rule,true
+A-Machine_Learning-1,C07,S025,Data Pipeline Engineering,matched_evidenced,Data Pipeline Engineering,Apache Airflow; Data Pipeline Engineering,workbook_rule,true
+A-Machine_Learning-1,C07,S046,ML Pipeline Engineering,matched_evidenced,ML Pipeline Engineering; MLOps,MLflow; Kubeflow; AWS SageMaker; MLOps; ML Pipeline Engineering,workbook_rule,true
+A-Machine_Learning-1,C07,S055,Model Monitoring,matched_evidenced,Model Monitoring,Model Monitoring,workbook_rule,true
+A-Machine_Learning-1,C07,S057,Model Retraining,matched_claimed_only,,Model Retraining,workbook_rule,true
+A-Machine_Learning-1,C07,S058,Model Serving,matched_claimed_only,,Triton Server; Model Serving,workbook_rule,true
+A-Machine_Learning-1,C07,S047,ML System Architecture,matched_claimed_only,,ML System Architecture,workbook_rule,true
+A-Machine_Learning-1,C07,S056,Model Optimization,matched_evidenced,Model Optimization,Model Optimization; TensorRT,workbook_rule,true
+A-Machine_Learning-1,C07,S020,Data Integration,matched_claimed_only,,Data Integration,workbook_rule,true
+A-Machine_Learning-1,C07,S024,Data Modeling,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S065,Programming,matched_claimed_only,,Python,workbook_rule,true
+A-Machine_Learning-2,C07,S075,Software Architecture,matched_claimed_only,,Software Architecture,workbook_rule,true
+A-Machine_Learning-2,C07,S015,Data Analysis,matched_claimed_only,,Data Analysis,workbook_rule,true
+A-Machine_Learning-2,C07,S026,Data Preparation,matched_claimed_only,,Data Preparation,workbook_rule,true
+A-Machine_Learning-2,C07,S017,Data Cleaning,matched_claimed_only,,Data Cleaning,workbook_rule,true
+A-Machine_Learning-2,C07,S031,Data Validation,matched_claimed_only,,Data Validation,workbook_rule,true
+A-Machine_Learning-2,C07,S048,Machine Learning,matched_evidenced,Deep Learning; TensorFlow,PyTorch; TensorFlow; OpenCV; Scikit-Learn; Machine Learning; Deep Learning,workbook_rule,true
+A-Machine_Learning-2,C07,S064,Predictive Modeling,matched_evidenced,Predictive Modeling,Predictive Modeling,workbook_rule,true
+A-Machine_Learning-2,C07,S053,Model Evaluation,matched_claimed_only,,Model Evaluation,workbook_rule,true
+A-Machine_Learning-2,C07,S039,Feature Engineering,matched_evidenced,Feature Engineering,Feature Engineering,workbook_rule,true
+A-Machine_Learning-2,C07,S052,Model Deployment,matched_evidenced,Model Deployment,Model Deployment,workbook_rule,true
+A-Machine_Learning-2,C07,S054,Model Maintenance,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S025,Data Pipeline Engineering,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S046,ML Pipeline Engineering,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S055,Model Monitoring,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S057,Model Retraining,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S058,Model Serving,matched_claimed_only,,Model Serving,workbook_rule,true
+A-Machine_Learning-2,C07,S047,ML System Architecture,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S056,Model Optimization,matched_evidenced,Model Optimization,Model Optimization,workbook_rule,true
+A-Machine_Learning-2,C07,S020,Data Integration,missing,,,workbook_rule,true
+A-Machine_Learning-2,C07,S024,Data Modeling,matched_claimed_only,,Data Modeling,workbook_rule,true
+A-QA_Engineer-1,C10,S079,Software Testing,matched_claimed_only,,Integration Testing,workbook_rule,true
+A-QA_Engineer-1,C10,S066,QA Planning,missing,,,workbook_rule,true
+A-QA_Engineer-1,C10,S084,Test Planning,matched_evidenced,Test Plan,Test Plan,workbook_rule,true
+A-QA_Engineer-1,C10,S082,Test Case Design,matched_claimed_only,,Test Case; Test Scenario,workbook_rule,true
+A-QA_Engineer-1,C10,S049,Manual Software Testing,missing,,,workbook_rule,true
+A-QA_Engineer-1,C10,S081,Test Automation,matched_evidenced,Automated Testing; Postman,Playwright; Cypress; Selenium; PyTest; Postman; Newman; BDD (Cucumber); Automated Testing,workbook_rule,true
+A-QA_Engineer-1,C10,S068,Regression Testing,matched_evidenced,Regression Testing,Regression Testing,workbook_rule,true
+A-QA_Engineer-1,C10,S037,Defect Management,matched_claimed_only,,Jira,workbook_rule,true
+A-QA_Engineer-1,C10,S067,Quality Metrics,missing,,,workbook_rule,true
+A-QA_Engineer-1,C10,S078,Software Quality Evaluation,missing,,,workbook_rule,true
+A-QA_Engineer-1,C10,S083,Test Documentation,matched_claimed_only,,TestRail,workbook_rule,true
+A-QA_Engineer-1,C10,S076,Software Compatibility Testing,matched_claimed_only,,Platform Compatibility,workbook_rule,true
+A-QA_Engineer-1,C10,S062,Performance Testing,matched_evidenced,Performance Testing,Apache JMeter; Performance Testing,workbook_rule,true
+A-QA_Engineer-1,C10,S074,Security Testing,missing,,,workbook_rule,true
+A-QA_Engineer-1,C10,S011,Code Review,missing,,,workbook_rule,true
+SoftwareIzz,C03,S065,Programming,matched_claimed_only,,Python; Java; C#; C/C++; Dart; Kotlin,workbook_rule,true
+SoftwareIzz,C03,S030,Data Structures,missing,,,workbook_rule,true
+SoftwareIzz,C03,S002,Algorithms,missing,,,workbook_rule,true
+SoftwareIzz,C03,S075,Software Architecture,missing,,,workbook_rule,true
+SoftwareIzz,C03,S034,Database Design,missing,,,workbook_rule,true
+SoftwareIzz,C03,S060,OOP,missing,,,workbook_rule,true
+SoftwareIzz,C03,S040,Framework/Library Utilization,matched_evidenced,Full-Stack Mobile Development,.NET Framework,workbook_rule,true
+SoftwareIzz,C03,S036,Debugging,missing,,,workbook_rule,true
+SoftwareIzz,C03,S079,Software Testing,missing,,,workbook_rule,true
+SoftwareIzz,C03,S011,Code Review,missing,,,workbook_rule,true
+SoftwareIzz,C03,S077,Software Maintenance,missing,,,workbook_rule,true
+SoftwareIzz,C03,S061,Performance Optimization,missing,,,workbook_rule,true
+SoftwareIzz,C03,S038,Environment Configuration,missing,,,workbook_rule,true
+SoftwareIzz,C03,S004,Application Monitoring,missing,,,workbook_rule,true
+SoftwareIzz,C03,S085,UI Implementation,matched_evidenced,Full-Stack Mobile Development,HTML,workbook_rule,true
+SoftwareIzz,C03,S063,Platform Compatibility,missing,,,workbook_rule,true
+SoftwareIzz,C03,S087,Web Performance Optimization,missing,,,workbook_rule,true
+SoftwareIzz,C03,S035,Database Management,missing,,,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S073,Security Risk Assessment,matched_evidenced,Penetration Testing & Risk Assessment,Risk Assessment,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S069,Security Controls,matched_claimed_only,,Network Security; Cloud Security,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S001,Access Control,missing,,,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S005,Authentication,missing,,,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S027,Data Protection,missing,,,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S086,Vulnerability Assessment,matched_evidenced,Penetration Testing & Risk Assessment,"Penetration Testing; Security Tools (Nmap, Metasploit, Nessus, Splunk, ELK)",workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S071,Security Monitoring,matched_claimed_only,,"SIEM; Security Tools (Nmap, Metasploit, Nessus, Splunk, ELK)",workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S070,Security Incident Response,matched_claimed_only,,Incident Response,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S072,Security Policy and Procedure,matched_claimed_only,,"Compliance (HIPAA, PCI-DSS, SOC 2)",workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S045,Infrastructure Troubleshooting,missing,,,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S004,Application Monitoring,missing,,,workbook_rule,true
+H-CybersecurityAnalyst-1,C09,S079,Software Testing,missing,,,workbook_rule,true

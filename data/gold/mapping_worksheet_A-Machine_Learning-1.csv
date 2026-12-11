@@ -1,0 +1,22 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Machine_Learning-1,C07,S065,Programming,,false,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S075,Software Architecture,,true,Skills,C++,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S015,Data Analysis,,true,Skills,PyTorch,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S026,Data Preparation,,true,Skills,TensorFlow,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S017,Data Cleaning,,true,Skills,ONNX,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S031,Data Validation,,true,Skills,FastAPI,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S048,Machine Learning,,false,Skills,Docker,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S064,Predictive Modeling,,false,Skills,Kubernetes,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S053,Model Evaluation,,true,Skills,MLflow,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S039,Feature Engineering,,true,Skills,Kubeflow,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S052,Model Deployment,,true,Skills,Apache Airflow,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S054,Model Maintenance,,true,Skills,AWS SageMaker,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S025,Data Pipeline Engineering,,true,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S046,ML Pipeline Engineering,,true,Skills,Prometheus,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S055,Model Monitoring,,true,Skills,MLOps,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S057,Model Retraining,,true,Skills,TensorRT,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S058,Model Serving,,true,Skills,Triton Server,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S047,ML System Architecture,,true,Evidence,MLOps,unmapped,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,C07,S056,Model Optimization,,true,,,,
+A-Machine_Learning-1,C07,S020,Data Integration,,true,,,,
+A-Machine_Learning-1,C07,S024,Data Modeling,,false,,,,

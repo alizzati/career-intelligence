@@ -1,0 +1,25 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Fullstack_Software_Engineer-1,C03,S065,Programming,,false,Skills,TypeScript,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S030,Data Structures,,false,Skills,JavaScript (ES6+),unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S002,Algorithms,,false,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S075,Software Architecture,,false,Skills,React.js,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S034,Database Design,,true,Skills,Next.js,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S060,OOP,,true,Skills,Node.js,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S040,Framework/Library Utilization,,false,Skills,Express.js,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S036,Debugging,,true,Skills,FastAPI,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S079,Software Testing,,false,Skills,PostgreSQL,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S011,Code Review,,true,Skills,Prisma ORM,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S077,Software Maintenance,,false,Skills,Redis,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S061,Performance Optimization,,false,Skills,Tailwind CSS,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S038,Environment Configuration,,false,Skills,Docker,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S004,Application Monitoring,,false,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S085,UI Implementation,,true,Skills,Jest,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S063,Platform Compatibility,,true,Skills,Playwright,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S087,Web Performance Optimization,,true,Skills,Data Structures & Algorithms,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,S035,Database Management,,false,Skills,RESTful API,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,,,,,Skills,Unit Testing,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,,,,,Skills,Integration Testing,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,,,,,Evidence,Next.js,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,,,,,Evidence,Unit Testing,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,,,,,Evidence,Data Structures & Algorithms,unmapped,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,C03,,,,,Evidence,RESTful API,unmapped,no exact canonical name; needs manual mapping

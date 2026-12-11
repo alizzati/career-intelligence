@@ -1,0 +1,10 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-Data_Analyst-1,C04,S015,Data Analysis,,true,Skills,Business Intelligence,unmapped,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,C04,S026,Data Preparation,,true,Skills,Google Looker Studio,unmapped,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,C04,S032,Data Visualization,,true,Skills,SQL,unmapped,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,C04,S080,Statistical Analysis,,false,Evidence,Google Looker Studio,unmapped,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,C04,S003,Analytical Reporting,,false,Evidence,SQL,unmapped,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,C04,S021,Data Interpretation,,false,,,,
+A-Data_Analyst-1,C04,S018,Data Collection,,false,,,,
+A-Data_Analyst-1,C04,S014,Dashboard Development,,true,,,,
+A-Data_Analyst-1,C04,S035,Database Management,,true,,,,

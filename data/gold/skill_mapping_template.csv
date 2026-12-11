@@ -1,0 +1,340 @@
+﻿candidate_id,source_sheet,workbook_label,okb_skill_id,mapper,status,reviewer,review_status,notes
+SoftwareIzz,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Java,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,C#,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,C/C++,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Dart,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Kotlin,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,HTML,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Android Studio,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,.NET Framework,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Figma,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Skills,Quality Assurance,,,unmapped,,pending,no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,Risk Assessment,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,Penetration Testing,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,Network Security,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,SIEM,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,Incident Response,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,Cloud Security,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,"Compliance (HIPAA, PCI-DSS, SOC 2)",,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Skills,"Security Tools (Nmap, Metasploit, Nessus, Splunk, ELK)",,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,Skills,Programming (Go/Java),,,unmapped,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,Skills,Data Structures,S030,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Algorithms,S002,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Software Architecture,S075,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Database Design,S034,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,OOP,S060,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Framework/Library Utilization,S040,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Debugging,S036,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Software Testing,S079,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Code Review,S011,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Software Maintenance,S077,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Performance Optimization,S061,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Application Monitoring,S004,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Database Management,S035,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Backend_Software_Engineer-1,Skills,Environment Configuration,S038,auto-exact,unverified,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv)
+A-Data_Analyst-1,Skills,Data Preparation,S026,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Skills,Data Visualization,S032,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Skills,Dashboard Development,S014,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Skills,Data Analysis,S015,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Skills,Database Management,S035,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Skills,Business Intelligence,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,Skills,Google Looker Studio,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,Skills,SQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,SQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Apache Airflow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Apache Spark,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Kafka,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Google BigQuery,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,"AWS (S3, Redshift)",,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,PostgreSQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Docker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,dbt,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Data Architecture,S016,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Data Analysis,S015,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,ETL/ELT Pipeline,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Data Warehousing,S033,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Data Integration,S020,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Data Modeling,S024,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Database Design,S034,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Data Quality Management,S028,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Great Expectations,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Performance Optimization,S061,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Data Storage Management,S029,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Data Preparation,S026,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Infrastructure-as-Code,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Skills,Big Data Engineering,S007,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Skills,Apache Spark Streaming,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,R,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,SQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Scikit-Learn,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,XGBoost,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,PyTorch,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,HuggingFace (NLP),,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Pandas,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,NumPy,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,PySpark,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,FastAPI,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Docker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Streamlit,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Tableau,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Data Labeling,S022,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Modeling,S024,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Business Problem Formulation,S008,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Predictive Modeling,S064,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Collection,S018,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Cleaning,S017,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Validation,S031,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Feature Engineering,S039,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Model Evaluation,S053,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Model Deployment,S052,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Model Maintenance,S054,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,NLP,S059,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Mining,S023,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Statistical Analysis,S080,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Analytical Reporting,S003,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Interpretation,S021,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Visualization,S032,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Seaborn,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Skills,Data Preparation,S026,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Data Integration,S020,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Skills,Machine Learning,S048,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Skills,Linux (Ubuntu/CentOS),,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Docker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Kubernetes,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,"AWS (EC2, EKS, S3, RDS, IAM)",,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Terraform,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,GitHub Actions,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Jenkins,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,ArgoCD,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Prometheus,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Grafana,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Nginx,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Bash Scripting,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,CI/CD,S009,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Skills,Infrastructure-as-Code,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Environment Configuration,S038,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Skills,Application Monitoring,S004,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Skills,Logging,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,ELK Stack,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Debugging,S036,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Skills,SSL/TLS,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Auto-Scaling,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Continuous Delivery,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,Docker Compose,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Skills,k6,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,TypeScript,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,JavaScript (ES6+),,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,React.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Next.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Node.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Express.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,FastAPI,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,PostgreSQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Prisma ORM,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Redis,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Tailwind CSS,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Docker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Jest,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Playwright,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Data Structures & Algorithms,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,RESTful API,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Database Design,S034,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Skills,OOP,S060,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Skills,Unit Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Integration Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Skills,Code Review,S011,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Skills,UI Implementation,S085,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Skills,Platform Compatibility,S063,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Skills,Web Performance Optimization,S087,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Skills,Debugging,S036,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,C++,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,PyTorch,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,TensorFlow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,ONNX,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,FastAPI,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Docker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Kubernetes,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,MLflow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Kubeflow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Apache Airflow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,AWS SageMaker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Prometheus,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Data Analysis,S015,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Model Maintenance,S054,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,MLOps,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,ML System Architecture,S047,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,ML Pipeline Engineering,S046,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Model Optimization,S056,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,TensorRT,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Triton Server,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Skills,Model Serving,S058,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Model Monitoring,S055,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Model Retraining,S057,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Data Pipeline Engineering,S025,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Data Integration,S020,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Data Cleaning,S017,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Data Preparation,S026,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Data Validation,S031,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Software Architecture,S075,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Feature Engineering,S039,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Model Deployment,S052,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Skills,Model Evaluation,S053,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,PyTorch,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,TensorFlow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,OpenCV,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,Scikit-Learn,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,FastAPI,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,Docker,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,Linux,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,Data Analysis,S015,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Software Architecture,S075,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Data Modeling,S024,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Machine Learning,S048,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Deep Learning,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Skills,Predictive Modeling,S064,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Data Preparation,S026,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Data Cleaning,S017,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Data Validation,S031,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Feature Engineering,S039,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Model Evaluation,S053,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Model Deployment,S052,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Model Serving,S058,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Skills,Model Optimization,S056,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Skills,Playwright,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Cypress,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Selenium,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,PyTest,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Postman,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Newman,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Apache JMeter,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Jira,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,TestRail,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,SQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,JavaScript/TypeScript,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,BDD (Cucumber),,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,CI/CD Integration,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Test Plan,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Test Case,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Test Scenario,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Automated Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Performance Testing,S062,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Skills,Debugging,S036,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Skills,Integration Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Skills,Regression Testing,S068,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Skills,Platform Compatibility,S063,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,JavaScript (ES6+),,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,TypeScript,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,React.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Next.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,HTML5,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,CSS3,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Tailwind CSS,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Redux Toolkit,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Jest,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,React Testing Library,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Git,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Vite,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Sentry,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Algorithm & Data Structures,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Web Performance Optimization,S087,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,Unit Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Integration Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,Code Review,S011,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,Platform Compatibility,S063,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,Debugging,S036,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,Software Maintenance,S077,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,OOP,S060,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,Application Monitoring,S004,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Skills,Storybook,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Skills,CSS Modules,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Evidence,Software Engineering & Quality Assurance,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Evidence,Full-Stack Mobile Development,,,unmapped,,pending,no exact canonical name; needs manual mapping
+SoftwareIzz,Evidence,Data Analysis & Visualization,,,unmapped,,pending,no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Evidence,Penetration Testing & Risk Assessment,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+H-CybersecurityAnalyst-1,Evidence,Cybersecurity Certifications,,,unmapped,,pending,remapped from workbook_candidate_id=A-Backend_Software_Engineer-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,Evidence,Software Architecture & Microservices,,,unmapped,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,Evidence,Database Design & Optimization,,,unmapped,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Backend_Software_Engineer-1,Evidence,AWS Cloud Architecture,,,unmapped,,pending,remapped from workbook_candidate_id=H-CybersecurityAnalyst-1 (candidate_id_remap.csv); no exact canonical name; needs manual mapping
+A-Data_Analyst-1,Evidence,Dashboard Development,S014,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Evidence,Data Visualization,S032,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Evidence,Google Looker Studio,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Analyst-1,Evidence,Data Preparation,S026,auto-exact,unverified,,pending,
+A-Data_Analyst-1,Evidence,SQL,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Evidence,Data Integration,S020,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Apache Airflow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Evidence,Python,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Evidence,Data Warehousing,S033,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Data Modeling,S024,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Database Design,S034,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Data Quality Management,S028,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Data Storage Management,S029,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Big Data Engineering,S007,auto-exact,unverified,,pending,
+A-Data_Engineer-1,Evidence,Google BigQuery,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Evidence,ETL/ELT Pipeline,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Engineer-1,Evidence,"AWS (S3, Redshift)",,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Data_Scientist-1,Evidence,Predictive Modeling,S064,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,Feature Engineering,S039,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,Model Deployment,S052,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,NLP,S059,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,Data Visualization,S032,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,Data Modeling,S024,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,Data Integration,S020,auto-exact,unverified,,pending,
+A-Data_Scientist-1,Evidence,Machine Learning,S048,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Evidence,CI/CD,S009,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Evidence,Kubernetes,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Evidence,Application Monitoring,S004,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Evidence,Terraform,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Evidence,Debugging,S036,auto-exact,unverified,,pending,
+A-DevOps_Engineer-1,Evidence,Auto-Scaling,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Evidence,Continuous Delivery,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-DevOps_Engineer-1,Evidence,"AWS (EC2, EKS, S3, RDS, IAM)",,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Evidence,Next.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Evidence,Database Design,S034,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Evidence,Unit Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Evidence,UI Implementation,S085,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Evidence,Web Performance Optimization,S087,auto-exact,unverified,,pending,
+A-Fullstack_Software_Engineer-1,Evidence,Data Structures & Algorithms,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Fullstack_Software_Engineer-1,Evidence,RESTful API,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-1,Evidence,ML Pipeline Engineering,S046,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Evidence,Model Optimization,S056,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Evidence,Model Monitoring,S055,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Evidence,Data Pipeline Engineering,S025,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Evidence,Model Deployment,S052,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Evidence,Model Evaluation,S053,auto-exact,unverified,,pending,
+A-Machine_Learning-1,Evidence,MLOps,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Evidence,Predictive Modeling,S064,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Evidence,Feature Engineering,S039,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Evidence,Model Deployment,S052,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Evidence,Model Optimization,S056,auto-exact,unverified,,pending,
+A-Machine_Learning-2,Evidence,Deep Learning,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Machine_Learning-2,Evidence,TensorFlow,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Evidence,Automated Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Evidence,CI/CD Integration,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Evidence,Debugging,S036,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Evidence,Test Plan,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,Evidence,Regression Testing,S068,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Evidence,Performance Testing,S062,auto-exact,unverified,,pending,
+A-QA_Engineer-1,Evidence,Postman,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Evidence,React.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Evidence,Web Performance Optimization,S087,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Evidence,Unit Testing,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Evidence,Next.js,,,unmapped,,pending,no exact canonical name; needs manual mapping
+A-Frontend-Software-Engineer-1,Evidence,Debugging,S036,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Evidence,Application Monitoring,S004,auto-exact,unverified,,pending,
+A-Frontend-Software-Engineer-1,Evidence,Storybook,,,unmapped,,pending,no exact canonical name; needs manual mapping

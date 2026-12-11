@@ -1,0 +1,1368 @@
+{
+  "schema_version": "verifier_fault_injection/1.0",
+  "analysis_id": "20261206T193205Z_verifier-fault-injection",
+  "generated_at_utc": "2026-12-06T19:32:05.586841Z",
+  "provenance": {
+    "git_commit": "2baff3071d9f5410d597bef2c558f3eab386b8a1",
+    "git_dirty": true,
+    "git_dirty_file_count": 14,
+    "git_dirty_files": [
+      "data/ground_truth/Candidate_Profiles_Data.xlsx",
+      "data/ground_truth/~$Candidate_Profiles_Data.xlsx",
+      "instruction.md",
+      "README.md",
+      "backend/artifacts/analysis_logs/293d88e181f84a10bfcaaf1f84806704.json",
+      "backend/artifacts/analysis_logs/31cca815a4a047f99fcf2fe8eec212ea.json",
+      "backend/artifacts/analysis_logs/5741a181059c46b79b3c54ffd6ef5082.json",
+      "backend/artifacts/analysis_logs/76644e8c16154a52b9a57675d3b76503.json",
+      "backend/artifacts/analysis_logs/846c259e287b44979f3abdf993dff609.json",
+      "backend/artifacts/analysis_logs/9dace5a273c54d0bb94f35a2ad073606.json",
+      "backend/artifacts/analysis_logs/debd9439467246da99ecfc1bc92e37b2.json",
+      "backend/scripts/eval_verifier_fault_injection.py",
+      "backend/tests/test_eval_verifier_fault_injection.py",
+      "data/cv_test/H-Software_Engineer-2.pdf"
+    ],
+    "repo_root": ".",
+    "input_sha256": {
+      "backend/app/agents/verification_agent.py": "6a232c3c8032f8a9aa68c2960a5260b28b3d00a0a82d7bca25ba0d03b2d25f5f",
+      "backend/app/evaluation/metrics.py": "c93093b4e4c29f609a2a4b28305ca0457bcf4490fc338dc65b8b99f7b2d506ee",
+      "backend/app/evaluation/schemas.py": "17d5dc5839833082acbc6653beaf90b8994de8f5c8a025eccd7f68e2285a36de",
+      "backend/app/schemas/career_fit.py": "f9abc3b23f879bd384be6972c9312a98310948d37e2e331b1d369229e23e546e",
+      "backend/app/schemas/learning_roadmap.py": "ae484307db64c16c2ca8d560acee77911c579b6192024e00b6612612fe40530b",
+      "backend/app/schemas/skill_gap.py": "ab5b2d47a145d69678a48b361a72bf155b7f2bdd073e20095120968deea6fa32",
+      "backend/app/schemas/skill_gap_agent.py": "b75e32ec75eb593018dd2779782c0915de1a4bf7788c2b62d73e98cd61ac3667",
+      "backend/app/schemas/user.py": "25fdcf866d3a23b97473619a2bedaa4ecc343897747df6886e8c63678b5250b6",
+      "backend/app/schemas/verification.py": "d4f6debf077172f14fbb004335c34af0ada356d81bcd8de5ad6dab67b0c6f551",
+      "backend/app/services/career_fit_service.py": "03bfaff2c07fde5d78fb857ddae6da852f1f27ef29911712c940cd66985ad2c8",
+      "backend/app/services/skill_gap_service.py": "fca829e15da557a6e19c948d7323288118c71842cbd0ef3e390aaebd03768563",
+      "backend/scripts/eval_verifier_fault_injection.py": "c867693bfae59bde0ba106fb2559f249ce722cd48a19fbba51fc94d09b78732a",
+      "backend/tests/test_verification_agent_unit.py": "7ab1e5f59ebe339c692e0f63f54775e60662feae87f7956882bb2c035f162e53"
+    }
+  },
+  "design": {
+    "deterministic": true,
+    "seed": 20261207,
+    "randomness_used": false,
+    "id_convention": "scenario|check_name",
+    "target_career_id": "C001",
+    "n_scenarios": 5,
+    "n_faults": 8,
+    "n_clean_controls": 5,
+    "n_fault_runs": 40,
+    "n_expected_injections": 45,
+    "scenario_ids": [
+      "c001_eff_s002_missing",
+      "c001_eff_s002_claimed",
+      "c001_eff_s002_missing_unmatched1",
+      "c001_eff_s002_claimed_unmatched1",
+      "c001_eff_s002_missing_unmatched2"
+    ],
+    "faults": [
+      {
+        "fault_id": "score_tampering",
+        "description": "Change one recommendation's fit_score across the rank boundary without reordering the list.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "recommendation.C001.deterministic_score",
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_claimed": [
+            "recommendation.C001.deterministic_score",
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "recommendation.C001.deterministic_score",
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "recommendation.C001.deterministic_score",
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "recommendation.C001.deterministic_score",
+            "recommendation.ranking"
+          ]
+        }
+      },
+      {
+        "fault_id": "rank_swap",
+        "description": "Swap the top two recommendations without changing their scores.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_claimed": [
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "recommendation.ranking"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "recommendation.ranking"
+          ]
+        }
+      },
+      {
+        "fault_id": "unknown_skill_id",
+        "description": "Append a non-canonical skill_id to a recommendation skill category.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "recommendation.C001.skill_categories"
+          ],
+          "c001_eff_s002_claimed": [
+            "recommendation.C001.skill_categories"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "recommendation.C001.skill_categories"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "recommendation.C001.skill_categories"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "recommendation.C001.skill_categories"
+          ]
+        }
+      },
+      {
+        "fault_id": "roadmap_emptied",
+        "description": "Remove every roadmap item while Step 9 still reports gaps.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "roadmap.gap_coverage"
+          ],
+          "c001_eff_s002_claimed": [
+            "roadmap.gap_coverage"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "roadmap.gap_coverage"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "roadmap.gap_coverage"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "roadmap.gap_coverage"
+          ]
+        }
+      },
+      {
+        "fault_id": "roadmap_non_gap_item",
+        "description": "Add a roadmap item for a skill that Step 9 did not classify as a gap.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "roadmap.gap_coverage",
+            "roadmap.valid_skill_items"
+          ],
+          "c001_eff_s002_claimed": [
+            "roadmap.gap_coverage",
+            "roadmap.valid_skill_items"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "roadmap.gap_coverage",
+            "roadmap.valid_skill_items"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "roadmap.gap_coverage",
+            "roadmap.valid_skill_items"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "roadmap.gap_coverage",
+            "roadmap.valid_skill_items"
+          ]
+        }
+      },
+      {
+        "fault_id": "narrative_category_mismatch",
+        "description": "Place a Step 9 gap skill in the Step 10 narrative `strengths` category.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "skill_gap.narrative_categories"
+          ],
+          "c001_eff_s002_claimed": [
+            "skill_gap.narrative_categories"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "skill_gap.narrative_categories"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "skill_gap.narrative_categories"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "skill_gap.narrative_categories"
+          ]
+        }
+      },
+      {
+        "fault_id": "evidenced_without_accepted_evidence",
+        "description": "Remove accepted-evidence provenance from a matched_evidenced skill in the Step 9 output.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "skill_gap.deterministic_result",
+            "user_evidence.accepted_required_for_evidenced"
+          ],
+          "c001_eff_s002_claimed": [
+            "skill_gap.deterministic_result",
+            "user_evidence.accepted_required_for_evidenced"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "skill_gap.deterministic_result",
+            "user_evidence.accepted_required_for_evidenced"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "skill_gap.deterministic_result",
+            "user_evidence.accepted_required_for_evidenced"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "skill_gap.deterministic_result",
+            "user_evidence.accepted_required_for_evidenced"
+          ]
+        }
+      },
+      {
+        "fault_id": "linked_without_evidence",
+        "description": "Mark a non-required effective skill 'linked' while it has no accepted evidence.",
+        "expected_checks_by_scenario": {
+          "c001_eff_s002_missing": [
+            "user_evidence.effective_status"
+          ],
+          "c001_eff_s002_claimed": [
+            "user_evidence.effective_status"
+          ],
+          "c001_eff_s002_missing_unmatched1": [
+            "user_evidence.effective_status"
+          ],
+          "c001_eff_s002_claimed_unmatched1": [
+            "user_evidence.effective_status"
+          ],
+          "c001_eff_s002_missing_unmatched2": [
+            "user_evidence.effective_status"
+          ]
+        }
+      }
+    ],
+    "semantic_review": {
+      "status": "not evaluated (requires live LLM, needs my approval)",
+      "reason": "All fixtures use deterministic fallback text, so the semantic reviewer is not required. No live LLM call was made.",
+      "check_name": "semantic.occupational_claims"
+    },
+    "verifier_modified": false,
+    "llm_calls": 0,
+    "database_calls": 0
+  },
+  "clean_controls": {
+    "n": 5,
+    "status_pass_count": 5,
+    "flag_count": 0,
+    "false_positive_rate": 0.0,
+    "detection_metrics": {
+      "detection_recall": null,
+      "detection_precision": null,
+      "false_positive_rate": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "clean_claims": 115
+    },
+    "scenarios": [
+      {
+        "scenario_id": "c001_eff_s002_missing",
+        "status": "PASS",
+        "audited_checks": 23,
+        "flagged_checks": [],
+        "flag_count": 0
+      },
+      {
+        "scenario_id": "c001_eff_s002_claimed",
+        "status": "PASS",
+        "audited_checks": 23,
+        "flagged_checks": [],
+        "flag_count": 0
+      },
+      {
+        "scenario_id": "c001_eff_s002_missing_unmatched1",
+        "status": "PASS",
+        "audited_checks": 23,
+        "flagged_checks": [],
+        "flag_count": 0
+      },
+      {
+        "scenario_id": "c001_eff_s002_claimed_unmatched1",
+        "status": "PASS",
+        "audited_checks": 23,
+        "flagged_checks": [],
+        "flag_count": 0
+      },
+      {
+        "scenario_id": "c001_eff_s002_missing_unmatched2",
+        "status": "PASS",
+        "audited_checks": 23,
+        "flagged_checks": [],
+        "flag_count": 0
+      }
+    ]
+  },
+  "fault_results": [
+    {
+      "fault_id": "score_tampering",
+      "description": "Change one recommendation's fit_score across the rank boundary without reordering the list.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "recommendation.C001.deterministic_score",
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_claimed": [
+          "recommendation.C001.deterministic_score",
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "recommendation.C001.deterministic_score",
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "recommendation.C001.deterministic_score",
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "recommendation.C001.deterministic_score",
+          "recommendation.ranking"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|recommendation.C001.deterministic_score",
+            "c001_eff_s002_claimed|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|recommendation.C001.deterministic_score",
+            "c001_eff_s002_claimed|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|recommendation.C001.deterministic_score",
+            "c001_eff_s002_claimed|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing_unmatched1|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing_unmatched1|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing_unmatched1|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.C001.deterministic_score",
+            "c001_eff_s002_claimed_unmatched1|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.C001.deterministic_score",
+            "c001_eff_s002_claimed_unmatched1|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.C001.deterministic_score",
+            "c001_eff_s002_claimed_unmatched1|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing_unmatched2|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing_unmatched2|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.C001.deterministic_score",
+            "c001_eff_s002_missing_unmatched2|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 10,
+      "n_detected": 10,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 105
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.7224672001371107,
+        "upper": 0.9999999999999999,
+        "n": 10,
+        "successes": 10
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "rank_swap",
+      "description": "Swap the top two recommendations without changing their scores.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_claimed": [
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "recommendation.ranking"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "recommendation.ranking"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.ranking"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.ranking"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.ranking"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 5,
+      "n_detected": 5,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 110
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.5655175352168251,
+        "upper": 1.0,
+        "n": 5,
+        "successes": 5
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "unknown_skill_id",
+      "description": "Append a non-canonical skill_id to a recommendation skill category.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "recommendation.C001.skill_categories"
+        ],
+        "c001_eff_s002_claimed": [
+          "recommendation.C001.skill_categories"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "recommendation.C001.skill_categories"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "recommendation.C001.skill_categories"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "recommendation.C001.skill_categories"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|recommendation.C001.skill_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|recommendation.C001.skill_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|recommendation.C001.skill_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|recommendation.C001.skill_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|recommendation.C001.skill_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|recommendation.C001.skill_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.C001.skill_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.C001.skill_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|recommendation.C001.skill_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.C001.skill_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.C001.skill_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|recommendation.C001.skill_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.C001.skill_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.C001.skill_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|recommendation.C001.skill_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 5,
+      "n_detected": 5,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 110
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.5655175352168251,
+        "upper": 1.0,
+        "n": 5,
+        "successes": 5
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "roadmap_emptied",
+      "description": "Remove every roadmap item while Step 9 still reports gaps.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "roadmap.gap_coverage"
+        ],
+        "c001_eff_s002_claimed": [
+          "roadmap.gap_coverage"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "roadmap.gap_coverage"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "roadmap.gap_coverage"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "roadmap.gap_coverage"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|roadmap.gap_coverage"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|roadmap.gap_coverage"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|roadmap.gap_coverage"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|roadmap.gap_coverage"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|roadmap.gap_coverage"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|roadmap.gap_coverage"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|roadmap.gap_coverage"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|roadmap.gap_coverage"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|roadmap.gap_coverage"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|roadmap.gap_coverage"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|roadmap.gap_coverage"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|roadmap.gap_coverage"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|roadmap.gap_coverage"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|roadmap.gap_coverage"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|roadmap.gap_coverage"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 5,
+      "n_detected": 5,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 110
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.5655175352168251,
+        "upper": 1.0,
+        "n": 5,
+        "successes": 5
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "roadmap_non_gap_item",
+      "description": "Add a roadmap item for a skill that Step 9 did not classify as a gap.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "roadmap.gap_coverage",
+          "roadmap.valid_skill_items"
+        ],
+        "c001_eff_s002_claimed": [
+          "roadmap.gap_coverage",
+          "roadmap.valid_skill_items"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "roadmap.gap_coverage",
+          "roadmap.valid_skill_items"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "roadmap.gap_coverage",
+          "roadmap.valid_skill_items"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "roadmap.gap_coverage",
+          "roadmap.valid_skill_items"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|roadmap.gap_coverage",
+            "c001_eff_s002_missing|roadmap.valid_skill_items"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|roadmap.gap_coverage",
+            "c001_eff_s002_missing|roadmap.valid_skill_items"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|roadmap.gap_coverage",
+            "c001_eff_s002_missing|roadmap.valid_skill_items"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|roadmap.gap_coverage",
+            "c001_eff_s002_claimed|roadmap.valid_skill_items"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|roadmap.gap_coverage",
+            "c001_eff_s002_claimed|roadmap.valid_skill_items"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|roadmap.gap_coverage",
+            "c001_eff_s002_claimed|roadmap.valid_skill_items"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|roadmap.gap_coverage",
+            "c001_eff_s002_missing_unmatched1|roadmap.valid_skill_items"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|roadmap.gap_coverage",
+            "c001_eff_s002_missing_unmatched1|roadmap.valid_skill_items"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|roadmap.gap_coverage",
+            "c001_eff_s002_missing_unmatched1|roadmap.valid_skill_items"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|roadmap.gap_coverage",
+            "c001_eff_s002_claimed_unmatched1|roadmap.valid_skill_items"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|roadmap.gap_coverage",
+            "c001_eff_s002_claimed_unmatched1|roadmap.valid_skill_items"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|roadmap.gap_coverage",
+            "c001_eff_s002_claimed_unmatched1|roadmap.valid_skill_items"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|roadmap.gap_coverage",
+            "c001_eff_s002_missing_unmatched2|roadmap.valid_skill_items"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|roadmap.gap_coverage",
+            "c001_eff_s002_missing_unmatched2|roadmap.valid_skill_items"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|roadmap.gap_coverage",
+            "c001_eff_s002_missing_unmatched2|roadmap.valid_skill_items"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 10,
+      "n_detected": 10,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 105
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.7224672001371107,
+        "upper": 0.9999999999999999,
+        "n": 10,
+        "successes": 10
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "narrative_category_mismatch",
+      "description": "Place a Step 9 gap skill in the Step 10 narrative `strengths` category.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "skill_gap.narrative_categories"
+        ],
+        "c001_eff_s002_claimed": [
+          "skill_gap.narrative_categories"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "skill_gap.narrative_categories"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "skill_gap.narrative_categories"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "skill_gap.narrative_categories"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|skill_gap.narrative_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|skill_gap.narrative_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|skill_gap.narrative_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|skill_gap.narrative_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|skill_gap.narrative_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|skill_gap.narrative_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|skill_gap.narrative_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|skill_gap.narrative_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|skill_gap.narrative_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|skill_gap.narrative_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|skill_gap.narrative_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|skill_gap.narrative_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|skill_gap.narrative_categories"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|skill_gap.narrative_categories"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|skill_gap.narrative_categories"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 5,
+      "n_detected": 5,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 110
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.5655175352168251,
+        "upper": 1.0,
+        "n": 5,
+        "successes": 5
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "evidenced_without_accepted_evidence",
+      "description": "Remove accepted-evidence provenance from a matched_evidenced skill in the Step 9 output.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "skill_gap.deterministic_result",
+          "user_evidence.accepted_required_for_evidenced"
+        ],
+        "c001_eff_s002_claimed": [
+          "skill_gap.deterministic_result",
+          "user_evidence.accepted_required_for_evidenced"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "skill_gap.deterministic_result",
+          "user_evidence.accepted_required_for_evidenced"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "skill_gap.deterministic_result",
+          "user_evidence.accepted_required_for_evidenced"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "skill_gap.deterministic_result",
+          "user_evidence.accepted_required_for_evidenced"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|skill_gap.deterministic_result",
+            "c001_eff_s002_missing|user_evidence.accepted_required_for_evidenced"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|skill_gap.deterministic_result",
+            "c001_eff_s002_missing|user_evidence.accepted_required_for_evidenced"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|skill_gap.deterministic_result",
+            "c001_eff_s002_missing|user_evidence.accepted_required_for_evidenced"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|skill_gap.deterministic_result",
+            "c001_eff_s002_claimed|user_evidence.accepted_required_for_evidenced"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|skill_gap.deterministic_result",
+            "c001_eff_s002_claimed|user_evidence.accepted_required_for_evidenced"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|skill_gap.deterministic_result",
+            "c001_eff_s002_claimed|user_evidence.accepted_required_for_evidenced"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|skill_gap.deterministic_result",
+            "c001_eff_s002_missing_unmatched1|user_evidence.accepted_required_for_evidenced"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|skill_gap.deterministic_result",
+            "c001_eff_s002_missing_unmatched1|user_evidence.accepted_required_for_evidenced"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|skill_gap.deterministic_result",
+            "c001_eff_s002_missing_unmatched1|user_evidence.accepted_required_for_evidenced"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|skill_gap.deterministic_result",
+            "c001_eff_s002_claimed_unmatched1|user_evidence.accepted_required_for_evidenced"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|skill_gap.deterministic_result",
+            "c001_eff_s002_claimed_unmatched1|user_evidence.accepted_required_for_evidenced"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|skill_gap.deterministic_result",
+            "c001_eff_s002_claimed_unmatched1|user_evidence.accepted_required_for_evidenced"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|skill_gap.deterministic_result",
+            "c001_eff_s002_missing_unmatched2|user_evidence.accepted_required_for_evidenced"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|skill_gap.deterministic_result",
+            "c001_eff_s002_missing_unmatched2|user_evidence.accepted_required_for_evidenced"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|skill_gap.deterministic_result",
+            "c001_eff_s002_missing_unmatched2|user_evidence.accepted_required_for_evidenced"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 10,
+      "n_detected": 10,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 105
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.7224672001371107,
+        "upper": 0.9999999999999999,
+        "n": 10,
+        "successes": 10
+      },
+      "undetected": [],
+      "collateral_flags": []
+    },
+    {
+      "fault_id": "linked_without_evidence",
+      "description": "Mark a non-required effective skill 'linked' while it has no accepted evidence.",
+      "expected_checks_by_scenario": {
+        "c001_eff_s002_missing": [
+          "user_evidence.effective_status"
+        ],
+        "c001_eff_s002_claimed": [
+          "user_evidence.effective_status"
+        ],
+        "c001_eff_s002_missing_unmatched1": [
+          "user_evidence.effective_status"
+        ],
+        "c001_eff_s002_claimed_unmatched1": [
+          "user_evidence.effective_status"
+        ],
+        "c001_eff_s002_missing_unmatched2": [
+          "user_evidence.effective_status"
+        ]
+      },
+      "runs": [
+        {
+          "scenario_id": "c001_eff_s002_missing",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing|user_evidence.effective_status"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing|user_evidence.effective_status"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing|user_evidence.effective_status"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed|user_evidence.effective_status"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed|user_evidence.effective_status"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed|user_evidence.effective_status"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched1|user_evidence.effective_status"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched1|user_evidence.effective_status"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched1|user_evidence.effective_status"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_claimed_unmatched1",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_claimed_unmatched1|user_evidence.effective_status"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_claimed_unmatched1|user_evidence.effective_status"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_claimed_unmatched1|user_evidence.effective_status"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        },
+        {
+          "scenario_id": "c001_eff_s002_missing_unmatched2",
+          "status": "FAIL",
+          "expected_checks": [
+            "c001_eff_s002_missing_unmatched2|user_evidence.effective_status"
+          ],
+          "reported_checks": [
+            "c001_eff_s002_missing_unmatched2|user_evidence.effective_status"
+          ],
+          "detected_checks": [
+            "c001_eff_s002_missing_unmatched2|user_evidence.effective_status"
+          ],
+          "undetected_checks": [],
+          "collateral_checks": []
+        }
+      ],
+      "n_runs": 5,
+      "n_expected_injections": 5,
+      "n_detected": 5,
+      "n_undetected": 0,
+      "n_collateral_flags": 0,
+      "detection_metrics": {
+        "detection_recall": 1.0,
+        "detection_precision": 1.0,
+        "false_positive_rate": 0.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "clean_claims": 110
+      },
+      "recall_wilson_95ci": {
+        "point": 1.0,
+        "lower": 0.5655175352168251,
+        "upper": 1.0,
+        "n": 5,
+        "successes": 5
+      },
+      "undetected": [],
+      "collateral_flags": []
+    }
+  ],
+  "overall": {
+    "n_runs": 40,
+    "n_expected_injections": 45,
+    "n_detected": 45,
+    "n_undetected": 0,
+    "n_collateral_flags": 0,
+    "detection_metrics": {
+      "detection_recall": 1.0,
+      "detection_precision": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "clean_claims": 70
+    },
+    "recall_wilson_95ci": {
+      "point": 1.0,
+      "lower": 0.9213484012671117,
+      "upper": 1.0,
+      "n": 45,
+      "successes": 45
+    },
+    "undetected": [],
+    "collateral_flags": []
+  },
+  "limitations": [
+    "Detection is measured with the real deterministic verifier, which recomputes the same outputs with the same functions; high recall for tampering is expected by construction, not evidence of genuine semantic capability.",
+    "The scenarios are synthetic offline unit fixtures over two careers; they are not a sample of production candidate profiles.",
+    "Evidence faults are injected at the effective-evidence boundary because the verifier's evidence checks operate on that view.",
+    "Semantic occupational-claim review was not evaluated: not evaluated (requires live LLM, needs my approval).",
+    "A false positive is counted only from unmutated clean controls; extra flags on a mutated run are reported separately as collateral."
+  ]
+}

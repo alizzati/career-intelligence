@@ -1,0 +1,25 @@
+﻿candidate_id,career_id,required_skill_id,required_skill_name,required_skill_definition,covered_by_exact,label_source_sheet,label_workbook_label,label_status,label_notes
+A-QA_Engineer-1,C10,S079,Software Testing,,false,Skills,Playwright,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S066,QA Planning,,false,Skills,Cypress,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S084,Test Planning,,false,Skills,Selenium,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S082,Test Case Design,,false,Skills,PyTest,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S049,Manual Software Testing,,false,Skills,Postman,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S081,Test Automation,,false,Skills,Newman,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S068,Regression Testing,,true,Skills,Apache JMeter,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S037,Defect Management,,false,Skills,Jira,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S067,Quality Metrics,,false,Skills,TestRail,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S078,Software Quality Evaluation,,false,Skills,SQL,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S083,Test Documentation,,false,Skills,Git,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S076,Software Compatibility Testing,,false,Skills,JavaScript/TypeScript,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S062,Performance Testing,,true,Skills,Python,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S074,Security Testing,,false,Skills,BDD (Cucumber),unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,S011,Code Review,,false,Skills,CI/CD Integration,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Skills,Test Plan,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Skills,Test Case,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Skills,Test Scenario,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Skills,Automated Testing,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Skills,Integration Testing,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Evidence,Automated Testing,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Evidence,CI/CD Integration,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Evidence,Test Plan,unmapped,no exact canonical name; needs manual mapping
+A-QA_Engineer-1,C10,,,,,Evidence,Postman,unmapped,no exact canonical name; needs manual mapping
