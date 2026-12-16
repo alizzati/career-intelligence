@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": "Nabila Putri Maharani \nSurabaya, Jawa Timur | [REDACTED_EMAIL] | [REDACTED_PHONE] | github.com/nabilaputri-cv \nRingkasan Profesional \nMahasiswa tingkat akhir S1 Teknik Informatika yang aktif sebagai Asisten Peneliti Laboratorium Visi Komputer dan finalis \nkompetisi AI nasional. Terampil dalam pemrograman Python, pengembangan model Deep Learning \n(PyTorch/TensorFlow), serta pembungkusan model ke dalam layanan API berbasis Docker. \nPengalaman Akademik & Proyek \n• \nAsisten Peneliti Laboratorium Visi Komputer & Robotika — Institut Teknologi Sepuluh Nopember (2024 – 2026) \no \nMengembangkan kode programming Python modular untuk eksperimen machine learning dan \npredictive modeling klasifikasi citra medis. \no \nMelakukan data preparation, data cleaning, data validation, dan feature engineering pada dataset citra \nberesolusi tinggi, serta mengevaluasi metrik mAP dan F1-Score (model evaluation). \n• \nMachine Learning Intern (Part-Time) — PT Surabaya AI Solusindo (November 2025 – April 2026) \no \nMembantu proses model deployment dan model serving layanan OCR menggunakan FastAPI dan \nkontainer Docker. \nProyek Pilihan \n• \nDeteksi Kualitas Hasil Pertanian Otomatis Berbasis CNN (Tugas Akhir / On-Going, 2026): Melakukan model \noptimization (pruning) pada arsitektur MobileNetV3 agar ringan dijalankan pada aplikasi seluler. \n• \nSignLanguage Translator (Juara 2 GEMASTIK Divisi Penambangan Data, 2025): Membangun model pengenalan \nbahasa isyarat real-time menggunakan MediaPipe dan LSTM. \nPendidikan & Sertifikasi \n• \nS1 Teknik Informatika — Institut Teknologi Sepuluh Nopember (IPK 3.79 / 4.00) | 2023 – Sekarang (Target Lulus: \nAgustus 2027) \n• \nSertifikasi: TensorFlow Developer Certificate (2025), Dicoding Belajar Pengembangan Machine Learning (2024). \nKeahlian Teknis \nPython, PyTorch, TensorFlow, OpenCV, Scikit-Learn, FastAPI, Docker, Git, Linux, Data Analysis, Software Architecture, \nData Modeling. \n \n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-05T22:21:59.660437Z",
+  "candidate_id": "A-Machine_Learning-2",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "A-Machine_Learning-2.pdf",
+  "cv_sha256": "ecc5df635b1ccd2974579ae1bec3bbeb76316eb431499f794724f19b0eaa8e91",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "a08ae9a3dd9f154092d69d13ec0d68a54c8d0e4c4fa1c69b9b142130c93ec3a5",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

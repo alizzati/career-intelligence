@@ -19,10 +19,16 @@ def post(body):
     return TestClient(create_app()).post("/analysis/users", json=body)
 
 
-def test_creates_user_and_returns_only_user_id():
-    with mock.patch("app.api.routes.users.us.create_user", return_value=SimpleNamespace(user_id=42)) as m:
+def test_creates_user_and_returns_created_user_fields():
+    created = SimpleNamespace(user_id=42, email="a@example.test", full_name="A B")
+    with mock.patch("app.api.routes.users.us.create_user", return_value=created) as m:
         r = post({"email": "a@example.test", "full_name": "A B"})
-    assert r.status_code == 201 and r.json() == {"user_id": 42}
+    assert r.status_code == 201
+    assert r.json() == {
+        "user_id": 42,
+        "email": "a@example.test",
+        "full_name": "A B",
+    }
     m.assert_called_once_with("a@example.test", "A B")
 
 

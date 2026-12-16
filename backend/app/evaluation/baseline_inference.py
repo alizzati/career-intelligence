@@ -1,7 +1,10 @@
 from __future__ import annotations
 
+import copy
 import json
-from typing import Literal
+import re
+import unicodedata
+from typing import Iterable, Literal
 
 from pydantic import BaseModel, Field, model_validator
 
@@ -142,6 +145,100 @@ class B0SkillGap(BaseModel):
         return self
 
 
+# Characters that stay attached to a skill token after normalization. Keeping
+# "+", "#", and "." means "C++", "C#", "Node.js", and ".NET" remain distinct
+# tokens, so a shorter skill such as "C" or "NET" cannot match inside them.
+_SKILL_TOKEN_BOUNDARY = r"A-Za-z0-9_+#."
+
+
+def _normalize_skill_text(value: str) -> str:
+    """Normalize a skill/mention for token-boundary-aware evidence matching.
+
+    Separators (whitespace, commas, slashes, hyphens, parentheses, ...) become
+    single spaces. Dots that join alphanumeric parts, or that begin a token such
+    as ``.NET``, are preserved; sentence dots become spaces. The transformation
+    is only for matching and never rewrites the stored profile text.
+    """
+    text = unicodedata.normalize("NFKC", value).casefold()
+    text = re.sub(r"[\u2010-\u2015\u2212]", "-", text)
+    text = re.sub(r"[\s,;:/|_\-()\[\]{}<>\"'`]+", " ", text)
+    # Protect token-internal dots (Node.js, ASP.NET) and leading dots (.NET)
+    # before treating sentence punctuation as a separator.
+    text = re.sub(r"(?<=[a-z0-9])\.(?=[a-z0-9])", "\x00", text)
+    text = re.sub(r"(^| )\.(?=[a-z0-9])", lambda match: match.group(1) + "\x00", text)
+    text = text.replace(".", " ")
+    text = text.replace("\x00", ".")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _skill_is_supported_by_mentions(
+    skill: str, mentions: Iterable[SkillMention]
+) -> bool:
+    """Return True when ``skill`` is an explicit token sequence in a mention.
+
+    Matching is case-insensitive and tolerant of separator/formatting
+    differences, but requires token boundaries. This accepts a skill contained
+    in a broader mention such as ``Programming Languages (Python, Java, SQL)``
+    while rejecting partial-token false matches such as ``Java`` in
+    ``JavaScript``, ``SQL`` in ``MySQL``, or ``C`` in ``C++``.
+    """
+    normalized_skill = _normalize_skill_text(skill)
+    if not normalized_skill:
+        return False
+    body = r"\s+".join(re.escape(part) for part in normalized_skill.split(" "))
+    pattern = re.compile(
+        rf"(?<![{_SKILL_TOKEN_BOUNDARY}]){body}(?![{_SKILL_TOKEN_BOUNDARY}])"
+    )
+    return any(
+        pattern.search(_normalize_skill_text(mention.text))
+        for mention in mentions
+        if isinstance(mention.text, str) and mention.text.strip()
+    )
+
+
+def _normalize_b2_skill_gap_payload(
+    raw_gap: object, mentions: Iterable[SkillMention]
+) -> object:
+    """Apply only the claim-trace repair already defined by the B2 contract.
+
+    A ``matched_claimed_only`` skill is supported by a mention with no evidence
+    spans. The B2 prompt requires the exact mention text to be repeated as the
+    claim trace in ``claim_evidence``. When the model supplies an empty span
+    list for such a mention, filling it from the supplied mention records the
+    claim without inventing or promoting evidence, and the skill's status is
+    unchanged. Every other inconsistency (including empty spans for an
+    evidenced mention) is left for the validator to reject.
+    """
+    if not isinstance(raw_gap, dict):
+        return raw_gap
+    payload = copy.deepcopy(raw_gap)
+    status_by_skill: dict[str, str] = {}
+    for status in ("matched_evidenced", "matched_claimed_only", "missing"):
+        values = payload.get(status)
+        if isinstance(values, list):
+            for skill_id in values:
+                if isinstance(skill_id, str):
+                    status_by_skill.setdefault(skill_id, status)
+    mention_by_id = {mention.mention_id: mention for mention in mentions}
+    claim_evidence = payload.get("claim_evidence")
+    if isinstance(claim_evidence, dict):
+        for skill_id, refs in claim_evidence.items():
+            if status_by_skill.get(skill_id) != "matched_claimed_only":
+                continue
+            if not isinstance(refs, list):
+                continue
+            for ref in refs:
+                if not isinstance(ref, dict):
+                    continue
+                mention = mention_by_id.get(ref.get("mention_id"))
+                if mention is None or mention.evidence_spans:
+                    continue
+                spans = ref.get("evidence_spans")
+                if spans is None or (isinstance(spans, list) and not spans):
+                    ref["evidence_spans"] = [mention.text]
+    return payload
+
+
 class BaselineInferenceResult(BaseModel):
     model_config = {"extra": "forbid"}
     configuration_id: Literal["B0", "B2"]
@@ -205,27 +302,63 @@ class BaselineInferenceAgent:
             ' Also include a top-level "skill_gap" object for the top-ranked career, '
             "decided from the supplied complete Career-Skill relations and profile. Return "
             "skill_gap as {career_id, matched_evidenced, matched_claimed_only, missing, "
-            "unmatched_user_claims, claim_matches, claim_evidence}. The three category lists contain required "
-            "skill_id values; every required skill of that career must occur in exactly one "
-            "of matched_evidenced, matched_claimed_only, or missing. Every skill in "
-            "matched_evidenced or matched_claimed_only must have at least one supporting "
-            "mention_id in claim_matches; a skill with no supporting mention must be in "
-            "missing. claim_matches maps each matched skill_id to all supporting mention_id "
-            "values; one mention may support several matched skills. Every mention_id not "
-            "used in claim_matches must appear in unmatched_user_claims, and no mention_id "
-            "may appear in both. "
-            "matched_evidenced requires a mention with a non-empty evidence span; "
-            "matched_claimed_only requires a mention without evidence spans. "
-            "claim_evidence maps every matched skill_id to one object per claim_matches mention: "
-            "{mention_id, evidence_spans}. Cite exact supplied evidence_spans for evidenced "
-            "mentions. For a claimed-only mention with no evidence_spans, cite its exact mention "
-            "text as a claim span; that traces the claim but is not corroborating evidence. This "
-            "is structural source tracing only and does not prove semantic entailment. "
-            "Do not return scores. Build claim_matches first, then set matched_evidenced and "
-            "matched_claimed_only from its keys according to the evidence rule, and put only "
-            "the remaining required skills in missing. Before returning, verify that every "
-            "matched skill has at least one mention in claim_matches, and that every "
-            "mention_id appears in claim_matches or unmatched_user_claims but never in both."
+            "unmatched_user_claims, claim_matches, claim_evidence}. Use only supplied "
+            "skill_id and mention_id values. Do not return scores. "
+            "\n\nSKILL STATUS: apply exactly one status to every required skill of the "
+            "top-ranked career.\n"
+            "- matched_evidenced: at least one supporting profile mention has a non-empty "
+            "evidence_spans list.\n"
+            "- matched_claimed_only: at least one supporting profile mention exists, but "
+            "none of the supporting mentions has an evidence_spans list.\n"
+            "- missing: no profile mention supports the skill.\n"
+            "Every required skill must occur in exactly one of matched_evidenced, "
+            "matched_claimed_only, or missing; never repeat a skill across these lists. "
+            "A skill in matched_evidenced or matched_claimed_only must have at least one "
+            "supporting mention_id in claim_matches; a skill with no supporting mention "
+            "must be in missing and must not appear in claim_matches.\n\n"
+            "MENTION ACCOUNTING: claim_matches maps each matched skill_id to all supporting "
+            "mention_id values; one mention may support several matched skills. "
+            "unmatched_user_claims lists every mention_id that does not support any matched "
+            "required skill. Every supplied mention_id must appear either as a value in "
+            "claim_matches or in unmatched_user_claims, but never in both. A mention must "
+            "never be both matched and unmatched.\n\n"
+            "EVIDENCE TRACE: claim_evidence maps every matched skill_id to one object "
+            "{mention_id, evidence_spans} for each mention_id in claim_matches for that "
+            "skill, and must cover exactly the skill_ids in claim_matches.\n"
+            "- For a matched_evidenced skill, cite exact strings copied from that mention's "
+            "supplied evidence_spans. Never invent, paraphrase, or leave the list empty.\n"
+            "- For a matched_claimed_only skill, the supporting mention has no "
+            "evidence_spans. Cite its exact mention text as the single claim span "
+            "(for example, [mention.text]). This records the claim; it is not corroborating "
+            "evidence. Never leave the list empty.\n"
+            "This is structural source tracing only and does not prove semantic entailment.\n\n"
+            "CONSISTENCY CHECK BEFORE RETURNING:\n"
+            "1. Build claim_matches from supporting mentions first.\n"
+            "2. Derive matched_evidenced and matched_claimed_only from the evidence status "
+            "of those mentions; put every remaining required skill in missing.\n"
+            "3. Build unmatched_user_claims only from mentions that are not in claim_matches.\n"
+            "4. Confirm no mention_id is in both claim_matches and unmatched_user_claims.\n"
+            "5. Confirm every claim_evidence object cites at least one exact supplied span "
+            "(or the exact claim text for a claimed-only mention).\n\n"
+            "VALID EXAMPLE (abbreviated): if m0001 is 'Python' with evidence_spans "
+            "['Python used in a project'], m0002 is 'SQL' with no evidence_spans, and "
+            "m0003 supports no matched skill, then with required skills S1, S2, S3: "
+            '{"skill_gap":{"career_id":"C01","matched_evidenced":["S1"],'
+            '"matched_claimed_only":["S2"],"missing":["S3"],'
+            '"unmatched_user_claims":["m0003"],'
+            '"claim_matches":{"S1":["m0001"],"S2":["m0002"]},'
+            '"claim_evidence":{"S1":[{"mention_id":"m0001",'
+            '"evidence_spans":["Python used in a project"]}],'
+            '"S2":[{"mention_id":"m0002","evidence_spans":["SQL"]}]}}}\n\n'
+            "INVALID EXAMPLES (never produce):\n"
+            "- Putting S2 in matched_claimed_only while citing m0002 with evidence_spans: "
+            "a mention with evidence spans must yield matched_evidenced.\n"
+            "- Returning an empty evidence_spans list [] anywhere in claim_evidence.\n"
+            "- Listing the same mention_id in both claim_matches and unmatched_user_claims.\n"
+            "- Assigning one required skill to both matched_evidenced and missing, or "
+            "omitting a required skill from all three status lists.\n"
+            "- Citing a mention_id or skill_id that was not supplied in the profile or "
+            "career relations."
         )
 
     def run(
@@ -300,16 +433,16 @@ class BaselineInferenceAgent:
             gap = B0SkillGap.model_validate(gap_data)
             if gap.career_id != recommendations[0].career_id:
                 raise ValueError("B0 skill-gap career must match the top-ranked career")
-            candidate_names = {
-                mention.text.strip().casefold()
-                for mention in profile.skill_mentions
-                if mention.text.strip()
-            }
-            if any(
-                skill.strip().casefold() not in candidate_names
-                for skill in gap.candidate_skills
-            ):
-                raise ValueError("B0 candidate_skills must come only from extracted CV mentions")
+            for skill in gap.candidate_skills:
+                if not isinstance(skill, str) or not skill.strip():
+                    raise ValueError(
+                        "B0 candidate_skills must contain non-empty skill names"
+                    )
+                if not _skill_is_supported_by_mentions(skill, profile.skill_mentions):
+                    raise ValueError(
+                        f"B0 candidate skill {skill!r} is not supported by an "
+                        "extracted CV mention"
+                    )
         else:
             career_id = recommendations[0].career_id
             required = {
@@ -317,7 +450,12 @@ class BaselineInferenceAgent:
                 for row in rel["skills"]
             }
             mention_ids = {mention.mention_id for mention in profile.skill_mentions}
-            gap = B2SkillGap.model_validate(raw.get("skill_gap"))
+            mention_by_id = {item.mention_id: item for item in profile.skill_mentions}
+            gap = B2SkillGap.model_validate(
+                _normalize_b2_skill_gap_payload(
+                    raw.get("skill_gap"), profile.skill_mentions
+                )
+            )
             if gap.career_id != career_id:
                 raise ValueError("B2 skill-gap career must match the top-ranked career")
             categories = [gap.matched_evidenced, gap.matched_claimed_only, gap.missing]
@@ -344,7 +482,6 @@ class BaselineInferenceAgent:
                 raise ValueError("B2 profile mentions cannot be both matched and unmatched")
             if set(mapped_mentions) | set(gap.unmatched_user_claims) != mention_ids:
                 raise ValueError("B2 must account for every supplied profile skill mention")
-            mention_by_id = {item.mention_id: item for item in profile.skill_mentions}
             if set(gap.claim_evidence) != set(gap.claim_matches):
                 raise ValueError("B2 evidence relationships must cover exactly the claim_matches skills")
             statuses = {

@@ -1,0 +1,32 @@
+{
+  "case_count": 12,
+  "completed_candidates": [
+    "A-Backend_Software_Engineer-1",
+    "A-Data_Analyst-1",
+    "A-Data_Engineer-1",
+    "A-Data_Scientist-1",
+    "A-DevOps_Engineer-1",
+    "A-Frontend-Software-Engineer-1",
+    "A-Fullstack_Software_Engineer-1",
+    "A-Machine_Learning-1",
+    "A-Machine_Learning-2",
+    "A-QA_Engineer-1",
+    "SoftwareIzz",
+    "H-CybersecurityAnalyst-1"
+  ],
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "ground_truth_workbook_sha256": "34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386",
+  "manifest_sha256": "065a628cae9960eff5d33fa5366fb8d007528d3e4c059ed737be663418e7091e",
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "run_id": "ablation-final-12cv-20261206-03",
+  "schema_version": "candidate_batch_checkpoint/1.0",
+  "updated_at_utc": "2026-12-05T22:27:42.253651Z"
+}

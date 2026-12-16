@@ -34,13 +34,9 @@ def _bundle():
     )
 
 
-def test_profile_analysis_records_safe_integrity_error_detail_for_frozen_bundle():
-    class FailingProfileAgent:
-        def run_from_bundle(self, user_id, bundle):
-            raise IntegrityError("insert", {"id": 1}, Exception("db constraint failed"))
-
+def test_profile_analysis_rejects_shared_bundle_with_safe_error_detail():
+    """Shared extracted profiles are prohibited by the independent-input protocol."""
     workflow = CareerWorkflow.__new__(CareerWorkflow)
-    workflow.profile_agent = FailingProfileAgent()
 
     state = {
         "user_id": 93,
@@ -53,13 +49,13 @@ def test_profile_analysis_records_safe_integrity_error_detail_for_frozen_bundle(
 
     assert result["final_status"] == "ERROR"
     assert result["stage"] == "profile_analysis"
-    assert result["errors"][0]["error_type"] == "IntegrityError"
+    assert result["errors"][0]["error_type"] == "ValueError"
     assert result["errors"][0]["message"] == (
         "Profile analysis failed; submitted profile details were omitted."
     )
     detail = result["errors"][0].get("detail", "")
-    assert "IntegrityError" in detail
-    assert "submitted profile details were omitted" not in detail or "IntegrityError" in detail
+    assert "ValueError" in detail
+    assert "REDACTED" not in detail
 
 
 def test_b3_finish_does_not_mask_profile_analysis_error_as_unverified():

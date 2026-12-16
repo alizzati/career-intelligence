@@ -713,12 +713,14 @@ class ExperimentRunner:
             return None
 
         configuration = get_configuration(configuration_id)
-        client_metadata = self._model_metadata(self.llm_client)
+        # B3 is deterministic-only; it must not inherit B0/B2/F LLM metadata.
+        resume_client = None if configuration.config_id == "B3" else self.llm_client
+        client_metadata = self._model_metadata(resume_client)
         use_snapshot = configuration.uses_occupational_kb and okb_snapshot is not None
         expected_snapshot = okb_snapshot.fingerprint if use_snapshot else None
         expected_snapshot_id = okb_snapshot.snapshot_id if use_snapshot else None
         expected_settings = {
-            **self._inference_settings(configuration_id, self.llm_client, timeout_seconds),
+            **self._inference_settings(configuration_id, resume_client, timeout_seconds),
             "sdk_version": client_metadata.get("sdk_version"),
         }
         if (

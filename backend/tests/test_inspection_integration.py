@@ -8,6 +8,7 @@ This shows the artifact path works on a real workflow run; it says nothing about
 import copy
 import json
 from datetime import datetime
+from types import SimpleNamespace
 
 import pytest
 
@@ -26,6 +27,7 @@ from app.schemas.user import (
     UserSkillEvidenceOut, UserSkillOut,
 )
 from app.schemas.verification import VerificationCheck, VerificationResult
+from app.services import evidence_acceptance_service as evidence_gate
 from app.services import retrieval_service as rs
 from app.services import skill_gap_service
 from app.services import user_service as us
@@ -115,13 +117,19 @@ class MemoryUsers:
         return row.model_copy(deep=True)
 
     def add_skill_evidence(self, user_skill_id, evidence_type, source_table=None, source_id=None,
-                           description=None, url=None):
+                           description=None, url=None, mark_linked=True):
         target = next(s for s in self.skills if s.user_skill_id == user_skill_id)
         evidence = UserSkillEvidenceOut(evidence_id=self._id(), evidence_type=evidence_type,
                                         description=description, url=url)
         target.evidence.append(evidence)
-        target.evidence_status = "linked"
+        if mark_linked:
+            target.evidence_status = "linked"
         return evidence
+
+    def create_evidence_candidate(self, **fields):
+        # Candidate persistence is a database concern; the offline harness only
+        # needs the call to succeed so acceptance can be evaluated in memory.
+        return SimpleNamespace(candidate_id=self._id(), **fields)
 
     def get_user_full_profile(self, user_id):
         return UserFullProfileOut(
@@ -147,8 +155,20 @@ def memory(monkeypatch):
     monkeypatch.setattr(rs, "get_occupational_context", lambda cid: context(cid) if cid in REQUIRED else None)
     monkeypatch.setattr(rs, "get_skill_evidence", lambda sid: [])
     for name in ("add_education", "add_experience", "add_project", "add_certification",
-                 "add_user_skill", "add_skill_evidence", "get_user_full_profile"):
+                 "add_user_skill", "add_skill_evidence", "create_evidence_candidate",
+                 "get_user_full_profile"):
         monkeypatch.setattr(us, name, getattr(store, name))
+
+    def evaluate_in_memory(user_id, cv_text, llm_client):
+        # Accept the SQL evidence deterministically, without the protected DB.
+        accepted = 0
+        for skill in store.skills:
+            if skill.skill_id == "S001":
+                skill.evidence_status = "linked"
+                accepted += 1
+        return {"accepted": accepted, "revise": 0, "rejected": 0}
+
+    monkeypatch.setattr(evidence_gate, "evaluate_user_candidates", evaluate_in_memory)
     return store
 
 

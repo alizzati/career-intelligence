@@ -204,7 +204,27 @@ def _run_workflow(
         )
     )
     with profile_patch:
-        state = workflow.run(user_id=7, target_career_id="C001")
+        if configuration_id == "B3":
+            # B3 is deterministic-only and must start from original CV text.
+            # This unit test stubs downstream agents; mock deterministic
+            # extraction to keep focus on ranking/gap/roadmap/verification.
+            deterministic_result = SimpleNamespace(
+                evidence_revise=0,
+                extraction_provenance=lambda: {
+                    "method": "deterministic_cv_profile/1.0",
+                    "llm_used": False,
+                },
+            )
+            with mock.patch.object(
+                workflow.deterministic_profile_agent, "run", return_value=deterministic_result
+            ):
+                state = workflow.run(
+                    user_id=7,
+                    target_career_id="C001",
+                    redacted_profile_text="sample cv with python and sql",
+                )
+        else:
+            state = workflow.run(user_id=7, target_career_id="C001")
     return state, {
         "career": career_agent,
         "gap": gap_agent,

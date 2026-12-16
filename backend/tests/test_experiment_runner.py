@@ -18,6 +18,7 @@ from app.evaluation.baseline_inference import (
     RankedCareer,
     SkillMention,
 )
+from app.evaluation.configurations import get_configuration
 from app.evaluation.experiment_store import ExperimentStore
 from app.evaluation.runner import (
     ExperimentRunner,
@@ -261,7 +262,8 @@ def run_all(runner: ExperimentRunner):
     return runner.run_case(
         case_id="case-001",
         run_id="run-001",
-        bundle=bundle(),
+        cv_text=bundle().extracted_cv_text,
+        original_cv_sha256="f" * 64,
         user_id=101,
         metadata={"dataset_type": "R", "split": "pilot"},
     )
@@ -316,18 +318,104 @@ def test_identical_bundle_fingerprint_across_configurations(tmp_path):
 
     fingerprints = {record.input_bundle_fingerprint for record in result.records}
     assert len(fingerprints) == 1
-    expected = fingerprint_bundle(bundle())
+    expected = "f" * 64
     assert fingerprints == {expected}
     assert result.manifest.input_bundle_fingerprint == expected
     for configuration_id in ("B0", "B2", "B3", "F"):
         assert store.read_run("case-001", "run-001", configuration_id)[
             "input_bundle_fingerprint"
         ] == expected
-    passed_bundles = [
-        workflows[configuration_id].calls[0]["profile_bundle"]
-        for configuration_id in ("B0", "B2", "B3", "F")
+        call = workflows[configuration_id].calls[0]
+        assert call["redacted_profile_text"] == bundle().extracted_cv_text
+        assert "profile_bundle" not in call
+
+
+class RecordingExtractionWorkflow:
+    """Workflow double that records its own configuration-owned extraction."""
+
+    def __init__(self, configuration_id, state, *, extraction_log, provenance_log):
+        self.configuration_id = configuration_id
+        self.state = state
+        self.extraction_log = extraction_log
+        self.provenance_log = provenance_log
+        self.calls: list[dict] = []
+
+    def run(self, **kwargs):
+        self.calls.append(dict(kwargs))
+        redacted_text = kwargs["redacted_profile_text"]
+        self.extraction_log.append((self.configuration_id, redacted_text))
+        provenance = {
+            "configuration_id": self.configuration_id,
+            "extraction_method": get_configuration(
+                self.configuration_id
+            ).extraction_method,
+            "llm_used": self.configuration_id != "B3",
+            "extracted_marker": f"configuration-owned-profile/{self.configuration_id}",
+        }
+        self.provenance_log[self.configuration_id] = provenance
+        return {**self.state, "input_extraction": provenance}
+
+
+def test_each_configuration_performs_independent_extraction_from_same_original_cv(tmp_path):
+    extraction_log = []
+    provenance_log = {}
+    states = {
+        "B0": b0_state(),
+        "B2": b2_state(),
+        "B3": b3_state(),
+        "F": f_state(),
+    }
+    workflows = {
+        configuration_id: RecordingExtractionWorkflow(
+            configuration_id,
+            state,
+            extraction_log=extraction_log,
+            provenance_log=provenance_log,
+        )
+        for configuration_id, state in states.items()
+    }
+    store = ExperimentStore(tmp_path / "experiments")
+    runner = ExperimentRunner(
+        store=store,
+        llm_client=FakeLLM(),
+        career_labels=labels(),
+        workflow_factory=lambda configuration_id: workflows[configuration_id],
+        okb_fingerprint_provider=okb,
+        git_provenance_provider=git,
+        enforce_database_isolation=False,
+    )
+    result = run_all(runner)
+
+    # Each configuration ran its own extraction exactly once, in order.
+    assert [configuration_id for configuration_id, _ in extraction_log] == [
+        "B0", "B2", "B3", "F",
     ]
-    assert all(item is passed_bundles[0] for item in passed_bundles)
+    assert len(extraction_log) == 4
+    for workflow in workflows.values():
+        assert len(workflow.calls) == 1
+        # No shared extracted profile or bundle is forwarded; only original CV text.
+        assert "profile_bundle" not in workflow.calls[0]
+        assert "input_profile_bundle" not in workflow.calls[0]
+
+    # Every configuration received the same redacted original CV text.
+    assert {text for _, text in extraction_log} == {bundle().extracted_cv_text}
+
+    # Extraction outputs are configuration-owned, not one shared profile.
+    assert len({item["extracted_marker"] for item in provenance_log.values()}) == 4
+    by_config = {record.configuration_id: record for record in result.records}
+    for configuration_id, record in by_config.items():
+        assert record.execution_status == "success"
+        assert record.configuration_extraction_method == get_configuration(
+            configuration_id
+        ).extraction_method
+        assert record.input_extraction_provenance == provenance_log[configuration_id]
+        assert record.input_extraction_provenance["configuration_id"] == configuration_id
+    assert len(
+        {
+            json.dumps(record.input_extraction_provenance, sort_keys=True)
+            for record in result.records
+        }
+    ) == 4
 
 
 def test_resume_rejects_record_with_old_raw_bundle_fingerprint(tmp_path):
@@ -336,18 +424,19 @@ def test_resume_rejects_record_with_old_raw_bundle_fingerprint(tmp_path):
 
     path = store.run_path("case-001", "run-001", "B0")
     payload = json.loads(path.read_text(encoding="utf-8"))
-    payload["input_bundle_fingerprint"] = hashlib.sha256(
+    # Simulate a pre-independent-input record: old protocol + old raw bundle hash.
+    payload["protocol_id"] = "ablation14-frozen-bundle/legacy"
+    payload["input_cv_fingerprint"] = hashlib.sha256(
         json.dumps(bundle().model_dump(mode="json"), sort_keys=True, separators=(",", ":")).encode("utf-8")
     ).hexdigest()
+    payload["original_cv_sha256"] = None
     path.write_text(json.dumps(payload), encoding="utf-8")
 
     resumed = run_all(runner)
     b0 = next(record for record in resumed.records if record.configuration_id == "B0")
     assert len(workflows["B0"].calls) == 2
-    assert b0.input_bundle_fingerprint == fingerprint_bundle(bundle())
-    assert store.read_run("case-001", "run-001", "B0")["input_bundle_fingerprint"] == (
-        fingerprint_bundle(bundle())
-    )
+    assert b0.input_cv_fingerprint == "f" * 64
+    assert store.read_run("case-001", "run-001", "B0")["input_cv_fingerprint"] == "f" * 64
 
 
 # 3. Configuration-specific output persistence.
@@ -510,13 +599,16 @@ def test_ground_truth_is_not_passed_to_workflows_or_metadata(tmp_path):
     run_all(runner)
     for configuration_id, workflow in workflows.items():
         call = workflow.calls[0]
-        assert set(call) <= {"user_id", "profile_bundle", "career_labels"}
+        # Independent-input protocol: each config receives only original CV text.
+        assert set(call) <= {"user_id", "redacted_profile_text", "career_labels"}
+        assert call["redacted_profile_text"] == bundle().extracted_cv_text
         if configuration_id in {"B0", "B2"}:
             assert "career_labels" in call
         else:
             assert "career_labels" not in call
         assert "target_career_id" not in call
         assert "raw_profile_text" not in call
+        assert "profile_bundle" not in call
         assert "metadata" not in call
         assert "ground_truth" not in json.dumps(call, default=str)
 
@@ -525,21 +617,24 @@ def test_ground_truth_is_not_passed_to_workflows_or_metadata(tmp_path):
             case_id="case-001",
             run_id="run-002",
             configuration_id="B0",
-            bundle=bundle(),
+            cv_text=bundle().extracted_cv_text,
             user_id=101,
             metadata={"ground_truth_career_ids": ["C01"]},
         )
 
     data = bundle().model_dump()
     data["ground_truth_career_ids"] = ["C01"]
-    with pytest.raises(SharedInputError, match="ground_truth_career_ids"):
-        runner.run_configuration(
-            case_id="case-001",
-            run_id="run-003",
-            configuration_id="B0",
-            bundle=data,
-            user_id=101,
-        )
+    # Deprecated bundle fallback accepts only original CV text; extra bundle
+    # fields are dropped rather than forwarded to any configuration.
+    run = runner.run_configuration(
+        case_id="case-001",
+        run_id="run-003",
+        configuration_id="B0",
+        bundle=data,
+        user_id=101,
+    )
+    assert "ground_truth_career_ids" not in json.dumps(run.model_dump(), default=str)
+    assert run.metadata["deprecated_bundle_fallback"] is True
 
 
 # 7. Correct first-pass and final verification recording.
@@ -617,7 +712,11 @@ def test_metadata_and_error_recording(tmp_path):
     assert record.git_commit == "b" * 40
     assert record.git_dirty is True
     assert record.git_diff_sha256 == "c" * 64
-    assert record.metadata == {"dataset_type": "R", "split": "pilot"}
+    assert record.metadata["dataset_type"] == "R"
+    assert record.metadata["split"] == "pilot"
+    assert record.metadata["protocol_id"] == "ablation14-independent-inputs/1.0"
+    assert record.metadata["independent_input_provenance"] is True
+    assert record.metadata["input_cv_sha256"] == "f" * 64
     assert record.okb_snapshot_fingerprint == "a" * 64
     assert record.okb_counts == {"careers": 10, "skills": 87, "career_skills": 155}
     assert record.start_timestamp_utc.endswith("Z")
@@ -632,7 +731,7 @@ def test_timeout_and_incomplete_output_are_distinguished(tmp_path):
     result = runner.run_case(
         case_id="case-001",
         run_id="run-timeout",
-        bundle=bundle(),
+        cv_text=bundle().extracted_cv_text,
         user_id=101,
         configurations=["B0"],
         timeout_seconds=0.01,
@@ -647,7 +746,7 @@ def test_timeout_and_incomplete_output_are_distinguished(tmp_path):
     result = runner.run_case(
         case_id="case-001",
         run_id="run-incomplete",
-        bundle=bundle(),
+        cv_text=bundle().extracted_cv_text,
         user_id=101,
         configurations=["B3"],
     )
@@ -788,7 +887,7 @@ def test_runner_refuses_real_execution_against_main_database(tmp_path, monkeypat
         case_id="case-001",
         run_id="run-guard",
         configuration_id="B3",
-        bundle=bundle(),
+        cv_text=bundle().extracted_cv_text,
         user_id=101,
     )
     assert record.execution_status == "validation_failure"
@@ -799,7 +898,7 @@ def test_runner_refuses_real_execution_against_main_database(tmp_path, monkeypat
     assert record.persisted is True
 
 
-def test_prompt_hash_provenance_is_persisted_for_shared_and_configuration_calls(tmp_path):
+def test_prompt_hash_provenance_is_persisted_for_configuration_calls(tmp_path):
     class CallClient:
         model = "provenance-test-model"
         temperature = 0.2
@@ -808,10 +907,6 @@ def test_prompt_hash_provenance_is_persisted_for_shared_and_configuration_calls(
             return {"ok": True}
 
     client = CallClient()
-    shared = LLMCallProvenance("case-prov", "run-prov", "SHARED_INPUT")
-    shared.wrap(client).complete_json(
-        system="SYSTEM_SENTINEL", user="USER_SENTINEL", max_tokens=19,
-    )
 
     class Workflow:
         def __init__(self):
@@ -832,24 +927,22 @@ def test_prompt_hash_provenance_is_persisted_for_shared_and_configuration_calls(
     )
     record = runner.run_configuration(
         case_id="case-prov", run_id="run-prov", configuration_id="B0",
-        bundle=bundle(), user_id=101,
-        metadata={"shared_input_llm_calls": shared.snapshot()},
+        cv_text=bundle().extracted_cv_text, original_cv_sha256="f" * 64, user_id=101,
     )
     calls = record.llm_call_provenance
-    assert [call["configuration_id"] for call in calls] == ["SHARED_INPUT", "B0"]
+    assert [call["configuration_id"] for call in calls] == ["B0"]
     assert all(call["case_id"] == "case-prov" and call["run_id"] == "run-prov" for call in calls)
-    assert calls[0]["system_prompt_sha256"] == hashlib.sha256(b"SYSTEM_SENTINEL").hexdigest()
-    assert calls[0]["user_prompt_sha256"] == hashlib.sha256(b"USER_SENTINEL").hexdigest()
-    assert calls[1]["system_prompt_sha256"] == hashlib.sha256(b"CONFIG_SYSTEM").hexdigest()
-    assert calls[1]["user_prompt_sha256"] == hashlib.sha256(b"CONFIG_USER").hexdigest()
+    assert calls[0]["system_prompt_sha256"] == hashlib.sha256(b"CONFIG_SYSTEM").hexdigest()
+    assert calls[0]["user_prompt_sha256"] == hashlib.sha256(b"CONFIG_USER").hexdigest()
     assert record.source_state_fingerprint is not None
     persisted = Path(record.record_path).read_text(encoding="utf-8")
-    assert "SYSTEM_SENTINEL" not in persisted and "USER_SENTINEL" not in persisted
+    assert "CONFIG_SYSTEM" not in persisted and "CONFIG_USER" not in persisted
     assert "source_state_fingerprint" in persisted
 
 
-def test_historical_shared_input_provenance_is_not_attributed_to_current_run(tmp_path):
-    historical_call = {
+def test_shared_input_provenance_metadata_is_not_treated_as_current_run_extraction(tmp_path):
+    """Independent-input protocol: no shared extraction call belongs to a config run."""
+    stale_call = {
         "case_id": "case-001",
         "run_id": "historical-run",
         "configuration_id": "SHARED_INPUT",
@@ -863,56 +956,23 @@ def test_historical_shared_input_provenance_is_not_attributed_to_current_run(tmp
     result = runner.run_case(
         case_id="case-001",
         run_id="run-current",
-        bundle=bundle(),
+        cv_text=bundle().extracted_cv_text,
+        original_cv_sha256="f" * 64,
         user_id=101,
         configurations=["B3", "F"],
-        metadata={"shared_input_llm_calls": [historical_call]},
+        metadata={"shared_input_llm_calls": [stale_call]},
     )
 
     assert result.manifest.partial is False
-    assert {record.configuration_id for record in result.records} == {"B3", "F"}
     for configuration_id in ("B3", "F"):
         record = next(item for item in result.records if item.configuration_id == configuration_id)
         assert record.execution_status == "success"
-        assert record.persisted is True
+        # No shared extraction provenance is attributed to this independent-input run.
         assert record.llm_call_provenance == []
-        assert record.historical_shared_input_provenance == [historical_call]
-        assert record.metadata["shared_input_llm_calls"] == [historical_call]
-        assert any("Historical frozen-bundle extraction provenance" in note for note in record.notes)
-        persisted = json.loads(Path(record.record_path).read_text(encoding="utf-8"))
-        assert persisted["llm_call_provenance"] == []
-        assert persisted["historical_shared_input_provenance"] == [historical_call]
+        assert record.historical_shared_input_provenance == []
+        assert "shared_input_llm_calls" not in record.metadata
+        assert record.metadata["independent_input_provenance"] is True
     assert workflows["F"].calls
-
-
-def test_shared_input_provenance_split_separates_current_and_historical_calls(tmp_path):
-    current_call = {
-        "case_id": "case-mixed",
-        "run_id": "run-mixed",
-        "configuration_id": "SHARED_INPUT",
-        "call_index": 2,
-        "outcome": "success",
-    }
-    historical_call = {
-        "case_id": "case-mixed",
-        "run_id": "run-old",
-        "configuration_id": "SHARED_INPUT",
-        "call_index": 1,
-        "outcome": "success",
-    }
-    runner, _, _ = make_runner(tmp_path)
-    record = runner.run_configuration(
-        case_id="case-mixed",
-        run_id="run-mixed",
-        configuration_id="B3",
-        bundle=bundle(),
-        user_id=101,
-        metadata={"shared_input_llm_calls": [historical_call, current_call]},
-    )
-
-    assert [call["run_id"] for call in record.llm_call_provenance] == ["run-mixed"]
-    assert [call["run_id"] for call in record.historical_shared_input_provenance] == ["run-old"]
-    assert record.historical_shared_input_provenance[0]["call_index"] == 1
 
 
 def test_raw_run_diagnostics_include_normalization_candidates_without_claim_text():

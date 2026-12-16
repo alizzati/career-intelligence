@@ -78,6 +78,30 @@ class StaticProfileAgent:
         return SimpleNamespace(user_id=user_id, extracted={"skills": []})
 
 
+class StaticDeterministicProfileAgent:
+    """Offline stand-in for B3's OKB-backed deterministic extractor.
+
+    B3 owns a deterministic (non-LLM) extraction step. This test exercises the
+    provenance boundary, so the KB lookup and persistence are stubbed while the
+    extraction contract (no LLM, no evidence revision) is preserved.
+    """
+
+    def __init__(self):
+        self.calls = []
+
+    def run(self, user_id, redacted_cv_text):
+        self.calls.append((user_id, redacted_cv_text))
+        return SimpleNamespace(
+            user_id=user_id,
+            skills_persisted=0,
+            evidence_revise=0,
+            extraction_provenance=lambda: {
+                "method": "deterministic_cv_profile/1.0",
+                "llm_used": False,
+            },
+        )
+
+
 class StaticRecommendationAgent:
     def __init__(self):
         self.calls = []
@@ -226,6 +250,7 @@ def _workflow(
         llm_client=llm_client,
         configuration_id=configuration_id,
         profile_agent=StaticProfileAgent(),
+        deterministic_profile_agent=StaticDeterministicProfileAgent(),
         career_recommendation_agent=StaticRecommendationAgent(),
         skill_gap_agent=StaticSkillGapAgent(),
         learning_roadmap_agent=StaticRoadmapAgent(),
@@ -363,7 +388,8 @@ def test_b3_and_f_provenance_correspondence_is_complete(tmp_path):
         client, minimum_interval_seconds=0, max_retries=0, sleep=lambda _: None,
     )
     workflows = {
-        "B3": _workflow("B3", llm_client=paced),
+        # B3 is deterministic-only: no LLM client may be constructed/passed.
+        "B3": _workflow("B3", llm_client=None),
         "F": _workflow("F", llm_client=paced, verification_results=[
             _evidence_revision_verification(), _pass_verification(),
         ]),

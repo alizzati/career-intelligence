@@ -246,7 +246,8 @@ def _runner(tmp_path, *, workflow_factory=None, okb_provider=None):
 
 def _record_for(runner, configuration_id: str, state: dict, snapshot=None):
     prepared = runner._prepare(
-        case_id="case-offline", run_id="run-offline", bundle=_bundle(), metadata=None
+        case_id="case-offline", run_id="run-offline",
+        cv_text=_bundle().extracted_cv_text, bundle=None, metadata=None,
     )
     return runner._build_record(
         prepared=prepared,
@@ -301,7 +302,6 @@ def test_all_frozen_configurations_pass_capability_validation():
         ("B0", {"uses_deterministic_matching": True, "llm_decides_ranking": False}),
         ("B0", {"uses_deterministic_matching": False, "llm_decides_ranking": False}),
         ("B3", {"llm_decides_skill_gap": True}),
-        ("B0", {"llm_decides_skill_gap": True}),
         ("B0", {"uses_learning_roadmap": True}),
         ("B3", {"uses_verification_agent": True, "uses_learning_roadmap": False}),
         ("B3", {"uses_revision_loop": True}),
@@ -768,24 +768,30 @@ def test_batch_pairing_validates_bundle_and_snapshot_identity(tmp_path):
     bundle = _bundle()
     expected = fingerprint_bundle(bundle)
 
-    def record(configuration_id, *, bundle_fp=expected, snapshot_id=None):
+    original_sha = hashlib.sha256(bundle.extracted_cv_text.encode("utf-8")).hexdigest()
+
+    def record(configuration_id, *, bundle_fp=expected, snapshot_id=None, original_cv_sha256=original_sha):
         return SimpleNamespace(
             configuration_id=configuration_id,
             input_bundle_fingerprint=bundle_fp,
+            original_cv_sha256=original_cv_sha256,
             okb_snapshot_id=snapshot_id,
         )
 
-    valid = [record(item, snapshot_id=snapshot.snapshot_id) for item in ("B0", "B2", "B3", "F")]
+    configs = ("B0", "B2", "B3", "F")
+    valid = [record(item, snapshot_id=snapshot.snapshot_id) for item in configs]
     runner.okb_snapshot_id = snapshot.snapshot_id
     runner._validate_paired_records(bundle, valid)
 
+    bad_cv = [record(item, snapshot_id=snapshot.snapshot_id) for item in configs]
+    bad_cv[0] = record("B0", bundle_fp="b" * 64, snapshot_id=snapshot.snapshot_id, original_cv_sha256="b" * 64)
     with pytest.raises(batch.BatchValidationError, match="original CV fingerprint"):
-        runner._validate_paired_records(bundle, [record("B0", bundle_fp="b" * 64)])
+        runner._validate_paired_records(bundle, bad_cv)
 
+    bad_snapshot = [record(item, snapshot_id=snapshot.snapshot_id) for item in configs]
+    bad_snapshot[1] = record("B2", snapshot_id="okb-other")
     with pytest.raises(batch.BatchValidationError, match="OKB snapshot"):
-        runner._validate_paired_records(
-            bundle, [record("B0"), record("B2", snapshot_id="okb-other")]
-        )
+        runner._validate_paired_records(bundle, bad_snapshot)
 
     with pytest.raises(batch.BatchValidationError, match="missing one or more configurations"):
         runner._validate_paired_records(bundle, [record("B0"), record("B2")])

@@ -123,14 +123,22 @@ def _deterministic_snapshot(state: dict) -> dict:
     """Snapshot fields that verification is never allowed to rewrite."""
     gap = state.get("skill_gap")
     roadmap = state.get("roadmap")
+    if isinstance(gap, dict):
+        gap_value = gap.get("skill_gap", gap)
+    else:
+        gap_value = getattr(gap, "skill_gap", gap)
+    if isinstance(roadmap, dict):
+        roadmap_items = roadmap.get("items")
+    else:
+        roadmap_items = getattr(roadmap, "items", None)
     return {
         "target_career_id": state.get("target_career_id"),
         "recommendations": [
             _stable_dump(item) for item in (state.get("recommendations") or [])
         ],
-        "skill_gap": _stable_dump(getattr(gap, "skill_gap", gap)),
+        "skill_gap": _stable_dump(gap_value),
         "roadmap_items": [
-            _stable_dump(item) for item in (getattr(roadmap, "items", None) or [])
+            _stable_dump(item) for item in (roadmap_items or [])
         ],
     }
 

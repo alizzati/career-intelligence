@@ -1,14 +1,55 @@
 {
   "schema_version": "ablation_subset_manifest/1.0",
-  "subset_version": "ablation-cv-subset-12-v2-20261202",
-  "generated_at_utc": "2026-12-02T08:28:20.183043Z",
-  "selection_procedure": "User-authoritative 12-CV ablation subset replacement. Ground-truth annotations and career mappings were provided/verified by the user and treated as authoritative; CV contents were not re-audited. The subset covers all 10 canonical career categories; Full-Stack Software Engineer and Machine Learning Engineer each have two CVs. The same 12 candidates are used for B0, B2, B3, and F.",
-  "source_crosswalk": "docs\\experiments\\candidate_cv_career_crosswalk_draft.csv",
-  "source_crosswalk_sha256": "ed8d942c986e6023e6986825642bc8c0786bd9c7f3ade4a918e1ba47cdd133e9",
-  "source_workbook": "data\\ground_truth\\Candidate_Profiles_Data.xlsx",
-  "source_workbook_sha256": "34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386",
-  "source_cv_root": "frontend\\dignostic_testing\\input_cvs",
-  "source_candidate_count": 43,
+  "subset_version": "ablation-cv-subset-12-v3-20261206",
+  "generated_at_utc": "2026-12-05T21:21:01.864994Z",
+  "subset_origin": "researcher_defined",
+  "selection_procedure": "Researcher-defined 12-CV ablation subset. The researcher selected these 12 CVs directly; no algorithmic selection, random seed, or derivation from the 43-candidate crosswalk was applied. The same 12 original CVs are processed independently by B0, B2, B3, and F.",
+  "ground_truth_provenance": {
+    "workbook": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "authoritative_workbook": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "is_authoritative_workbook": true,
+    "workbook_sha256": "34ce60e468d81971a32e20454b9faffa5ed9de02f620273fdbf649386ad04386",
+    "workbook_candidate_count": 52,
+    "label_columns": [
+      "annotator_1",
+      "annotator_2"
+    ],
+    "subset_label_counts": {
+      "annotator_1": {
+        "C01": 1,
+        "C02": 1,
+        "C03": 2,
+        "C04": 1,
+        "C05": 1,
+        "C06": 1,
+        "C07": 2,
+        "C08": 1,
+        "C09": 1,
+        "C10": 1
+      },
+      "annotator_2": {
+        "C01": 1,
+        "C02": 1,
+        "C03": 2,
+        "C04": 1,
+        "C05": 1,
+        "C06": 1,
+        "C07": 2,
+        "C08": 1,
+        "C09": 1,
+        "C10": 1
+      }
+    },
+    "label_source": "Candidates Overview sheet of the single researcher-approved ground-truth workbook. annotator_1 and annotator_2 labels are evaluated independently and are never passed to inference agents.",
+    "labels_validated_against_workbook": true,
+    "labels_shared_identically_by_configurations": [
+      "B0",
+      "B2",
+      "B3",
+      "F"
+    ]
+  },
+  "source_cv_root": "frontend/dignostic_testing/input_cvs",
   "subset_size": 12,
   "subset_category_counts": {
     "C01": 1,
@@ -31,9 +72,24 @@
   "planned_runs": 48,
   "labels_policy": "evaluator_only; never passed to profile, recommendation, gap, roadmap, or verification agents",
   "same_candidates_for_all_configurations": true,
-  "shared_frozen_bundle_per_candidate": true,
-  "original_43_row_manifest_unchanged": true,
-  "previous_subset_manifest_preserved": "Previous experiment artifacts remain under backend/artifacts/experiments; this file defines the active ablation subset.",
+  "shared_frozen_bundle_per_candidate": false,
+  "independent_original_cv_per_configuration": true,
+  "independent_extraction": {
+    "required": true,
+    "shared_extracted_profile": false,
+    "configurations": {
+      "B0": "B0-specific LLM extraction from the original CV",
+      "B2": "B2-specific LLM extraction from the original CV",
+      "B3": "B3-specific deterministic extraction from the original CV (no LLM)",
+      "F": "F-specific Profile Agent processing of the original CV"
+    }
+  },
+  "historical_supporting_artifacts": {
+    "crosswalk_43_candidates": {
+      "path": "docs/experiments/candidate_cv_career_crosswalk_draft.csv",
+      "role": "Separate 43-candidate crosswalk retained as historical/supporting data. It is not the source of the researcher-defined 12-CV subset."
+    }
+  },
   "candidates": [
     {
       "candidate_id": "A-Backend_Software_Engineer-1",
@@ -43,9 +99,12 @@
       "category_label": "Backend Software Engineer",
       "annotator_1_career_id": "C01",
       "annotator_1_canonical_name": "Backend Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Backend Software Engineer",
       "annotator_2_career_id": "C01",
       "annotator_2_canonical_name": "Backend Software Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Data_Analyst-1",
@@ -55,9 +114,12 @@
       "category_label": "Data Analyst",
       "annotator_1_career_id": "C04",
       "annotator_1_canonical_name": "Data Analyst",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Analyst",
       "annotator_2_career_id": "C04",
       "annotator_2_canonical_name": "Data Analyst",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Data_Engineer-1",
@@ -67,9 +129,12 @@
       "category_label": "Data Engineer",
       "annotator_1_career_id": "C05",
       "annotator_1_canonical_name": "Data Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Engineer",
       "annotator_2_career_id": "C05",
       "annotator_2_canonical_name": "Data Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Data_Scientist-1",
@@ -79,9 +144,12 @@
       "category_label": "Data Scientist",
       "annotator_1_career_id": "C06",
       "annotator_1_canonical_name": "Data Scientist",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Scientist",
       "annotator_2_career_id": "C06",
       "annotator_2_canonical_name": "Data Scientist",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-DevOps_Engineer-1",
@@ -91,9 +159,12 @@
       "category_label": "DevOps Engineer",
       "annotator_1_career_id": "C08",
       "annotator_1_canonical_name": "DevOps Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "DevOps Engineer",
       "annotator_2_career_id": "C08",
       "annotator_2_canonical_name": "DevOps Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Frontend-Software-Engineer-1",
@@ -103,9 +174,12 @@
       "category_label": "Frontend Software Engineer",
       "annotator_1_career_id": "C02",
       "annotator_1_canonical_name": "Frontend Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Frontend Software Engineer",
       "annotator_2_career_id": "C02",
       "annotator_2_canonical_name": "Frontend Software Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Fullstack_Software_Engineer-1",
@@ -115,9 +189,12 @@
       "category_label": "Full-Stack Software Engineer",
       "annotator_1_career_id": "C03",
       "annotator_1_canonical_name": "Full-Stack Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Full-Stack Software Engineer",
       "annotator_2_career_id": "C03",
       "annotator_2_canonical_name": "Full-Stack Software Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Machine_Learning-1",
@@ -127,9 +204,12 @@
       "category_label": "Machine Learning Engineer",
       "annotator_1_career_id": "C07",
       "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
       "annotator_2_career_id": "C07",
       "annotator_2_canonical_name": "Machine Learning Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-Machine_Learning-2",
@@ -139,9 +219,12 @@
       "category_label": "Machine Learning Engineer",
       "annotator_1_career_id": "C07",
       "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
       "annotator_2_career_id": "C07",
       "annotator_2_canonical_name": "Machine Learning Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "A-QA_Engineer-1",
@@ -151,9 +234,12 @@
       "category_label": "QA / Software Test Engineer",
       "annotator_1_career_id": "C10",
       "annotator_1_canonical_name": "QA / Software Test Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "QA / Software Test Engineer",
       "annotator_2_career_id": "C10",
       "annotator_2_canonical_name": "QA / Software Test Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "SoftwareIzz",
@@ -163,50 +249,27 @@
       "category_label": "Full-Stack Software Engineer",
       "annotator_1_career_id": "C03",
       "annotator_1_canonical_name": "Full-Stack Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Full-Stack Software Engineer",
       "annotator_2_career_id": "C03",
       "annotator_2_canonical_name": "Full-Stack Software Engineer",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
     },
     {
       "candidate_id": "H-CybersecurityAnalyst-1",
       "workbook_file": "H-CybersecurityAnalyst-1.txt",
       "proposed_cv_path": "frontend/dignostic_testing/input_cvs/H-CybersecurityAnalyst-1.txt",
       "cv_sha256": "1edcd53fcd476c4bd5e3d10df098f6f62a4f9da8224409e101671b9f4664dc4c",
-      "category_label": "Cybersecurity Engineer/Analyst",
+      "category_label": "Cybersecurity Analyst",
       "annotator_1_career_id": "C09",
       "annotator_1_canonical_name": "Cybersecurity Engineer/Analyst",
+      "annotator_1_mapping_status": "ALIAS",
+      "annotator_2": "Cybersecurity Analyst",
       "annotator_2_career_id": "C09",
       "annotator_2_canonical_name": "Cybersecurity Engineer/Analyst",
-      "selection_role": "authoritative_replacement"
+      "annotator_2_mapping_status": "ALIAS",
+      "selection_role": "researcher_selected"
     }
-  ],
-  "seed": null,
-  "source_category_counts": {
-    "C01": 3,
-    "C02": 3,
-    "C03": 8,
-    "C04": 7,
-    "C05": 3,
-    "C06": 4,
-    "C07": 11,
-    "C08": 2,
-    "C09": 1,
-    "C10": 1
-  },
-  "one_representative_per_category": [
-    "A-Backend_Software_Engineer-1",
-    "A-Frontend-Software-Engineer-1",
-    "A-Fullstack_Software_Engineer-1",
-    "A-Data_Analyst-1",
-    "A-Data_Engineer-1",
-    "A-Data_Scientist-1",
-    "A-Machine_Learning-1",
-    "A-DevOps_Engineer-1",
-    "H-CybersecurityAnalyst-1",
-    "A-QA_Engineer-1"
-  ],
-  "additional_candidates": [
-    "A-Machine_Learning-2",
-    "SoftwareIzz"
   ]
 }
