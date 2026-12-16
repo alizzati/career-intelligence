@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # Phase 3.6.8 — Fail-Closed Label Isolation, Provider Observation, and Completion Gate Remediation
 
 Perform targeted OFFLINE-ONLY remediation based on the independent Phase 3.6.7 review.
@@ -202,3 +203,192 @@ Return:
    - or NOT READY — REMEDIATION INCOMPLETE
 
 Do not declare readiness merely because tests pass. If any required evidence cannot be established, preserve the fail-closed behavior and report it.
+=======
+# Task: Forensic Performance Regression Analysis — Career Intelligence
+
+## Context
+
+The database configuration issue has been fixed. The backend can now connect to the intended PostgreSQL database, `career_intelligence_main`, and the `/careers` endpoint successfully returns career data.
+
+However, I have noticed a significant regression in the system's actual performance compared with its behavior before the database configuration failure.
+
+**Previous system behavior:**
+- CV processing took approximately 25 seconds.
+- Verification Agent had relatively few verification failures.
+- The overall analysis workflow was noticeably faster and more reliable.
+
+**Current system behavior:**
+- Processing performance feels significantly slower.
+- Verification failures appear to occur more frequently.
+- Restoring database connectivity has not demonstrated that the previous system behavior has been restored.
+
+I do NOT want you to immediately optimize, refactor, or modify the system. First, investigate the regression and identify its actual cause.
+
+## Phase 1 — Establish the Previous Baseline
+
+Inspect Git history, commits, diffs, previous implementation versions, logs, test reports, and available experiment artifacts.
+
+Identify the most recent known-good implementation before the database configuration error.
+
+Compare it with the current implementation, particularly:
+
+1. LLM provider and model configuration.
+2. LLM generation parameters.
+3. Agent prompts and system instructions.
+4. Verification Agent implementation and validation rules.
+5. Maximum verification revision/retry settings.
+6. LangGraph orchestration and conditional routing.
+7. Agent execution order and dependencies.
+8. Database retrieval and query implementation.
+9. Semantic matching and ranking logic.
+10. Timeout, retry, caching, and concurrency settings.
+
+Do not assume that changes are limited to `backend/app/core/db.py`.
+
+Produce a file-level comparison of relevant changes. Identify the exact commits and modified files whenever possible.
+
+If the previous known-good implementation cannot be identified with sufficient confidence, explicitly state that limitation. Do not fabricate a baseline.
+
+## Phase 2 — Investigate Verification Regression
+
+Inspect the complete Verification Agent workflow.
+
+Determine:
+
+- Which outputs are being verified.
+- Which verification rules are applied.
+- Whether the rules or acceptance thresholds have changed.
+- Whether the agent receives sufficient evidence and context.
+- Whether verification failures are genuine validation failures or technical failures.
+- Whether failed verification triggers unnecessary LLM revisions.
+- Whether revisions introduce new inconsistencies.
+- Whether the final result is rejected despite satisfying the original requirements.
+
+Classify failures into meaningful categories, for example:
+
+1. Unsupported claims or insufficient evidence.
+2. Skill normalization or mapping inconsistencies.
+3. Career recommendation inconsistencies.
+4. Missing or incomplete output fields.
+5. Schema or structured-output validation failures.
+6. LLM parsing or response-format failures.
+7. Database retrieval failures.
+8. Timeout or API errors.
+9. Verification threshold or rule mismatch.
+
+Do not simply report the overall failure percentage. Explain the underlying failure mechanisms.
+
+## Phase 3 — Measure Actual Runtime Performance
+
+Perform a controlled performance investigation using the same CV input and equivalent configuration.
+
+Measure the following stages separately:
+
+| Stage | Measurement |
+|---|---|
+| CV upload and extraction | Duration |
+| Profile Agent | Duration and LLM calls |
+| Skill normalization | Duration |
+| Career matching | Duration and database queries |
+| Skill-gap analysis | Duration and LLM calls |
+| Learning Roadmap Agent | Duration and LLM calls |
+| Verification Agent | Duration, attempts, and revisions |
+| Final response generation | Duration |
+| Total processing | End-to-end duration |
+
+Also record:
+
+- Total LLM calls.
+- Token usage, if available.
+- Number of database queries.
+- Number of agent executions.
+- Number of verification attempts.
+- Number of revisions.
+- Number of retries and timeouts.
+- Final verification status.
+
+Use existing observability and logging mechanisms where possible. If instrumentation is missing, propose minimal temporary instrumentation without changing the system's functional behavior.
+
+Run repeated measurements using identical inputs and settings where feasible. Separate cold-start latency from normal execution latency.
+
+Do not use mocked LLM responses as evidence of real production runtime performance.
+
+Do not claim that end-to-end performance has been verified unless an actual complete CV analysis request has been executed.
+
+## Phase 4 — Compare Previous and Current Behavior
+
+Create a comparison report:
+
+| Metric | Previous Baseline | Current System | Difference |
+|---|---:|---:|---:|
+| Total processing time | | | |
+| Verification success rate | | | |
+| Average verification attempts | | | |
+| Average LLM calls | | | |
+| Average database queries | | | |
+| Average revision count | | | |
+
+Use actual measurements only. Mark unavailable metrics as NOT MEASURED.
+
+If historical metrics are unavailable, distinguish between:
+- Historically documented values.
+- Values measured during the current investigation.
+- Estimates that cannot be reliably compared.
+
+## Phase 5 — Identify Root Causes and Recommend Fixes
+
+Rank identified causes by:
+
+1. Evidence strength.
+2. Impact on processing time.
+3. Impact on verification reliability.
+4. Scope of affected components.
+
+For each cause, provide:
+- Affected file and function.
+- Previous behavior.
+- Current behavior.
+- Technical explanation.
+- Evidence supporting the finding.
+- Expected impact of fixing it.
+
+Clearly distinguish confirmed regressions from hypotheses.
+
+## Critical Constraints
+
+1. DO NOT modify application code during this investigation.
+2. DO NOT change agent prompts, LLM models, generation parameters, verification rules, or orchestration.
+3. DO NOT reduce verification strictness merely to increase the success rate.
+4. DO NOT bypass or disable the Verification Agent.
+5. DO NOT remove verification revisions without evidence that they are unnecessary.
+6. DO NOT change the Occupational Knowledge Base or its contents.
+7. DO NOT change the intended runtime database.
+8. DO NOT drop, recreate, truncate, seed, migrate, reset, or otherwise mutate `career_intelligence_main`.
+9. Preserve all experiment database isolation safeguards. The experiment runner must continue rejecting protected production databases.
+10. Do not overwrite existing logs, experiment artifacts, or uncommitted user changes.
+11. Do not treat passing unit tests or `/careers` as proof that full CV analysis works.
+12. Do not perform speculative optimizations.
+
+## Expected Deliverables
+
+Produce:
+
+1. `docs/audits/PERFORMANCE_REGRESSION_ANALYSIS.md`
+   - Previous baseline identification.
+   - Current implementation analysis.
+   - File-level change comparison.
+   - Verification failure analysis.
+   - Runtime measurements.
+   - Root-cause ranking.
+   - Recommended corrective actions.
+
+2. A concise executive summary explaining:
+   - Whether a real performance regression has been confirmed.
+   - Which components are responsible.
+   - Why verification failures increased, if confirmed.
+   - What should be fixed first.
+
+3. A prioritized remediation plan.
+
+**IMPORTANT: This is an investigation-only task. Do not implement fixes yet. Wait for my approval after presenting the findings.**
+>>>>>>> Stashed changes

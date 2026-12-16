@@ -1,8 +1,14 @@
-"""PHASE 3.4: offline tests for the core fail-closed database guard.
+"""PHASE 3.4 (updated): offline tests for the separated database policies.
+
+Normal application runtime must accept the intended runtime database
+``career_intelligence_main``. Ablation/E2E execution must remain restricted to
+``career_intelligence_e2e_test`` via experiment-level guards.
 
 These tests never create a real engine, open a connection, execute SQL, or
 contact an LLM/provider. All configuration values are synthetic.
 """
+from types import SimpleNamespace
+
 import pytest
 
 from app.core import db
@@ -14,7 +20,7 @@ DB_ENV = (
 SECRET = "phase34-synthetic-secret@:/#"
 URL_SECRET = "phase34-url-secret-must-not-leak"
 ISOLATED = "career_intelligence_e2e_test"
-PROTECTED = db.PROTECTED_DATABASE
+PROTECTED = db.PROTECTED_DATABASE  # == intended normal-runtime database
 
 
 @pytest.fixture(autouse=True)
@@ -56,48 +62,63 @@ def assert_no_secret_leak(exc):
     assert "://" not in message
 
 
-def test_protected_name_is_rejected_before_engine_creation(monkeypatch):
+# --------------------------------------------------------------------------- #
+# Normal runtime: career_intelligence_main is the intended database
+# --------------------------------------------------------------------------- #
+def test_main_name_is_accepted_for_normal_runtime_without_opening_a_connection(monkeypatch):
     calls = install_engine_recorder(monkeypatch)
     monkeypatch.setenv("CAREER_DB_PASSWORD", SECRET)
+    monkeypatch.setenv("CAREER_DB_HOST", "localhost")
+    monkeypatch.setenv("CAREER_DB_PORT", "5433")
     monkeypatch.setenv("CAREER_DB_NAME", PROTECTED)
 
-    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
-        db.get_engine()
+    engine = db.get_engine()
 
-    assert calls == []
-    assert db._engine is None
+    assert len(calls) == 1
+    assert db._database_target(calls[0][0]) == PROTECTED
+    assert calls[0][1] == {"pool_pre_ping": True, "future": True}
+    assert engine.connect_calls == 0
+    assert db.get_engine() is engine
+    assert len(calls) == 1
 
 
-def test_protected_full_url_is_rejected_even_with_runner_opt_in(monkeypatch):
+def test_main_full_url_is_accepted_for_normal_runtime(monkeypatch):
     calls = install_engine_recorder(monkeypatch)
+    # An experiment opt-in in the environment does not change normal-runtime policy.
     monkeypatch.setenv("CAREER_E2E_ISOLATED_DB_OK", ISOLATED)
     monkeypatch.setenv(
         "CAREER_DB_URL",
         f"postgresql+psycopg2://u:{URL_SECRET}@dbhost:5433/{PROTECTED}",
     )
 
-    with pytest.raises(db.DatabaseConfigurationError) as exc_info:
-        db.get_engine()
+    engine = db.get_engine()
 
-    assert_no_secret_leak(exc_info)
-    assert PROTECTED in str(exc_info.value)
-    assert calls == []
-    assert db._engine is None
+    assert len(calls) == 1
+    assert db._database_target(engine.url) == PROTECTED
+    from sqlalchemy.engine import make_url
+
+    assert URL_SECRET not in repr(make_url(engine.url))  # SQLAlchemy masks passwords in repr
+    assert engine.connect_calls == 0
 
 
-def test_direct_core_call_cannot_bypass_runner_level_protection(monkeypatch):
-    """Calling the core layer directly is a runner bypass; it must still fail."""
+def test_lazy_proxy_and_session_entry_points_work_for_main_runtime(monkeypatch):
     calls = install_engine_recorder(monkeypatch)
+    session_calls = []
+
+    def fake_sessionmaker(*args, **kwargs):
+        session_calls.append((args, kwargs))
+        return lambda: "session-sentinel"
+
+    monkeypatch.setattr(db, "sessionmaker", fake_sessionmaker)
     monkeypatch.setenv("CAREER_DB_PASSWORD", SECRET)
     monkeypatch.setenv("CAREER_DB_NAME", PROTECTED)
 
-    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
-        db.build_database_url()
-    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
-        db.SessionLocal()
+    assert db._database_target(getattr(db.engine, "url")) == PROTECTED
+    assert db.SessionLocal() == "session-sentinel"
 
-    assert calls == []
-    assert db._engine is None
+    assert len(calls) == 1
+    assert len(session_calls) == 1
+    assert db._engine is not None
 
 
 def test_isolated_name_is_accepted_without_opening_a_connection(monkeypatch):
@@ -111,14 +132,93 @@ def test_isolated_name_is_accepted_without_opening_a_connection(monkeypatch):
 
     assert len(calls) == 1
     assert db._database_target(calls[0][0]) == ISOLATED
-    assert calls[0][1] == {"pool_pre_ping": True, "future": True}
     assert engine.connect_calls == 0
-    assert db.get_engine() is engine
-    assert len(calls) == 1
     assert db.engine.url == engine.url
     assert engine.connect_calls == 0
 
 
+# --------------------------------------------------------------------------- #
+# Experiment isolation: guards still reject the runtime database
+# --------------------------------------------------------------------------- #
+def test_experiment_helper_rejects_main_but_allows_isolated():
+    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
+        db._reject_protected_database(
+            f"postgresql+psycopg2://u:p@dbhost:5433/{PROTECTED}"
+        )
+    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
+        db.reject_protected_database(
+            f"postgresql+psycopg2://u:p@dbhost:5433/{PROTECTED}"
+        )
+    db._reject_protected_database(f"postgresql+psycopg2://u:p@dbhost:5433/{ISOLATED}")
+
+
+def test_runner_level_guard_still_rejects_protected_database(monkeypatch):
+    from app.evaluation.runner import IsolationError, assert_isolated_database
+
+    monkeypatch.setenv("CAREER_DB_NAME", PROTECTED)
+
+    with pytest.raises(IsolationError, match="protected database"):
+        assert_isolated_database()
+
+
+def test_runner_level_guard_rejects_main_full_url_even_with_opt_in(monkeypatch):
+    from app.evaluation.runner import IsolationError, assert_isolated_database
+
+    monkeypatch.setenv("CAREER_E2E_ISOLATED_DB_OK", ISOLATED)
+    monkeypatch.setenv(
+        "CAREER_DB_URL",
+        f"postgresql+psycopg2://u:{URL_SECRET}@dbhost:5433/{PROTECTED}",
+    )
+
+    with pytest.raises(IsolationError, match="protected database"):
+        assert_isolated_database()
+
+
+def test_batch_guard_rejects_main_engine_before_connect(monkeypatch):
+    from app.evaluation import batch_runner as batch
+
+    monkeypatch.setenv("CAREER_DB_NAME", batch.ALLOWED_DATABASE)
+    monkeypatch.setenv("CAREER_DB_HOST", batch.ALLOWED_DATABASE_HOST)
+    monkeypatch.setenv("CAREER_DB_PORT", str(batch.ALLOWED_DATABASE_PORT))
+    monkeypatch.setenv(batch.DATABASE_OPT_IN, batch.ALLOWED_DATABASE)
+    monkeypatch.delenv("CAREER_DB_URL", raising=False)
+
+    class MainEngine:
+        url = SimpleNamespace(host="localhost", database=PROTECTED, port=5433)
+
+        def connect(self):
+            raise AssertionError("experiment guard must reject main before connecting")
+
+    with pytest.raises(batch.BatchSafetyError, match="loopback isolated e2e database"):
+        batch._is_isolated_engine(MainEngine())
+
+
+def test_disagreeing_url_and_name_are_rejected_before_engine_creation(monkeypatch):
+    from app.evaluation.runner import IsolationError, assert_isolated_database
+
+    calls = install_engine_recorder(monkeypatch)
+    monkeypatch.setenv("CAREER_DB_NAME", ISOLATED)
+    monkeypatch.setenv("CAREER_E2E_ISOLATED_DB_OK", ISOLATED)
+    monkeypatch.setenv(
+        "CAREER_DB_URL",
+        f"postgresql+psycopg2://u:{URL_SECRET}@dbhost:5433/{PROTECTED}",
+    )
+
+    # Core configuration layer: no silent fallback from URL to NAME.
+    with pytest.raises(db.DatabaseConfigurationError, match="disagree") as exc_info:
+        db.get_engine()
+    assert_no_secret_leak(exc_info)
+    assert calls == []
+    assert db._engine is None
+
+    # Experiment layer: same conflict is an isolation failure.
+    with pytest.raises(IsolationError, match="disagrees with the database named by CAREER_DB_URL"):
+        assert_isolated_database()
+
+
+# --------------------------------------------------------------------------- #
+# Fail-closed configuration (unchanged)
+# --------------------------------------------------------------------------- #
 @pytest.mark.parametrize(
     "configure",
     [
@@ -151,55 +251,5 @@ def test_missing_configuration_fails_closed_before_create_engine(monkeypatch):
     with pytest.raises(db.DatabaseConfigurationError, match="CAREER_DB_PASSWORD"):
         db.get_engine()
 
-    assert calls == []
-    assert db._engine is None
-
-
-def test_lazy_proxy_and_session_entry_points_do_not_bypass_guard(monkeypatch):
-    calls = install_engine_recorder(monkeypatch)
-    session_calls = []
-
-    def forbidden_sessionmaker(*args, **kwargs):
-        session_calls.append((args, kwargs))
-        raise AssertionError("sessionmaker must not run for a protected target")
-
-    monkeypatch.setattr(db, "sessionmaker", forbidden_sessionmaker)
-    monkeypatch.setenv("CAREER_DB_PASSWORD", SECRET)
-    monkeypatch.setenv("CAREER_DB_NAME", PROTECTED)
-
-    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
-        db.SessionLocal()
-    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
-        getattr(db.engine, "url")
-
-    assert calls == []
-    assert session_calls == []
-    assert db._engine is None
-
-
-def test_runner_level_guard_still_rejects_protected_database(monkeypatch):
-    from app.evaluation.runner import IsolationError, assert_isolated_database
-
-    monkeypatch.setenv("CAREER_DB_NAME", PROTECTED)
-
-    with pytest.raises(IsolationError, match="protected database"):
-        assert_isolated_database()
-
-
-def test_disagreeing_url_never_falls_back_to_isolated_name(monkeypatch):
-    calls = install_engine_recorder(monkeypatch)
-    monkeypatch.setenv("CAREER_DB_NAME", ISOLATED)
-    monkeypatch.setenv("CAREER_E2E_ISOLATED_DB_OK", ISOLATED)
-    monkeypatch.setenv(
-        "CAREER_DB_URL",
-        f"postgresql+psycopg2://u:{URL_SECRET}@dbhost:5433/{PROTECTED}",
-    )
-
-    with pytest.raises(db.DatabaseConfigurationError) as exc_info:
-        db.get_engine()
-
-    assert PROTECTED in str(exc_info.value)
-    assert ISOLATED not in str(exc_info.value)
-    assert_no_secret_leak(exc_info)
     assert calls == []
     assert db._engine is None

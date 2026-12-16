@@ -36,7 +36,7 @@ def test_url_is_built_from_parts_and_password_is_not_exposed(monkeypatch):
     monkeypatch.setenv("CAREER_DB_HOST", "dbhost")
     url = db.build_database_url()
     assert url.password == SENTINEL                      # special characters round-trip
-    assert (url.host, url.port, url.database, url.username) == ("dbhost", 5433, "career_intelligence", "postgres")
+    assert (url.host, url.port, url.database, url.username) == ("dbhost", 5433, "career_intelligence_main", "postgres")
     assert SENTINEL not in repr(url)
 
 
@@ -71,23 +71,52 @@ def test_no_credential_bearing_connection_url_in_application_sources():
     assert offenders == [], f"credential-bearing URL literal found in: {offenders}"
 
 
-def test_direct_protected_database_name_is_rejected(monkeypatch):
+def test_direct_main_database_name_is_accepted_for_normal_runtime(monkeypatch):
+    # career_intelligence_main IS the intended runtime database; the normal
+    # application configuration must accept it.
     monkeypatch.setenv("CAREER_DB_PASSWORD", SENTINEL)
     monkeypatch.setenv("CAREER_DB_NAME", "career_intelligence_main")
-    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
-        db.build_database_url()
+    url = db.build_database_url()
+    assert url.database == "career_intelligence_main"
+    assert SENTINEL not in repr(url)
 
 
-def test_full_url_protected_database_is_rejected_without_credentials(monkeypatch):
-    secret = "synthetic-password-must-not-leak"
+def test_full_url_main_database_is_accepted_for_normal_runtime(monkeypatch):
+    secret = "synthetic-password-for-test-only"
     monkeypatch.setenv(
         "CAREER_DB_URL",
         f"postgresql+psycopg2://u:{secret}@dbhost:5433/career_intelligence_main",
     )
-    with pytest.raises(db.DatabaseConfigurationError) as exc_info:
+    # Returned unchanged (normal runtime path); no credentials are echoed anywhere.
+    assert db.build_database_url().endswith("/career_intelligence_main")
+
+
+def test_experiment_helper_still_rejects_main_database():
+    # The experiment-level guard is preserved for ablation/E2E callers; it is
+    # simply no longer applied to the normal runtime path.
+    with pytest.raises(db.DatabaseConfigurationError, match="protected database"):
+        db._reject_protected_database("postgresql+psycopg2://u:p@dbhost:5433/career_intelligence_main")
+    db._reject_protected_database("postgresql+psycopg2://u:p@dbhost:5433/career_intelligence_e2e_test")
+
+
+def test_explicit_empty_password_builds_passwordless_url(monkeypatch):
+    monkeypatch.setenv("CAREER_DB_PASSWORD", "")
+    url = db.build_database_url()
+    assert url.password is None
+    assert url.database == "career_intelligence_main"
+
+
+def test_conflicting_url_and_name_are_rejected_without_leaking_secret(monkeypatch):
+    secret = "synthetic-password-must-not-leak"
+    monkeypatch.setenv("CAREER_DB_NAME", "career_intelligence_e2e_test")
+    monkeypatch.setenv(
+        "CAREER_DB_URL",
+        f"postgresql+psycopg2://u:{secret}@dbhost:5433/career_intelligence_main",
+    )
+    with pytest.raises(db.DatabaseConfigurationError, match="disagree") as exc_info:
         db.build_database_url()
-    assert "career_intelligence_main" in str(exc_info.value)
     assert secret not in str(exc_info.value)
+    assert "://" not in str(exc_info.value)
 
 
 def test_isolated_database_url_is_allowed(monkeypatch):
@@ -111,19 +140,23 @@ def test_malformed_full_url_fails_closed_without_echoing_it(monkeypatch):
     assert secret not in str(exc_info.value)
 
 
-def test_protected_url_never_creates_an_engine(monkeypatch):
+def test_main_url_creates_engine_for_normal_runtime(monkeypatch):
     calls = []
 
-    def forbidden_create_engine(*args, **kwargs):
-        calls.append((args, kwargs))
-        raise AssertionError("create_engine must not be called for a protected target")
+    class FakeEngine:
+        def __init__(self, url):
+            self.url = url
 
-    monkeypatch.setattr(db, "create_engine", forbidden_create_engine)
+    def recording_create_engine(url, **kwargs):
+        calls.append((url, kwargs))
+        return FakeEngine(url)
+
+    monkeypatch.setattr(db, "create_engine", recording_create_engine)
     monkeypatch.setenv(
         "CAREER_DB_URL",
         "postgresql+psycopg2://u:p@dbhost:5433/career_intelligence_main",
     )
-    with pytest.raises(db.DatabaseConfigurationError):
-        db.get_engine()
-    assert calls == []
-    assert db._engine is None
+    engine = db.get_engine()
+    assert len(calls) == 1
+    assert db._database_target(engine.url) == "career_intelligence_main"
+    assert db._engine is engine

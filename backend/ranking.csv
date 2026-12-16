@@ -1,0 +1,31 @@
+cv_id,final_status,rank,career_id,career_name,fit_score,fit_percent
+cv01_a869370b,VERIFIED,1,C04,Data Analyst,0.0556,5.6
+cv01_a869370b,VERIFIED,2,C06,Data Scientist,0.0476,4.8
+cv01_a869370b,VERIFIED,3,C07,Machine Learning Engineer,0.0238,2.4
+cv01_a869370b,VERIFIED,4,C01,Backend Software Engineer,0.0,0.0
+cv01_a869370b,VERIFIED,5,C02,Frontend Software Engineer,0.0,0.0
+cv01_a869370b,VERIFIED,6,C03,Full-Stack Software Engineer,0.0,0.0
+cv01_a869370b,VERIFIED,7,C05,Data Engineer,0.0,0.0
+cv01_a869370b,VERIFIED,8,C08,DevOps Engineer,0.0,0.0
+cv01_a869370b,VERIFIED,9,C09,Cybersecurity Engineer/Analyst,0.0,0.0
+cv01_a869370b,VERIFIED,10,C10,QA / Software Test Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,1,C01,Backend Software Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,2,C02,Frontend Software Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,3,C03,Full-Stack Software Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,4,C04,Data Analyst,0.0,0.0
+cv02_8db1b720,VERIFIED,5,C05,Data Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,6,C06,Data Scientist,0.0,0.0
+cv02_8db1b720,VERIFIED,7,C07,Machine Learning Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,8,C08,DevOps Engineer,0.0,0.0
+cv02_8db1b720,VERIFIED,9,C09,Cybersecurity Engineer/Analyst,0.0,0.0
+cv02_8db1b720,VERIFIED,10,C10,QA / Software Test Engineer,0.0,0.0
+cv03_3dcbb4b0,VERIFIED,1,C07,Machine Learning Engineer,0.1905,19.1
+cv03_3dcbb4b0,VERIFIED,2,C06,Data Scientist,0.1667,16.7
+cv03_3dcbb4b0,VERIFIED,3,C02,Frontend Software Engineer,0.0357,3.6
+cv03_3dcbb4b0,VERIFIED,4,C01,Backend Software Engineer,0.0333,3.3
+cv03_3dcbb4b0,VERIFIED,5,C08,DevOps Engineer,0.0333,3.3
+cv03_3dcbb4b0,VERIFIED,6,C03,Full-Stack Software Engineer,0.0278,2.8
+cv03_3dcbb4b0,VERIFIED,7,C04,Data Analyst,0.0,0.0
+cv03_3dcbb4b0,VERIFIED,8,C05,Data Engineer,0.0,0.0
+cv03_3dcbb4b0,VERIFIED,9,C09,Cybersecurity Engineer/Analyst,0.0,0.0
+cv03_3dcbb4b0,VERIFIED,10,C10,QA / Software Test Engineer,0.0,0.0

@@ -1,4 +1,18 @@
-"""Database engine management: lazy, configured only from the environment."""
+"""Database engine management: lazy, configured only from the environment.
+
+Two separate connection policies share this module:
+
+* Normal application runtime (``build_database_url`` / ``get_engine``): connects
+  to the configured runtime database, which is ``career_intelligence_main`` by
+  default. It must never silently fall back to another database.
+* Ablation / E2E experiments: restricted to ``career_intelligence_e2e_test`` by
+  experiment-level guards (``app.evaluation.runner.assert_isolated_database``,
+  ``app.evaluation.batch_runner`` and the scripts under ``scripts/``), which
+  check the opt-in, the configured target, and the server-confirmed
+  ``current_database()`` before any connection is used for experiment work.
+  ``_reject_protected_database`` is preserved as an experiment-level helper for
+  those callers; it is deliberately NOT applied to the normal runtime path.
+"""
 import os
 import threading
 from pathlib import Path
@@ -18,6 +32,9 @@ class DatabaseConfigurationError(RuntimeError):
 
 
 PROTECTED_DATABASE = "career_intelligence_main"
+# Intended normal-runtime database (see backend/.env.example). Experiments must
+# never target it; the experiment-level guards below enforce that separation.
+DEFAULT_RUNTIME_DATABASE = "career_intelligence_main"
 
 
 def _database_target(url: URL | str) -> str:
@@ -38,10 +55,20 @@ def _database_target(url: URL | str) -> str:
 
 
 def _reject_protected_database(url: URL | str) -> None:
+    """Experiment-level guard: refuse the protected runtime database.
+
+    Only experiment/ablation callers invoke this (directly, or via their own
+    isolated-database checks). The normal runtime path must not call it:
+    ``career_intelligence_main`` is the intended application database.
+    """
     if _database_target(url).casefold() == PROTECTED_DATABASE.casefold():
         raise DatabaseConfigurationError(
             f"Refusing to connect to the protected database {PROTECTED_DATABASE!r}."
         )
+
+
+# Public alias for experiment callers that prefer an explicit name.
+reject_protected_database = _reject_protected_database
 
 
 _engine: Engine | None = None
@@ -54,17 +81,39 @@ def _load_env_file() -> None:
 
 
 def build_database_url() -> URL | str:
+    """Build the normal-runtime database URL from the environment / backend/.env.
+
+    Precedence: a non-empty CAREER_DB_URL wins over the individual parts, but
+    only when it agrees with an explicitly set CAREER_DB_NAME (no silent
+    fallback between databases). Process environment variables take precedence
+    over backend/.env (``load_dotenv(..., override=False)``), which is the
+    standard, intentional precedence.
+
+    Password handling: CAREER_DB_PASSWORD must be set (to the real password, or
+    to an explicitly empty value when the local PostgreSQL server is configured
+    for passwordless/trust authentication). An unset variable is a configuration
+    error with an actionable message; values are never echoed.
+    """
     _load_env_file()
     full_url = os.environ.get("CAREER_DB_URL", "").strip()
     if full_url:
-        _reject_protected_database(full_url)
+        target = _database_target(full_url)  # fail closed if unidentifiable/malformed
+        configured_name = os.environ.get("CAREER_DB_NAME", "").strip()
+        if configured_name and configured_name.casefold() != target.casefold():
+            raise DatabaseConfigurationError(
+                "CAREER_DB_URL and CAREER_DB_NAME disagree; refusing to connect. "
+                "Unset one of them or make them name the same database "
+                "(see backend/.env.example)."
+            )
         return full_url
-    password = os.environ.get("CAREER_DB_PASSWORD", "")
-    if not password:
+    password = os.environ.get("CAREER_DB_PASSWORD")
+    if password is None:
         raise DatabaseConfigurationError(
             "Database is not configured: set CAREER_DB_URL, or set CAREER_DB_PASSWORD "
             "(optionally CAREER_DB_HOST, CAREER_DB_PORT, CAREER_DB_NAME, CAREER_DB_USER) "
-            "in the environment or in backend/.env (see .env.example)."
+            "in the environment or in backend/.env (see .env.example). "
+            "If your local PostgreSQL server legitimately uses passwordless "
+            "(trust) authentication, set CAREER_DB_PASSWORD to an empty value explicitly."
         )
     try:
         port = int(os.environ.get("CAREER_DB_PORT", "5433"))
@@ -73,12 +122,13 @@ def build_database_url() -> URL | str:
     url = URL.create(
         "postgresql+psycopg2",
         username=os.environ.get("CAREER_DB_USER", "postgres"),
-        password=password,
+        # URL.create escapes special characters; empty means passwordless auth.
+        password=password or None,
         host=os.environ.get("CAREER_DB_HOST", "localhost"),
         port=port,
-        database=os.environ.get("CAREER_DB_NAME", "career_intelligence"),
+        database=os.environ.get("CAREER_DB_NAME", DEFAULT_RUNTIME_DATABASE),
     )
-    _reject_protected_database(url)
+    _database_target(url)  # fail closed if the resulting target is unidentifiable
     return url
 
 
@@ -87,12 +137,12 @@ def get_engine() -> Engine:
     if _engine is None:
         with _lock:
             if _engine is None:
-                # pool_pre_ping avoids stale-connection errors after idle periods
-                # Re-check the final target here so no engine can be created for a
-                # protected or unidentifiable database, even if configuration is
-                # assembled through another supported path.
+                # pool_pre_ping avoids stale-connection errors after idle periods.
+                # build_database_url() validates the target is identifiable and
+                # that CAREER_DB_URL / CAREER_DB_NAME agree. Experiment callers
+                # must enforce isolated-database policy before calling get_engine();
+                # the normal runtime intentionally allows career_intelligence_main.
                 url = build_database_url()
-                _reject_protected_database(url)
                 _engine = create_engine(url, pool_pre_ping=True, future=True)
     return _engine
 

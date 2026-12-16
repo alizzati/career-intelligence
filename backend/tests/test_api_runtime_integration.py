@@ -76,8 +76,8 @@ def local_database():
             f"Local database is unreachable or missing the Knowledge Base ({type(exc).__name__}); "
             "check local PostgreSQL and backend/.env without printing credentials."
         )
-    if database_name != "career_intelligence":
-        pytest.fail("Runtime integration tests require the local career_intelligence database.")
+    if database_name != "career_intelligence_main":
+        pytest.fail("Runtime integration tests require the local career_intelligence_main database.")
     if career_count != 10:
         pytest.fail("Runtime integration tests require the ten canonical careers in the local Knowledge Base.")
     return engine
