@@ -261,7 +261,8 @@ class CareerWorkflow:
         if okb_snapshot is not None and not self.configuration.uses_occupational_kb:
             raise ValueError(f"{configuration_id} must not consume an OKB snapshot")
         self.okb_snapshot = okb_snapshot
-        self.retrieval = okb_snapshot.retrieval() if okb_snapshot is not None else rs
+        retrieval_source = okb_snapshot.retrieval() if okb_snapshot is not None else rs
+        self.retrieval = rs.RequestScopedRetrieval(retrieval_source)
         self.baseline_agent = (
             BaselineInferenceAgent(
                 llm_client=llm_client,
@@ -998,7 +999,7 @@ class CareerWorkflow:
             initial_state["redacted_profile_text"] = redact_pii(raw_profile_text).redacted_text
         try:
             guard = forbid_llm("B3") if self._is_deterministic_only else nullcontext()
-            with guard:
+            with self.retrieval.request_scope(), guard:
                 if observer is None:
                     result = self.graph.invoke(initial_state)
                 else:

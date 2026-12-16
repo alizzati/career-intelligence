@@ -34,6 +34,24 @@ def fetch_career_skills(conn: Connection, career_id: str) -> list[dict]:
     return [dict(r) for r in rows]
 
 
+def fetch_all_career_skills(conn: Connection) -> dict[str, list[dict]]:
+    """Fetch every canonical career-skill relationship in one ordered query."""
+    rows = conn.execute(text("""
+        SELECT cs.career_id, cs.relationship_id, cs.evidence_class, cs.confidence,
+               cs.mapping_method, cs.evidence_source AS evidence_source_text,
+               s.skill_id, s.canonical_name, s.skill_group_id, s.status
+        FROM career_skills cs
+        JOIN skills s ON s.skill_id = cs.skill_id
+        ORDER BY cs.career_id, cs.relationship_id
+    """)).mappings().all()
+    result: dict[str, list[dict]] = {}
+    for row in rows:
+        item = dict(row)
+        career_id = item.pop("career_id")
+        result.setdefault(career_id, []).append(item)
+    return result
+
+
 def fetch_occupations_for_career(conn: Connection, career_id: str) -> list[dict]:
     rows = conn.execute(text("""
         SELECT o.occupation_id, o.canonical_name, o.classification,

@@ -39,7 +39,11 @@ class FakeProfileExtractionLLMClient:
 
 class FakeReasoningLLMClient:
     """Well-behaved fake: returns a clean {"reasoning": ...} every time."""
+    def __init__(self):
+        self.calls = 0
+
     def complete_json(self, system: str, user: str, max_tokens: int = 2000) -> dict:
+        self.calls += 1
         return {"reasoning": "This is a fake, deterministic reasoning string for testing."}
 
 
@@ -79,7 +83,8 @@ def main():
 
     print("\n=== Part A: user WITH skills, well-behaved Fake LLM reasoning ===")
     user_id = _make_test_user(FakeProfileExtractionLLMClient())
-    agent = CareerRecommendationAgent(llm_client=FakeReasoningLLMClient())
+    reasoning_client = FakeReasoningLLMClient()
+    agent = CareerRecommendationAgent(llm_client=reasoning_client)
     recs = agent.run(user_id)
 
     # 1. candidate careers = all 10 careers from DB
@@ -109,6 +114,9 @@ def main():
     top = recs[0]
     assert top.reasoning == "This is a fake, deterministic reasoning string for testing."
     assert top.reasoning_source == "llm"
+    assert reasoning_client.calls == 3
+    assert all(r.reasoning_source == "llm" for r in recs[:3])
+    assert all(r.reasoning_source == "fallback-template" for r in recs[3:])
     print(f"  top career reasoning_source={top.reasoning_source!r}: {top.reasoning!r}")
 
     # 7. output has matched / claimed-only / missing preview. Under Stage
@@ -151,9 +159,10 @@ def main():
             f"REGRESSION: hallucinating LLM altered matched_skills for {cid}"
         assert "Quantum Blockchain Engineering" not in [s.canonical_name for s in halluc_by_id[cid].matched_skills]
     print("  fit_score and matched_skills IDENTICAL to the clean run for all 10 careers")
-    print(f"  (the hallucinated reasoning text itself was stored verbatim as narrative only: "
-          f"{halluc_by_id[recs_halluc[0].career_id].reasoning[:60]}...)")
-    print("  confirmed: fake skill/career names did NOT leak into any structured field")
+    assert all(r.reasoning_source == "fallback-template" for r in recs_halluc[:3])
+    assert all("Quantum Blockchain Engineering" not in r.reasoning for r in recs_halluc)
+    print("  unsupported generated reasoning was rejected in favor of deterministic templates")
+    print("  confirmed: fake skill/career names did NOT leak into structured or narrative fields")
 
     print("\n=== Part C: user WITH NO skills at all (edge case) ===")
     empty_email = f"career_rec_empty_{uuid.uuid4().hex[:8]}@example.com"

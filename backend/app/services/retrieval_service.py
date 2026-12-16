@@ -9,6 +9,9 @@ never construct a query, and never touch a repository directly.
 Every function opens its own short-lived connection (via app.core.db.engine)
 and is read-only.
 """
+from contextlib import contextmanager
+from contextvars import ContextVar
+
 from app.core.db import engine
 from app.repositories import career_repository as career_repo
 from app.repositories import occupation_repository as occ_repo
@@ -19,6 +22,51 @@ from app.schemas.retrieval import (
     ProvenanceOut, EvidenceItem, CompetencyUnitOut, OccupationCompetencyOut,
     TaskOut, TechnologyOut, OccupationSourceMappingOut, OccupationalContextOut,
 )
+
+
+class RequestScopedRetrieval:
+    """Memoize read-only KB lookups only for one workflow invocation.
+
+    Unlike a process cache, this cannot retain stale KB data across requests or
+    mix user-specific profile state into shared results. ContextVar isolates
+    concurrent workflow calls even when they share the same compiled graph.
+    """
+
+    _CACHEABLE = frozenset({
+        "get_all_skills", "get_all_careers", "list_all_careers", "get_career",
+        "get_career_skills", "get_all_career_skills", "get_occupations_for_career",
+        "get_occupation_competencies", "get_skill_evidence", "get_occupational_context",
+    })
+
+    def __init__(self, retrieval):
+        self._retrieval = retrieval
+        self._cache: ContextVar[dict | None] = ContextVar(
+            f"retrieval_cache_{id(self)}", default=None,
+        )
+
+    @contextmanager
+    def request_scope(self):
+        token = self._cache.set({})
+        try:
+            yield
+        finally:
+            self._cache.reset(token)
+
+    def __getattr__(self, name):
+        operation = getattr(self._retrieval, name)
+        if name not in self._CACHEABLE or not callable(operation):
+            return operation
+
+        def cached(*args, **kwargs):
+            cache = self._cache.get()
+            if cache is None:
+                return operation(*args, **kwargs)
+            key = (name, args, tuple(sorted(kwargs.items())))
+            if key not in cache:
+                cache[key] = operation(*args, **kwargs)
+            return cache[key]
+
+        return cached
 
 
 def _provenance_out(row: dict) -> ProvenanceOut | None:
@@ -62,15 +110,27 @@ def get_career(career_id: str) -> CareerOut | None:
 def get_career_skills(career_id: str) -> list[CareerSkillOut]:
     with engine.connect() as conn:
         rows = career_repo.fetch_career_skills(conn, career_id)
-    return [
-        CareerSkillOut(
-            relationship_id=r["relationship_id"],
-            skill=SkillOut(skill_id=r["skill_id"], canonical_name=r["canonical_name"],
-                            skill_group_id=r["skill_group_id"], status=r["status"]),
-            evidence_class=r["evidence_class"], confidence=r["confidence"],
-            mapping_method=r["mapping_method"], evidence_source_text=r["evidence_source_text"],
-        ) for r in rows
-    ]
+    return [_career_skill_out(r) for r in rows]
+
+
+def _career_skill_out(r: dict) -> CareerSkillOut:
+    return CareerSkillOut(
+        relationship_id=r["relationship_id"],
+        skill=SkillOut(skill_id=r["skill_id"], canonical_name=r["canonical_name"],
+                       skill_group_id=r["skill_group_id"], status=r["status"]),
+        evidence_class=r["evidence_class"], confidence=r["confidence"],
+        mapping_method=r["mapping_method"], evidence_source_text=r["evidence_source_text"],
+    )
+
+
+def get_all_career_skills() -> dict[str, list[CareerSkillOut]]:
+    """Fetch all career requirements with one query for deterministic scoring."""
+    with engine.connect() as conn:
+        rows_by_career = career_repo.fetch_all_career_skills(conn)
+    return {
+        career_id: [_career_skill_out(row) for row in rows]
+        for career_id, rows in rows_by_career.items()
+    }
 
 
 def get_occupations_for_career(career_id: str) -> list[CareerOccupationOut]:

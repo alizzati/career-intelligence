@@ -340,6 +340,12 @@ class SnapshotRetrieval:
             for row in self._views.get("career_skills", {}).get(career_id, [])
         ]
 
+    def get_all_career_skills(self) -> dict[str, list[CareerSkillOut]]:
+        return {
+            career_id: [CareerSkillOut(**row) for row in rows]
+            for career_id, rows in self._views.get("career_skills", {}).items()
+        }
+
     def get_skill_evidence(self, skill_id: str) -> list[EvidenceItem]:
         return [
             EvidenceItem(**row)

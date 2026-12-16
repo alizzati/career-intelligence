@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+import re
 
 from app.agents.llm_client import LLMClient
 from app.services import retrieval_service as rs
@@ -58,7 +59,8 @@ class CareerRecommendationAgent:
         self.weights = weights if weights is not None else load_scoring_weights()
         self.retrieval = retrieval if retrieval is not None else rs
 
-    def _build_reasoning(self, scratch: _CareerScratch) -> tuple[str, str]:
+    def _build_reasoning(self, scratch: _CareerScratch, known_skill_names: list[str],
+                         career_names: list[str]) -> tuple[str, str]:
         matched_names = [scratch.skill_lookup[sid][0] for sid in scratch.fit.matched_linked_skill_ids]
         claimed_names = [scratch.skill_lookup[sid][0] for sid in scratch.fit.matched_claimed_only_skill_ids]
         missing_names = [scratch.skill_lookup[sid][0] for sid in scratch.fit.missing_skill_ids]
@@ -90,11 +92,44 @@ class CareerRecommendationAgent:
             reasoning_text = response.get("reasoning") if isinstance(response, dict) else None
             if not reasoning_text or not isinstance(reasoning_text, str):
                 return fallback, "fallback-template"
+            if not self._reasoning_is_grounded(
+                reasoning_text, scratch, matched_names, claimed_names, missing_names,
+                known_skill_names, career_names,
+            ):
+                return fallback, "fallback-template"
             return reasoning_text, "llm"
         except Exception:
             # Any LLM failure (network, parsing, provider error) degrades
             # to the deterministic template -- never blocks or corrupts output.
             return fallback, "fallback-template"
+
+    def _reasoning_is_grounded(self, text: str, scratch: _CareerScratch,
+                               matched: list[str], claimed: list[str],
+                               missing: list[str], known_skill_names: list[str],
+                               career_names: list[str]) -> bool:
+        """Reject canonical career/skill references outside the computed result."""
+        normalized = text.casefold()
+        allowed_skills = {name.casefold() for name in (*matched, *claimed, *missing)}
+        for name in known_skill_names:
+            if self._contains_phrase(normalized, name.casefold()) and name.casefold() not in allowed_skills:
+                return False
+        for name in career_names:
+            if self._contains_phrase(normalized, name.casefold()) and name != scratch.canonical_name:
+                return False
+        allowed_numbers = {
+            str(round(scratch.fit.fit_score * 100)),
+            f"{scratch.fit.fit_score:.3f}", str(round(scratch.fit.fit_score, 3)),
+        }
+        if any(value.rstrip("%") not in allowed_numbers
+               for value in re.findall(r"(?<![A-Za-z])\d+(?:\.\d+)?%?", text)):
+            return False
+        return True
+
+    @staticmethod
+    def _contains_phrase(text: str, phrase: str) -> bool:
+        return bool(phrase and re.search(
+            rf"(?<![\w]){re.escape(phrase)}(?![\w])", text, flags=re.IGNORECASE,
+        ))
 
     def run(self, user_id: int) -> list[CareerRecommendationOut]:
         full_profile = us.get_user_full_profile(user_id)
@@ -118,8 +153,29 @@ class CareerRecommendationAgent:
         all_careers = self.retrieval.get_all_careers()
 
         scratches: list[_CareerScratch] = []
+        career_names = [career.canonical_name for career in all_careers]
+        bulk_loader = getattr(self.retrieval, "get_all_career_skills", None)
+        skills_by_career = bulk_loader() if callable(bulk_loader) else None
+        if skills_by_career is not None and any(
+            career.career_id not in skills_by_career for career in all_careers
+        ):
+            skills_by_career = None
+        if skills_by_career is not None:
+            known_skill_names = list(dict.fromkeys(
+                skill.skill.canonical_name
+                for skills in skills_by_career.values() for skill in skills
+            ))
+        else:
+            known_skill_names = list(dict.fromkeys(
+                skill.skill.canonical_name
+                for career in all_careers
+                for skill in self.retrieval.get_career_skills(career.career_id)
+            ))
         for career in all_careers:
-            career_skills = self.retrieval.get_career_skills(career.career_id)
+            career_skills = (
+                skills_by_career.get(career.career_id, []) if skills_by_career is not None
+                else self.retrieval.get_career_skills(career.career_id)
+            )
             required_inputs = [
                 RequiredSkillInput(
                     skill_id=cs.skill.skill_id, evidence_class=cs.evidence_class, kb_confidence=cs.confidence,
@@ -134,8 +190,24 @@ class CareerRecommendationAgent:
             ))
 
         results: list[CareerRecommendationOut] = []
+        explanation_ids = {
+            item.career_id for item in sorted(
+                scratches, key=lambda item: (-item.fit.fit_score, item.career_id),
+            )[:3]
+        }
         for scratch in scratches:
-            reasoning_text, reasoning_source = self._build_reasoning(scratch)
+            if scratch.career_id in explanation_ids:
+                reasoning_text, reasoning_source = self._build_reasoning(
+                    scratch, known_skill_names, career_names,
+                )
+            else:
+                reasoning_text = _fallback_reasoning(
+                    scratch.canonical_name, scratch.fit.fit_score,
+                    len(scratch.fit.matched_linked_skill_ids),
+                    len(scratch.fit.matched_claimed_only_skill_ids),
+                    len(scratch.fit.missing_skill_ids),
+                )
+                reasoning_source = "fallback-template"
 
             matched = [
                 SkillRefOut(skill_id=sid, canonical_name=scratch.skill_lookup[sid][0],

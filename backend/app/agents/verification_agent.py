@@ -842,10 +842,18 @@ class VerificationAgent:
             raise ValueError(f"user_id={gap.user_id} does not exist")
         careers = self.retrieval.get_all_careers()
         careers_by_id = {career.career_id: career for career in careers}
-        skills_by_career = {
-            career.career_id: self.retrieval.get_career_skills(career.career_id)
-            for career in careers
-        }
+        bulk_loader = getattr(self.retrieval, "get_all_career_skills", None)
+        skills_by_career = bulk_loader() if callable(bulk_loader) else None
+        # Keep compatibility with retrieval fakes/adapters that expose the new
+        # bulk method but do not populate it. Canonical production careers all
+        # have requirement rows; missing keys indicate an incomplete adapter.
+        if skills_by_career is None or any(
+            career.career_id not in skills_by_career for career in careers
+        ):
+            skills_by_career = {
+                career.career_id: self.retrieval.get_career_skills(career.career_id)
+                for career in careers
+            }
 
         checks: list[VerificationCheck] = []
         self._verify_recommendations(
