@@ -1,0 +1,454 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-39251c71a3971d9e",
+  "completion_timestamp_utc": "2026-12-18T03:17:05.412055Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 13503.094299987424,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "16c9182714522005111e559875c4ea59cdc2d86152475b1f4f94f424615affb8",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868",
+  "input_cv_fingerprint": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "be292ca236858d7231a6cbcb4a7b114ecea33c0c17ecb89cd3c9bb7f011405c8"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-39251c71a3971d9e",
+      "configuration_id": "B0",
+      "duration_ms": 9641.91,
+      "failure_type": null,
+      "logical_call_id": "1b921e3280414a478e7695d66d928302",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "01d4fcdf1588e670c414ff5188d349a5ce3dc107815c40485e0381530bdef34e"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-39251c71a3971d9e",
+      "configuration_id": "B0",
+      "duration_ms": 3840.16,
+      "failure_type": null,
+      "logical_call_id": "4ec70a1793ff4a229902459e6a8c1231",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "0d117214e08f5fea3656ac3f3515eac610ca16224ed85d9ce432f24feafc2502"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "be292ca236858d7231a6cbcb4a7b114ecea33c0c17ecb89cd3c9bb7f011405c8",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "242",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C01",
+        "C02",
+        "C10",
+        "C05",
+        "C08",
+        "C04",
+        "C09",
+        "C06",
+        "C07"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has extensive academic and practical experience in both frontend and backend web development technologies, including PHP, CodeIgniter, JavaScript, HTML, CSS, SQL, MySQL, and PostgreSQL, aligning very closely with Full-Stack Software Engineering."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate has demonstrated backend capabilities through database management using MySQL and PostgreSQL, API testing with Postman, and working with server-side languages like PHP and frameworks like CodeIgniter."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate's experience includes UI improvements, responsiveness, and working directly with frontend technologies such as JavaScript, HTML, and CSS."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has practical experience performing functional testing, identifying bugs, and improving application quality during their role as an Information Technology Assistant."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The profile highlights relational database integration, management of structured data using MySQL and PostgreSQL, and cloud certifications such as Oracle Cloud Infrastructure Foundation Associate."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has experience using Git and GitHub for version control and has earned cloud certifications (Oracle Cloud Infrastructure Foundation Associate), which are foundational for DevOps roles."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has experience collecting, processing, and analyzing research data, developing dashboard visualisations, and working with SQL databases."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate implemented multi-role user access management and secure structured database registration systems, touching upon aspects of system security and access control."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "While the candidate has research assistant experience involving data processing and analysis, there is limited evidence of advanced machine learning or statistical modelling."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate has general programming and software development experience, but lacks specific mention of machine learning frameworks, algorithms, or model deployment."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Software System Analysis",
+          "CodeIgniter",
+          "Technical Support",
+          "SQL",
+          "MySQL",
+          "phpMyAdmin",
+          "API testing using Postman",
+          "Google Workspace",
+          "Microsoft Office",
+          "PHP",
+          "CodeIgniter 4",
+          "PostgreSQL",
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Git",
+          "GitHub"
+        ],
+        "career_id": "C03",
+        "career_name": "Full-Stack Software Engineer",
+        "evidence_or_explanation": "The candidate possesses a strong foundation in both frontend (HTML, CSS, JavaScript) and backend (PHP, CodeIgniter, SQL, PostgreSQL, MySQL) technologies demonstrated through web development internships and IT assistant roles. However, to fully satisfy modern Full-Stack Software Engineer requirements, exposure to component-based frontend frameworks (like React or Vue), non-PHP backend runtimes, and formal CI/CD pipelines would be beneficial.",
+        "expected_skills": [
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Git",
+          "GitHub",
+          "SQL",
+          "PHP",
+          "PostgreSQL",
+          "MySQL",
+          "API testing using Postman",
+          "Modern Frontend Framework (e.g., React or Vue)",
+          "Advanced Backend Framework (e.g., Node.js or Spring Boot)",
+          "System Architecture Design",
+          "CI/CD Pipelines"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Git",
+          "GitHub",
+          "SQL",
+          "PHP",
+          "PostgreSQL",
+          "MySQL",
+          "API testing using Postman"
+        ],
+        "missing_or_insufficient_skills": [
+          "Modern Frontend Framework (e.g., React or Vue)",
+          "Advanced Backend Framework (e.g., Node.js or Spring Boot)",
+          "System Architecture Design",
+          "CI/CD Pipelines"
+        ],
+        "unmatched_user_claims": [
+          "Google Workspace",
+          "Microsoft Office",
+          "Technical Support",
+          "phpMyAdmin"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "be292ca236858d7231a6cbcb4a7b114ecea33c0c17ecb89cd3c9bb7f011405c8"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has extensive academic and practical experience in both frontend and backend web development technologies, including PHP, CodeIgniter, JavaScript, HTML, CSS, SQL, MySQL, and PostgreSQL, aligning very closely with Full-Stack Software Engineering."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate has demonstrated backend capabilities through database management using MySQL and PostgreSQL, API testing with Postman, and working with server-side languages like PHP and frameworks like CodeIgniter."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate's experience includes UI improvements, responsiveness, and working directly with frontend technologies such as JavaScript, HTML, and CSS."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has practical experience performing functional testing, identifying bugs, and improving application quality during their role as an Information Technology Assistant."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The profile highlights relational database integration, management of structured data using MySQL and PostgreSQL, and cloud certifications such as Oracle Cloud Infrastructure Foundation Associate."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has experience using Git and GitHub for version control and has earned cloud certifications (Oracle Cloud Infrastructure Foundation Associate), which are foundational for DevOps roles."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has experience collecting, processing, and analyzing research data, developing dashboard visualisations, and working with SQL databases."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate implemented multi-role user access management and secure structured database registration systems, touching upon aspects of system security and access control."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "While the candidate has research assistant experience involving data processing and analysis, there is limited evidence of advanced machine learning or statistical modelling."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate has general programming and software development experience, but lacks specific mention of machine learning frameworks, algorithms, or model deployment."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 242,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-02\\run_records\\cv-39251c71a3971d9e\\ablation-new-12cv-20261218-02\\B0.json",
+  "redacted_cv_sha256": "be292ca236858d7231a6cbcb4a7b114ecea33c0c17ecb89cd3c9bb7f011405c8",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-02",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "5ed3fe39c2bd246b36151d68f08ca4e397a94b5bc74f64c0b42f79e40393dbda",
+  "start_timestamp_utc": "2026-12-18T03:16:51.908968Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

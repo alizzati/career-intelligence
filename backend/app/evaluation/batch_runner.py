@@ -1808,6 +1808,24 @@ def main(argv: list[str] | None = None) -> int:
             "instead of requiring all 43 candidates."
         ),
     )
+    parser.add_argument(
+        "--subset-crosswalk",
+        type=Path,
+        default=None,
+        help=(
+            "Subset crosswalk CSV for --subset-manifest; defaults to the frozen "
+            "12-CV ablation crosswalk."
+        ),
+    )
+    parser.add_argument(
+        "--subset-manifest-file",
+        type=Path,
+        default=None,
+        help=(
+            "Subset provenance manifest JSON for --subset-manifest; defaults to "
+            "the frozen 12-CV ablation manifest."
+        ),
+    )
     parser.add_argument("--dry-run", action="store_true", help="Validate and print the plan without LLM or database operations.")
     parser.add_argument("--execute", action="store_true", help="Run real inference; default mode is dry-run.")
     parser.add_argument("--approve-live-llm", action="store_true")
@@ -1822,7 +1840,9 @@ def main(argv: list[str] | None = None) -> int:
     assert_frozen_revision_limit(args.max_revisions)
 
     try:
-        crosswalk = DEFAULT_SUBSET_CROSSWALK if args.subset_manifest else args.crosswalk
+        subset_crosswalk = args.subset_crosswalk or DEFAULT_SUBSET_CROSSWALK
+        subset_manifest_file = args.subset_manifest_file or DEFAULT_SUBSET_MANIFEST
+        crosswalk = subset_crosswalk if args.subset_manifest else args.crosswalk
         if args.subset_manifest:
             candidates = load_candidate_manifest(
                 crosswalk,
@@ -1848,7 +1868,7 @@ def main(argv: list[str] | None = None) -> int:
                     manifest_source=str(crosswalk),
                     workbook_path=args.workbook,
                     subset_manifest_path=(
-                        DEFAULT_SUBSET_MANIFEST if args.subset_manifest else None
+                        subset_manifest_file if args.subset_manifest else None
                     ),
                 ),
                 ensure_ascii=False,
@@ -1868,7 +1888,7 @@ def main(argv: list[str] | None = None) -> int:
             # Refuse before constructing a model client if the researcher's
             # workbook changed after the subset manifest was approved.
             validate_ground_truth_provenance(
-                build_ground_truth_provenance(args.workbook, DEFAULT_SUBSET_MANIFEST)
+                build_ground_truth_provenance(args.workbook, subset_manifest_file)
             )
 
         needs_database = any(configuration != "B0" for configuration in configurations)
@@ -1917,7 +1937,7 @@ def main(argv: list[str] | None = None) -> int:
             reference_source=str(crosswalk),
             ground_truth_workbook=args.workbook if args.subset_manifest else None,
             subset_manifest_path=(
-                DEFAULT_SUBSET_MANIFEST if args.subset_manifest else None
+                subset_manifest_file if args.subset_manifest else None
             ),
         )
         report = batch.run()

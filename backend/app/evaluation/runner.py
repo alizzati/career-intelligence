@@ -42,6 +42,7 @@ from app.evaluation.experiment_store import (
 )
 from app.evaluation.schemas import ConfigId
 from app.inspection.recorder import clean_str, sha256_text, to_jsonable
+from app.services import retrieval_service as rs
 from app.services.analysis_log_service import _model_metadata, _prompt_identifiers
 from app.services.pii_redaction_service import redact_pii
 from app.workflows.career_workflow import CareerWorkflow
@@ -754,10 +755,14 @@ class ExperimentRunner:
 
     @staticmethod
     def _attach_snapshot(workflow: Any, snapshot: OkbSnapshot) -> None:
-        """Attach the same snapshot reference to an injected workflow/agents."""
+        """Attach one request-scoped snapshot retrieval interface to workflow/agents."""
         if not snapshot.views or snapshot.views.get("schema") != "okb_snapshot_views/1.0":
             return
-        retrieval = snapshot.retrieval()
+        # CareerWorkflow wraps its retrieval source in RequestScopedRetrieval and
+        # calls request_scope() around graph execution. Attach a compatible wrapper
+        # over the immutable snapshot (never the raw snapshot object) so both the
+        # workflow and injected agents share snapshot-backed, request-scoped reads.
+        retrieval = rs.RequestScopedRetrieval(snapshot.retrieval())
         try:
             workflow.okb_snapshot = snapshot
             workflow.retrieval = retrieval

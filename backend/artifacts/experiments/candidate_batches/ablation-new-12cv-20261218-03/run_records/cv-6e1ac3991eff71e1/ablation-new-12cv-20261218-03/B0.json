@@ -1,0 +1,431 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-6e1ac3991eff71e1",
+  "completion_timestamp_utc": "2026-12-18T03:57:47.647829Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 9396.358700003475,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "fb48e146d6597649a3708a4f72b382dde4a08d7958734ec0a5758224930a3de8",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+  "input_cv_fingerprint": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "79aaabc3f97bd801b856f3dc460717eab0964f105732a0a46d2d7cb8b1c5892e"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-6e1ac3991eff71e1",
+      "configuration_id": "B0",
+      "duration_ms": 1854.69,
+      "failure_type": null,
+      "logical_call_id": "06bbc8188b014ee19dcb3b8d9679ae5c",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-03",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "b3c24ef7eb93f41a362db9e48271532f9cd91521f582531db2c5a16a61d20dae"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-6e1ac3991eff71e1",
+      "configuration_id": "B0",
+      "duration_ms": 7524.19,
+      "failure_type": null,
+      "logical_call_id": "49eb38e4458e4d4f9972f62959d4c7fc",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 1,
+      "run_id": "ablation-new-12cv-20261218-03",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "46d5b3f39c38bbb9561da896b40ca2830d14de0dd38f2813b2b5e21dddfd464b"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "79aaabc3f97bd801b856f3dc460717eab0964f105732a0a46d2d7cb8b1c5892e",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "255",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C02",
+        "C01",
+        "C04",
+        "C05",
+        "C07",
+        "C06",
+        "C08",
+        "C10",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate explicitly lists Full-Stack Web Development as an area of expertise and summary focus, aligning directly with this role."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate has expertise in Front-End development and web technologies such as WordPress and portfolio creation."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "As a student in Information Technology Education with Full-Stack interests, the candidate has a foundational overlap with backend concepts, though front-end and project management are more prominent."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate possesses skills in Market Research which transfer to analytical tasks, though data analysis is not their primary stated focus."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The profile includes cloud exposure via AWS certifications, providing a minor bridge toward data engineering or cloud infrastructure."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate holds certifications related to AI Agents and Gen AI on AWS, showing an adjacent interest in machine learning concepts."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "While the candidate has certifications in AI and cloud, there is no direct evidence of statistical modeling or data science coursework."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate has a certification in AWS basics, but lacks specific DevOps toolchain experience mentioned in the profile."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Web development background provides basic exposure to testing, but QA is not a highlighted skill or career goal in the profile."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "There is no mention of cybersecurity training, coursework, or related skills in the provided profile."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Client Relations",
+          "Market Research",
+          "Business Strategy",
+          "Front-End",
+          "Full-Stack Web Development",
+          "Project Management"
+        ],
+        "career_id": "C03",
+        "career_name": "Full-Stack Software Engineer",
+        "evidence_or_explanation": "The candidate explicitly lists Full-Stack Web Development and Front-End skills. However, to fully meet the expectations of a Full-Stack Software Engineer, specific technical competencies such as backend languages, databases, version control, and API development are expected but not explicitly detailed in the profile.",
+        "expected_skills": [
+          "HTML/CSS",
+          "JavaScript",
+          "Frontend Frameworks",
+          "Backend Languages",
+          "Databases",
+          "Version Control",
+          "API Development"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "Full-Stack Web Development",
+          "Front-End"
+        ],
+        "missing_or_insufficient_skills": [
+          "HTML/CSS",
+          "JavaScript",
+          "Frontend Frameworks",
+          "Backend Languages",
+          "Databases",
+          "Version Control",
+          "API Development"
+        ],
+        "unmatched_user_claims": [
+          "Client Relations",
+          "Market Research",
+          "Business Strategy",
+          "Project Management"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "79aaabc3f97bd801b856f3dc460717eab0964f105732a0a46d2d7cb8b1c5892e"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate explicitly lists Full-Stack Web Development as an area of expertise and summary focus, aligning directly with this role."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate has expertise in Front-End development and web technologies such as WordPress and portfolio creation."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "As a student in Information Technology Education with Full-Stack interests, the candidate has a foundational overlap with backend concepts, though front-end and project management are more prominent."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate possesses skills in Market Research which transfer to analytical tasks, though data analysis is not their primary stated focus."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The profile includes cloud exposure via AWS certifications, providing a minor bridge toward data engineering or cloud infrastructure."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate holds certifications related to AI Agents and Gen AI on AWS, showing an adjacent interest in machine learning concepts."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "While the candidate has certifications in AI and cloud, there is no direct evidence of statistical modeling or data science coursework."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate has a certification in AWS basics, but lacks specific DevOps toolchain experience mentioned in the profile."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Web development background provides basic exposure to testing, but QA is not a highlighted skill or career goal in the profile."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "There is no mention of cybersecurity training, coursework, or related skills in the provided profile."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 255,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-6e1ac3991eff71e1\\ablation-new-12cv-20261218-03\\B0.json",
+  "redacted_cv_sha256": "79aaabc3f97bd801b856f3dc460717eab0964f105732a0a46d2d7cb8b1c5892e",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-03",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "79ec17c5f7582c06871e2c146c011e60aa4f60c565dd8e3be20af6fb1e9ec521",
+  "start_timestamp_utc": "2026-12-18T03:57:38.251480Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

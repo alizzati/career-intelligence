@@ -1,0 +1,426 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-c895d33ee50fe0ba",
+  "completion_timestamp_utc": "2026-12-18T03:23:39.326969Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 22750.60990001657,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "5b0d1e4dbdafb9177693559052aba311eb54e743dded8a6902dd7f9c24fd4b0b",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049",
+  "input_cv_fingerprint": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "6caff5fc4b0fd441625e27194a6ce5b700e1bf110f8441b1c69a3302877ecfc0"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-c895d33ee50fe0ba",
+      "configuration_id": "B0",
+      "duration_ms": 16439.27,
+      "failure_type": null,
+      "logical_call_id": "cc7a507a4f9e4aa7998910da852a3cf7",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "1984b26304f1afe37398b5b912f0b1e722e6ef7ba691359a69f359bb4cde4b7a"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-c895d33ee50fe0ba",
+      "configuration_id": "B0",
+      "duration_ms": 6300.01,
+      "failure_type": null,
+      "logical_call_id": "7930ee6e45ef4cd294bc80d3dd8225ad",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "cffe7db78fb3f5e650898827df849a5ce554cee3a2c96ec5fc96202f4926376c"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "6caff5fc4b0fd441625e27194a6ce5b700e1bf110f8441b1c69a3302877ecfc0",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "247",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C01",
+        "C02",
+        "C07",
+        "C05",
+        "C08",
+        "C10",
+        "C04",
+        "C06",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has extensive hands-on experience working as a FullStack Developer at PT PLN (Persero) and PT Cahaya Duta Persada, building end-to-end applications using Laravel, MySQL, and mobile components, which directly aligns with Full-Stack Software Engineer."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate has strong backend experience demonstrated through building backend systems with Laravel and MySQL, implementing role-based access control, attendance location validation, and database backups."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate possesses skills in UI/UX design, CSS Flexbox, CSS Variables, and HTML, alongside experience developing hybrid Android applications with WebView and mentoring students in front-end technologies."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has demonstrated capability in Python and integrated RTSP CCTV using Python, which provides a foundational base for Machine Learning Engineering roles."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate has hands-on experience with MySQL database management, scheduled database backups, data management, and system integration during their internship and developer roles at PT PLN."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has production hosting deployment experience, ongoing system maintenance, and manages database backups as part of deploying and running HSSE Patrol live."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has performed pre-release feature testing, debugging, code reviewing as an assistant lecturer, and software testing across multiple development projects."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate has experience with data management, information retrieval, monitoring, reporting, and database integration within the Energy Transaction Division at PT PLN."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate has a Computer Science background and Python experience, allowing for a transition into data science, though formal data science projects are not explicitly highlighted in the CV."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate implemented security-related features such as role-based access control and GPS tracking with fake GPS detection, offering tangential exposure to security engineering concepts."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "REST APIs",
+          "CSS Flexbox",
+          "CSS Variables"
+        ],
+        "career_id": "C03",
+        "career_name": "Full-Stack Software Engineer",
+        "evidence_or_explanation": "The candidate demonstrates strong practical full-stack experience with Laravel, MySQL, and mobile technologies in their roles. However, to fully match standard industry expectations for a Full-Stack Software Engineer, additional proficiency in modern frontend frameworks like React and ecosystem languages like JavaScript or TypeScript is typically expected.",
+        "expected_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "Laravel",
+          "MySQL",
+          "Git",
+          "REST APIs",
+          "HTML",
+          "CSS"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "REST APIs"
+        ],
+        "missing_or_insufficient_skills": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Node.js",
+          "Git"
+        ],
+        "unmatched_user_claims": [
+          "CSS Flexbox",
+          "CSS Variables"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "6caff5fc4b0fd441625e27194a6ce5b700e1bf110f8441b1c69a3302877ecfc0"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has extensive hands-on experience working as a FullStack Developer at PT PLN (Persero) and PT Cahaya Duta Persada, building end-to-end applications using Laravel, MySQL, and mobile components, which directly aligns with Full-Stack Software Engineer."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate has strong backend experience demonstrated through building backend systems with Laravel and MySQL, implementing role-based access control, attendance location validation, and database backups."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate possesses skills in UI/UX design, CSS Flexbox, CSS Variables, and HTML, alongside experience developing hybrid Android applications with WebView and mentoring students in front-end technologies."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has demonstrated capability in Python and integrated RTSP CCTV using Python, which provides a foundational base for Machine Learning Engineering roles."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate has hands-on experience with MySQL database management, scheduled database backups, data management, and system integration during their internship and developer roles at PT PLN."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has production hosting deployment experience, ongoing system maintenance, and manages database backups as part of deploying and running HSSE Patrol live."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has performed pre-release feature testing, debugging, code reviewing as an assistant lecturer, and software testing across multiple development projects."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate has experience with data management, information retrieval, monitoring, reporting, and database integration within the Energy Transaction Division at PT PLN."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate has a Computer Science background and Python experience, allowing for a transition into data science, though formal data science projects are not explicitly highlighted in the CV."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate implemented security-related features such as role-based access control and GPS tracking with fake GPS detection, offering tangential exposure to security engineering concepts."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 247,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-02\\run_records\\cv-c895d33ee50fe0ba\\ablation-new-12cv-20261218-02\\B0.json",
+  "redacted_cv_sha256": "6caff5fc4b0fd441625e27194a6ce5b700e1bf110f8441b1c69a3302877ecfc0",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-02",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "134034fcd4adba9862df2b1f8ff2ddbf7681648046b4979dc841a34541ae71ce",
+  "start_timestamp_utc": "2026-12-18T03:23:16.576375Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

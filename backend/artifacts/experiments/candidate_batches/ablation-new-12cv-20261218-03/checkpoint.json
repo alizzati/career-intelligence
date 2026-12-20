@@ -1,0 +1,32 @@
+{
+  "case_count": 12,
+  "completed_candidates": [
+    "Profile (27)",
+    "Profile (28)",
+    "Profile (29)",
+    "Profile (30)",
+    "Profile (31)",
+    "Profile (32)",
+    "Profile (33)",
+    "Profile (34)",
+    "Profile (35)",
+    "Profile (36)",
+    "Profile (37)",
+    "Profile (38)"
+  ],
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "ground_truth_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+  "manifest_sha256": "019422db4d5830f6308d17d2669dd78bb7a75f5b3632abc19ee0f241965d91b4",
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "run_id": "ablation-new-12cv-20261218-03",
+  "schema_version": "candidate_batch_checkpoint/1.0",
+  "updated_at_utc": "2026-12-18T04:25:00.688223Z"
+}

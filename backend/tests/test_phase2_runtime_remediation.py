@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from contextlib import contextmanager
 from types import SimpleNamespace
 
 import pytest
@@ -38,6 +39,7 @@ from app.evaluation.schemas import (
 )
 from app.inspection.recorder import sha256_text
 from app.schemas.verification import VerificationCheck, VerificationResult
+from app.services.retrieval_service import RequestScopedRetrieval
 from app.workflows.career_workflow import CareerWorkflow
 
 
@@ -230,11 +232,11 @@ class _FakeWorkflow:
         return _state_for(self.configuration_id)
 
 
-def _runner(tmp_path, *, workflow_factory=None, okb_provider=None):
+def _runner(tmp_path, *, workflow_factory=None, okb_provider=None, llm_client=None):
     store = ExperimentStore(tmp_path / "experiments")
     runner = ExperimentRunner(
         store=store,
-        llm_client=None,
+        llm_client=llm_client,
         career_labels=None,
         workflow_factory=workflow_factory,
         okb_fingerprint_provider=okb_provider,
@@ -402,9 +404,78 @@ def test_b2_b3_f_share_one_snapshot_object_and_fingerprint(tmp_path):
     for configuration_id in ("B2", "B3", "F"):
         workflow = workflows[configuration_id]
         assert workflow.okb_snapshot is snapshot
-        assert isinstance(workflow.retrieval, SnapshotRetrieval)
+        assert isinstance(workflow.retrieval, RequestScopedRetrieval)
+        assert isinstance(workflow.retrieval._retrieval, SnapshotRetrieval)
         assert workflow.retrieval.get_all_careers() == snapshot.retrieval().get_all_careers()
         assert len(store.list_run_records("case-shared", "run-shared")) == 4
+
+
+@pytest.mark.parametrize("configuration_id", ["B3", "F"])
+def test_raw_snapshot_attachment_reproduces_request_scope_failure(configuration_id):
+    """Without the wrapper, B3/F fail at workflow startup with AttributeError."""
+    snapshot = _snapshot()
+    workflow = CareerWorkflow(
+        configuration_id=configuration_id,
+        llm_client=None if configuration_id == "B3" else _FakeLLM({}),
+        okb_snapshot=snapshot,
+    )
+    raw_snapshot = snapshot.retrieval()
+    assert not hasattr(raw_snapshot, "request_scope")
+    # This is the legacy _attach_snapshot assignment that caused the defect.
+    workflow.retrieval = raw_snapshot
+    result = workflow.run(
+        user_id=1, redacted_profile_text="[REDACTED] Python project work",
+    )
+    assert result["stage"] == "workflow"
+    assert result["final_status"] == "ERROR"
+    assert result["errors"][0]["error_type"] == "AttributeError"
+    assert "request_scope" in result["errors"][0]["message"]
+
+
+@pytest.mark.parametrize("configuration_id", ["B3", "F"])
+def test_default_factory_attaches_request_scoped_snapshot_and_runs(
+    tmp_path, configuration_id
+):
+    snapshot = _snapshot()
+    runner, _ = _runner(tmp_path, llm_client=_FakeLLM({}))
+    workflow = runner._factory(configuration_id, snapshot)
+    assert isinstance(workflow, CareerWorkflow)
+    assert workflow.okb_snapshot is snapshot
+    assert isinstance(workflow.retrieval, RequestScopedRetrieval)
+    assert isinstance(workflow.retrieval._retrieval, SnapshotRetrieval)
+    assert workflow.retrieval.get_all_careers() == snapshot.retrieval().get_all_careers()
+    for attribute in (
+        "baseline_agent", "profile_agent", "deterministic_profile_agent",
+        "career_recommendation_agent", "skill_gap_agent",
+        "learning_roadmap_agent", "verification_agent",
+    ):
+        agent = getattr(workflow, attribute, None)
+        if agent is not None:
+            assert agent.retrieval is workflow.retrieval
+    with workflow.retrieval.request_scope():
+        first = workflow.retrieval.get_all_careers()
+        assert workflow.retrieval.get_all_careers() is first
+
+    scope_entries = []
+    original_scope = workflow.retrieval.request_scope
+
+    @contextmanager
+    def tracked_scope():
+        scope_entries.append(True)
+        with original_scope():
+            yield
+
+    workflow.retrieval.request_scope = tracked_scope
+    result = workflow.run(
+        user_id=1, redacted_profile_text="[REDACTED] Python project work",
+    )
+    assert scope_entries == [True]
+    assert result["stage"] != "workflow"
+    assert not any(
+        error.get("error_type") == "AttributeError"
+        and "request_scope" in error.get("message", "")
+        for error in result.get("errors", [])
+    )
 
 
 def test_snapshot_retrieval_is_the_only_context_for_b2_llm_decision():

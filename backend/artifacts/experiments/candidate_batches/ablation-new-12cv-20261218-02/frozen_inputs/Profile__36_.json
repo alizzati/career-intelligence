@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nContact\nwww.linkedin.com/in/yudha-rizqia-\ngrafer (LinkedIn)\nTop Skills\nCodeIgniter\nPengembangan Web\nPHP\nLanguages\nIndonesian (Native or Bilingual)\nEnglish (Limited Working)\nCertifications\nCCNA: Enterprise Networking,\nSecurity, and Automation\nGetting Started with Deep Learning\nScheme of Web Developer\nScheme of Data Scientist\nCCNA: Switching, Routing, and\nWireless Essentials\nYudha Rizqia Grafer\nFull stack Developer | Machine Learning Enthusiast | AI &\nAutomation Enthusiast\nTegal, Central Java, Indonesia\nSummary\nHi, I'm Yudha Rizqia, a Full Stack Developer and AI Enthusiast with\na background in Informatics Engineering. I specialize in building\nscalable web applications, backend systems, and AI-powered\nsolutions, with a passion for creating reliable technology that delivers\nreal-world impact.\nExperience\nPT Nusantara Bina Artha\nWeb Application Developer\nJune 2026 - Present (7 months)\nTegal, Central Java, Indonesia\nDinas Komunikasi dan Informatika\nFull Stack Developer & ML Ops\nAugust 2025 - October 2025 (3 months)\nWonosobo, Central Java, Indonesia\n• Developed and maintained internal web applications across front-end and\nback-end systems. \n• Built and integrated APIs, databases, and scalable business processes. \n• Automated machine learning workflows, deployment pipelines, and model\nmonitoring. \n• Optimized system performance, reliability, and maintainability. \n• Collaborated with cross-functional teams to deliver digital solutions\nsupporting operational efficiency and digital transformation.\nBengkel Koding\n11 months\nFull Stack Developer & MLOps\nSeptember 2024 - July 2025 (11 months)\nSemarang, Central Java, Indonesia\n• Designed and developed the Visual Smart Assistant (VSA) platform across\nfront-end and back-end environments. \n \nPage 1 of 2\n\n \n \n• Engineered FastAPI-based AI services for facial recognition, identity\nverification, and emotion detection. \n• Implemented an interactive avatar-based chatbot powered by a Retrieval-\nAugmented Generation (RAG) system for Universitas Dian Nuswantoro\nknowledge retrieval. \n• Managed AI model integration, deployment, and performance monitoring to\nensure scalability and reliability.\nUndergraduate Research Assistant\nSeptember 2024 - July 2025 (11 months)\nSemarang, Central Java, Indonesia\n• Conducted literature reviews, data collection, and analysis to support\nacademic research projects. \n• Assisted in research design, experimentation, and evaluation of findings. \n• Contributed to technical documentation, reports, and research publications. \n• Collaborated with faculty researchers to deliver accurate and reliable\nresearch outcomes.\nUndergraduate Teaching Assistant\nSeptember 2024 - July 2025 (11 months)\nSemarang, Central Java, Indonesia\n• Assisted instructors in delivering programming courses and hands-on coding\nsessions. \n• Guided students in programming concepts, debugging, and problem-solving\nactivities. \n• Supported the preparation of learning materials and assessment activities. \n• Facilitated student learning through mentoring, discussions, and academic\nsupport.\nDinus Open-source Community (DOSCOM)\nProgramming Division Staff\nAugust 2024 - July 2025 (1 year)\nSemarang, Central Java, Indonesia\nEducation\nUniversitas Dian Nuswantoro\nBachelor's degree, Computer Engineering\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-18T03:28:04.227642Z",
+  "candidate_id": "Profile (36)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (36).pdf",
+  "cv_sha256": "683a250a567b068fec2c6eea4e386260bbe4a1ebbedca7b5033e9f365ca9ff1a",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "82ea97f5829d32e080db5473b34ee273920ff3e73c4ffaf91d9d55c95e9d947f",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

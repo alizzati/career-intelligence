@@ -22,6 +22,19 @@ class SkillMention(BaseModel):
     evidence_spans: list[str] = Field(default_factory=list)
 
 
+def _normalize_grounding_text(value: str) -> str:
+    """Normalize explicit text for CV grounding validation.
+
+    PDF/text extraction may wrap a hyphenated word across lines
+    (``Front-\\nEnd``); join line-wrap hyphens before whitespace collapse so
+    the extracted mention/span still matches the explicit CV text. The text
+    itself is never rewritten or stored back.
+    """
+    value = re.sub(r"[\u2010-\u2015\u2212]", "-", value)
+    value = re.sub(r"[ \t]*-[ \t]*\r?\n[ \t]*", "-", value)
+    return " ".join(value.casefold().split())
+
+
 class FrozenProfileBundle(BaseModel):
     """Configuration-independent extraction, before any OKB normalization."""
     model_config = {"extra": "forbid"}
@@ -34,13 +47,13 @@ class FrozenProfileBundle(BaseModel):
 
     @model_validator(mode="after")
     def _mentions_are_grounded_in_cv(self):
-        cv = " ".join(self.extracted_cv_text.casefold().split())
+        cv = _normalize_grounding_text(self.extracted_cv_text)
         for mention in self.skill_mentions:
-            text = " ".join(mention.text.casefold().split())
+            text = _normalize_grounding_text(mention.text)
             if not text or text not in cv:
                 raise ValueError("skill mentions must be explicit text from the extracted CV")
             for span in mention.evidence_spans:
-                normalized_span = " ".join(span.casefold().split())
+                normalized_span = _normalize_grounding_text(span)
                 if not normalized_span or normalized_span not in cv:
                     raise ValueError("evidence spans must quote text from the extracted CV")
         return self
@@ -171,6 +184,18 @@ def _normalize_skill_text(value: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def _skill_is_explicit_in_text(skill: str, text: str) -> bool:
+    """Return True when ``skill`` is an explicit token sequence in ``text``."""
+    normalized_skill = _normalize_skill_text(skill)
+    if not normalized_skill or not isinstance(text, str) or not text.strip():
+        return False
+    body = r"\s+".join(re.escape(part) for part in normalized_skill.split(" "))
+    pattern = re.compile(
+        rf"(?<![{_SKILL_TOKEN_BOUNDARY}]){body}(?![{_SKILL_TOKEN_BOUNDARY}])"
+    )
+    return bool(pattern.search(_normalize_skill_text(text)))
+
+
 def _skill_is_supported_by_mentions(
     skill: str, mentions: Iterable[SkillMention]
 ) -> bool:
@@ -182,15 +207,8 @@ def _skill_is_supported_by_mentions(
     while rejecting partial-token false matches such as ``Java`` in
     ``JavaScript``, ``SQL`` in ``MySQL``, or ``C`` in ``C++``.
     """
-    normalized_skill = _normalize_skill_text(skill)
-    if not normalized_skill:
-        return False
-    body = r"\s+".join(re.escape(part) for part in normalized_skill.split(" "))
-    pattern = re.compile(
-        rf"(?<![{_SKILL_TOKEN_BOUNDARY}]){body}(?![{_SKILL_TOKEN_BOUNDARY}])"
-    )
     return any(
-        pattern.search(_normalize_skill_text(mention.text))
+        _skill_is_explicit_in_text(skill, mention.text)
         for mention in mentions
         if isinstance(mention.text, str) and mention.text.strip()
     )
@@ -438,10 +456,13 @@ class BaselineInferenceAgent:
                     raise ValueError(
                         "B0 candidate_skills must contain non-empty skill names"
                     )
-                if not _skill_is_supported_by_mentions(skill, profile.skill_mentions):
+                if not (
+                    _skill_is_supported_by_mentions(skill, profile.skill_mentions)
+                    or _skill_is_explicit_in_text(skill, profile.extracted_cv_text)
+                ):
                     raise ValueError(
                         f"B0 candidate skill {skill!r} is not supported by an "
-                        "extracted CV mention"
+                        "extracted CV mention or explicit CV text"
                     )
         else:
             career_id = recommendations[0].career_id

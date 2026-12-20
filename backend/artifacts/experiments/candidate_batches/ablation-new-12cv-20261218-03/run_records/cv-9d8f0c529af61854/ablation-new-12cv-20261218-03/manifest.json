@@ -1,0 +1,123 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "cv-9d8f0c529af61854",
+  "completion_timestamp_utc": "2026-12-18T04:24:34.844016Z",
+  "configuration_extraction_methods": {
+    "B0": "llm_cv_profile_extraction_b0/1.0",
+    "B2": "llm_cv_profile_extraction_b2/1.0",
+    "B3": "deterministic_cv_profile/1.0",
+    "F": "profile_agent_run/1.0"
+  },
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "duration_ms": 4264.663899986772,
+  "failed_configurations": [
+    "B0",
+    "B2",
+    "F"
+  ],
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "3da45dc2176a3d043283723935e5305ca36ff057c4592ab590dcd45e339dc2dc",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "input_cv_fingerprint": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "manifest_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-9d8f0c529af61854\\ablation-new-12cv-20261218-03\\manifest.json",
+  "metadata": {
+    "cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "original_cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "partial": true,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "records": [
+    {
+      "configuration_id": "B0",
+      "error_type": "ConnectError",
+      "execution_status": "model_api_failure",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": null,
+      "okb_snapshot_id": null,
+      "persisted": true,
+      "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-9d8f0c529af61854\\ablation-new-12cv-20261218-03\\B0.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "B2",
+      "error_type": "ConnectError",
+      "execution_status": "model_api_failure",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-9d8f0c529af61854\\ablation-new-12cv-20261218-03\\B2.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "B3",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-9d8f0c529af61854\\ablation-new-12cv-20261218-03\\B3.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    },
+    {
+      "configuration_id": "F",
+      "error_type": "ConnectError",
+      "execution_status": "runtime_failure",
+      "final_verification_status": "unavailable",
+      "first_pass_verification_status": "unavailable",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-9d8f0c529af61854\\ablation-new-12cv-20261218-03\\F.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    }
+  ],
+  "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+  "run_id": "ablation-new-12cv-20261218-03",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "source_state_fingerprint": "162fd42d57d5a299b5a09e0ef89cd73f841be3aac467712b2825f26153f2695e",
+  "start_timestamp_utc": "2026-12-18T04:24:30.579234Z",
+  "successful_configurations": [
+    "B3"
+  ]
+}

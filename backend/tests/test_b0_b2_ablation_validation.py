@@ -175,6 +175,62 @@ def test_b0_rejects_partial_token_candidate_skill():
         _run_b0(profile, ["Java"])
 
 
+def test_b0_accepts_candidate_skill_explicit_in_cv_text_when_mention_omitted():
+    profile = FrozenProfileBundle(
+        extracted_cv_text="Certifications: Python",
+        skill_mentions=[_mention("m0001", "Certifications")],
+    )
+    result = _run_b0(profile, ["Python"])
+    assert result.skill_gap.candidate_skills == ["Python"]
+
+
+def test_b0_rejects_candidate_skill_not_explicit_in_cv_text_or_mentions():
+    profile = FrozenProfileBundle(
+        extracted_cv_text="Certifications: JavaScript",
+        skill_mentions=[_mention("m0001", "JavaScript")],
+    )
+    with pytest.raises(ValueError, match="not supported by an extracted CV mention"):
+        _run_b0(profile, ["Java"])
+    with pytest.raises(ValueError, match="not supported by an extracted CV mention"):
+        _run_b0(profile, ["Go"])
+
+
+def test_frozen_profile_bundle_accepts_line_wrapped_hyphenated_mentions():
+    bundle = FrozenProfileBundle(
+        extracted_cv_text=(
+            "Main areas of expertise include Front-\n"
+            "End and Full-Stack Web Development."
+        ),
+        skill_mentions=[
+            SkillMention(
+                mention_id="m0001",
+                text="Front-End",
+                evidence_spans=["Front-End and Full-Stack Web Development"],
+            )
+        ],
+    )
+    assert bundle.skill_mentions[0].text == "Front-End"
+
+
+def test_frozen_profile_bundle_still_rejects_ungrounded_mentions_and_spans():
+    with pytest.raises(Exception, match="skill mentions must be explicit"):
+        FrozenProfileBundle(
+            extracted_cv_text="Main areas include Front-\nEnd development.",
+            skill_mentions=[_mention("m0001", "Back-End")],
+        )
+    with pytest.raises(Exception, match="evidence spans must quote"):
+        FrozenProfileBundle(
+            extracted_cv_text="Main areas include Front-\nEnd development.",
+            skill_mentions=[
+                SkillMention(
+                    mention_id="m0001",
+                    text="Front-End",
+                    evidence_spans=["Back-End"],
+                )
+            ],
+        )
+
+
 # ---------------------------------------------------------------------------
 # B2 prompt / status / evidence contract
 # ---------------------------------------------------------------------------

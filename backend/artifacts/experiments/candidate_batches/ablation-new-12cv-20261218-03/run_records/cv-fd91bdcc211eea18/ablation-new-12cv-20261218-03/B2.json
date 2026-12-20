@@ -1,0 +1,488 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-fd91bdcc211eea18",
+  "completion_timestamp_utc": "2026-12-18T03:59:09.855764Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b2/1.0",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 21371.666000020923,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "7903ae804f3e9607f6abb52bbd46bfbab9f48579a64d145eb45e10a513abdbb5",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+  "input_cv_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b2/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-fd91bdcc211eea18",
+      "configuration_id": "B2",
+      "duration_ms": 13442.74,
+      "failure_type": null,
+      "logical_call_id": "06d5d225bdf9415f8e8fd7e4b6e73ea8",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-03",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "c5b7d969ed87bad128ffe0303a3ada1b5efc3edd6d1fbfd1223ac11dd53760a6"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-fd91bdcc211eea18",
+      "configuration_id": "B2",
+      "duration_ms": 7865.45,
+      "failure_type": null,
+      "logical_call_id": "46f6faa11ada4b88978aed680f2167c0",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 1,
+      "run_id": "ablation-new-12cv-20261218-03",
+      "stage": "workflow",
+      "system_prompt_sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "4d7a54844f6b625e28de47cd25a6831d76322de4b915cec3b72f8e7912f3b442"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B2",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "256",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C04",
+        "C06",
+        "C05",
+        "C03",
+        "C02",
+        "C01",
+        "C10",
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": {
+      "career_id": "C04",
+      "required_skill_status": {
+        "S003": "missing",
+        "S014": "missing",
+        "S015": "matched_evidenced",
+        "S018": "missing",
+        "S021": "missing",
+        "S026": "matched_evidenced",
+        "S032": "matched_evidenced",
+        "S035": "missing",
+        "S080": "missing"
+      },
+      "unmatched_user_claim_keys": [
+        "mention_id:m0001",
+        "mention_id:m0004",
+        "mention_id:m0005"
+      ]
+    },
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "original_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+        "version": "sha256:178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B2",
+      "recommendations": [
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has direct experience in data cleaning, data analysis, and spreadsheet tools, alongside formal training in data analytics and a data internship at the Directorate General of Taxes."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The profile demonstrates foundational knowledge in data analysis, data preparation, and exposure to generative AI and analytics through RevoU and academic coursework."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "Experience with data cleaning, processing large datasets, and database-related tasks during the tax agency internship aligns well with foundational data engineering requirements."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has hands-on web development experience as a Full Stack Developer intern at PT Imersa Solusi Teknologi, building digital branding websites."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "Practical frontend and web development experience was gained through developing websites and implementing SEO optimization during an internship."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "As an Informatics bachelor's student with software and web development exposure, the candidate has basic programming and technical foundations relevant to backend engineering."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Experience with quality tracking tools, reporting standards, and auditing processes in leadership roles provides transferable skills for QA and testing."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Exposure to data analytics, Python, and generative AI concepts provides an initial stepping stone toward machine learning engineering."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "An Informatics background and technical community involvement offer basic problem-solving skills, though formal infrastructure and DevOps tooling experience is limited."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate's core background is in data, web development, and event management, with minimal direct cybersecurity exposure."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "career_id": "C04",
+        "claim_evidence": {
+          "S015": [
+            {
+              "evidence_spans": [
+                "Data Cleaning"
+              ],
+              "mention_id": "m0002"
+            },
+            {
+              "evidence_spans": [
+                "Google Sheets"
+              ],
+              "mention_id": "m0003"
+            }
+          ],
+          "S026": [
+            {
+              "evidence_spans": [
+                "Data Cleaning"
+              ],
+              "mention_id": "m0002"
+            }
+          ],
+          "S032": [
+            {
+              "evidence_spans": [
+                "Google Sheets"
+              ],
+              "mention_id": "m0003"
+            }
+          ]
+        },
+        "claim_matches": {
+          "S015": [
+            "m0002",
+            "m0003"
+          ],
+          "S026": [
+            "m0002"
+          ],
+          "S032": [
+            "m0003"
+          ]
+        },
+        "evidence_validation_scope": "structural_source_trace_only",
+        "matched_claimed_only": [],
+        "matched_evidenced": [
+          "S026",
+          "S032",
+          "S015"
+        ],
+        "missing": [
+          "S080",
+          "S003",
+          "S021",
+          "S018",
+          "S014",
+          "S035"
+        ],
+        "unmatched_user_claims": [
+          "m0001",
+          "m0004",
+          "m0005"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B2",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b2/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has direct experience in data cleaning, data analysis, and spreadsheet tools, alongside formal training in data analytics and a data internship at the Directorate General of Taxes."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The profile demonstrates foundational knowledge in data analysis, data preparation, and exposure to generative AI and analytics through RevoU and academic coursework."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "Experience with data cleaning, processing large datasets, and database-related tasks during the tax agency internship aligns well with foundational data engineering requirements."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has hands-on web development experience as a Full Stack Developer intern at PT Imersa Solusi Teknologi, building digital branding websites."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "Practical frontend and web development experience was gained through developing websites and implementing SEO optimization during an internship."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "As an Informatics bachelor's student with software and web development exposure, the candidate has basic programming and technical foundations relevant to backend engineering."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Experience with quality tracking tools, reporting standards, and auditing processes in leadership roles provides transferable skills for QA and testing."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Exposure to data analytics, Python, and generative AI concepts provides an initial stepping stone toward machine learning engineering."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "An Informatics background and technical community involvement offer basic problem-solving skills, though formal infrastructure and DevOps tooling experience is limited."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate's core background is in data, web development, and event management, with minimal direct cybersecurity exposure."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 256,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-03\\run_records\\cv-fd91bdcc211eea18\\ablation-new-12cv-20261218-03\\B2.json",
+  "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-03",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "5cbabd938cc1017e1fc9801c057f0d299e4a0d0bb6407c225b3aa5883268b709",
+  "start_timestamp_utc": "2026-12-18T03:58:48.484117Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

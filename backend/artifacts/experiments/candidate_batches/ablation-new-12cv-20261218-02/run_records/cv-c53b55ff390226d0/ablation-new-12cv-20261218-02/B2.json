@@ -1,0 +1,473 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-c53b55ff390226d0",
+  "completion_timestamp_utc": "2026-12-18T03:25:24.056744Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b2/1.0",
+  "configuration_id": "B2",
+  "configuration_label": "LLM with OKB relations",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 9401.599800010445,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "bdfea3a3dd6b77011749d32af32aed41715ab616eea8f46c9b3257625d9295ae",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+  "input_cv_fingerprint": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b2/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "4bcd9b2b568d5cb8b14e4230b39eb30c11ca6b15f1372fdfaba9b09d6c0e7659"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-c53b55ff390226d0",
+      "configuration_id": "B2",
+      "duration_ms": 2925.09,
+      "failure_type": null,
+      "logical_call_id": "b8c83fb677304bcb8476197a85041c3d",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "f32cb4a2eeda05923b49cfe1ace24385e47fd9a587ef14adf4f4a7698a2d37a0"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-c53b55ff390226d0",
+      "configuration_id": "B2",
+      "duration_ms": 6432.77,
+      "failure_type": null,
+      "logical_call_id": "79af56a9536841ec879fbb10dc0f6558",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "181a73a4c6cc723ddeddf74ba3cd48978d7eeca33fd5988e6d4347c2f8bea27c"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "4bcd9b2b568d5cb8b14e4230b39eb30c11ca6b15f1372fdfaba9b09d6c0e7659",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B2",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "248",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C07",
+        "C06",
+        "C03",
+        "C01",
+        "C02",
+        "C05",
+        "C04",
+        "C10",
+        "C08",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": {
+      "career_id": "C07",
+      "required_skill_status": {
+        "S015": "missing",
+        "S017": "missing",
+        "S020": "missing",
+        "S024": "missing",
+        "S025": "missing",
+        "S026": "missing",
+        "S031": "missing",
+        "S039": "missing",
+        "S046": "missing",
+        "S047": "missing",
+        "S048": "missing",
+        "S052": "missing",
+        "S053": "missing",
+        "S054": "missing",
+        "S055": "missing",
+        "S056": "missing",
+        "S057": "missing",
+        "S058": "missing",
+        "S064": "missing",
+        "S065": "missing",
+        "S075": "missing"
+      },
+      "unmatched_user_claim_keys": [
+        "mention_id:m0001",
+        "mention_id:m0002",
+        "mention_id:m0003",
+        "mention_id:m0004",
+        "mention_id:m0005"
+      ]
+    },
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "original_cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+        "version": "sha256:178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B2",
+      "recommendations": [
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has a strong background in Machine Learning, Informatics Engineering, and specialized training from the IBM Academy in Advanced AI, making Machine Learning Engineer the most fitting career match."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "Extensive experience with neural networks, data analysis, and AI solutions aligns closely with the Data Scientist role."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "Background in Informatics Engineering and application development supports full-stack software engineering capabilities."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "Informatics Engineering education and clean architecture principles provide a solid foundation for backend development."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "Experience at the Apple Developer Academy working on iOS development and user interfaces translates well to frontend engineering concepts."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "Experience with data analytics tools like IBM watsonx.data and data preparation supports a transition into data engineering."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "Strong analytical thinking and background in data science provide a baseline for data analysis roles."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "Systematic problem-solving and model performance optimization overlap with software testing and quality evaluation principles."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "Experience with environment configuration and troubleshooting offers foundational skills for DevOps tasks."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "Training in AI Governance and compliance touches upon security controls and data protection aspects of cybersecurity."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "career_id": "C07",
+        "claim_evidence": {},
+        "claim_matches": {},
+        "evidence_validation_scope": "structural_source_trace_only",
+        "matched_claimed_only": [],
+        "matched_evidenced": [],
+        "missing": [
+          "S065",
+          "S075",
+          "S015",
+          "S026",
+          "S017",
+          "S031",
+          "S048",
+          "S064",
+          "S053",
+          "S039",
+          "S052",
+          "S054",
+          "S025",
+          "S046",
+          "S055",
+          "S057",
+          "S058",
+          "S047",
+          "S056",
+          "S020",
+          "S024"
+        ],
+        "unmatched_user_claims": [
+          "m0001",
+          "m0002",
+          "m0003",
+          "m0004",
+          "m0005"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B2",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b2/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "4bcd9b2b568d5cb8b14e4230b39eb30c11ca6b15f1372fdfaba9b09d6c0e7659"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has a strong background in Machine Learning, Informatics Engineering, and specialized training from the IBM Academy in Advanced AI, making Machine Learning Engineer the most fitting career match."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "Extensive experience with neural networks, data analysis, and AI solutions aligns closely with the Data Scientist role."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "Background in Informatics Engineering and application development supports full-stack software engineering capabilities."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "Informatics Engineering education and clean architecture principles provide a solid foundation for backend development."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "Experience at the Apple Developer Academy working on iOS development and user interfaces translates well to frontend engineering concepts."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "Experience with data analytics tools like IBM watsonx.data and data preparation supports a transition into data engineering."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "Strong analytical thinking and background in data science provide a baseline for data analysis roles."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "Systematic problem-solving and model performance optimization overlap with software testing and quality evaluation principles."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "Experience with environment configuration and troubleshooting offers foundational skills for DevOps tasks."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "Training in AI Governance and compliance touches upon security controls and data protection aspects of cybersecurity."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 248,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-02\\run_records\\cv-c53b55ff390226d0\\ablation-new-12cv-20261218-02\\B2.json",
+  "redacted_cv_sha256": "4bcd9b2b568d5cb8b14e4230b39eb30c11ca6b15f1372fdfaba9b09d6c0e7659",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-02",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "dbd6d526a25138b4e578747ef68511b1e1ae2162e96ca5c54cb989cf71fd25dc",
+  "start_timestamp_utc": "2026-12-18T03:25:14.655105Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

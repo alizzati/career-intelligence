@@ -1,0 +1,2131 @@
+{
+  "candidate_id": "Profile (29)",
+  "cleanup_completed_at": "2026-12-18T02:47:46.289491Z",
+  "cleanup_error_type": null,
+  "cleanup_run_id": "ablation-new-12cv-20261218-01",
+  "cleanup_status": "success",
+  "cleanup_synthetic_user_ids": [
+    232
+  ],
+  "cleanup_verified": true,
+  "configurations": {
+    "B0": {
+      "capabilities": {
+        "roadmap": "NOT_APPLICABLE",
+        "skill_gap": "AVAILABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_stage": null,
+      "error_type": null,
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B0",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 1,
+              "name": "career.hit_at_1",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.hit_at_3": {
+              "n": 1,
+              "name": "career.hit_at_3",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.mrr": {
+              "n": 1,
+              "name": "career.mrr",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.ndcg_at_3": {
+              "n": 1,
+              "name": "career.ndcg_at_3",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "fewer than four ranked careers carry a fit score",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 1,
+              "name": "career.top1_accuracy",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 0.0
+            },
+            "skill_gap.matched_claimed_only.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.f1": {
+              "n": 0,
+              "name": "skill_gap.missing.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.precision": {
+              "n": 0,
+              "name": "skill_gap.missing.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.recall": {
+              "n": 0,
+              "name": "skill_gap.missing.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.f1": {
+              "n": 0,
+              "name": "skill_gap.missing_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.precision": {
+              "n": 0,
+              "name": "skill_gap.missing_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.recall": {
+              "n": 0,
+              "name": "skill_gap.missing_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.over_credit_rate": {
+              "n": 0,
+              "name": "skill_gap.over_credit_rate",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_accuracy": {
+              "n": 0,
+              "name": "skill_gap.status_accuracy",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_macro_f1": {
+              "n": 0,
+              "name": "skill_gap.status_macro_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_weighted_f1": {
+              "n": 0,
+              "name": "skill_gap.status_weighted_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.unmatched_claim_recall": {
+              "n": 0,
+              "name": "skill_gap.unmatched_claim_recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "B0 uses non-canonical skill-gap labels; canonical E3 metrics are not applicable",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B0",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 1,
+              "name": "career.hit_at_1",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.hit_at_3": {
+              "n": 1,
+              "name": "career.hit_at_3",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.mrr": {
+              "n": 1,
+              "name": "career.mrr",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.ndcg_at_3": {
+              "n": 1,
+              "name": "career.ndcg_at_3",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "fewer than four ranked careers carry a fit score",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 1,
+              "name": "career.top1_accuracy",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 0.0
+            },
+            "skill_gap.matched_claimed_only.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_claimed_only_set.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_claimed_only_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.f1": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.precision": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.matched_evidenced.recall": {
+              "n": 0,
+              "name": "skill_gap.matched_evidenced.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.f1": {
+              "n": 0,
+              "name": "skill_gap.missing.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.precision": {
+              "n": 0,
+              "name": "skill_gap.missing.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing.recall": {
+              "n": 0,
+              "name": "skill_gap.missing.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.f1": {
+              "n": 0,
+              "name": "skill_gap.missing_set.f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.precision": {
+              "n": 0,
+              "name": "skill_gap.missing_set.precision",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.missing_set.recall": {
+              "n": 0,
+              "name": "skill_gap.missing_set.recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.over_credit_rate": {
+              "n": 0,
+              "name": "skill_gap.over_credit_rate",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_accuracy": {
+              "n": 0,
+              "name": "skill_gap.status_accuracy",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_macro_f1": {
+              "n": 0,
+              "name": "skill_gap.status_macro_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.status_weighted_f1": {
+              "n": 0,
+              "name": "skill_gap.status_weighted_f1",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "skill_gap.unmatched_claim_recall": {
+              "n": 0,
+              "name": "skill_gap.unmatched_claim_recall",
+              "reason": "E3 canonical skill-gap metrics exclude B0: it emits non-canonical LLM-inferred skill labels; its raw output is retained for separate qualitative evaluation",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "B0 uses non-canonical skill-gap labels; canonical E3 metrics are not applicable",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "execution_status": "success",
+      "normalized_evaluation_output": {
+        "config_id": "B0",
+        "dataset_type": null,
+        "operational": {
+          "api_call_count": null,
+          "latency_ms": null,
+          "retry_count": null,
+          "revision_count": 0,
+          "token_usage": null
+        },
+        "profile_id": "232",
+        "recommendation": {
+          "evidence_reference_counts": {
+            "C01": {},
+            "C02": {},
+            "C03": {},
+            "C04": {},
+            "C05": {},
+            "C06": {},
+            "C07": {},
+            "C08": {},
+            "C09": {},
+            "C10": {}
+          },
+          "evidenced_skill_ids": {
+            "C01": [],
+            "C02": [],
+            "C03": [],
+            "C04": [],
+            "C05": [],
+            "C06": [],
+            "C07": [],
+            "C08": [],
+            "C09": [],
+            "C10": []
+          },
+          "fit_scores": {},
+          "ranking": [
+            "C04",
+            "C05",
+            "C03",
+            "C02",
+            "C01",
+            "C06",
+            "C07",
+            "C10",
+            "C08",
+            "C09"
+          ],
+          "referenced_skill_ids": {
+            "C01": [],
+            "C02": [],
+            "C03": [],
+            "C04": [],
+            "C05": [],
+            "C06": [],
+            "C07": [],
+            "C08": [],
+            "C09": [],
+            "C10": []
+          }
+        },
+        "references": null,
+        "roadmap": null,
+        "run_status": "completed",
+        "skill_gap": null,
+        "split": null,
+        "verification": {
+          "checks": [],
+          "first_pass_status": null,
+          "reported_claim_ids": [],
+          "revision_count": 0,
+          "status": "NOT_APPLICABLE"
+        }
+      },
+      "record": {
+        "bundle_fingerprint_algorithm": "sha256",
+        "capabilities": {
+          "roadmap": "NOT_APPLICABLE",
+          "skill_gap": "AVAILABLE",
+          "verification": "NOT_APPLICABLE"
+        },
+        "case_id": "cv-fd91bdcc211eea18",
+        "completion_timestamp_utc": "2026-12-18T02:47:29.474228Z",
+        "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+        "configuration_id": "B0",
+        "configuration_label": "LLM-only baseline",
+        "database_target": "career_intelligence_e2e_test",
+        "database_write_guard": "NOT_APPLICABLE",
+        "duration_ms": 16763.88010001392,
+        "error_message": null,
+        "error_stage": null,
+        "error_type": null,
+        "evidence_recheck_count": 0,
+        "execution_status": "success",
+        "final_verification_status": "NOT_APPLICABLE",
+        "first_pass_verification_status": "NOT_APPLICABLE",
+        "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+        "git_diff_sha256": "d85fe31070dad5d9e60242fd0172e210c1fd5c09c0d608abeddc2c6e2a79e213",
+        "git_dirty": true,
+        "historical_shared_input_provenance": [],
+        "inference_settings": {
+          "max_revisions": 0,
+          "max_tokens": "per-agent (existing agent contracts)",
+          "response_format": "json",
+          "sdk_version": "2.34.0",
+          "timeout_seconds": 300.0
+        },
+        "input_bundle_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_cv_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_extraction_provenance": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "llm_used": true,
+          "method": "llm_cv_profile_extraction_b0/1.0",
+          "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+          "source_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e"
+        },
+        "llm_call_provenance": [
+          {
+            "call_index": 1,
+            "case_id": "cv-fd91bdcc211eea18",
+            "configuration_id": "B0",
+            "duration_ms": 13157.0,
+            "failure_type": null,
+            "logical_call_id": "4a426ef6b0b441439907f3c5083eb4a4",
+            "max_tokens": 8192,
+            "model": "gemini-3.5-flash-lite",
+            "outcome": "success",
+            "retry_count": 0,
+            "run_id": "ablation-new-12cv-20261218-01",
+            "stage": "workflow",
+            "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "user_prompt_sha256": "c5b7d969ed87bad128ffe0303a3ada1b5efc3edd6d1fbfd1223ac11dd53760a6"
+          },
+          {
+            "call_index": 2,
+            "case_id": "cv-fd91bdcc211eea18",
+            "configuration_id": "B0",
+            "duration_ms": 3587.79,
+            "failure_type": null,
+            "logical_call_id": "caa8a49fcae043c595332ade752e9e53",
+            "max_tokens": 5000,
+            "model": "gemini-3.5-flash-lite",
+            "outcome": "success",
+            "retry_count": 0,
+            "run_id": "ablation-new-12cv-20261218-01",
+            "stage": "workflow",
+            "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "user_prompt_sha256": "7b103fe31e949b5a1b4551168bc58b5da399558d645a49e7fb0be97c163e75d3"
+          }
+        ],
+        "llm_model": "gemini-3.5-flash-lite",
+        "llm_provider": "GeminiClient",
+        "max_verification_revisions": 0,
+        "metadata": {
+          "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "deprecated_bundle_fallback": false,
+          "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+          "evaluation_workbook_candidate_count": 64,
+          "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+          "independent_input_provenance": true,
+          "input_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+          "okb_snapshot_id": "okb-394ceb4c48467937",
+          "protocol_id": "ablation14-independent-inputs/1.0",
+          "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+          "redaction_detected_types": [],
+          "redaction_replacement_count": 0,
+          "reference_source": "evaluator_only_researcher_defined_subset"
+        },
+        "normalization_error_message": null,
+        "normalization_error_type": null,
+        "normalized_evaluation_output": {
+          "config_id": "B0",
+          "dataset_type": null,
+          "operational": {
+            "api_call_count": null,
+            "latency_ms": null,
+            "retry_count": null,
+            "revision_count": 0,
+            "token_usage": null
+          },
+          "profile_id": "232",
+          "recommendation": {
+            "evidence_reference_counts": {
+              "C01": {},
+              "C02": {},
+              "C03": {},
+              "C04": {},
+              "C05": {},
+              "C06": {},
+              "C07": {},
+              "C08": {},
+              "C09": {},
+              "C10": {}
+            },
+            "evidenced_skill_ids": {
+              "C01": [],
+              "C02": [],
+              "C03": [],
+              "C04": [],
+              "C05": [],
+              "C06": [],
+              "C07": [],
+              "C08": [],
+              "C09": [],
+              "C10": []
+            },
+            "fit_scores": {},
+            "ranking": [
+              "C04",
+              "C05",
+              "C03",
+              "C02",
+              "C01",
+              "C06",
+              "C07",
+              "C10",
+              "C08",
+              "C09"
+            ],
+            "referenced_skill_ids": {
+              "C01": [],
+              "C02": [],
+              "C03": [],
+              "C04": [],
+              "C05": [],
+              "C06": [],
+              "C07": [],
+              "C08": [],
+              "C09": [],
+              "C10": []
+            }
+          },
+          "references": null,
+          "roadmap": null,
+          "run_status": "completed",
+          "skill_gap": null,
+          "split": null,
+          "verification": {
+            "checks": [],
+            "first_pass_status": null,
+            "reported_claim_ids": [],
+            "revision_count": 0,
+            "status": "NOT_APPLICABLE"
+          }
+        },
+        "notes": [
+          "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+          "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+          "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+          "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+          "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+        ],
+        "okb_counts": null,
+        "okb_snapshot_fingerprint": null,
+        "okb_snapshot_id": null,
+        "okb_usage": "NOT_APPLICABLE",
+        "original_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "persisted": true,
+        "persistence_error_message": null,
+        "persistence_error_type": null,
+        "pre_persistence_status": null,
+        "prompt_identifiers": {
+          "catalog": "career-intelligence/system-prompts",
+          "catalog_version": "1.0",
+          "hash_algorithm": "sha256",
+          "prompts": {
+            "baseline_inference": {
+              "agent": "baseline_inference",
+              "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+              "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+            }
+          }
+        },
+        "protocol_id": "ablation14-independent-inputs/1.0",
+        "raw_structured_output": {
+          "baseline_result": {
+            "configuration_id": "B0",
+            "recommendations": [
+              {
+                "career_id": "C04",
+                "fit_score": null,
+                "rank": 1,
+                "rationale": "The candidate has direct experience and training in data analysis, including a data analytics internship at the Directorate General of Taxes (DP3 Intern) where they performed data cleaning, validation, and financial reconciliations, as well as a Data Analytics & Gen AI Program at RevoU."
+              },
+              {
+                "career_id": "C05",
+                "fit_score": null,
+                "rank": 2,
+                "rationale": "The candidate's experience in data cleaning, validation, managing tracking tools, and working with datasets during their tax data internship and AIESEC brand activation roles aligns well with data engineering foundations."
+              },
+              {
+                "career_id": "C03",
+                "fit_score": null,
+                "rank": 3,
+                "rationale": "The candidate has practical experience as a Full Stack Developer at PT Imersa Solusi Teknologi, developing and maintaining digital branding websites and utilizing structured front-end development."
+              },
+              {
+                "career_id": "C02",
+                "fit_score": null,
+                "rank": 4,
+                "rationale": "The candidate has web development experience involving front-end tasks, website structuring, and SEO optimization from their role at PT Imersa Solusi Teknologi."
+              },
+              {
+                "career_id": "C01",
+                "fit_score": null,
+                "rank": 5,
+                "rationale": "Pursuing a Bachelor's degree in Informatics provides foundational software engineering knowledge, though the candidate's practical tech experience leans more toward web development and data analytics."
+              },
+              {
+                "career_id": "C06",
+                "fit_score": null,
+                "rank": 6,
+                "rationale": "The candidate completed a Data Analytics and Gen AI Program which introduced exploratory analysis and generative AI fundamentals, offering a starting point for data science."
+              },
+              {
+                "career_id": "C07",
+                "fit_score": null,
+                "rank": 7,
+                "rationale": "While the candidate has an Informatics background and Gen AI exposure, there is limited evidence of advanced machine learning modeling or production-level MLOps experience."
+              },
+              {
+                "career_id": "C10",
+                "fit_score": null,
+                "rank": 8,
+                "rationale": "The candidate has experience with quality assurance principles from tracking systems and audit standards in AIESEC, but lacks formal software testing engineering experience."
+              },
+              {
+                "career_id": "C08",
+                "fit_score": null,
+                "rank": 9,
+                "rationale": "The candidate's primary background is in project management, event coordination, and data tasks rather than infrastructure management or DevOps toolchains."
+              },
+              {
+                "career_id": "C09",
+                "fit_score": null,
+                "rank": 10,
+                "rationale": "The candidate has no professional experience or specialized training in cybersecurity analysis or engineering."
+              }
+            ],
+            "roadmap": {
+              "reason": "This configuration does not generate learning roadmaps.",
+              "status": "NOT_APPLICABLE"
+            },
+            "skill_gap": {
+              "candidate_skills": [
+                "Information Technology",
+                "Data Cleaning",
+                "Google Sheets",
+                "Indonesian",
+                "English"
+              ],
+              "career_id": "C04",
+              "career_name": "Data Analyst",
+              "evidence_or_explanation": "The candidate has demonstrated data cleaning skills and experience with spreadsheets (Google Sheets) through their CV and internship tasks. However, to fully meet the expectations of a Data Analyst, proficiency in SQL, Python, data visualization tools, and formal statistical analysis is typically required.",
+              "expected_skills": [
+                "SQL",
+                "Data Visualization",
+                "Python",
+                "Statistical Analysis",
+                "Business Intelligence Tools"
+              ],
+              "generating_method": "llm_internal_inference_without_okb",
+              "matched_skills": [
+                "Data Cleaning",
+                "Google Sheets"
+              ],
+              "missing_or_insufficient_skills": [
+                "SQL",
+                "Data Visualization",
+                "Python",
+                "Statistical Analysis",
+                "Business Intelligence Tools"
+              ],
+              "unmatched_user_claims": [
+                "Information Technology",
+                "Indonesian",
+                "English"
+              ]
+            },
+            "verification": {
+              "reason": "This configuration does not run verification.",
+              "status": "NOT_APPLICABLE"
+            }
+          },
+          "configuration_id": "B0",
+          "errors": [],
+          "evidence_recheck_count": 0,
+          "final_status": "UNVERIFIED",
+          "first_pass_verification": null,
+          "first_pass_verification_status": null,
+          "input_extraction": {
+            "llm_model": "gemini-3.5-flash-lite",
+            "llm_used": true,
+            "method": "llm_cv_profile_extraction_b0/1.0",
+            "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+            "source_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e"
+          },
+          "max_verification_revisions": 0,
+          "recommendations": [
+            {
+              "career_id": "C04",
+              "fit_score": null,
+              "rank": 1,
+              "rationale": "The candidate has direct experience and training in data analysis, including a data analytics internship at the Directorate General of Taxes (DP3 Intern) where they performed data cleaning, validation, and financial reconciliations, as well as a Data Analytics & Gen AI Program at RevoU."
+            },
+            {
+              "career_id": "C05",
+              "fit_score": null,
+              "rank": 2,
+              "rationale": "The candidate's experience in data cleaning, validation, managing tracking tools, and working with datasets during their tax data internship and AIESEC brand activation roles aligns well with data engineering foundations."
+            },
+            {
+              "career_id": "C03",
+              "fit_score": null,
+              "rank": 3,
+              "rationale": "The candidate has practical experience as a Full Stack Developer at PT Imersa Solusi Teknologi, developing and maintaining digital branding websites and utilizing structured front-end development."
+            },
+            {
+              "career_id": "C02",
+              "fit_score": null,
+              "rank": 4,
+              "rationale": "The candidate has web development experience involving front-end tasks, website structuring, and SEO optimization from their role at PT Imersa Solusi Teknologi."
+            },
+            {
+              "career_id": "C01",
+              "fit_score": null,
+              "rank": 5,
+              "rationale": "Pursuing a Bachelor's degree in Informatics provides foundational software engineering knowledge, though the candidate's practical tech experience leans more toward web development and data analytics."
+            },
+            {
+              "career_id": "C06",
+              "fit_score": null,
+              "rank": 6,
+              "rationale": "The candidate completed a Data Analytics and Gen AI Program which introduced exploratory analysis and generative AI fundamentals, offering a starting point for data science."
+            },
+            {
+              "career_id": "C07",
+              "fit_score": null,
+              "rank": 7,
+              "rationale": "While the candidate has an Informatics background and Gen AI exposure, there is limited evidence of advanced machine learning modeling or production-level MLOps experience."
+            },
+            {
+              "career_id": "C10",
+              "fit_score": null,
+              "rank": 8,
+              "rationale": "The candidate has experience with quality assurance principles from tracking systems and audit standards in AIESEC, but lacks formal software testing engineering experience."
+            },
+            {
+              "career_id": "C08",
+              "fit_score": null,
+              "rank": 9,
+              "rationale": "The candidate's primary background is in project management, event coordination, and data tasks rather than infrastructure management or DevOps toolchains."
+            },
+            {
+              "career_id": "C09",
+              "fit_score": null,
+              "rank": 10,
+              "rationale": "The candidate has no professional experience or specialized training in cybersecurity analysis or engineering."
+            }
+          ],
+          "revision_count": 0,
+          "revision_guard_snapshot": null,
+          "revision_guard_violations": [],
+          "revision_target": null,
+          "roadmap": null,
+          "skill_gap": null,
+          "stage": "final_result",
+          "target_career_id": null,
+          "total_revision_count": 0,
+          "user_id": 232,
+          "verification": null,
+          "verification_completed": false,
+          "verification_history": [],
+          "verification_invoked": false,
+          "verification_revision_count": 0,
+          "verification_status": "NOT_APPLICABLE",
+          "verification_unavailable_reason": null
+        },
+        "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-01\\run_records\\cv-fd91bdcc211eea18\\ablation-new-12cv-20261218-01\\B0.json",
+        "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+        "revision_count": 0,
+        "run_id": "ablation-new-12cv-20261218-01",
+        "schema_version": "experiment_run/1.0",
+        "source_state_fingerprint": "bd8bed3551f1b872a100041f8f435f5510b324f5c76a511ec6ef73b8cee0a8f6",
+        "start_timestamp_utc": "2026-12-18T02:47:12.710360Z",
+        "total_revision_count": 0,
+        "verification_completed": false,
+        "verification_invoked": false,
+        "verification_revision_count": 0,
+        "verification_status": "NOT_APPLICABLE",
+        "verification_unavailable_reason": null
+      },
+      "source_execution_status": "success"
+    },
+    "B2": {
+      "capabilities": {
+        "roadmap": "NOT_APPLICABLE",
+        "skill_gap": "AVAILABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_stage": "baseline_inference",
+      "error_type": "ValueError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B2",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B2",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "execution_status": "validation_failure",
+      "normalized_evaluation_output": null,
+      "record": {
+        "bundle_fingerprint_algorithm": "sha256",
+        "capabilities": {
+          "roadmap": "NOT_APPLICABLE",
+          "skill_gap": "AVAILABLE",
+          "verification": "NOT_APPLICABLE"
+        },
+        "case_id": "cv-fd91bdcc211eea18",
+        "completion_timestamp_utc": "2026-12-18T02:47:45.926039Z",
+        "configuration_extraction_method": "llm_cv_profile_extraction_b2/1.0",
+        "configuration_id": "B2",
+        "configuration_label": "LLM with OKB relations",
+        "database_target": "career_intelligence_e2e_test",
+        "database_write_guard": "ENFORCED",
+        "duration_ms": 16404.884399991715,
+        "error_message": "B2 must account for every supplied profile skill mention",
+        "error_stage": "baseline_inference",
+        "error_type": "ValueError",
+        "evidence_recheck_count": 0,
+        "execution_status": "validation_failure",
+        "final_verification_status": "NOT_APPLICABLE",
+        "first_pass_verification_status": "NOT_APPLICABLE",
+        "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+        "git_diff_sha256": "d85fe31070dad5d9e60242fd0172e210c1fd5c09c0d608abeddc2c6e2a79e213",
+        "git_dirty": true,
+        "historical_shared_input_provenance": [],
+        "inference_settings": {
+          "max_revisions": 0,
+          "max_tokens": "per-agent (existing agent contracts)",
+          "response_format": "json",
+          "sdk_version": "2.34.0",
+          "timeout_seconds": 300.0
+        },
+        "input_bundle_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_cv_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_extraction_provenance": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "llm_used": true,
+          "method": "llm_cv_profile_extraction_b2/1.0",
+          "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+          "source_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e"
+        },
+        "llm_call_provenance": [
+          {
+            "call_index": 1,
+            "case_id": "cv-fd91bdcc211eea18",
+            "configuration_id": "B2",
+            "duration_ms": 12420.58,
+            "failure_type": null,
+            "logical_call_id": "d19c89d82b8f4c6ea410e17a5df2bfc1",
+            "max_tokens": 8192,
+            "model": "gemini-3.5-flash-lite",
+            "outcome": "success",
+            "retry_count": 0,
+            "run_id": "ablation-new-12cv-20261218-01",
+            "stage": "workflow",
+            "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "user_prompt_sha256": "c5b7d969ed87bad128ffe0303a3ada1b5efc3edd6d1fbfd1223ac11dd53760a6"
+          },
+          {
+            "call_index": 2,
+            "case_id": "cv-fd91bdcc211eea18",
+            "configuration_id": "B2",
+            "duration_ms": 3955.31,
+            "failure_type": null,
+            "logical_call_id": "a4b11fea4fb9414996c0c0d9a83ba863",
+            "max_tokens": 5000,
+            "model": "gemini-3.5-flash-lite",
+            "outcome": "success",
+            "retry_count": 0,
+            "run_id": "ablation-new-12cv-20261218-01",
+            "stage": "workflow",
+            "system_prompt_sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "user_prompt_sha256": "9035036e785e05e5dafe3805e2cbabfe4d58f75d9742ee18ed3c3efcde729b76"
+          }
+        ],
+        "llm_model": "gemini-3.5-flash-lite",
+        "llm_provider": "GeminiClient",
+        "max_verification_revisions": 0,
+        "metadata": {
+          "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "deprecated_bundle_fallback": false,
+          "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+          "evaluation_workbook_candidate_count": 64,
+          "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+          "independent_input_provenance": true,
+          "input_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+          "okb_snapshot_id": "okb-394ceb4c48467937",
+          "protocol_id": "ablation14-independent-inputs/1.0",
+          "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+          "redaction_detected_types": [],
+          "redaction_replacement_count": 0,
+          "reference_source": "evaluator_only_researcher_defined_subset"
+        },
+        "normalization_error_message": "baseline_result is missing",
+        "normalization_error_type": "IncompleteOutput",
+        "normalized_evaluation_output": null,
+        "notes": [
+          "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+          "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+          "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction."
+        ],
+        "okb_counts": {
+          "career_occupations": 27,
+          "career_skills": 155,
+          "careers": 10,
+          "competency_skills": 79,
+          "competency_units": 146,
+          "occupation_competencies": 10,
+          "occupation_source_mapping": 25,
+          "occupations": 23,
+          "provenance": 14,
+          "skill_groups": 17,
+          "skill_source_evidence": 97,
+          "skills": 87,
+          "skkni_standards": 9,
+          "tasks": 221,
+          "technologies": 120
+        },
+        "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+        "okb_snapshot_id": "okb-394ceb4c48467937",
+        "okb_usage": "USED",
+        "original_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "persisted": true,
+        "persistence_error_message": null,
+        "persistence_error_type": null,
+        "pre_persistence_status": null,
+        "prompt_identifiers": {
+          "catalog": "career-intelligence/system-prompts",
+          "catalog_version": "1.0",
+          "hash_algorithm": "sha256",
+          "prompts": {
+            "baseline_inference": {
+              "agent": "baseline_inference",
+              "sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+              "version": "sha256:178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc"
+            }
+          }
+        },
+        "protocol_id": "ablation14-independent-inputs/1.0",
+        "raw_structured_output": {
+          "baseline_result": null,
+          "configuration_id": "B2",
+          "errors": [
+            {
+              "error_type": "ValueError",
+              "message": "B2 must account for every supplied profile skill mention",
+              "stage": "baseline_inference"
+            }
+          ],
+          "evidence_recheck_count": 0,
+          "final_status": "ERROR",
+          "first_pass_verification": null,
+          "first_pass_verification_status": null,
+          "input_extraction": {
+            "llm_model": "gemini-3.5-flash-lite",
+            "llm_used": true,
+            "method": "llm_cv_profile_extraction_b2/1.0",
+            "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+            "source_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e"
+          },
+          "max_verification_revisions": 0,
+          "recommendations": null,
+          "revision_count": 0,
+          "revision_guard_snapshot": null,
+          "revision_guard_violations": [],
+          "revision_target": null,
+          "roadmap": null,
+          "skill_gap": null,
+          "stage": "baseline_inference",
+          "target_career_id": null,
+          "total_revision_count": 0,
+          "user_id": 232,
+          "verification": null,
+          "verification_completed": false,
+          "verification_history": [],
+          "verification_invoked": false,
+          "verification_revision_count": 0,
+          "verification_status": "NOT_APPLICABLE",
+          "verification_unavailable_reason": null
+        },
+        "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-01\\run_records\\cv-fd91bdcc211eea18\\ablation-new-12cv-20261218-01\\B2.json",
+        "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+        "revision_count": 0,
+        "run_id": "ablation-new-12cv-20261218-01",
+        "schema_version": "experiment_run/1.0",
+        "source_state_fingerprint": "bd8bed3551f1b872a100041f8f435f5510b324f5c76a511ec6ef73b8cee0a8f6",
+        "start_timestamp_utc": "2026-12-18T02:47:29.521142Z",
+        "total_revision_count": 0,
+        "verification_completed": false,
+        "verification_invoked": false,
+        "verification_revision_count": 0,
+        "verification_status": "NOT_APPLICABLE",
+        "verification_unavailable_reason": null
+      },
+      "source_execution_status": "validation_failure"
+    },
+    "B3": {
+      "capabilities": {
+        "roadmap": "AVAILABLE",
+        "skill_gap": "AVAILABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_stage": "workflow",
+      "error_type": "AttributeError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B3",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B3",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "execution_status": "retrieval_failure",
+      "normalized_evaluation_output": null,
+      "record": {
+        "bundle_fingerprint_algorithm": "sha256",
+        "capabilities": {
+          "roadmap": "AVAILABLE",
+          "skill_gap": "AVAILABLE",
+          "verification": "NOT_APPLICABLE"
+        },
+        "case_id": "cv-fd91bdcc211eea18",
+        "completion_timestamp_utc": "2026-12-18T02:47:46.055388Z",
+        "configuration_extraction_method": "deterministic_cv_profile/1.0",
+        "configuration_id": "B3",
+        "configuration_label": "Deterministic-only pipeline without verification",
+        "database_target": "career_intelligence_e2e_test",
+        "database_write_guard": "ENFORCED",
+        "duration_ms": 22.07289999932982,
+        "error_message": "'SnapshotRetrieval' object has no attribute 'request_scope'",
+        "error_stage": "workflow",
+        "error_type": "AttributeError",
+        "evidence_recheck_count": 0,
+        "execution_status": "retrieval_failure",
+        "final_verification_status": "NOT_APPLICABLE",
+        "first_pass_verification_status": "NOT_APPLICABLE",
+        "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+        "git_diff_sha256": "d85fe31070dad5d9e60242fd0172e210c1fd5c09c0d608abeddc2c6e2a79e213",
+        "git_dirty": true,
+        "historical_shared_input_provenance": [],
+        "inference_settings": {
+          "max_revisions": 0,
+          "max_tokens": "per-agent (existing agent contracts)",
+          "response_format": "json",
+          "sdk_version": "unavailable",
+          "timeout_seconds": 300.0
+        },
+        "input_bundle_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_cv_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_extraction_provenance": {
+          "llm_used": false,
+          "method": "not_started"
+        },
+        "llm_call_provenance": [],
+        "llm_model": "unavailable (no LLM client configured)",
+        "llm_provider": "unavailable",
+        "max_verification_revisions": 0,
+        "metadata": {
+          "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "deprecated_bundle_fallback": false,
+          "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+          "evaluation_workbook_candidate_count": 64,
+          "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+          "independent_input_provenance": true,
+          "input_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+          "okb_snapshot_id": "okb-394ceb4c48467937",
+          "protocol_id": "ablation14-independent-inputs/1.0",
+          "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+          "redaction_detected_types": [],
+          "redaction_replacement_count": 0,
+          "reference_source": "evaluator_only_researcher_defined_subset"
+        },
+        "normalization_error_message": null,
+        "normalization_error_type": null,
+        "normalized_evaluation_output": {
+          "config_id": "B3",
+          "dataset_type": null,
+          "operational": {
+            "api_call_count": null,
+            "latency_ms": null,
+            "retry_count": null,
+            "revision_count": 0,
+            "token_usage": null
+          },
+          "profile_id": "232",
+          "recommendation": null,
+          "references": null,
+          "roadmap": null,
+          "run_status": "failed",
+          "skill_gap": null,
+          "split": null,
+          "verification": {
+            "checks": [],
+            "first_pass_status": null,
+            "reported_claim_ids": [],
+            "revision_count": 0,
+            "status": "NOT_APPLICABLE"
+          }
+        },
+        "notes": [
+          "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+          "Verification is NOT_APPLICABLE; no Verification Agent or verification-driven revision loop ran.",
+          "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+          "B3 used deterministic catalog-grounded extraction with zero LLM calls, generated a deterministic roadmap, and ran no Verification Agent or verification-driven revision."
+        ],
+        "okb_counts": {
+          "career_occupations": 27,
+          "career_skills": 155,
+          "careers": 10,
+          "competency_skills": 79,
+          "competency_units": 146,
+          "occupation_competencies": 10,
+          "occupation_source_mapping": 25,
+          "occupations": 23,
+          "provenance": 14,
+          "skill_groups": 17,
+          "skill_source_evidence": 97,
+          "skills": 87,
+          "skkni_standards": 9,
+          "tasks": 221,
+          "technologies": 120
+        },
+        "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+        "okb_snapshot_id": "okb-394ceb4c48467937",
+        "okb_usage": "USED",
+        "original_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "persisted": true,
+        "persistence_error_message": null,
+        "persistence_error_type": null,
+        "pre_persistence_status": null,
+        "prompt_identifiers": {
+          "catalog": "career-intelligence/system-prompts",
+          "catalog_version": "1.0",
+          "hash_algorithm": "sha256",
+          "prompts": {
+            "career_reasoning": {
+              "agent": "career_recommendation",
+              "sha256": "0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314",
+              "version": "sha256:0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314"
+            },
+            "roadmap_summary": {
+              "agent": "roadmap",
+              "sha256": "9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687",
+              "version": "sha256:9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687"
+            },
+            "skill_gap_narrative": {
+              "agent": "skill_gap",
+              "sha256": "c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea",
+              "version": "sha256:c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea"
+            }
+          }
+        },
+        "protocol_id": "ablation14-independent-inputs/1.0",
+        "raw_structured_output": {
+          "baseline_result": null,
+          "configuration_id": "B3",
+          "errors": [
+            {
+              "error_type": "AttributeError",
+              "message": "'SnapshotRetrieval' object has no attribute 'request_scope'",
+              "stage": "workflow"
+            }
+          ],
+          "evidence_recheck_count": 0,
+          "final_status": "ERROR",
+          "first_pass_verification": null,
+          "first_pass_verification_status": null,
+          "input_extraction": {
+            "llm_used": false,
+            "method": "not_started"
+          },
+          "max_verification_revisions": 0,
+          "recommendations": null,
+          "revision_count": 0,
+          "revision_guard_snapshot": null,
+          "revision_guard_violations": [],
+          "revision_target": null,
+          "roadmap": null,
+          "skill_gap": null,
+          "stage": "workflow",
+          "target_career_id": null,
+          "total_revision_count": 0,
+          "user_id": 232,
+          "verification": null,
+          "verification_completed": false,
+          "verification_history": [],
+          "verification_invoked": false,
+          "verification_revision_count": 0,
+          "verification_status": "NOT_APPLICABLE",
+          "verification_unavailable_reason": null
+        },
+        "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-01\\run_records\\cv-fd91bdcc211eea18\\ablation-new-12cv-20261218-01\\B3.json",
+        "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+        "revision_count": 0,
+        "run_id": "ablation-new-12cv-20261218-01",
+        "schema_version": "experiment_run/1.0",
+        "source_state_fingerprint": "bd8bed3551f1b872a100041f8f435f5510b324f5c76a511ec6ef73b8cee0a8f6",
+        "start_timestamp_utc": "2026-12-18T02:47:46.033267Z",
+        "total_revision_count": 0,
+        "verification_completed": false,
+        "verification_invoked": false,
+        "verification_revision_count": 0,
+        "verification_status": "NOT_APPLICABLE",
+        "verification_unavailable_reason": null
+      },
+      "source_execution_status": "retrieval_failure"
+    },
+    "F": {
+      "capabilities": {
+        "roadmap": "AVAILABLE",
+        "skill_gap": "AVAILABLE",
+        "verification": "AVAILABLE"
+      },
+      "error_stage": "workflow",
+      "error_type": "AttributeError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "F",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "F",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (29)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "execution_status": "retrieval_failure",
+      "normalized_evaluation_output": null,
+      "record": {
+        "bundle_fingerprint_algorithm": "sha256",
+        "capabilities": {
+          "roadmap": "AVAILABLE",
+          "skill_gap": "AVAILABLE",
+          "verification": "AVAILABLE"
+        },
+        "case_id": "cv-fd91bdcc211eea18",
+        "completion_timestamp_utc": "2026-12-18T02:47:46.118583Z",
+        "configuration_extraction_method": "profile_agent_run/1.0",
+        "configuration_id": "F",
+        "configuration_label": "Full hybrid verified multi-agent system",
+        "database_target": "career_intelligence_e2e_test",
+        "database_write_guard": "ENFORCED",
+        "duration_ms": 24.38129999791272,
+        "error_message": "'SnapshotRetrieval' object has no attribute 'request_scope'",
+        "error_stage": "workflow",
+        "error_type": "AttributeError",
+        "evidence_recheck_count": 0,
+        "execution_status": "retrieval_failure",
+        "final_verification_status": "unavailable",
+        "first_pass_verification_status": "unavailable",
+        "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+        "git_diff_sha256": "d85fe31070dad5d9e60242fd0172e210c1fd5c09c0d608abeddc2c6e2a79e213",
+        "git_dirty": true,
+        "historical_shared_input_provenance": [],
+        "inference_settings": {
+          "max_revisions": 2,
+          "max_tokens": "per-agent (existing agent contracts)",
+          "response_format": "json",
+          "sdk_version": "2.34.0",
+          "timeout_seconds": 300.0
+        },
+        "input_bundle_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_cv_fingerprint": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "input_extraction_provenance": {
+          "llm_used": false,
+          "method": "not_started"
+        },
+        "llm_call_provenance": [],
+        "llm_model": "gemini-3.5-flash-lite",
+        "llm_provider": "GeminiClient",
+        "max_verification_revisions": 2,
+        "metadata": {
+          "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "deprecated_bundle_fallback": false,
+          "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+          "evaluation_workbook_candidate_count": 64,
+          "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+          "independent_input_provenance": true,
+          "input_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+          "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+          "okb_snapshot_id": "okb-394ceb4c48467937",
+          "protocol_id": "ablation14-independent-inputs/1.0",
+          "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+          "redaction_detected_types": [],
+          "redaction_replacement_count": 0,
+          "reference_source": "evaluator_only_researcher_defined_subset"
+        },
+        "normalization_error_message": null,
+        "normalization_error_type": null,
+        "normalized_evaluation_output": {
+          "config_id": "F",
+          "dataset_type": null,
+          "operational": {
+            "api_call_count": null,
+            "latency_ms": null,
+            "retry_count": null,
+            "revision_count": 0,
+            "token_usage": null
+          },
+          "profile_id": "232",
+          "recommendation": null,
+          "references": null,
+          "roadmap": null,
+          "run_status": "failed",
+          "skill_gap": null,
+          "split": null,
+          "verification": {
+            "checks": [],
+            "first_pass_status": null,
+            "reported_claim_ids": [],
+            "revision_count": 0,
+            "status": "unavailable"
+          }
+        },
+        "notes": [
+          "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+          "The Verification Agent was not invoked; no verification result is claimed.",
+          "Verification-driven revisions executed: 0; evidence-gate rechecks executed: 0.",
+          "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction."
+        ],
+        "okb_counts": {
+          "career_occupations": 27,
+          "career_skills": 155,
+          "careers": 10,
+          "competency_skills": 79,
+          "competency_units": 146,
+          "occupation_competencies": 10,
+          "occupation_source_mapping": 25,
+          "occupations": 23,
+          "provenance": 14,
+          "skill_groups": 17,
+          "skill_source_evidence": 97,
+          "skills": 87,
+          "skkni_standards": 9,
+          "tasks": 221,
+          "technologies": 120
+        },
+        "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+        "okb_snapshot_id": "okb-394ceb4c48467937",
+        "okb_usage": "USED",
+        "original_cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+        "persisted": true,
+        "persistence_error_message": null,
+        "persistence_error_type": null,
+        "pre_persistence_status": null,
+        "prompt_identifiers": {
+          "catalog": "career-intelligence/system-prompts",
+          "catalog_version": "1.0",
+          "hash_algorithm": "sha256",
+          "prompts": {
+            "career_reasoning": {
+              "agent": "career_recommendation",
+              "sha256": "0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314",
+              "version": "sha256:0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314"
+            },
+            "roadmap_summary": {
+              "agent": "roadmap",
+              "sha256": "9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687",
+              "version": "sha256:9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687"
+            },
+            "skill_gap_narrative": {
+              "agent": "skill_gap",
+              "sha256": "c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea",
+              "version": "sha256:c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea"
+            },
+            "verification_semantic": {
+              "agent": "verification",
+              "sha256": "1afa27fffff68d6bc897402e1809f4fd9912229b52090b3b80283fdc47f733dc",
+              "version": "sha256:1afa27fffff68d6bc897402e1809f4fd9912229b52090b3b80283fdc47f733dc"
+            }
+          }
+        },
+        "protocol_id": "ablation14-independent-inputs/1.0",
+        "raw_structured_output": {
+          "baseline_result": null,
+          "configuration_id": "F",
+          "errors": [
+            {
+              "error_type": "AttributeError",
+              "message": "'SnapshotRetrieval' object has no attribute 'request_scope'",
+              "stage": "workflow"
+            }
+          ],
+          "evidence_recheck_count": 0,
+          "final_status": "ERROR",
+          "first_pass_verification": null,
+          "first_pass_verification_status": null,
+          "input_extraction": {
+            "llm_used": false,
+            "method": "not_started"
+          },
+          "max_verification_revisions": 2,
+          "recommendations": null,
+          "revision_count": 0,
+          "revision_guard_snapshot": null,
+          "revision_guard_violations": [],
+          "revision_target": null,
+          "roadmap": null,
+          "skill_gap": null,
+          "stage": "workflow",
+          "target_career_id": null,
+          "total_revision_count": 0,
+          "user_id": 232,
+          "verification": null,
+          "verification_completed": false,
+          "verification_history": [],
+          "verification_invoked": false,
+          "verification_revision_count": 0,
+          "verification_status": null,
+          "verification_unavailable_reason": null
+        },
+        "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-01\\run_records\\cv-fd91bdcc211eea18\\ablation-new-12cv-20261218-01\\F.json",
+        "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+        "revision_count": 0,
+        "run_id": "ablation-new-12cv-20261218-01",
+        "schema_version": "experiment_run/1.0",
+        "source_state_fingerprint": "bd8bed3551f1b872a100041f8f435f5510b324f5c76a511ec6ef73b8cee0a8f6",
+        "start_timestamp_utc": "2026-12-18T02:47:46.094169Z",
+        "total_revision_count": 0,
+        "verification_completed": false,
+        "verification_invoked": false,
+        "verification_revision_count": 0,
+        "verification_status": "unavailable",
+        "verification_unavailable_reason": "verification_checks_incomplete"
+      },
+      "source_execution_status": "retrieval_failure"
+    }
+  },
+  "cv_filename": "Profile (29).pdf",
+  "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+  "extraction": {
+    "bundle_fingerprint": "6ca54a1ff83e2654c48adb3f2877bb91e71fbb9c6a13794a281eb90807c85ad0",
+    "cache_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-01\\frozen_inputs\\Profile__29_.json",
+    "character_count": 23017,
+    "duration_ms": 116.55,
+    "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+    "page_count": 13,
+    "source_format": "pdf",
+    "source_size_bytes": 112984,
+    "status": "success"
+  },
+  "references": {
+    "annotator_1": {
+      "canonical_name": "Data Analyst",
+      "career_id": "C04",
+      "label": "Data Analyst",
+      "mapping_status": "EXACT"
+    },
+    "annotator_2": {
+      "canonical_name": "Data Analyst",
+      "career_id": "C04",
+      "label": "Data Analyst",
+      "mapping_status": "EXACT"
+    },
+    "source": "..\\docs\\experiments\\ABLATION_CV_SUBSET_NEW_12CV_20261218.csv"
+  }
+}

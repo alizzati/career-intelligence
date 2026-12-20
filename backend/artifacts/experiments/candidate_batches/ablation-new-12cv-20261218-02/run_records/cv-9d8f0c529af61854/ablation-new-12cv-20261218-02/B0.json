@@ -1,0 +1,422 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-9d8f0c529af61854",
+  "completion_timestamp_utc": "2026-12-18T03:27:30.162217Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 5018.131999997422,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "2aae7a7bf69e2bd16e53eef26220487961df3a1cc3ad1643e8aff0ffb92c5a3b",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "input_cv_fingerprint": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-9d8f0c529af61854",
+      "configuration_id": "B0",
+      "duration_ms": 2207.41,
+      "failure_type": null,
+      "logical_call_id": "407c2ed47a0547698290718427d672cc",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "30bd70a09b75ab417ba90c8e9cbf4d207ab8bada7a0305e2c8a81acbc522044d"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-9d8f0c529af61854",
+      "configuration_id": "B0",
+      "duration_ms": 2773.1,
+      "failure_type": null,
+      "logical_call_id": "9e2e7062af8743cb8f586f015d8adb3f",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation-new-12cv-20261218-02",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "7baf51630e235ba8069f737529ac901327106d54936dd60bd5fd48484af0bb4e"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "250",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has a Bachelor's degree in Information System and an Information Technology internship, alongside UI/UX design skills (Figma), product development experience, and digital marketing/management skills which provide a foundation for a bridging or full-stack/product role."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate holds an Information System degree and completed an IT internship at Pemerintah Kota Surabaya, indicating foundational background for backend concepts despite a primary focus on marketing and product roles."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate possesses Figma (Software) skills and experience as a Freelance Graphic Designer, aligning with user interface development and frontend design aspects."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has Microsoft Excel skills, an Information System degree, and experience combining creative problem-solving with data-driven strategy."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "An Information System degree and an IT Internship provide some technical baseline, though the profile heavily leans toward product, marketing, and design."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate shows an analytical and data-driven strategy orientation in business plan competitions and degree background, but lacks specialized data science programming languages in the profile."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The profile contains a technical degree in Information Systems, but lacks specific machine learning frameworks or advanced math/ML competencies."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The profile includes an IT internship, but has no direct mention of infrastructure, cloud, or DevOps tooling."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate has an Information System background, but no specific cybersecurity certifications, tools, or analytical experience listed."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The profile demonstrates general IT and product development experience, but lacks software testing methodologies or QA automation tools."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Manajemen Produk",
+          "Microsoft Excel",
+          "Figma (Software)"
+        ],
+        "career_id": "C03",
+        "career_name": "Full-Stack Software Engineer",
+        "evidence_or_explanation": "The candidate's profile lists skills in product management, Microsoft Excel, and Figma, along with an Information Systems degree and IT internship. However, it lacks explicit software engineering languages and frameworks like JavaScript, React, Node.js, or SQL required for a full-stack engineering role.",
+        "expected_skills": [
+          "JavaScript",
+          "HTML/CSS",
+          "Node.js",
+          "React",
+          "SQL",
+          "Git"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [],
+        "missing_or_insufficient_skills": [
+          "JavaScript",
+          "HTML/CSS",
+          "Node.js",
+          "React",
+          "SQL",
+          "Git"
+        ],
+        "unmatched_user_claims": [
+          "Manajemen Produk",
+          "Microsoft Excel",
+          "Figma (Software)"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has a Bachelor's degree in Information System and an Information Technology internship, alongside UI/UX design skills (Figma), product development experience, and digital marketing/management skills which provide a foundation for a bridging or full-stack/product role."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate holds an Information System degree and completed an IT internship at Pemerintah Kota Surabaya, indicating foundational background for backend concepts despite a primary focus on marketing and product roles."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate possesses Figma (Software) skills and experience as a Freelance Graphic Designer, aligning with user interface development and frontend design aspects."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has Microsoft Excel skills, an Information System degree, and experience combining creative problem-solving with data-driven strategy."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "An Information System degree and an IT Internship provide some technical baseline, though the profile heavily leans toward product, marketing, and design."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate shows an analytical and data-driven strategy orientation in business plan competitions and degree background, but lacks specialized data science programming languages in the profile."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The profile contains a technical degree in Information Systems, but lacks specific machine learning frameworks or advanced math/ML competencies."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The profile includes an IT internship, but has no direct mention of infrastructure, cloud, or DevOps tooling."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate has an Information System background, but no specific cybersecurity certifications, tools, or analytical experience listed."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The profile demonstrates general IT and product development experience, but lacks software testing methodologies or QA automation tools."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 250,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-02\\run_records\\cv-9d8f0c529af61854\\ablation-new-12cv-20261218-02\\B0.json",
+  "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-02",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "3cf8145d1410c884ca69f27a803620cf415a799007b00f99f3d5e8e990c24fd1",
+  "start_timestamp_utc": "2026-12-18T03:27:25.144090Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

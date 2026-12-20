@@ -1,0 +1,197 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "AVAILABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "AVAILABLE"
+  },
+  "case_id": "cv-c53b55ff390226d0",
+  "completion_timestamp_utc": "2026-12-18T02:49:34.271116Z",
+  "configuration_extraction_method": "profile_agent_run/1.0",
+  "configuration_id": "F",
+  "configuration_label": "Full hybrid verified multi-agent system",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "ENFORCED",
+  "duration_ms": 35.06070000003092,
+  "error_message": "'SnapshotRetrieval' object has no attribute 'request_scope'",
+  "error_stage": "workflow",
+  "error_type": "AttributeError",
+  "evidence_recheck_count": 0,
+  "execution_status": "retrieval_failure",
+  "final_verification_status": "unavailable",
+  "first_pass_verification_status": "unavailable",
+  "git_commit": "71d50677c73ab223150c3b27c09886caa6e6826d",
+  "git_diff_sha256": "7c6fbc587249ef258229f02297469df3f66188fdf0679d5ad91571ac6634f897",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 2,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.34.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+  "input_cv_fingerprint": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+  "input_extraction_provenance": {
+    "llm_used": false,
+    "method": "not_started"
+  },
+  "llm_call_provenance": [],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 2,
+  "metadata": {
+    "cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 64,
+    "evaluation_workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "4bcd9b2b568d5cb8b14e4230b39eb30c11ca6b15f1372fdfaba9b09d6c0e7659",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "F",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "236",
+    "recommendation": null,
+    "references": null,
+    "roadmap": null,
+    "run_status": "failed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "unavailable"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "The Verification Agent was not invoked; no verification result is claimed.",
+    "Verification-driven revisions executed: 0; evidence-gate rechecks executed: 0.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction."
+  ],
+  "okb_counts": {
+    "career_occupations": 27,
+    "career_skills": 155,
+    "careers": 10,
+    "competency_skills": 79,
+    "competency_units": 146,
+    "occupation_competencies": 10,
+    "occupation_source_mapping": 25,
+    "occupations": 23,
+    "provenance": 14,
+    "skill_groups": 17,
+    "skill_source_evidence": 97,
+    "skills": 87,
+    "skkni_standards": 9,
+    "tasks": 221,
+    "technologies": 120
+  },
+  "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "okb_usage": "USED",
+  "original_cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "career_reasoning": {
+        "agent": "career_recommendation",
+        "sha256": "0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314",
+        "version": "sha256:0e69366314cc76d9225182347fb756e27ce3f64ed54938727094ba32d8dfb314"
+      },
+      "roadmap_summary": {
+        "agent": "roadmap",
+        "sha256": "9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687",
+        "version": "sha256:9a077bf23b5adecf21e316d796a2e63d522d0b954e4d57e7a1fd025388d2d687"
+      },
+      "skill_gap_narrative": {
+        "agent": "skill_gap",
+        "sha256": "c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea",
+        "version": "sha256:c41b7b07808e2424325629a95004d566ac782ad09a6add898601ff54fdf3c0ea"
+      },
+      "verification_semantic": {
+        "agent": "verification",
+        "sha256": "1afa27fffff68d6bc897402e1809f4fd9912229b52090b3b80283fdc47f733dc",
+        "version": "sha256:1afa27fffff68d6bc897402e1809f4fd9912229b52090b3b80283fdc47f733dc"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": null,
+    "configuration_id": "F",
+    "errors": [
+      {
+        "error_type": "AttributeError",
+        "message": "'SnapshotRetrieval' object has no attribute 'request_scope'",
+        "stage": "workflow"
+      }
+    ],
+    "evidence_recheck_count": 0,
+    "final_status": "ERROR",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_used": false,
+      "method": "not_started"
+    },
+    "max_verification_revisions": 2,
+    "recommendations": null,
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "workflow",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 236,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": null,
+    "verification_unavailable_reason": null
+  },
+  "record_path": "artifacts\\experiments\\candidate_batches\\ablation-new-12cv-20261218-01\\run_records\\cv-c53b55ff390226d0\\ablation-new-12cv-20261218-01\\F.json",
+  "redacted_cv_sha256": "4bcd9b2b568d5cb8b14e4230b39eb30c11ca6b15f1372fdfaba9b09d6c0e7659",
+  "revision_count": 0,
+  "run_id": "ablation-new-12cv-20261218-01",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "c60b114d8b036a8ef6ccfa562b41bcccde619af58c1e6c6bc0d2639f8ff108d3",
+  "start_timestamp_utc": "2026-12-18T02:49:34.236072Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "unavailable",
+  "verification_unavailable_reason": "verification_checks_incomplete"
+}
