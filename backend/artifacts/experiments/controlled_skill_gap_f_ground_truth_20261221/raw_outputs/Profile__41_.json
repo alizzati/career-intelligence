@@ -1,0 +1,625 @@
+{
+  "candidate_id": "Profile (41)",
+  "completed_at_utc": "2026-12-21T16:24:04.605608Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (41).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 2620,
+    "format": "pdf",
+    "page_count": 2,
+    "size_bytes": 46336
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "dimasrendyf",
+  "gt_candidate_name": "Dimas Rendy Febianto",
+  "identity": {
+    "candidate_id": "Profile (41)",
+    "career_id": "C02",
+    "cv_filename": "Profile (41).pdf",
+    "cv_sha256": "71a2e7c3fb01a5344fb8c903e15cdd1c0043129403cc7124c9512d54f15633e5"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 14,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 1,
+    "evidence_persisted": 1,
+    "evidence_rejected": 1,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Web Developer with HTML, CSS, and JavaScript"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Information Technology Specialist"
+        }
+      ],
+      "education": [
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "December 2026",
+          "field_of_study": null,
+          "institution": "Apple Developer Academy @ Infinite Learning",
+          "start_date": "March 2026"
+        },
+        {
+          "degree": "Diploma",
+          "description": null,
+          "end_date": "2018",
+          "field_of_study": "Information Technology",
+          "institution": "State Polytechnic of Batam",
+          "start_date": "2015"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Swift (Programming Language)",
+          "description": "Learning iOS development, Swift, and Apple's development ecosystem at Apple Developer Academy.",
+          "evidence_span": "Currently expanding my expertise through the Apple Developer Academy, where I am learning iOS development, Swift, and Apple's development ecosystem.",
+          "evidence_type": "work_experience",
+          "source_index": null,
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "MyEduSolve",
+          "description": "- Migrated features from React to Next.js for improved performance and SEO.\n- Developed new features and resolved bugs in a Next.js application.\n- Redesigned the main landing page and blog for MyEduSolve to enhance\nuser experience.\n- Created landing pages for various programs, including the Conference of\nEducators, Bootcamps, Our Team, Our Mentors, Free Trial, and many more!",
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Frontend Developer",
+          "start_date": "December 2022"
+        },
+        {
+          "company": "MyEduSolve",
+          "description": "- Developed new small features and resolved bugs in a React.js application.",
+          "employment_type": null,
+          "end_date": "December 2022",
+          "role_title": "Frontend Developer",
+          "start_date": "June 2022"
+        },
+        {
+          "company": "PT. Swadharma Duta Data",
+          "description": "- Provided technical support for users experiencing computer and application\nissues.\n- Ensured all installed applications met office standards at Bank BTN.\n- Installed, maintained, and troubleshoot computers, laptops, and network\ndevices.\n- Monitored network performance to ensure stability and security.",
+          "employment_type": null,
+          "end_date": "August 2020",
+          "role_title": "Information Technology Support Engineer",
+          "start_date": "August 2019"
+        },
+        {
+          "company": "Universitas Putera Batam",
+          "description": "- Provided technical support for users experiencing computer and application\nissues.\n- Ensured office computers, laptops, networks, and CCTV systems operated\nsmoothly.\nI- nstalled, maintained, and troubleshoot computers, laptops, CCTV, and\nnetwork devices.",
+          "employment_type": null,
+          "end_date": "August 2018",
+          "role_title": "Information Technology Support Engineer",
+          "start_date": "August 2015"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Swift (Programming Language)",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Design",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Project Management",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Javascript",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Swift (Programming Language)",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.5641025641025641,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Software Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.4166666666666667,
+              "skill_id": "S077"
+            },
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S037"
+            },
+            {
+              "canonical_name": "Business Problem Formulation",
+              "meets_threshold": false,
+              "similarity": 0.39285714285714285,
+              "skill_id": "S008"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.3902439024390244,
+              "skill_id": "S084"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Design",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Database Design",
+              "meets_threshold": false,
+              "similarity": 0.5714285714285714,
+              "skill_id": "S034"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.5454545454545454,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Debugging",
+              "meets_threshold": false,
+              "similarity": 0.5333333333333333,
+              "skill_id": "S036"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.5263157894736842,
+              "skill_id": "S058"
+            },
+            {
+              "canonical_name": "Data Warehousing",
+              "meets_threshold": false,
+              "similarity": 0.45454545454545453,
+              "skill_id": "S033"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Project Management",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.8,
+              "skill_id": "S037"
+            },
+            {
+              "canonical_name": "Metadata Management",
+              "meets_threshold": false,
+              "similarity": 0.7027027027027027,
+              "skill_id": "S051"
+            },
+            {
+              "canonical_name": "Database Management",
+              "meets_threshold": false,
+              "similarity": 0.6486486486486487,
+              "skill_id": "S035"
+            },
+            {
+              "canonical_name": "Data Storage Management",
+              "meets_threshold": false,
+              "similarity": 0.6341463414634146,
+              "skill_id": "S029"
+            },
+            {
+              "canonical_name": "Master/Reference Data Management",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S050"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Javascript",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S030"
+            },
+            {
+              "canonical_name": "Data Validation",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S031"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 4,
+    "user_id": 356
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 2620,
+  "redacted_cv_sha256": "784c2948d16750a2744dbd277e57e31d4f5e9e225d347731fe9c76710e47e7fe",
+  "required_skill_ids": [
+    "S065",
+    "S002",
+    "S075",
+    "S060",
+    "S040",
+    "S085",
+    "S036",
+    "S079",
+    "S011",
+    "S077",
+    "S063",
+    "S087",
+    "S038",
+    "S004"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": "LLM call failed: ServerError: Gemini provider request failed; submitted content omitted.",
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "This explanation restates the deterministic classification and does not add requirements or change any classification. Claimed skills still need linked evidence, and user claims outside the knowledge base were not part of the comparison.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S065",
+            "S002",
+            "S075",
+            "S060",
+            "S040",
+            "S085",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S063",
+            "S087",
+            "S038",
+            "S004"
+          ],
+          "text": "Required by this career but with no corresponding canonical skill in the user's profile: Programming, Algorithms, Software Architecture, OOP, Framework/Library Utilization, UI Implementation, Debugging, Software Testing, Code Review, Software Maintenance, Platform Compatibility, Web Performance Optimization, Environment Configuration, Application Monitoring."
+        }
+      ],
+      "strengths": [],
+      "summary": "Frontend Software Engineer (Software Engineering): deterministic comparison of the user's profile with 14 required skill(s). Matched with linked evidence: 0. Claimed without linked evidence: 0. No corresponding canonical skill in the profile: 14. Career-fit score: 0.0%.",
+      "unmatched_claim_observations": [
+        {
+          "text": "User claims that could not be mapped to a canonical KB skill: 'Swift (Programming Language)', 'Design', 'Project Management', 'Javascript'. They were not evaluated against this career's requirements and do not count as unmet requirements; they are not evidence that the user does not have these skills.",
+          "user_skill_ids": [
+            2437,
+            2438,
+            2439,
+            2440
+          ]
+        }
+      ]
+    },
+    "narrative_source": "fallback-template",
+    "skill_gap": {
+      "canonical_name": "Frontend Software Engineer",
+      "career_id": "C02",
+      "domain": "Software Engineering",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Programming",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S065",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Algorithms",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S002",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Architecture",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S075",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "OOP",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S060",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Framework/Library Utilization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S040",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "UI Implementation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S085",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Debugging",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S036",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Code Review",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S011",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Maintenance",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S077",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Platform Compatibility",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S063",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Web Performance Optimization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S087",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Environment Configuration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S038",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Application Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S004",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 14,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 14,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 14.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 14.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Swift (Programming Language)",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2437
+        },
+        {
+          "claimed_skill": "Design",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2438
+        },
+        {
+          "claimed_skill": "Project Management",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2439
+        },
+        {
+          "claimed_skill": "Javascript",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2440
+        }
+      ],
+      "user_id": 356
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:23:16.677911Z",
+  "status": "success",
+  "synthetic_user_id": 356,
+  "target_career_id": "C02",
+  "target_career_name": "Frontend Software Engineer",
+  "unmatched_user_claim_count": 4
+}

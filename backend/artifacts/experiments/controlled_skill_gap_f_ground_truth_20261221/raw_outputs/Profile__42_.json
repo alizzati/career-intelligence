@@ -1,0 +1,560 @@
+{
+  "candidate_id": "Profile (42)",
+  "completed_at_utc": "2026-12-21T16:07:20.708874Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (42).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 1401,
+    "format": "pdf",
+    "page_count": 1,
+    "size_bytes": 40672
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "nurul-fauziyah-arifin-395513218",
+  "gt_candidate_name": "Nurul Fauziyah Arifin",
+  "identity": {
+    "candidate_id": "Profile (42)",
+    "career_id": "C10",
+    "cv_filename": "Profile (42).pdf",
+    "cv_sha256": "b41e2933235039c4d4ebb7a390afd58f7822d3893778524c3f4958f756b3371b"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "profile_agent_result": {
+    "evidence_accepted": 1,
+    "evidence_candidates_persisted": 3,
+    "evidence_persisted": 3,
+    "evidence_rejected": 2,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Dasar AI"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Machine Learning untuk Pemula"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Fundamental Deep Learning"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Memulai Dasar Pemrograman untuk Menjadi Pengembang Software"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Dasar Git dengan GitHub"
+        }
+      ],
+      "education": [
+        {
+          "degree": null,
+          "description": null,
+          "end_date": null,
+          "field_of_study": "Software Engineering",
+          "institution": "Universitas Pendidikan Indonesia",
+          "start_date": "September 2023"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Software Development",
+          "description": "Mentioned interest in software development and web development experience.",
+          "evidence_span": "I am a Software Engineering student at Universitas Pendidikan\nIndonesia with an interest in software development",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Quality Assurance Tester",
+          "description": "Employed as a Quality Assurance Tester at PT. Neuronworks Indonesia.",
+          "evidence_span": "Quality Assurance Tester\nMarch 2026 - Present",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Machine Learning",
+          "description": "Completed Belajar Machine Learning untuk Pemula certification.",
+          "evidence_span": "Belajar Machine Learning untuk\nPemula",
+          "evidence_type": "certification",
+          "source_index": 1,
+          "source_table": "user_certifications",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "PT. Neuronworks Indonesia",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Quality Assurance Tester",
+          "start_date": "March 2026"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Software Development",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Quality Assurance Tester",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S048",
+          "claimed_skill": "Machine Learning",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Software Development",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Dashboard Development",
+              "meets_threshold": false,
+              "similarity": 0.7804878048780488,
+              "skill_id": "S014"
+            },
+            {
+              "canonical_name": "Model Deployment",
+              "meets_threshold": false,
+              "similarity": 0.6111111111111112,
+              "skill_id": "S052"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.6111111111111112,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Software Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S077"
+            },
+            {
+              "canonical_name": "Software Quality Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.5957446808510638,
+              "skill_id": "S078"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Quality Assurance Tester",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Vulnerability Assessment",
+              "meets_threshold": false,
+              "similarity": 0.5416666666666666,
+              "skill_id": "S086"
+            },
+            {
+              "canonical_name": "Data Quality Management",
+              "meets_threshold": false,
+              "similarity": 0.5106382978723404,
+              "skill_id": "S028"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.5106382978723404,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Security Incident Response",
+              "meets_threshold": false,
+              "similarity": 0.48,
+              "skill_id": "S070"
+            },
+            {
+              "canonical_name": "Software Quality Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.47058823529411764,
+              "skill_id": "S078"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Machine Learning",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S048"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Machine Learning",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S048"
+        }
+      }
+    ],
+    "skills_persisted": 3,
+    "user_id": 337
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 1401,
+  "redacted_cv_sha256": "f7d027d971a33a6c0b8d183944e58b623a082b15e3771f4bacebbc0a54a1039a",
+  "required_skill_ids": [
+    "S079",
+    "S066",
+    "S084",
+    "S082",
+    "S049",
+    "S081",
+    "S068",
+    "S037",
+    "S067",
+    "S078",
+    "S083",
+    "S076",
+    "S062",
+    "S074",
+    "S011"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile readiness for the QA / Software Test Engineer career cannot be established based on the available evidence and required skills.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S079",
+            "S066",
+            "S084",
+            "S082",
+            "S049",
+            "S081",
+            "S068",
+            "S037",
+            "S067",
+            "S078",
+            "S083",
+            "S076",
+            "S062",
+            "S074",
+            "S011"
+          ],
+          "text": "The profile does not show evidence of Software Testing, QA Planning, Test Planning, Test Case Design, Manual Software Testing, Test Automation, Regression Testing, Defect Management, Quality Metrics, Software Quality Evaluation, Test Documentation, Software Compatibility Testing, Performance Testing, Security Testing, or Code Review."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report evaluates the profile against the requirements for the QA / Software Test Engineer career, resulting in a career-fit percentage of 0.0%. The profile currently lacks demonstrated or claimed alignment with the specific required competencies for this career path.",
+      "unmatched_claim_observations": [
+        {
+          "text": "User claims that could not be mapped to a canonical KB skill: 'Software Development', 'Quality Assurance Tester'. They were not evaluated against this career's requirements and do not count as unmet requirements; they are not evidence that the user does not have these skills.",
+          "user_skill_ids": [
+            2335,
+            2336
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm-partial",
+    "skill_gap": {
+      "canonical_name": "QA / Software Test Engineer",
+      "career_id": "C10",
+      "domain": "Software Quality",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "QA Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S066",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S084",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Case Design",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S082",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Manual Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S049",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Automation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S081",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Regression Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S068",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Defect Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S037",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Quality Metrics",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S067",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Quality Evaluation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S078",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Documentation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S083",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Compatibility Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S076",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Performance Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S062",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S074",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Code Review",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S011",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 15,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 15.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 15.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Software Development",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2335
+        },
+        {
+          "claimed_skill": "Quality Assurance Tester",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2336
+        }
+      ],
+      "user_id": 337
+    },
+    "validation_notes": [
+      "ignored unexpected key 'unmatched_user_claims' (the deterministic result cannot be changed by the LLM)",
+      "unmatched_claim_observations: no valid LLM item survived; deterministic template used"
+    ]
+  },
+  "started_at_utc": "2026-12-21T16:07:15.840642Z",
+  "status": "success",
+  "synthetic_user_id": 337,
+  "target_career_id": "C10",
+  "target_career_name": "QA / Software Test Engineer",
+  "unmatched_user_claim_count": 2
+}

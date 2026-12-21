@@ -1,0 +1,1255 @@
+{
+  "candidate_id": "Profile (38)",
+  "completed_at_utc": "2026-12-21T16:21:11.341047Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (38).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 3842,
+    "format": "pdf",
+    "page_count": 3,
+    "size_bytes": 55108
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "gayuh-widyanata",
+  "gt_candidate_name": "Gayuh Widyanata",
+  "identity": {
+    "candidate_id": "Profile (38)",
+    "career_id": "C04",
+    "cv_filename": "Profile (38).pdf",
+    "cv_sha256": "7bfa8d75ccd6228c98c3a7421fd800ba54cd5c6f22ddf45f6b3edb46874c0a94"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 9,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 13,
+    "evidence_persisted": 13,
+    "evidence_rejected": 9,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Dasar Visualisasi Data"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Web Developer"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Dasar Express.js"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar VueJS 3"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Docker : Pemula sampai Mahir"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": "2026",
+          "field_of_study": "Computer Software Engineering",
+          "institution": "Universitas Dian Nuswantoro",
+          "start_date": "2022"
+        },
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "Juni 2024",
+          "field_of_study": "Computer Science",
+          "institution": "Universitas Gadjah Mada (UGM)",
+          "start_date": "Februari 2024"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "CodeIgniter",
+          "description": "Maintenance and development of SIMRS using CodeIgniter",
+          "evidence_span": "- Maintenance dan pengembangan SIMRS berbasis CodeIgniter dengan\ndatabase MySQL",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "MySQL",
+          "description": "Used MySQL database for SIMRS maintenance",
+          "evidence_span": "- Maintenance dan pengembangan SIMRS berbasis CodeIgniter dengan\ndatabase MySQL",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "FastAPI",
+          "description": "Developed AI Chatbot Assistant using FastAPI",
+          "evidence_span": "- Fullstack Developer untuk AI Chatbot Assistant menggunakan FastAPI,\nPostgreSQL, dan React.js",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "PostgreSQL",
+          "description": "Used PostgreSQL for AI Chatbot Assistant",
+          "evidence_span": "- Fullstack Developer untuk AI Chatbot Assistant menggunakan FastAPI,\nPostgreSQL, dan React.js",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "React.js",
+          "description": "Developed AI Chatbot Assistant frontend using React.js",
+          "evidence_span": "- Fullstack Developer untuk AI Chatbot Assistant menggunakan FastAPI,\nPostgreSQL, dan React.js",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Express.js",
+          "description": "Backend Developer on Radar application using Express.js",
+          "evidence_span": "- Backend Developer pada aplikasi Radar menggunakan Express.js,\nTypeScript dan PostgreSQL",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "TypeScript",
+          "description": "Used TypeScript on Radar application",
+          "evidence_span": "- Backend Developer pada aplikasi Radar menggunakan Express.js,\nTypeScript dan PostgreSQL",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "FastAPI",
+          "description": "Created an API using FastAPI to store images and data",
+          "evidence_span": "therefore I created an API using\nfastAPI to store images and data such as NIM, name, time in and time out.",
+          "evidence_type": "work_experience",
+          "source_index": 3,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "FastAPI",
+          "description": "Responsible for building an API using FastAPI that received images from IoT devices",
+          "evidence_span": "In this project, I was responsible for building an API using FastAPI that\nreceived images from IoT devices deployed on the ITEBA campus, then\nsaved them into a database.",
+          "evidence_type": "work_experience",
+          "source_index": 4,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Next.js",
+          "description": "Built a frontend using Next.js to display images and information",
+          "evidence_span": "Apart from that, I\nbuilt a frontend using Next.js which functions to display unlabeled and labeled\nimages, as well as display other important information related to the system.",
+          "evidence_type": "work_experience",
+          "source_index": 4,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Laravel",
+          "description": "Developed a simple e-commerce mini project using Laravel",
+          "evidence_span": "I developed a simple e-commerce mini project using the Laravel framework.",
+          "evidence_type": "work_experience",
+          "source_index": 5,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "PHP",
+          "description": "PHP Web Developer role experience",
+          "evidence_span": "PHP Web Developer",
+          "evidence_type": "work_experience",
+          "source_index": 5,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "React.js",
+          "description": "Developed a simple front-end with React.js",
+          "evidence_span": "I developed a simple front-end with React.js for a client's college assignment,",
+          "evidence_type": "work_experience",
+          "source_index": 6,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "Farma Global Teknologi",
+          "description": "- Maintenance dan pengembangan SIMRS berbasis CodeIgniter dengan database MySQL\n- Fullstack Developer untuk AI Chatbot Assistant menggunakan FastAPI, PostgreSQL, dan React.js\n- Backend Developer pada aplikasi Radar menggunakan Express.js, TypeScript dan PostgreSQL",
+          "employment_type": null,
+          "end_date": "2026",
+          "role_title": "Programmer",
+          "start_date": "September 2025"
+        },
+        {
+          "company": "Farma Global Teknologi",
+          "description": null,
+          "employment_type": null,
+          "end_date": "September 2025",
+          "role_title": "Back End Developer",
+          "start_date": "Juni 2025"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": "Backend Learning Management System Bengkel Koding Udinus",
+          "employment_type": null,
+          "end_date": "September 2025",
+          "role_title": "Back End Developer",
+          "start_date": "November 2024"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": null,
+          "employment_type": null,
+          "end_date": "September 2025",
+          "role_title": "Team Leader - Bengkel Koding",
+          "start_date": "Oktober 2024"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": "Currently, I assist in teaching in a career guidance program in web development.",
+          "employment_type": null,
+          "end_date": "Januari 2025",
+          "role_title": "Teaching Assistant",
+          "start_date": "Oktober 2024"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": "on this team project is developing a system where the system can calculate how long the person is in the camera frame, therefore I created an API using fastAPI to store images and data such as NIM, name, time in and time out. after that I also created a website to display people who have been stored in the database according to time",
+          "employment_type": null,
+          "end_date": "November 2024",
+          "role_title": "Full Stack Developer",
+          "start_date": "Oktober 2024"
+        },
+        {
+          "company": "Universitas Dian Nuswantoro",
+          "description": "In this project, I was responsible for building an API using FastAPI that received images from IoT devices deployed on the ITEBA campus, then saved them into a database. These received images are processed by a Machine Learning system to detect and categorize waste. Apart from that, I built a frontend using Next.js which functions to display unlabeled and labeled images, as well as display other important information related to the system. (paid)",
+          "employment_type": null,
+          "end_date": "November 2024",
+          "role_title": "Full-stack Developer",
+          "start_date": "Oktober 2024"
+        },
+        {
+          "company": "Freelance (Self employed)",
+          "description": "I developed a simple e-commerce mini project using the Laravel framework. This project aims to provide a basic platform for sellers to display products, manage stock, and facilitate the purchasing process with a simple system. (paid)",
+          "employment_type": "Freelance",
+          "end_date": "Oktober 2024",
+          "role_title": "PHP Web Developer",
+          "start_date": "Oktober 2024"
+        },
+        {
+          "company": "Freelance (Self employed)",
+          "description": "I developed a simple front-end with React.js for a client's college assignment, statically displaying 10 promotional products without a backend. The design is minimalist and focuses on basic product information: name, description, and price. (paid)",
+          "employment_type": "Freelance",
+          "end_date": "Mei 2024",
+          "role_title": "React Developer",
+          "start_date": "Mei 2024"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CodeIgniter",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Scala",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Play Framework",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Laravel",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "NestJS",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "FastAPI",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Next.js",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "MySQL",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "PostgreSQL",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "React.js",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Express.js",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "TypeScript",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "PHP",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "CodeIgniter",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.5454545454545454,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5185185185185185,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Scala",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Statistical Analysis",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S080"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.34782608695652173,
+              "skill_id": "S032"
+            },
+            {
+              "canonical_name": "Data Labeling",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S022"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S084"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Play Framework",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Framework/Library Utilization",
+              "meets_threshold": false,
+              "similarity": 0.4186046511627907,
+              "skill_id": "S040"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.41379310344827586,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "Application Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.3888888888888889,
+              "skill_id": "S004"
+            },
+            {
+              "canonical_name": "Vulnerability Assessment",
+              "meets_threshold": false,
+              "similarity": 0.3684210526315789,
+              "skill_id": "S086"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Laravel",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Labeling",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S022"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S024"
+            },
+            {
+              "canonical_name": "Dashboard Development",
+              "meets_threshold": false,
+              "similarity": 0.35714285714285715,
+              "skill_id": "S014"
+            },
+            {
+              "canonical_name": "Platform Compatibility",
+              "meets_threshold": false,
+              "similarity": 0.3448275862068966,
+              "skill_id": "S063"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S011"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "NestJS",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.32,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S084"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "FastAPI",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.45454545454545453,
+              "skill_id": "S027"
+            },
+            {
+              "canonical_name": "Data Mining",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S023"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.43478260869565216,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.43478260869565216,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S015"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Next.js",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.2727272727272727,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "MySQL",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.2222222222222222,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.2222222222222222,
+              "skill_id": "S024"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "PostgreSQL",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S030"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.3448275862068966,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Software Quality Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.32432432432432434,
+              "skill_id": "S078"
+            },
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.32,
+              "skill_id": "S027"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "React.js",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.34782608695652173,
+              "skill_id": "S027"
+            },
+            {
+              "canonical_name": "Software Architecture",
+              "meets_threshold": false,
+              "similarity": 0.3448275862068966,
+              "skill_id": "S075"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S079"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Express.js",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.42857142857142855,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Security Risk Assessment",
+              "meets_threshold": false,
+              "similarity": 0.29411764705882354,
+              "skill_id": "S073"
+            },
+            {
+              "canonical_name": "Vulnerability Assessment",
+              "meets_threshold": false,
+              "similarity": 0.29411764705882354,
+              "skill_id": "S086"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "TypeScript",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S027"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S074"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "PHP",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "OOP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S060"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.21052631578947367,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Application Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.16,
+              "skill_id": "S004"
+            },
+            {
+              "canonical_name": "Platform Compatibility",
+              "meets_threshold": false,
+              "similarity": 0.16,
+              "skill_id": "S063"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 13,
+    "user_id": 353
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 3842,
+  "redacted_cv_sha256": "02f7aea9958b3e9c14fcca433e96f76e284894b2c2a07a1ab331cbe56bd06139",
+  "required_skill_ids": [
+    "S015",
+    "S026",
+    "S032",
+    "S080",
+    "S003",
+    "S021",
+    "S018",
+    "S014",
+    "S035"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The user profile currently shows no matched requirements for the Data Analyst career. Addressing the missing skills will be necessary to align with the career path.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S014",
+            "S035"
+          ],
+          "text": "The profile lacks the required skills for the Data Analyst career, including Data Analysis, Data Preparation, Data Visualization, Statistical Analysis, Analytical Reporting, Data Interpretation, Data Collection, Dashboard Development, and Database Management."
+        }
+      ],
+      "strengths": [],
+      "summary": "This report evaluates the profile against the Data Analyst career based on deterministic results. The current career-fit percentage is 0.0, with none of the required skills currently matched in the profile. Several required skills are missing, and multiple user claims could not be mapped to the knowledge base.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The profile includes several user claims such as CodeIgniter, Scala, Play Framework, Laravel, NestJS, FastAPI, Next.js, MySQL, PostgreSQL, React.js, Express.js, TypeScript, and PHP that could not be mapped to the knowledge base requirements.",
+          "user_skill_ids": [
+            2404,
+            2405,
+            2406,
+            2407,
+            2408,
+            2409,
+            2410,
+            2411,
+            2412,
+            2413,
+            2414,
+            2415,
+            2416
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Data Analyst",
+      "career_id": "C04",
+      "domain": "Data",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S015",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Visualization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S032",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Statistical Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S080",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Analytical Reporting",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S003",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Interpretation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S021",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Collection",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S018",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Dashboard Development",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S014",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S035",
+          "status": "missing",
+          "weight": 0.85
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 9,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 9,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 7.649999999999999,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 7.649999999999999,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "CodeIgniter",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2404
+        },
+        {
+          "claimed_skill": "Scala",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2405
+        },
+        {
+          "claimed_skill": "Play Framework",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2406
+        },
+        {
+          "claimed_skill": "Laravel",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2407
+        },
+        {
+          "claimed_skill": "NestJS",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2408
+        },
+        {
+          "claimed_skill": "FastAPI",
+          "evidence_count": 3,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2409
+        },
+        {
+          "claimed_skill": "Next.js",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2410
+        },
+        {
+          "claimed_skill": "MySQL",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2411
+        },
+        {
+          "claimed_skill": "PostgreSQL",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2412
+        },
+        {
+          "claimed_skill": "React.js",
+          "evidence_count": 2,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2413
+        },
+        {
+          "claimed_skill": "Express.js",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2414
+        },
+        {
+          "claimed_skill": "TypeScript",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2415
+        },
+        {
+          "claimed_skill": "PHP",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2416
+        }
+      ],
+      "user_id": 353
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:20:51.785617Z",
+  "status": "success",
+  "synthetic_user_id": 353,
+  "target_career_id": "C04",
+  "target_career_name": "Data Analyst",
+  "unmatched_user_claim_count": 13
+}

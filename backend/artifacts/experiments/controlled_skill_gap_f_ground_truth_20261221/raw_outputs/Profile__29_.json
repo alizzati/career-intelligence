@@ -1,0 +1,747 @@
+{
+  "candidate_id": "Profile (29)",
+  "completed_at_utc": "2026-12-21T16:18:38.510418Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (29).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 23017,
+    "format": "pdf",
+    "page_count": 13,
+    "size_bytes": 112984
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "divaristiaji",
+  "gt_candidate_name": "Diva Ramadhani Ristiaji Putri",
+  "identity": {
+    "candidate_id": "Profile (29)",
+    "career_id": "C04",
+    "cv_filename": "Profile (29).pdf",
+    "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 9,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 3,
+    "evidence_persisted": 3,
+    "evidence_rejected": 3,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": "Agustus 2026",
+          "field_of_study": "Informatics",
+          "institution": "UPN \"Veteran\" Jawa Timur",
+          "start_date": "Agustus 2022"
+        },
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "Desember 2024",
+          "field_of_study": "Data Analytics and Gen AI",
+          "institution": "RevoU",
+          "start_date": "September 2024"
+        },
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "Agustus 2021",
+          "field_of_study": "Science",
+          "institution": "SMAN 1 KRIAN",
+          "start_date": "Agustus 2019"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Information Technology",
+          "description": "Listed as a top skill in the profile.",
+          "evidence_span": "Information Technology",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Data Cleaning",
+          "description": "Listed as a top skill in the profile.",
+          "evidence_span": "Data Cleaning",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Google Sheets",
+          "description": "Listed as a top skill in the profile.",
+          "evidence_span": "Google Sheets",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "International Office of UPN \"Veteran\" Jawa Timur",
+          "description": "EC (Event & Community) Team focused on internationalization and community programs designed to enhance global exposure and cross-cultural awareness within UPNVJT.",
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Event and Community Team",
+          "start_date": "Juni 2024"
+        },
+        {
+          "company": "International Office of UPN \"Veteran\" Jawa Timur",
+          "description": "IO Mlakoe is a cultural exploration program introducing local traditions, heritage, and social life in East Java to international students.",
+          "employment_type": null,
+          "end_date": "November 2025",
+          "role_title": "Event Project Manager of IO Mlakoe 2025",
+          "start_date": "September 2025"
+        },
+        {
+          "company": "International Office of UPN \"Veteran\" Jawa Timur",
+          "description": "IO SAPA! (IO Student Arrival and Preparation Activites) is an international student welcoming and engagement program focused on orientation, academic introduction, and social integration.",
+          "employment_type": null,
+          "end_date": "Agustus 2025",
+          "role_title": "Event Committee of IO SAPA! 2025",
+          "start_date": "Juli 2025"
+        },
+        {
+          "company": "International Office of UPN \"Veteran\" Jawa Timur",
+          "description": "IO Mlakoe is a cultural exploration program introducing local traditions, heritage, and social life in East Java to international students.",
+          "employment_type": null,
+          "end_date": "November 2024",
+          "role_title": "Event Project Manager of IO Mlakoe 2024",
+          "start_date": "Agustus 2024"
+        },
+        {
+          "company": "International Office of UPN \"Veteran\" Jawa Timur",
+          "description": "EJx (East Java Exploration) is the other name of WAEJUC, a regional exploration program introducing East Java's culture, tourism, and local communities.",
+          "employment_type": null,
+          "end_date": "Juli 2024",
+          "role_title": "Event Committee of East Java Exploration (EJx) UPN \"Veteran\" Jawa Timur",
+          "start_date": "Juni 2024"
+        },
+        {
+          "company": "Teman Ambiss",
+          "description": null,
+          "employment_type": "Internship",
+          "end_date": "Maret 2026",
+          "role_title": "Partnership Staff Intern",
+          "start_date": "Oktober 2025"
+        },
+        {
+          "company": "AIESEC in Indonesia",
+          "description": "BAD (Brand Activation Development) Specialist is a National-level role focused on brand activation strategy, tracking systems, and quality assurance.",
+          "employment_type": null,
+          "end_date": "Juli 2025",
+          "role_title": "Brand Activation Development Specialist",
+          "start_date": "Januari 2025"
+        },
+        {
+          "company": "Generasi Sehat Indonesia (GESID) Surabaya Region",
+          "description": "GESID stands for Generasi Sehat Indonesia, a nutrition and health education program for adolescents.",
+          "employment_type": null,
+          "end_date": "Desember 2024",
+          "role_title": "Program and Delegate Journey Committee",
+          "start_date": "April 2024"
+        },
+        {
+          "company": "PT Imersa Solusi Teknologi",
+          "description": "Developed and maintained 2 digital branding websites using structured front-end development.",
+          "employment_type": null,
+          "end_date": "April 2025",
+          "role_title": "Full Stack Developer",
+          "start_date": "Januari 2025"
+        },
+        {
+          "company": "AIESEC in Surabaya",
+          "description": "Handover is an internal organizational transition program.",
+          "employment_type": null,
+          "end_date": "Januari 2025",
+          "role_title": "Program Committee of Handover AIESEC of Surabaya 24.25",
+          "start_date": "Desember 2024"
+        },
+        {
+          "company": "AIESEC in Surabaya",
+          "description": "Brand activation and external relations role focused on campaign execution, partnership support, and brand visibility.",
+          "employment_type": null,
+          "end_date": "Januari 2025",
+          "role_title": "Brand Activation Team Member at External Relations Department",
+          "start_date": "Februari 2024"
+        },
+        {
+          "company": "AIESEC in Indonesia",
+          "description": "Led the second iteration of Impact Circle in collaboration with Kahf Indonesia.",
+          "employment_type": null,
+          "end_date": "Oktober 2024",
+          "role_title": "President Committee of Impact Circle 2.0 x Kahforward 2024",
+          "start_date": "Juli 2024"
+        },
+        {
+          "company": "AIESEC in Indonesia",
+          "description": "Led the end-to-end execution of Impact Circle 2024 as President of the Organizing Committee.",
+          "employment_type": null,
+          "end_date": "Juli 2024",
+          "role_title": "President Committee of Impact Circle 2024",
+          "start_date": "Maret 2024"
+        },
+        {
+          "company": "AIESEC in Surabaya",
+          "description": "AIESEC International Career Fair (ICF) is an annual international career fair organized by AIESEC.",
+          "employment_type": null,
+          "end_date": "April 2024",
+          "role_title": "Program Committee of International Career Fair 2024",
+          "start_date": "Februari 2024"
+        },
+        {
+          "company": "AIESEC in Surabaya",
+          "description": "Handover 23.24 is an internal organizational transition program.",
+          "employment_type": null,
+          "end_date": "Januari 2024",
+          "role_title": "Program Committee of Handover AIESEC of Surabaya 23.24",
+          "start_date": "Desember 2023"
+        },
+        {
+          "company": "AIESEC in Surabaya",
+          "description": "An onboarding and development program for new members.",
+          "employment_type": null,
+          "end_date": "Januari 2024",
+          "role_title": "Probies at Incoming Global Volunteer Department",
+          "start_date": "November 2023"
+        },
+        {
+          "company": "AIESEC in Surabaya",
+          "description": "AFL (AIESEC Future Leader) is a program which provides youth development.",
+          "employment_type": null,
+          "end_date": "Desember 2023",
+          "role_title": "Delegates of AIESEC Future Leader Winter Peak",
+          "start_date": "Oktober 2023"
+        },
+        {
+          "company": "Direktorat Jenderal Pajak Republik Indonesia",
+          "description": "Collected and analyzed tax-related datasets across multiple regencies.",
+          "employment_type": "Internship",
+          "end_date": "Januari 2025",
+          "role_title": "DP3 (Data dan Pengawasan Potensi Perpajakan) Intern",
+          "start_date": "Desember 2024"
+        },
+        {
+          "company": "Society of Renewable Energy",
+          "description": "Public relations and external communications role focused on stakeholder engagement, media outreach, and public awareness.",
+          "employment_type": null,
+          "end_date": "Januari 2025",
+          "role_title": "External Communications Staff at Public Relations Department",
+          "start_date": "Mei 2024"
+        },
+        {
+          "company": "RevoU",
+          "description": "Served as Master of Ceremony (MC) for the Graduation Day Kampus Merdeka × RevoU.",
+          "employment_type": null,
+          "end_date": "Desember 2024",
+          "role_title": "Master of Ceremony on Graduation Day Kampus Merdeka × RevoU",
+          "start_date": "Desember 2024"
+        },
+        {
+          "company": "RevoU",
+          "description": "An intensive learning program under Kampus Merdeka (MSIB) focused on data analytics fundamentals, SQL, data visualization, and Generative AI.",
+          "employment_type": null,
+          "end_date": "Desember 2024",
+          "role_title": "Delegate of Data Analytics and Gen AI Program",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "Veteran Robotics | UPN Veteran Jawa Timur",
+          "description": "Veteran Robotics is a student robotics and technology community.",
+          "employment_type": null,
+          "end_date": "Juli 2024",
+          "role_title": "Community Member",
+          "start_date": "Oktober 2023"
+        },
+        {
+          "company": "Marching Band Gita Widya Agni",
+          "description": "A performance and discipline-based student organization focusing on team coordination, artistic expression, and physical discipline.",
+          "employment_type": null,
+          "end_date": "Februari 2024",
+          "role_title": "Color Guard Team Member",
+          "start_date": "September 2023"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Information Technology",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S017",
+          "claimed_skill": "Data Cleaning",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Google Sheets",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Indonesian",
+          "proficiency": "Native or Bilingual"
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "English",
+          "proficiency": "Professional Working"
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Information Technology",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.5365853658536586,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Application Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.45454545454545453,
+              "skill_id": "S004"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.45,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Business Problem Formulation",
+              "meets_threshold": false,
+              "similarity": 0.44,
+              "skill_id": "S008"
+            },
+            {
+              "canonical_name": "Infrastructure Automation",
+              "meets_threshold": false,
+              "similarity": 0.425531914893617,
+              "skill_id": "S042"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Data Cleaning",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S017"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Data Cleaning",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S017"
+        }
+      },
+      {
+        "claimed_skill": "Google Sheets",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.4166666666666667,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S058"
+            },
+            {
+              "canonical_name": "Vulnerability Assessment",
+              "meets_threshold": false,
+              "similarity": 0.3783783783783784,
+              "skill_id": "S086"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.35714285714285715,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "Software Architecture",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S075"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Indonesian",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Database Design",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S034"
+            },
+            {
+              "canonical_name": "Environment Configuration",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S038"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S054"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "English",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "Debugging",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S036"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 5,
+    "user_id": 346
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 23002,
+  "redacted_cv_sha256": "fcb5c8f8a46b088577b63c9e0aab483526c5853a93c45ba838264c415fdb969e",
+  "required_skill_ids": [
+    "S015",
+    "S026",
+    "S032",
+    "S080",
+    "S003",
+    "S021",
+    "S018",
+    "S014",
+    "S035"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile readiness for the Data Analyst career requires addressing the missing core skills identified in the deterministic results. Further documentation or experience alignment would be needed to establish qualification for this career.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S015",
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S014",
+            "S035"
+          ],
+          "text": "The profile does not currently present the required skills of Data Analysis, Data Preparation, Data Visualization, Statistical Analysis, Analytical Reporting, Data Interpretation, Data Collection, Dashboard Development, and Database Management for the Data Analyst career."
+        }
+      ],
+      "strengths": [],
+      "summary": "The profile alignment for the Data Analyst career currently shows a fit score of 0.0 percent based on the deterministic matching engine. There are no matched evidenced or matched claimed-only skills identified in the profile for this career path. A total of nine required skills are currently absent from the profile.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user reported claims including Information Technology, Google Sheets, Indonesian, and English that could not be mapped to the knowledge base requirements.",
+          "user_skill_ids": [
+            2367,
+            2369,
+            2370,
+            2371
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Data Analyst",
+      "career_id": "C04",
+      "domain": "Data",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S015",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Visualization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S032",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Statistical Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S080",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Analytical Reporting",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S003",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Interpretation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S021",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Collection",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S018",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Dashboard Development",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S014",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S035",
+          "status": "missing",
+          "weight": 0.85
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 9,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 9,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 7.649999999999999,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 7.649999999999999,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Information Technology",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2367
+        },
+        {
+          "claimed_skill": "Google Sheets",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2369
+        },
+        {
+          "claimed_skill": "Indonesian",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": "Native or Bilingual",
+          "user_skill_id": 2370
+        },
+        {
+          "claimed_skill": "English",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": "Professional Working",
+          "user_skill_id": 2371
+        }
+      ],
+      "user_id": 346
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:17:52.147579Z",
+  "status": "success",
+  "synthetic_user_id": 346,
+  "target_career_id": "C04",
+  "target_career_name": "Data Analyst",
+  "unmatched_user_claim_count": 4
+}

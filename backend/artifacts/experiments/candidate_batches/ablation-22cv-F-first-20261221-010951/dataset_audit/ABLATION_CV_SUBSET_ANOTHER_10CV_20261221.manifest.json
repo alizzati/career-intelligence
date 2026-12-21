@@ -1,0 +1,224 @@
+{
+  "schema_version": "ablation_subset_manifest/1.0",
+  "subset_version": "ablation-another-10cv-v1-20261221-wb3c7e557e",
+  "generated_at_utc": "2026-12-20T18:14:46.320635Z",
+  "subset_origin": "researcher_defined",
+  "selection_procedure": "Researcher-defined 10-CV ablation subset from data/ablation_inputs/ablation_another_10_cv (Profile (39).pdf through Profile (48).pdf). Candidate identities, workbook filenames, and both annotator labels were validated against the single authoritative ground-truth workbook (current version). The same 10 original CVs are processed independently by B0, B2, B3, and F.",
+  "ground_truth_provenance": {
+    "workbook": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "authoritative_workbook": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "is_authoritative_workbook": true,
+    "workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "workbook_candidate_count": 74,
+    "label_columns": [
+      "annotator_1",
+      "annotator_2"
+    ],
+    "subset_label_counts": {
+      "annotator_1": {
+        "C02": 3,
+        "C08": 2,
+        "C09": 1,
+        "C10": 4
+      },
+      "annotator_2": {
+        "C02": 3,
+        "C08": 2,
+        "C09": 1,
+        "C10": 4
+      }
+    },
+    "label_source": "Candidates Overview sheet of the single researcher-approved ground-truth workbook. annotator_1 and annotator_2 labels are evaluated independently and are never passed to inference agents.",
+    "labels_validated_against_workbook": true,
+    "labels_shared_identically_by_configurations": [
+      "B0",
+      "B2",
+      "B3",
+      "F"
+    ]
+  },
+  "source_cv_root": "data\\ablation_inputs\\ablation_another_10_cv",
+  "subset_size": 10,
+  "subset_category_counts": {
+    "C02": 3,
+    "C08": 2,
+    "C09": 1,
+    "C10": 4
+  },
+  "category_coverage_note": "This researcher-defined dataset contains the career categories present in its 10 workbook rows only; labels are preserved as recorded and no additional candidates or labels were invented.",
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "planned_runs": 40,
+  "labels_policy": "evaluator_only; never passed to profile, recommendation, gap, roadmap, or verification agents",
+  "same_candidates_for_all_configurations": true,
+  "shared_frozen_bundle_per_candidate": false,
+  "independent_original_cv_per_configuration": true,
+  "independent_extraction": {
+    "required": true,
+    "shared_extracted_profile": false,
+    "configurations": {
+      "B0": "B0-specific LLM extraction from the original CV",
+      "B2": "B2-specific LLM extraction from the original CV",
+      "B3": "B3-specific deterministic extraction from the original CV (no LLM)",
+      "F": "F-specific Profile Agent processing of the original CV"
+    }
+  },
+  "supersedes": null,
+  "supersession_note": null,
+  "candidates": [
+    {
+      "candidate_id": "Profile (39)",
+      "workbook_file": "Profile (39).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (39).pdf",
+      "cv_sha256": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+      "category_label": "Frontend Software Engineer",
+      "annotator_1_career_id": "C02",
+      "annotator_1_canonical_name": "Frontend Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Frontend Software Engineer",
+      "annotator_2_career_id": "C02",
+      "annotator_2_canonical_name": "Frontend Software Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (40)",
+      "workbook_file": "Profile (40).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (40).pdf",
+      "cv_sha256": "90a8ef9fdb62648e9e5a7e3e80037b7981082a6b6b50c99ddd32412952820cbf",
+      "category_label": "Frontend Software Engineer",
+      "annotator_1_career_id": "C02",
+      "annotator_1_canonical_name": "Frontend Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Frontend Software Engineer",
+      "annotator_2_career_id": "C02",
+      "annotator_2_canonical_name": "Frontend Software Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (41)",
+      "workbook_file": "Profile (41).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (41).pdf",
+      "cv_sha256": "71a2e7c3fb01a5344fb8c903e15cdd1c0043129403cc7124c9512d54f15633e5",
+      "category_label": "Frontend Software Engineer",
+      "annotator_1_career_id": "C02",
+      "annotator_1_canonical_name": "Frontend Software Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Frontend Software Engineer",
+      "annotator_2_career_id": "C02",
+      "annotator_2_canonical_name": "Frontend Software Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (42)",
+      "workbook_file": "Profile (42).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (42).pdf",
+      "cv_sha256": "b41e2933235039c4d4ebb7a390afd58f7822d3893778524c3f4958f756b3371b",
+      "category_label": "QA / Software Test Engineer",
+      "annotator_1_career_id": "C10",
+      "annotator_1_canonical_name": "QA / Software Test Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "QA / Software Test Engineer",
+      "annotator_2_career_id": "C10",
+      "annotator_2_canonical_name": "QA / Software Test Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (43)",
+      "workbook_file": "Profile (43).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (43).pdf",
+      "cv_sha256": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb",
+      "category_label": "QA / Software Test Engineer",
+      "annotator_1_career_id": "C10",
+      "annotator_1_canonical_name": "QA / Software Test Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "QA / Software Test Engineer",
+      "annotator_2_career_id": "C10",
+      "annotator_2_canonical_name": "QA / Software Test Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (44)",
+      "workbook_file": "Profile (44).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (44).pdf",
+      "cv_sha256": "d8aa2f32c9e5e87ca80952ddb62eeb04d0a8c6b740baf344c0610d84acb91588",
+      "category_label": "QA / Software Test Engineer",
+      "annotator_1_career_id": "C10",
+      "annotator_1_canonical_name": "QA / Software Test Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "QA / Software Test Engineer",
+      "annotator_2_career_id": "C10",
+      "annotator_2_canonical_name": "QA / Software Test Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (45)",
+      "workbook_file": "Profile (45).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (45).pdf",
+      "cv_sha256": "d8c82dfe78f4ed06e04118a2225cdea0ee0e372d10ca1266a435cb8f49820ba0",
+      "category_label": "QA / Software Test Engineer",
+      "annotator_1_career_id": "C10",
+      "annotator_1_canonical_name": "QA / Software Test Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "QA / Software Test Engineer",
+      "annotator_2_career_id": "C10",
+      "annotator_2_canonical_name": "QA / Software Test Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (46)",
+      "workbook_file": "Profile (46).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (46).pdf",
+      "cv_sha256": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd",
+      "category_label": "Cybersecurity Analyst",
+      "annotator_1_career_id": "C09",
+      "annotator_1_canonical_name": "Cybersecurity Engineer/Analyst",
+      "annotator_1_mapping_status": "ALIAS",
+      "annotator_2": "Cybersecurity Analyst",
+      "annotator_2_career_id": "C09",
+      "annotator_2_canonical_name": "Cybersecurity Engineer/Analyst",
+      "annotator_2_mapping_status": "ALIAS",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (47)",
+      "workbook_file": "Profile (47).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (47).pdf",
+      "cv_sha256": "c067332e985e708eb70de6086896e7e6f7be49286a69ffcaaa3e001a33086533",
+      "category_label": "DevOps Engineer",
+      "annotator_1_career_id": "C08",
+      "annotator_1_canonical_name": "DevOps Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "DevOps Engineer",
+      "annotator_2_career_id": "C08",
+      "annotator_2_canonical_name": "DevOps Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (48)",
+      "workbook_file": "Profile (48).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_another_10_cv/Profile (48).pdf",
+      "cv_sha256": "7ed488a27788f245c9c567ac61779251ae210eb8bbb6035b3d2b34f05fe0be54",
+      "category_label": "DevOps Engineer",
+      "annotator_1_career_id": "C08",
+      "annotator_1_canonical_name": "DevOps Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "DevOps Engineer",
+      "annotator_2_career_id": "C08",
+      "annotator_2_canonical_name": "DevOps Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    }
+  ]
+}

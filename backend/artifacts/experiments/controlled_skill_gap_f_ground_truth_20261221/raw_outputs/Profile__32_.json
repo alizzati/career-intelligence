@@ -1,0 +1,636 @@
+{
+  "candidate_id": "Profile (32)",
+  "completed_at_utc": "2026-12-21T16:19:03.291556Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (32).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 5796,
+    "format": "pdf",
+    "page_count": 4,
+    "size_bytes": 57947
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "rizkimahesa",
+  "gt_candidate_name": "Rizki Mahesa",
+  "identity": {
+    "candidate_id": "Profile (32)",
+    "career_id": "C05",
+    "cv_filename": "Profile (32).pdf",
+    "cv_sha256": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 1,
+    "evidence_persisted": 1,
+    "evidence_rejected": 1,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Mahasiswa Bersertifikasi Gemini"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Web Development for Beginners"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Fullstack Development 101"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Introduction to HTML"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Computer Science",
+          "description": "GPA 3.54, Cum Laude",
+          "end_date": "June 2026",
+          "field_of_study": "Computer, Computer Science",
+          "institution": "Universitas Lampung",
+          "start_date": "August 2022"
+        },
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "March 2022",
+          "field_of_study": "sains",
+          "institution": "man 1 bandar lampung",
+          "start_date": "August 2019"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "REST APIs",
+          "description": "API integration mentioned in Assistant Lecturer experience",
+          "evidence_span": "assisting students with mobile application development, debugging, API integration, and troubleshooting",
+          "evidence_type": "work_experience",
+          "source_index": 2,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "PT Cahaya Duta Persada",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "FullStack Developer",
+          "start_date": "December 2026"
+        },
+        {
+          "company": "PT PLN (Persero)",
+          "description": "Independently designed and developed HSSE Patrol, a digital security attendance and patrol system replacing manual record-keeping across 23 PT PLN units.",
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "FullStack Developer",
+          "start_date": "October 2026"
+        },
+        {
+          "company": "Universitas Lampung",
+          "description": "Coordinated learning activities and mentored over 50 students in web development using front-end and back-end technologies.",
+          "employment_type": null,
+          "end_date": "December 2025",
+          "role_title": "Assistant Lecturer of Advanced Web Programming",
+          "start_date": "August 2025"
+        },
+        {
+          "company": "Universitas Lampung",
+          "description": "Coordinated teaching assistants in supporting Advanced Mobile Development course activities and mentoring students in developing mobile applications.",
+          "employment_type": null,
+          "end_date": "December 2025",
+          "role_title": "Assistant Lecturer of Advanced Mobile Programming",
+          "start_date": "August 2025"
+        },
+        {
+          "company": "PT PLN (Persero)",
+          "description": "Contributed to web application development for business process digitalization within the Energy Transaction Division.",
+          "employment_type": null,
+          "end_date": "August 2025",
+          "role_title": "Web Developer",
+          "start_date": "June 2025"
+        },
+        {
+          "company": "Universitas Lampung",
+          "description": "Assisted students in understanding Internet of Things concepts through practical sessions and discussions.",
+          "employment_type": null,
+          "end_date": "June 2025",
+          "role_title": "Assistant Lecturer of Internet of Things",
+          "start_date": "February 2025"
+        },
+        {
+          "company": "Universitas Lampung",
+          "description": "Coordinated a team of teaching assistants in supporting OOP course activities and mentoring students.",
+          "employment_type": null,
+          "end_date": "December 2024",
+          "role_title": "Assistant Lecturer of Object-Oriented Programming",
+          "start_date": "August 2024"
+        },
+        {
+          "company": "Universitas Lampung",
+          "description": "Assisted 40+ students in understanding Software Engineering concepts through weekly 120-minute tutorials and discussions.",
+          "employment_type": null,
+          "end_date": "June 2024",
+          "role_title": "Assistant Lecturer of Software Engineering",
+          "start_date": "February 2024"
+        }
+      ],
+      "projects": [
+        {
+          "description": "A 24/7 attendance and patrol system used by 130 security guards and 25 admins across 23 PLN units.",
+          "role": "FullStack Developer",
+          "title": "HSSE Patrol",
+          "url": "https://hssepatrol.com"
+        }
+      ],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "REST APIs",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CSS Flexbox",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CSS Variables",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "REST APIs",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.5454545454545454,
+              "skill_id": "S084"
+            },
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S081"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.48,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.45454545454545453,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Test Documentation",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S083"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "CSS Flexbox",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Business Problem Formulation",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S008"
+            },
+            {
+              "canonical_name": "Data Collection",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S018"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.2962962962962963,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "UI Implementation",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S085"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "CSS Variables",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.4166666666666667,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "ML System Architecture",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S047"
+            },
+            {
+              "canonical_name": "High Availability Management",
+              "meets_threshold": false,
+              "similarity": 0.3902439024390244,
+              "skill_id": "S041"
+            },
+            {
+              "canonical_name": "Software Compatibility Testing",
+              "meets_threshold": false,
+              "similarity": 0.37209302325581395,
+              "skill_id": "S076"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 3,
+    "user_id": 348
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 5744,
+  "redacted_cv_sha256": "6caff5fc4b0fd441625e27194a6ce5b700e1bf110f8441b1c69a3302877ecfc0",
+  "required_skill_ids": [
+    "S016",
+    "S020",
+    "S024",
+    "S033",
+    "S007",
+    "S051",
+    "S050",
+    "S028",
+    "S029",
+    "S019",
+    "S035",
+    "S034",
+    "S061",
+    "S015",
+    "S026"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile shows zero matched skills against the requirements for the Data Engineer career. Further profile development is needed to address the missing skills.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S016",
+            "S020",
+            "S024",
+            "S033",
+            "S007",
+            "S051",
+            "S050",
+            "S028",
+            "S029",
+            "S019",
+            "S035",
+            "S034",
+            "S061",
+            "S015",
+            "S026"
+          ],
+          "text": "The profile lacks corresponding canonical skills for Data Architecture, Data Integration, Data Modeling, Data Warehousing, Big Data Engineering, Metadata Management, Master/Reference Data Management, Data Quality Management, Data Storage Management, Data Infrastructure Management, Database Management, Database Design, Performance Optimization, Data Analysis, and Data Preparation, which are required for the career."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap evaluation assesses the profile against the requirements for the Data Engineer career. The analysis indicates a career-fit percentage of 0.0 with fifteen required skills currently classified as missing. Additionally, the profile contains user claims that could not be mapped to the knowledge base.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The profile includes claims for REST APIs, CSS Flexbox, and CSS Variables that could not be mapped to the knowledge base.",
+          "user_skill_ids": [
+            2381,
+            2382,
+            2383
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Data Engineer",
+      "career_id": "C05",
+      "domain": "Data",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Architecture",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S016",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Integration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S020",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Modeling",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S024",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Warehousing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S033",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Big Data Engineering",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S007",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Metadata Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S051",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Master/Reference Data Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S050",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Quality Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S028",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Storage Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S029",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Infrastructure Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S019",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S035",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Design",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S034",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Performance Optimization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S061",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S015",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 15,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 15.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 15.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "REST APIs",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2381
+        },
+        {
+          "claimed_skill": "CSS Flexbox",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2382
+        },
+        {
+          "claimed_skill": "CSS Variables",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2383
+        }
+      ],
+      "user_id": 348
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:18:48.157828Z",
+  "status": "success",
+  "synthetic_user_id": 348,
+  "target_career_id": "C05",
+  "target_career_name": "Data Engineer",
+  "unmatched_user_claim_count": 3
+}

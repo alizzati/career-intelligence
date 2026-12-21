@@ -1,0 +1,396 @@
+{
+  "candidate_id": "Profile (34)",
+  "cleanup_completed_at": null,
+  "cleanup_error_type": null,
+  "cleanup_run_id": null,
+  "cleanup_status": "not_applicable",
+  "cleanup_synthetic_user_ids": [
+    1
+  ],
+  "cleanup_verified": false,
+  "configurations": {
+    "B2": {
+      "capabilities": {
+        "roadmap": "NOT_APPLICABLE",
+        "skill_gap": "AVAILABLE",
+        "verification": "NOT_APPLICABLE"
+      },
+      "error_stage": "baseline_inference",
+      "error_type": "ValueError",
+      "evaluations": {
+        "annotator_1": {
+          "config_id": "B2",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (34)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        },
+        "annotator_2": {
+          "config_id": "B2",
+          "metrics": {
+            "career.hit_at_1": {
+              "n": 0,
+              "name": "career.hit_at_1",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.hit_at_3": {
+              "n": 0,
+              "name": "career.hit_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.mrr": {
+              "n": 0,
+              "name": "career.mrr",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.ndcg_at_3": {
+              "n": 0,
+              "name": "career.ndcg_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.tie_at_3": {
+              "n": 0,
+              "name": "career.tie_at_3",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "career.top1_accuracy": {
+              "n": 0,
+              "name": "career.top1_accuracy",
+              "reason": "run failed; prediction is unavailable and prediction metrics are not computed for failed runs",
+              "skipped": 1,
+              "status": "unavailable",
+              "unit": "ratio",
+              "value": null
+            },
+            "operational.failure": {
+              "n": 1,
+              "name": "operational.failure",
+              "reason": null,
+              "skipped": 0,
+              "status": "computed",
+              "unit": "ratio",
+              "value": 1.0
+            }
+          },
+          "profile_id": "Profile (34)",
+          "warnings": [
+            "skill-gap reference labels were not supplied",
+            "knowledge-base reference was not supplied"
+          ]
+        }
+      },
+      "execution_status": "validation_failure",
+      "normalized_evaluation_output": null,
+      "record": {
+        "bundle_fingerprint_algorithm": "sha256",
+        "capabilities": {
+          "roadmap": "NOT_APPLICABLE",
+          "skill_gap": "AVAILABLE",
+          "verification": "NOT_APPLICABLE"
+        },
+        "case_id": "cv-a15d1ba417b18702",
+        "completion_timestamp_utc": "2026-12-20T18:58:44.221642Z",
+        "configuration_extraction_method": "llm_cv_profile_extraction_b2/1.0",
+        "configuration_id": "B2",
+        "configuration_label": "LLM with OKB relations",
+        "database_target": "career_intelligence_e2e_test",
+        "database_write_guard": "ENFORCED",
+        "duration_ms": 12017.229500001122,
+        "error_message": "B2 categories must classify each required skill exactly once",
+        "error_stage": "baseline_inference",
+        "error_type": "ValueError",
+        "evidence_recheck_count": 0,
+        "execution_status": "validation_failure",
+        "final_verification_status": "NOT_APPLICABLE",
+        "first_pass_verification_status": "NOT_APPLICABLE",
+        "git_commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+        "git_diff_sha256": "02d8933873cbfb2348cb0ee6eac5f34cb878f3c4fe94717deaf1e953bd0f5cf4",
+        "git_dirty": true,
+        "historical_shared_input_provenance": [],
+        "inference_settings": {
+          "max_revisions": 0,
+          "max_tokens": "per-agent (existing agent contracts)",
+          "response_format": "json",
+          "sdk_version": "2.31.0",
+          "timeout_seconds": 300.0
+        },
+        "input_bundle_fingerprint": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+        "input_cv_fingerprint": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+        "input_extraction_provenance": {
+          "llm_model": "gemini-3.5-flash-lite",
+          "llm_used": true,
+          "method": "llm_cv_profile_extraction_b2/1.0",
+          "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+          "source_sha256": "4bf7652a5d46f8a8b04c3489f621635ac45b8a02cd2ca0978c6f0778b804d901"
+        },
+        "llm_call_provenance": [
+          {
+            "call_index": 1,
+            "case_id": "cv-a15d1ba417b18702",
+            "configuration_id": "B2",
+            "duration_ms": 8318.66,
+            "failure_type": null,
+            "logical_call_id": "48aab4f5da434ee18601291de80b3245",
+            "max_tokens": 8192,
+            "model": "gemini-3.5-flash-lite",
+            "outcome": "success",
+            "retry_count": 0,
+            "run_id": "ablation22-a-B2-20261221-010951",
+            "stage": "workflow",
+            "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "user_prompt_sha256": "6ae3ffa53d87cbac937571e1cbee6eb37e4582ff077ab33fd1bbbbbd5fa4fa94"
+          },
+          {
+            "call_index": 2,
+            "case_id": "cv-a15d1ba417b18702",
+            "configuration_id": "B2",
+            "duration_ms": 3685.37,
+            "failure_type": null,
+            "logical_call_id": "30e174cae47f45019a6467c24a534c71",
+            "max_tokens": 5000,
+            "model": "gemini-3.5-flash-lite",
+            "outcome": "success",
+            "retry_count": 0,
+            "run_id": "ablation22-a-B2-20261221-010951",
+            "stage": "workflow",
+            "system_prompt_sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+            "temperature": null,
+            "top_k": null,
+            "top_p": null,
+            "user_prompt_sha256": "8b8c98d7ec1ed2654bf9e1ceadea219dcd8e5afdaa7e2f5b3a0aeda312966ab1"
+          }
+        ],
+        "llm_model": "gemini-3.5-flash-lite",
+        "llm_provider": "GeminiClient",
+        "max_verification_revisions": 0,
+        "metadata": {
+          "cv_sha256": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+          "deprecated_bundle_fallback": false,
+          "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+          "evaluation_workbook_candidate_count": 74,
+          "evaluation_workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+          "independent_input_provenance": true,
+          "input_cv_sha256": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+          "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+          "okb_snapshot_id": "okb-394ceb4c48467937",
+          "protocol_id": "ablation14-independent-inputs/1.0",
+          "redacted_cv_sha256": "4bf7652a5d46f8a8b04c3489f621635ac45b8a02cd2ca0978c6f0778b804d901",
+          "redaction_detected_types": [],
+          "redaction_replacement_count": 0,
+          "reference_source": "evaluator_only_researcher_defined_subset"
+        },
+        "normalization_error_message": "baseline_result is missing",
+        "normalization_error_type": "IncompleteOutput",
+        "normalized_evaluation_output": null,
+        "notes": [
+          "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+          "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+          "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction."
+        ],
+        "okb_counts": {
+          "career_occupations": 27,
+          "career_skills": 155,
+          "careers": 10,
+          "competency_skills": 79,
+          "competency_units": 146,
+          "occupation_competencies": 10,
+          "occupation_source_mapping": 25,
+          "occupations": 23,
+          "provenance": 14,
+          "skill_groups": 17,
+          "skill_source_evidence": 97,
+          "skills": 87,
+          "skkni_standards": 9,
+          "tasks": 221,
+          "technologies": 120
+        },
+        "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+        "okb_snapshot_id": "okb-394ceb4c48467937",
+        "okb_usage": "USED",
+        "original_cv_sha256": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+        "persisted": true,
+        "persistence_error_message": null,
+        "persistence_error_type": null,
+        "pre_persistence_status": null,
+        "prompt_identifiers": {
+          "catalog": "career-intelligence/system-prompts",
+          "catalog_version": "1.0",
+          "hash_algorithm": "sha256",
+          "prompts": {
+            "baseline_inference": {
+              "agent": "baseline_inference",
+              "sha256": "178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc",
+              "version": "sha256:178afbad0a23ecf75c0c9825992d20373aded0c3b114da6c2d1280e686d468dc"
+            }
+          }
+        },
+        "protocol_id": "ablation14-independent-inputs/1.0",
+        "raw_structured_output": {
+          "baseline_result": null,
+          "configuration_id": "B2",
+          "errors": [
+            {
+              "error_type": "ValueError",
+              "message": "B2 categories must classify each required skill exactly once",
+              "stage": "baseline_inference"
+            }
+          ],
+          "evidence_recheck_count": 0,
+          "final_status": "ERROR",
+          "first_pass_verification": null,
+          "first_pass_verification_status": null,
+          "input_extraction": {
+            "llm_model": "gemini-3.5-flash-lite",
+            "llm_used": true,
+            "method": "llm_cv_profile_extraction_b2/1.0",
+            "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+            "source_sha256": "4bf7652a5d46f8a8b04c3489f621635ac45b8a02cd2ca0978c6f0778b804d901"
+          },
+          "max_verification_revisions": 0,
+          "recommendations": null,
+          "revision_count": 0,
+          "revision_guard_snapshot": null,
+          "revision_guard_violations": [],
+          "revision_target": null,
+          "roadmap": null,
+          "skill_gap": null,
+          "stage": "baseline_inference",
+          "target_career_id": null,
+          "total_revision_count": 0,
+          "user_id": 1,
+          "verification": null,
+          "verification_completed": false,
+          "verification_history": [],
+          "verification_invoked": false,
+          "verification_revision_count": 0,
+          "verification_status": "NOT_APPLICABLE",
+          "verification_unavailable_reason": null
+        },
+        "record_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_a\\B2\\run_records\\cv-a15d1ba417b18702\\ablation22-a-B2-20261221-010951\\B2.json",
+        "redacted_cv_sha256": "4bf7652a5d46f8a8b04c3489f621635ac45b8a02cd2ca0978c6f0778b804d901",
+        "revision_count": 0,
+        "run_id": "ablation22-a-B2-20261221-010951",
+        "schema_version": "experiment_run/1.0",
+        "source_state_fingerprint": "e7519a84e11bc91468bdcc7632ecbeb9331a9dab13c427b039ebe44420fab93e",
+        "start_timestamp_utc": "2026-12-20T18:58:32.204453Z",
+        "total_revision_count": 0,
+        "verification_completed": false,
+        "verification_invoked": false,
+        "verification_revision_count": 0,
+        "verification_status": "NOT_APPLICABLE",
+        "verification_unavailable_reason": null
+      },
+      "source_execution_status": "validation_failure"
+    }
+  },
+  "cv_filename": "Profile (34).pdf",
+  "cv_sha256": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+  "extraction": {
+    "llm_calls": 0,
+    "status": "reused"
+  },
+  "references": {
+    "annotator_1": {
+      "canonical_name": "Machine Learning Engineer",
+      "career_id": "C07",
+      "label": "Machine Learning Engineer",
+      "mapping_status": "EXACT"
+    },
+    "annotator_2": {
+      "canonical_name": "Machine Learning Engineer",
+      "career_id": "C07",
+      "label": "Machine Learning Engineer",
+      "mapping_status": "EXACT"
+    },
+    "source": "..\\docs\\experiments\\ABLATION_CV_SUBSET_NEW_12CV_20261221.csv"
+  }
+}

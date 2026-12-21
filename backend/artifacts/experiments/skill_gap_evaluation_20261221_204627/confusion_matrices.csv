@@ -1,0 +1,82 @@
+scope,comparison_id,config,cohort,n_samples,actual_class,predicted_class,count,matrix_total,total_check,label_order,implementation
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,matched_evidenced,matched_evidenced,9,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,matched_evidenced,matched_claimed_only,2,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,matched_evidenced,missing,29,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,matched_claimed_only,matched_evidenced,1,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,matched_claimed_only,matched_claimed_only,0,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,matched_claimed_only,missing,7,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,missing,matched_evidenced,0,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,missing,matched_claimed_only,0,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,F,Profile (30).pdf|Profile (31).pdf|Profile (38).pdf|Profile (43).pdf|Profile (44).pdf|Profile (48).pdf,87,missing,missing,39,87,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,matched_evidenced,matched_evidenced,2,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,matched_evidenced,matched_claimed_only,0,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,matched_evidenced,missing,33,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,matched_claimed_only,matched_evidenced,1,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,matched_claimed_only,matched_claimed_only,0,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,matched_claimed_only,missing,4,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,missing,matched_evidenced,0,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,missing,matched_claimed_only,0,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B2,Profile (29).pdf|Profile (31).pdf|Profile (32).pdf|Profile (33).pdf|Profile (37).pdf,72,missing,missing,32,72,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,matched_evidenced,matched_evidenced,0,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,matched_evidenced,matched_claimed_only,3,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,matched_evidenced,missing,17,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,matched_claimed_only,matched_evidenced,0,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,matched_claimed_only,matched_claimed_only,1,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,matched_claimed_only,missing,6,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,missing,matched_evidenced,0,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,missing,matched_claimed_only,0,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+overall,overall,B3,Profile (29).pdf|Profile (41).pdf|Profile (48).pdf,38,missing,missing,11,38,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,matched_evidenced,matched_evidenced,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,matched_evidenced,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,matched_evidenced,missing,7,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,matched_claimed_only,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,matched_claimed_only,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,matched_claimed_only,missing,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,missing,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,missing,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,F,Profile (31).pdf,9,missing,missing,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,matched_evidenced,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,matched_evidenced,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,matched_evidenced,missing,8,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,matched_claimed_only,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,matched_claimed_only,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,matched_claimed_only,missing,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,missing,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,missing,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B2,B2,Profile (31).pdf,9,missing,missing,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,matched_evidenced,matched_evidenced,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,matched_evidenced,matched_claimed_only,1,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,matched_evidenced,missing,8,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,matched_claimed_only,matched_evidenced,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,matched_claimed_only,matched_claimed_only,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,matched_claimed_only,missing,4,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,missing,matched_evidenced,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,missing,matched_claimed_only,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,F,Profile (48).pdf,15,missing,missing,2,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,matched_evidenced,matched_evidenced,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,matched_evidenced,matched_claimed_only,1,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,matched_evidenced,missing,8,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,matched_claimed_only,matched_evidenced,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,matched_claimed_only,matched_claimed_only,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,matched_claimed_only,missing,4,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,missing,matched_evidenced,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,missing,matched_claimed_only,0,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,F_vs_B3,B3,Profile (48).pdf,15,missing,missing,2,15,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,matched_evidenced,matched_evidenced,2,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,matched_evidenced,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,matched_evidenced,missing,3,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,matched_claimed_only,matched_evidenced,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,matched_claimed_only,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,matched_claimed_only,missing,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,missing,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,missing,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B2,Profile (29).pdf,9,missing,missing,2,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,matched_evidenced,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,matched_evidenced,matched_claimed_only,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,matched_evidenced,missing,4,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,matched_claimed_only,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,matched_claimed_only,matched_claimed_only,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,matched_claimed_only,missing,1,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,missing,matched_evidenced,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,missing,matched_claimed_only,0,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0
+paired,B2_vs_B3,B3,Profile (29).pdf,9,missing,missing,2,9,OK,matched_evidenced|matched_claimed_only|missing,scikit-learn 1.10.0

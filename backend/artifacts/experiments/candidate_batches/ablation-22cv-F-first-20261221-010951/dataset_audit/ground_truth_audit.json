@@ -1,0 +1,265 @@
+{
+  "generated_at_utc": "2026-12-20T18:19:43.895982Z",
+  "workbook": {
+    "path": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "size_bytes": 95457,
+    "mtime_local": "2026-12-21T00:29:23.805641+07:00",
+    "sheet_names": [
+      "Candidates Overview",
+      "Work Experience",
+      "Skills",
+      "Education",
+      "Projects",
+      "Certifications",
+      "Evidence",
+      "Sheet1"
+    ],
+    "candidates_overview_row_count": 74,
+    "header_row": 3,
+    "columns": [
+      "user_id",
+      "file",
+      "annotator_1",
+      "user_claim_role",
+      "annotator_2",
+      "system_output",
+      "Current / Latest Company",
+      "Highest Education",
+      "Total Skills Claimed",
+      "Work Experience Count",
+      "Education Records Count",
+      "Projects Count",
+      "Certifications Count"
+    ]
+  },
+  "previous_workbook_reference": {
+    "sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "source": "docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261218.manifest.json (preserved, not overwritten)",
+    "status": "SUPERSEDED by current authoritative workbook for this experiment"
+  },
+  "dataset_a": {
+    "name": "ablation_new_12_cv",
+    "cv_count": 12,
+    "candidate_ids": [
+      "Profile (27)",
+      "Profile (28)",
+      "Profile (29)",
+      "Profile (30)",
+      "Profile (31)",
+      "Profile (32)",
+      "Profile (33)",
+      "Profile (34)",
+      "Profile (35)",
+      "Profile (36)",
+      "Profile (37)",
+      "Profile (38)"
+    ],
+    "files": [
+      "Profile (27).pdf",
+      "Profile (28).pdf",
+      "Profile (29).pdf",
+      "Profile (30).pdf",
+      "Profile (31).pdf",
+      "Profile (32).pdf",
+      "Profile (33).pdf",
+      "Profile (34).pdf",
+      "Profile (35).pdf",
+      "Profile (36).pdf",
+      "Profile (37).pdf",
+      "Profile (38).pdf"
+    ],
+    "annotator_1_distribution": {
+      "Data Analyst": 3,
+      "Data Engineer": 2,
+      "Machine Learning Engineer": 7
+    },
+    "annotator_2_distribution": {
+      "Data Analyst": 3,
+      "Data Engineer": 2,
+      "Machine Learning Engineer": 7
+    },
+    "all_have_labels": true,
+    "all_files_match_workbook": true
+  },
+  "dataset_b": {
+    "name": "ablation_another_10_cv",
+    "cv_count": 10,
+    "candidate_ids": [
+      "Profile (39)",
+      "Profile (40)",
+      "Profile (41)",
+      "Profile (42)",
+      "Profile (43)",
+      "Profile (44)",
+      "Profile (45)",
+      "Profile (46)",
+      "Profile (47)",
+      "Profile (48)"
+    ],
+    "files": [
+      "Profile (39).pdf",
+      "Profile (40).pdf",
+      "Profile (41).pdf",
+      "Profile (42).pdf",
+      "Profile (43).pdf",
+      "Profile (44).pdf",
+      "Profile (45).pdf",
+      "Profile (46).pdf",
+      "Profile (47).pdf",
+      "Profile (48).pdf"
+    ],
+    "annotator_1_distribution": {
+      "Cybersecurity Analyst": 1,
+      "DevOps Engineer": 2,
+      "Frontend Software Engineer": 3,
+      "QA / Software Test Engineer": 4
+    },
+    "annotator_2_distribution": {
+      "Cybersecurity Analyst": 1,
+      "DevOps Engineer": 2,
+      "Frontend Software Engineer": 3,
+      "QA / Software Test Engineer": 4
+    },
+    "all_have_labels": true
+  },
+  "combined": {
+    "total_unique_cvs": 22,
+    "no_overlap": true,
+    "duplicate_candidate_ids_in_workbook": [],
+    "annotator_1_distribution": {
+      "Cybersecurity Analyst": 1,
+      "Data Analyst": 3,
+      "Data Engineer": 2,
+      "DevOps Engineer": 2,
+      "Frontend Software Engineer": 3,
+      "Machine Learning Engineer": 7,
+      "QA / Software Test Engineer": 4
+    },
+    "annotator_2_distribution": {
+      "Cybersecurity Analyst": 1,
+      "Data Analyst": 3,
+      "Data Engineer": 2,
+      "DevOps Engineer": 2,
+      "Frontend Software Engineer": 3,
+      "Machine Learning Engineer": 7,
+      "QA / Software Test Engineer": 4
+    }
+  },
+  "cv_file_hashes": {
+    "dataset_a": [
+      {
+        "candidate_id": "Profile (27)",
+        "file": "Profile (27).pdf",
+        "sha256": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868"
+      },
+      {
+        "candidate_id": "Profile (28)",
+        "file": "Profile (28).pdf",
+        "sha256": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec"
+      },
+      {
+        "candidate_id": "Profile (29)",
+        "file": "Profile (29).pdf",
+        "sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d"
+      },
+      {
+        "candidate_id": "Profile (30)",
+        "file": "Profile (30).pdf",
+        "sha256": "780199cf5bef2a9f1e5b9027cfe2c6e8a5c187fdd7ddde4c3a7d13444c786fe5"
+      },
+      {
+        "candidate_id": "Profile (31)",
+        "file": "Profile (31).pdf",
+        "sha256": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7"
+      },
+      {
+        "candidate_id": "Profile (32)",
+        "file": "Profile (32).pdf",
+        "sha256": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049"
+      },
+      {
+        "candidate_id": "Profile (33)",
+        "file": "Profile (33).pdf",
+        "sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a"
+      },
+      {
+        "candidate_id": "Profile (34)",
+        "file": "Profile (34).pdf",
+        "sha256": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636"
+      },
+      {
+        "candidate_id": "Profile (35)",
+        "file": "Profile (35).pdf",
+        "sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79"
+      },
+      {
+        "candidate_id": "Profile (36)",
+        "file": "Profile (36).pdf",
+        "sha256": "683a250a567b068fec2c6eea4e386260bbe4a1ebbedca7b5033e9f365ca9ff1a"
+      },
+      {
+        "candidate_id": "Profile (37)",
+        "file": "Profile (37).pdf",
+        "sha256": "7439890b57124b55fb13f8e748aac2d326eaf77c76c8a1861763ade121e6ef56"
+      },
+      {
+        "candidate_id": "Profile (38)",
+        "file": "Profile (38).pdf",
+        "sha256": "7bfa8d75ccd6228c98c3a7421fd800ba54cd5c6f22ddf45f6b3edb46874c0a94"
+      }
+    ],
+    "dataset_b": [
+      {
+        "candidate_id": "Profile (39)",
+        "file": "Profile (39).pdf",
+        "sha256": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac"
+      },
+      {
+        "candidate_id": "Profile (40)",
+        "file": "Profile (40).pdf",
+        "sha256": "90a8ef9fdb62648e9e5a7e3e80037b7981082a6b6b50c99ddd32412952820cbf"
+      },
+      {
+        "candidate_id": "Profile (41)",
+        "file": "Profile (41).pdf",
+        "sha256": "71a2e7c3fb01a5344fb8c903e15cdd1c0043129403cc7124c9512d54f15633e5"
+      },
+      {
+        "candidate_id": "Profile (42)",
+        "file": "Profile (42).pdf",
+        "sha256": "b41e2933235039c4d4ebb7a390afd58f7822d3893778524c3f4958f756b3371b"
+      },
+      {
+        "candidate_id": "Profile (43)",
+        "file": "Profile (43).pdf",
+        "sha256": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb"
+      },
+      {
+        "candidate_id": "Profile (44)",
+        "file": "Profile (44).pdf",
+        "sha256": "d8aa2f32c9e5e87ca80952ddb62eeb04d0a8c6b740baf344c0610d84acb91588"
+      },
+      {
+        "candidate_id": "Profile (45)",
+        "file": "Profile (45).pdf",
+        "sha256": "d8c82dfe78f4ed06e04118a2225cdea0ee0e372d10ca1266a435cb8f49820ba0"
+      },
+      {
+        "candidate_id": "Profile (46)",
+        "file": "Profile (46).pdf",
+        "sha256": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd"
+      },
+      {
+        "candidate_id": "Profile (47)",
+        "file": "Profile (47).pdf",
+        "sha256": "c067332e985e708eb70de6086896e7e6f7be49286a69ffcaaa3e001a33086533"
+      },
+      {
+        "candidate_id": "Profile (48)",
+        "file": "Profile (48).pdf",
+        "sha256": "7ed488a27788f245c9c567ac61779251ae210eb8bbb6035b3d2b34f05fe0be54"
+      }
+    ]
+  }
+}

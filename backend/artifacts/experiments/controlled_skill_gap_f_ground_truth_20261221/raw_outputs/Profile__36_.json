@@ -1,0 +1,746 @@
+{
+  "candidate_id": "Profile (36)",
+  "completed_at_utc": "2026-12-21T16:20:41.194486Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (36).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 3278,
+    "format": "pdf",
+    "page_count": 2,
+    "size_bytes": 50260
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "yudha-rizqia-grafer",
+  "gt_candidate_name": "Yudha Rizqia Grafer",
+  "identity": {
+    "candidate_id": "Profile (36)",
+    "career_id": "C07",
+    "cv_filename": "Profile (36).pdf",
+    "cv_sha256": "683a250a567b068fec2c6eea4e386260bbe4a1ebbedca7b5033e9f365ca9ff1a"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 21,
+  "predicted_skill_ids_order_matches_snapshot": false,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 3,
+    "evidence_persisted": 3,
+    "evidence_rejected": 3,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "CCNA: Enterprise Networking, Security, and Automation"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Getting Started with Deep Learning"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Scheme of Web Developer"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Scheme of Data Scientist"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "CCNA: Switching, Routing, and Wireless Essentials"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": null,
+          "field_of_study": "Computer Engineering",
+          "institution": "Universitas Dian Nuswantoro",
+          "start_date": null
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "CodeIgniter",
+          "description": "Listed under top skills.",
+          "evidence_span": "CodeIgniter",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Pengembangan Web",
+          "description": "Listed under top skills.",
+          "evidence_span": "Pengembangan Web",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "PHP",
+          "description": "Listed under top skills.",
+          "evidence_span": "PHP",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "PT Nusantara Bina Artha",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Web Application Developer",
+          "start_date": "June 2026"
+        },
+        {
+          "company": "Dinas Komunikasi dan Informatika",
+          "description": "• Developed and maintained internal web applications across front-end and back-end systems. \n• Built and integrated APIs, databases, and scalable business processes. \n• Automated machine learning workflows, deployment pipelines, and model monitoring. \n• Optimized system performance, reliability, and maintainability. \n• Collaborated with cross-functional teams to deliver digital solutions supporting operational efficiency and digital transformation.",
+          "employment_type": null,
+          "end_date": "October 2025",
+          "role_title": "Full Stack Developer & ML Ops",
+          "start_date": "August 2025"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": "• Designed and developed the Visual Smart Assistant (VSA) platform across front-end and back-end environments. \n• Engineered FastAPI-based AI services for facial recognition, identity verification, and emotion detection. \n• Implemented an interactive avatar-based chatbot powered by a Retrieval-Augmented Generation (RAG) system for Universitas Dian Nuswantoro knowledge retrieval. \n• Managed AI model integration, deployment, and performance monitoring to ensure scalability and reliability.",
+          "employment_type": null,
+          "end_date": "July 2025",
+          "role_title": "Full Stack Developer & MLOps",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": "• Conducted literature reviews, data collection, and analysis to support academic research projects. \n• Assisted in research design, experimentation, and evaluation of findings. \n• Contributed to technical documentation, reports, and research publications. \n• Collaborated with faculty researchers to deliver accurate and reliable research outcomes.",
+          "employment_type": null,
+          "end_date": "July 2025",
+          "role_title": "Undergraduate Research Assistant",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "Bengkel Koding",
+          "description": "• Assisted instructors in delivering programming courses and hands-on coding sessions. \n• Guided students in programming concepts, debugging, and problem-solving activities. \n• Supported the preparation of learning materials and assessment activities. \n• Facilitated student learning through mentoring, discussions, and academic support.",
+          "employment_type": null,
+          "end_date": "July 2025",
+          "role_title": "Undergraduate Teaching Assistant",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "Dinus Open-source Community (DOSCOM)",
+          "description": null,
+          "employment_type": null,
+          "end_date": "July 2025",
+          "role_title": "Programming Division Staff",
+          "start_date": "August 2024"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CodeIgniter",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Pengembangan Web",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "PHP",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S048",
+          "claimed_skill": "Machine Learning",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "CodeIgniter",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.5454545454545454,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5185185185185185,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Pengembangan Web",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S037"
+            },
+            {
+              "canonical_name": "ML Pipeline Engineering",
+              "meets_threshold": false,
+              "similarity": 0.358974358974359,
+              "skill_id": "S046"
+            },
+            {
+              "canonical_name": "Performance Optimization",
+              "meets_threshold": false,
+              "similarity": 0.35,
+              "skill_id": "S061"
+            },
+            {
+              "canonical_name": "Backup and Recovery",
+              "meets_threshold": false,
+              "similarity": 0.34285714285714286,
+              "skill_id": "S006"
+            },
+            {
+              "canonical_name": "Database Management",
+              "meets_threshold": false,
+              "similarity": 0.34285714285714286,
+              "skill_id": "S035"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "PHP",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "OOP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S060"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.21052631578947367,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Application Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.16,
+              "skill_id": "S004"
+            },
+            {
+              "canonical_name": "Platform Compatibility",
+              "meets_threshold": false,
+              "similarity": 0.16,
+              "skill_id": "S063"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Machine Learning",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S048"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Machine Learning",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S048"
+        }
+      }
+    ],
+    "skills_persisted": 4,
+    "user_id": 351
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 3278,
+  "redacted_cv_sha256": "82ea97f5829d32e080db5473b34ee273920ff3e73c4ffaf91d9d55c95e9d947f",
+  "required_skill_ids": [
+    "S065",
+    "S075",
+    "S015",
+    "S026",
+    "S017",
+    "S031",
+    "S048",
+    "S064",
+    "S053",
+    "S039",
+    "S052",
+    "S054",
+    "S025",
+    "S046",
+    "S055",
+    "S057",
+    "S058",
+    "S047",
+    "S056",
+    "S020",
+    "S024"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [
+        {
+          "skill_ids": [
+            "S048"
+          ],
+          "text": "Machine Learning is reported by the user but is not yet supported by linked evidence."
+        }
+      ],
+      "conclusion": "Based on the current profile data, there is limited evidence of alignment with the Machine Learning Engineer career requirements. Additional verified evidence and skill development are needed to meet the career criteria.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S065",
+            "S075",
+            "S015",
+            "S026",
+            "S017",
+            "S031",
+            "S064",
+            "S053",
+            "S039",
+            "S052",
+            "S054",
+            "S025",
+            "S046",
+            "S055",
+            "S057",
+            "S058",
+            "S047",
+            "S056",
+            "S020",
+            "S024"
+          ],
+          "text": "The profile lacks required skills including Programming, Software Architecture, Data Analysis, Data Preparation, Data Cleaning, Data Validation, Predictive Modeling, Model Evaluation, Feature Engineering, Model Deployment, Model Maintenance, Data Pipeline Engineering, ML Pipeline Engineering, Model Monitoring, Model Retraining, Model Serving, ML System Architecture, Model Optimization, Data Integration, and Data Modeling."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report evaluates the profile against the requirements for a Machine Learning Engineer career, resulting in a career-fit percentage of 2.4. The profile currently contains no evidenced matching skills and several missing requirements, alongside a user claim that lacks linked evidence.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The profile includes user claims for CodeIgniter, Pengembangan Web, and PHP that could not be mapped to the knowledge base requirements.",
+          "user_skill_ids": [
+            2395,
+            2396,
+            2397
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Machine Learning Engineer",
+      "career_id": "C07",
+      "domain": "AI/ML",
+      "fit_score": 0.0238,
+      "matched_claimed_only": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Machine Learning",
+          "contribution": 0.2125,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": {
+            "claimed_skill": "Machine Learning",
+            "evidence_count": 0,
+            "evidence_status": "none",
+            "proficiency": null
+          },
+          "skill_id": "S048",
+          "status": "matched_claimed_only",
+          "weight": 0.425
+        }
+      ],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Programming",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S065",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Architecture",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S075",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S015",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Cleaning",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S017",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Validation",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S031",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Predictive Modeling",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S064",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Evaluation",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S053",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Feature Engineering",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S039",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Deployment",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S052",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Maintenance",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S054",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Pipeline Engineering",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S025",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "ML Pipeline Engineering",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S046",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S055",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Retraining",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S057",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Serving",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S058",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "ML System Architecture",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S047",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Optimization",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S056",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Integration",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S020",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Modeling",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S024",
+          "status": "missing",
+          "weight": 0.425
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 0,
+        "matched_claimed_only_count": 1,
+        "matched_linked_count": 0,
+        "missing_count": 20,
+        "supporting_required_count": 21,
+        "total_contribution": 0.2125,
+        "total_weight": 8.924999999999999,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.2125,
+      "total_weight": 8.924999999999999,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "CodeIgniter",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2395
+        },
+        {
+          "claimed_skill": "Pengembangan Web",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2396
+        },
+        {
+          "claimed_skill": "PHP",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2397
+        }
+      ],
+      "user_id": 351
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:19:26.091752Z",
+  "status": "success",
+  "synthetic_user_id": 351,
+  "target_career_id": "C07",
+  "target_career_name": "Machine Learning Engineer",
+  "unmatched_user_claim_count": 3
+}

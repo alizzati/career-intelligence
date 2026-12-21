@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-20T19:37:20.157905Z",
+  "note": "Descriptive agreement between F and each baseline on identical valid CV cohort (annotator_1 rows). Not a correctness metric.",
+  "vs_F": {
+    "B0": {
+      "same_top1_count": 6,
+      "same_top3_set_count": 8,
+      "n_common": 22
+    },
+    "B2": {
+      "same_top1_count": 1,
+      "same_top3_set_count": 2,
+      "n_common": 5
+    },
+    "B3": {
+      "same_top1_count": 8,
+      "same_top3_set_count": 8,
+      "n_common": 22
+    }
+  }
+}

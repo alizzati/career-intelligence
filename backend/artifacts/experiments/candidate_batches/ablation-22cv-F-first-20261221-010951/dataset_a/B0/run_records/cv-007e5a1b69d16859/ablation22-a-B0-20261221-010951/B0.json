@@ -1,0 +1,435 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-007e5a1b69d16859",
+  "completion_timestamp_utc": "2026-12-20T18:49:59.527828Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 9725.72349999973,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+  "git_diff_sha256": "365f99a5e5c1641153e44722580f0ccbfe391aa53c5522d5d265f35e886e63cd",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7",
+  "input_cv_fingerprint": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "20a7aecd73b27afa970f143a824f2afedb46209d2103866572279ed1e87e2e1b"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-007e5a1b69d16859",
+      "configuration_id": "B0",
+      "duration_ms": 5920.1,
+      "failure_type": null,
+      "logical_call_id": "a36e15d919b54b4aa6d58f3da0b32b11",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation22-a-B0-20261221-010951",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "b99ed0970a9d5b1a88b8abb56b0ce44304dc009df4b56ce0d3fd0e6fb74aef69"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-007e5a1b69d16859",
+      "configuration_id": "B0",
+      "duration_ms": 3770.86,
+      "failure_type": null,
+      "logical_call_id": "5b805d0b15ba4992b53c234a937f3d40",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation22-a-B0-20261221-010951",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "6962a3e3f9b8a35c06a72cfd5d6fbde4069676739f3d54cba440bbd8206e92f8"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 74,
+    "evaluation_workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7",
+    "okb_snapshot_fingerprint": null,
+    "okb_snapshot_id": null,
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "20a7aecd73b27afa970f143a824f2afedb46209d2103866572279ed1e87e2e1b",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "1",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C04",
+        "C06",
+        "C07",
+        "C03",
+        "C05",
+        "C01",
+        "C02",
+        "C10",
+        "C08",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has extensive data analysis experience, including roles as a Data Analyst at Soko Financial, IT Business Analyst at Samsung R&D, and AI & Data Analytics intern at Grab. They possess certifications in SQL and data analysis techniques, and have built numerous dashboards and automated reporting systems."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate graduated with a Computer Science degree focusing on Intelligence Systems, has worked as an AI Developer and AI Transformation Analyst, and has experience with Retrieval-Augmented Generation (RAG) and building AI-driven solutions."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "With hands-on experience as an AI Developer at Terra AI and AI Transformation Analyst at Samsung Indonesia, the candidate demonstrates strong capabilities in developing AI-driven chatbots and models."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has full-stack development experience, such as being the sole developer of the B2B Strategy Workshop website using Laravel, XAMPP, HTML, CSS, and JavaScript, alongside serving as a Software Laboratory Assistant covering various programming languages."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate's experience in querying and processing tens of thousands of records using Superset SQL, managing datasets, and designing data pipelines/automation aligns well with Data Engineering tasks."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate has a Computer Science background with academic and practical exposure to programming languages like Python, C, Java, and Go, as well as backend concepts taught during their time as a Software Laboratory Assistant."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has built web interfaces and dashboards (e.g., Power BI dashboards, HTML/CSS newsletters, and full-stack web applications) demonstrating frontend familiarity, though it is not their primary specialization."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate's experience in detecting dashboard issues, monitoring operational KPIs, tracking metrics, and ensuring compliance and system accuracy reflects quality assurance and testing sensibilities."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate has built automated monitoring tools, tracking systems, and automation solutions to enhance operational workflows, which touches upon DevOps and process automation concepts."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate's background includes technical analysis such as detecting Android SS7 threat analysis issues during dashboard reviews, though dedicated cybersecurity engineering is not their primary focus."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Income Tax",
+          "Retrieval-Augmented Generation (RAG)",
+          "Machine Tools",
+          "English",
+          "Indonesian",
+          "Python",
+          "Elevating SQL Skills: Intermediate",
+          "Technique for Data Analysis",
+          "Samsung Knox Associate"
+        ],
+        "career_id": "C04",
+        "career_name": "Data Analyst",
+        "evidence_or_explanation": "The candidate has demonstrated strong data analysis capabilities through internships at Grab and Soko Financial, utilizing SQL, Power BI, and data processing techniques. While explicit mentions of tools like Power BI and Tableau appear in the profile text (experience descriptions), the candidate's formal skill/certification list includes Python, SQL, and data analysis techniques. Expected skills for a Data Analyst include broader BI tools and statistical methods.",
+        "expected_skills": [
+          "SQL",
+          "Data Visualization",
+          "Excel",
+          "Power BI",
+          "Tableau",
+          "Statistical Analysis",
+          "Data Cleaning",
+          "Business Intelligence"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "Python",
+          "Elevating SQL Skills: Intermediate",
+          "Technique for Data Analysis"
+        ],
+        "missing_or_insufficient_skills": [
+          "Data Visualization",
+          "Excel",
+          "Power BI",
+          "Tableau",
+          "Statistical Analysis",
+          "Data Cleaning",
+          "Business Intelligence"
+        ],
+        "unmatched_user_claims": [
+          "Income Tax",
+          "Machine Tools",
+          "Samsung Knox Associate"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "20a7aecd73b27afa970f143a824f2afedb46209d2103866572279ed1e87e2e1b"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has extensive data analysis experience, including roles as a Data Analyst at Soko Financial, IT Business Analyst at Samsung R&D, and AI & Data Analytics intern at Grab. They possess certifications in SQL and data analysis techniques, and have built numerous dashboards and automated reporting systems."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate graduated with a Computer Science degree focusing on Intelligence Systems, has worked as an AI Developer and AI Transformation Analyst, and has experience with Retrieval-Augmented Generation (RAG) and building AI-driven solutions."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "With hands-on experience as an AI Developer at Terra AI and AI Transformation Analyst at Samsung Indonesia, the candidate demonstrates strong capabilities in developing AI-driven chatbots and models."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has full-stack development experience, such as being the sole developer of the B2B Strategy Workshop website using Laravel, XAMPP, HTML, CSS, and JavaScript, alongside serving as a Software Laboratory Assistant covering various programming languages."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate's experience in querying and processing tens of thousands of records using Superset SQL, managing datasets, and designing data pipelines/automation aligns well with Data Engineering tasks."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate has a Computer Science background with academic and practical exposure to programming languages like Python, C, Java, and Go, as well as backend concepts taught during their time as a Software Laboratory Assistant."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has built web interfaces and dashboards (e.g., Power BI dashboards, HTML/CSS newsletters, and full-stack web applications) demonstrating frontend familiarity, though it is not their primary specialization."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate's experience in detecting dashboard issues, monitoring operational KPIs, tracking metrics, and ensuring compliance and system accuracy reflects quality assurance and testing sensibilities."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate has built automated monitoring tools, tracking systems, and automation solutions to enhance operational workflows, which touches upon DevOps and process automation concepts."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate's background includes technical analysis such as detecting Android SS7 threat analysis issues during dashboard reviews, though dedicated cybersecurity engineering is not their primary focus."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 1,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_a\\B0\\run_records\\cv-007e5a1b69d16859\\ablation22-a-B0-20261221-010951\\B0.json",
+  "redacted_cv_sha256": "20a7aecd73b27afa970f143a824f2afedb46209d2103866572279ed1e87e2e1b",
+  "revision_count": 0,
+  "run_id": "ablation22-a-B0-20261221-010951",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "298feafd0334fa15c8ba1b14975a594fceea691b4da83afbf9e74a2a53be2281",
+  "start_timestamp_utc": "2026-12-20T18:49:49.802102Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

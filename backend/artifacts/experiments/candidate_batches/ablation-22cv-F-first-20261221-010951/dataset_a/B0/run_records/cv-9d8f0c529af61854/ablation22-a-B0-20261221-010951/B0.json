@@ -1,0 +1,424 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-9d8f0c529af61854",
+  "completion_timestamp_utc": "2026-12-20T18:50:39.047952Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 6510.184399994614,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+  "git_diff_sha256": "03640245b9f3300f535ef279b4e86b63388d217a496013204aa1f546b53a6591",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "input_cv_fingerprint": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-9d8f0c529af61854",
+      "configuration_id": "B0",
+      "duration_ms": 2095.24,
+      "failure_type": null,
+      "logical_call_id": "445af156b4354419a6352e057432a572",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation22-a-B0-20261221-010951",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "30bd70a09b75ab417ba90c8e9cbf4d207ab8bada7a0305e2c8a81acbc522044d"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-9d8f0c529af61854",
+      "configuration_id": "B0",
+      "duration_ms": 4405.52,
+      "failure_type": null,
+      "logical_call_id": "1a584394449549be91471764041982c8",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation22-a-B0-20261221-010951",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "7baf51630e235ba8069f737529ac901327106d54936dd60bd5fd48484af0bb4e"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 74,
+    "evaluation_workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+    "okb_snapshot_fingerprint": null,
+    "okb_snapshot_id": null,
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "1",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C03",
+        "C02",
+        "C01",
+        "C05",
+        "C04",
+        "C10",
+        "C06",
+        "C08",
+        "C07",
+        "C09"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has a Bachelor's degree in Information System and an Information Technology internship, combined with product development experience and multi-disciplinary background spanning UI/UX design (Figma) and web development."
+        },
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate possesses skills in Figma (Software) and has a multi-disciplinary background including UI/UX design and a degree in Information System."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate holds a Bachelor's degree in Information System and completed an Information Technology internship at Pemerintah Kota Surabaya."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "With a degree in Information System and an Information Technology internship, the candidate has foundational exposure to technical environments and data handling via Microsoft Excel."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate's profile lists Microsoft Excel proficiency and a strong academic background in Information System with a 3.88/4.00 GPA."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate's Information System background and IT internship experience provide a technical foundation suitable for software testing and QA roles."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has an Information System background and uses Microsoft Excel, but lacks specific advanced data science programming and modeling skills."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate completed an Information Technology internship, but lacks specific DevOps toolsets and infrastructure experience."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The profile lacks machine learning frameworks, advanced mathematics, and programming languages required for a machine learning engineer role."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "The candidate has an IT internship and Information System degree, but no specific cybersecurity certifications or technical security analysis experience."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "Manajemen Produk",
+          "Microsoft Excel",
+          "Figma (Software)"
+        ],
+        "career_id": "C03",
+        "career_name": "Full-Stack Software Engineer",
+        "evidence_or_explanation": "The candidate holds a degree in Information System and completed an IT internship, alongside product development experience and UI/UX design skills in Figma. However, the profile does not explicitly list modern full-stack programming languages or frameworks like JavaScript, React, Node.js, or SQL.",
+        "expected_skills": [
+          "JavaScript",
+          "HTML/CSS",
+          "React",
+          "Node.js",
+          "SQL",
+          "Git",
+          "REST APIs"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [],
+        "missing_or_insufficient_skills": [
+          "JavaScript",
+          "HTML/CSS",
+          "React",
+          "Node.js",
+          "SQL",
+          "Git",
+          "REST APIs"
+        ],
+        "unmatched_user_claims": [
+          "Manajemen Produk",
+          "Microsoft Excel",
+          "Figma (Software)"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has a Bachelor's degree in Information System and an Information Technology internship, combined with product development experience and multi-disciplinary background spanning UI/UX design (Figma) and web development."
+      },
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate possesses skills in Figma (Software) and has a multi-disciplinary background including UI/UX design and a degree in Information System."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate holds a Bachelor's degree in Information System and completed an Information Technology internship at Pemerintah Kota Surabaya."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "With a degree in Information System and an Information Technology internship, the candidate has foundational exposure to technical environments and data handling via Microsoft Excel."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate's profile lists Microsoft Excel proficiency and a strong academic background in Information System with a 3.88/4.00 GPA."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate's Information System background and IT internship experience provide a technical foundation suitable for software testing and QA roles."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has an Information System background and uses Microsoft Excel, but lacks specific advanced data science programming and modeling skills."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate completed an Information Technology internship, but lacks specific DevOps toolsets and infrastructure experience."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The profile lacks machine learning frameworks, advanced mathematics, and programming languages required for a machine learning engineer role."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "The candidate has an IT internship and Information System degree, but no specific cybersecurity certifications or technical security analysis experience."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 1,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_a\\B0\\run_records\\cv-9d8f0c529af61854\\ablation22-a-B0-20261221-010951\\B0.json",
+  "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+  "revision_count": 0,
+  "run_id": "ablation22-a-B0-20261221-010951",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "371c97466d10e64277177f2b0f7a2965149999dffdd98c9c19659a0496145c36",
+  "start_timestamp_utc": "2026-12-20T18:50:32.537778Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

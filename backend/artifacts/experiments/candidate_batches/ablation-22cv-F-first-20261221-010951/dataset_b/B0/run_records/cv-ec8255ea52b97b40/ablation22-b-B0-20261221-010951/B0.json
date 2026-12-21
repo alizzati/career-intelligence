@@ -1,0 +1,453 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "capabilities": {
+    "roadmap": "NOT_APPLICABLE",
+    "skill_gap": "AVAILABLE",
+    "verification": "NOT_APPLICABLE"
+  },
+  "case_id": "cv-ec8255ea52b97b40",
+  "completion_timestamp_utc": "2026-12-20T19:12:36.829517Z",
+  "configuration_extraction_method": "llm_cv_profile_extraction_b0/1.0",
+  "configuration_id": "B0",
+  "configuration_label": "LLM-only baseline",
+  "database_target": "career_intelligence_e2e_test",
+  "database_write_guard": "NOT_APPLICABLE",
+  "duration_ms": 12303.015199999209,
+  "error_message": null,
+  "error_stage": null,
+  "error_type": null,
+  "evidence_recheck_count": 0,
+  "execution_status": "success",
+  "final_verification_status": "NOT_APPLICABLE",
+  "first_pass_verification_status": "NOT_APPLICABLE",
+  "git_commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+  "git_diff_sha256": "97c4a055e6619c6eeaa816a2b3027aed5208c812cf89f4dc00a11909cbc705f1",
+  "git_dirty": true,
+  "historical_shared_input_provenance": [],
+  "inference_settings": {
+    "max_revisions": 0,
+    "max_tokens": "per-agent (existing agent contracts)",
+    "response_format": "json",
+    "sdk_version": "2.31.0",
+    "timeout_seconds": 300.0
+  },
+  "input_bundle_fingerprint": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+  "input_cv_fingerprint": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+  "input_extraction_provenance": {
+    "llm_model": "gemini-3.5-flash-lite",
+    "llm_used": true,
+    "method": "llm_cv_profile_extraction_b0/1.0",
+    "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+    "source_sha256": "1e90d6b91bdafccec2cece08fa000f3f2aec5ad62e76745b02591dcf17653203"
+  },
+  "llm_call_provenance": [
+    {
+      "call_index": 1,
+      "case_id": "cv-ec8255ea52b97b40",
+      "configuration_id": "B0",
+      "duration_ms": 8816.04,
+      "failure_type": null,
+      "logical_call_id": "1dd2ec85bb754d5787ddb6127131814c",
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation22-b-B0-20261221-010951",
+      "stage": "workflow",
+      "system_prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "263226cd7f1039e3e7358906ea9e1bad4474f95419102dc2f307d510e918b1c3"
+    },
+    {
+      "call_index": 2,
+      "case_id": "cv-ec8255ea52b97b40",
+      "configuration_id": "B0",
+      "duration_ms": 3466.13,
+      "failure_type": null,
+      "logical_call_id": "79ff8d5e4bcf4367bbad0d947101457e",
+      "max_tokens": 5000,
+      "model": "gemini-3.5-flash-lite",
+      "outcome": "success",
+      "retry_count": 0,
+      "run_id": "ablation22-b-B0-20261221-010951",
+      "stage": "workflow",
+      "system_prompt_sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+      "temperature": null,
+      "top_k": null,
+      "top_p": null,
+      "user_prompt_sha256": "1619ff51bfb7bd33934102b5242bfb8d8734efbfb37fffa4923e5666a0006d73"
+    }
+  ],
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_provider": "GeminiClient",
+  "max_verification_revisions": 0,
+  "metadata": {
+    "cv_sha256": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 74,
+    "evaluation_workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+    "okb_snapshot_fingerprint": null,
+    "okb_snapshot_id": null,
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "1e90d6b91bdafccec2cece08fa000f3f2aec5ad62e76745b02591dcf17653203",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "normalization_error_message": null,
+  "normalization_error_type": null,
+  "normalized_evaluation_output": {
+    "config_id": "B0",
+    "dataset_type": null,
+    "operational": {
+      "api_call_count": null,
+      "latency_ms": null,
+      "retry_count": null,
+      "revision_count": 0,
+      "token_usage": null
+    },
+    "profile_id": "1",
+    "recommendation": {
+      "evidence_reference_counts": {
+        "C01": {},
+        "C02": {},
+        "C03": {},
+        "C04": {},
+        "C05": {},
+        "C06": {},
+        "C07": {},
+        "C08": {},
+        "C09": {},
+        "C10": {}
+      },
+      "evidenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      },
+      "fit_scores": {},
+      "ranking": [
+        "C02",
+        "C03",
+        "C01",
+        "C10",
+        "C08",
+        "C09",
+        "C05",
+        "C04",
+        "C07",
+        "C06"
+      ],
+      "referenced_skill_ids": {
+        "C01": [],
+        "C02": [],
+        "C03": [],
+        "C04": [],
+        "C05": [],
+        "C06": [],
+        "C07": [],
+        "C08": [],
+        "C09": [],
+        "C10": []
+      }
+    },
+    "references": null,
+    "roadmap": null,
+    "run_status": "completed",
+    "skill_gap": null,
+    "split": null,
+    "verification": {
+      "checks": [],
+      "first_pass_status": null,
+      "reported_claim_ids": [],
+      "revision_count": 0,
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "B0 does not use the OKB; okb_usage is NOT_APPLICABLE and no OKB snapshot was resolved.",
+    "Roadmap and verification are NOT_APPLICABLE for this configuration.",
+    "Input protocol ablation14-independent-inputs/1.0: all configurations receive the same PII-redacted original CV text and perform configuration-owned extraction.",
+    "B0's LLM-inferred skill-gap output is retained for separate qualitative or independently annotated evaluation; it is excluded from E3 canonical skill-gap Macro-F1 because its labels are not OKB-grounded."
+  ],
+  "okb_counts": null,
+  "okb_snapshot_fingerprint": null,
+  "okb_snapshot_id": null,
+  "okb_usage": "NOT_APPLICABLE",
+  "original_cv_sha256": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "pre_persistence_status": null,
+  "prompt_identifiers": {
+    "catalog": "career-intelligence/system-prompts",
+    "catalog_version": "1.0",
+    "hash_algorithm": "sha256",
+    "prompts": {
+      "baseline_inference": {
+        "agent": "baseline_inference",
+        "sha256": "5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b",
+        "version": "sha256:5a385f79bfa6ebc6531aec457b8ef1c5406f5d58cfa974626ffbe381d9c13d7b"
+      }
+    }
+  },
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "raw_structured_output": {
+    "baseline_result": {
+      "configuration_id": "B0",
+      "recommendations": [
+        {
+          "career_id": "C02",
+          "fit_score": null,
+          "rank": 1,
+          "rationale": "The candidate has strong experience and focus in frontend development, including roles as a Frontend Web Developer for a capstone project, certifications in React, and core skills in TypeScript, JavaScript, React.js, Next.js, and Tailwind CSS."
+        },
+        {
+          "career_id": "C03",
+          "fit_score": null,
+          "rank": 2,
+          "rationale": "The candidate participated in a Full Stack Web Development bootcamp covering React.js, Express.js, RESTful API development, database integration, Git/GitHub, and web application deployment, aligning well with full-stack roles."
+        },
+        {
+          "career_id": "C01",
+          "fit_score": null,
+          "rank": 3,
+          "rationale": "The candidate's full-stack bootcamp experience includes backend-adjacent skills such as Express.js, RESTful API development, and database integration, making backend engineering a viable adjacent path."
+        },
+        {
+          "career_id": "C10",
+          "fit_score": null,
+          "rank": 4,
+          "rationale": "The candidate has software development experience and IT support exposure involving troubleshooting, software installation, and testing concepts within web projects, providing a foundation for QA roles."
+        },
+        {
+          "career_id": "C08",
+          "fit_score": null,
+          "rank": 5,
+          "rationale": "The candidate has certifications in Python automation and Ansible for network engineers, plus experience with Git/GitHub and web application deployment, which relate to DevOps functions."
+        },
+        {
+          "career_id": "C09",
+          "fit_score": null,
+          "rank": 6,
+          "rationale": "The candidate's background in computer networking, server troubleshooting, and IT support at PT Bukit Asam Tbk provides a basic foundation for cybersecurity and infrastructure roles."
+        },
+        {
+          "career_id": "C05",
+          "fit_score": null,
+          "rank": 7,
+          "rationale": "The candidate has experience organizing and structuring data using Microsoft Excel and Google Sheets, alongside database integration experience from their full-stack bootcamp."
+        },
+        {
+          "career_id": "C04",
+          "fit_score": null,
+          "rank": 8,
+          "rationale": "The candidate utilized Microsoft Excel and Google Sheets to organize, update, classify, and monitor account data during their time at Kurma Group."
+        },
+        {
+          "career_id": "C07",
+          "fit_score": null,
+          "rank": 9,
+          "rationale": "The candidate holds a Python Learning for Network Engineers Automation Masterclass certification, though they lack deep machine learning frameworks or advanced data science modeling experience."
+        },
+        {
+          "career_id": "C06",
+          "fit_score": null,
+          "rank": 10,
+          "rationale": "While the candidate has general informatics studies and data handling skills via spreadsheets, they lack specialized statistical modeling, machine learning, or advanced data science coursework."
+        }
+      ],
+      "roadmap": {
+        "reason": "This configuration does not generate learning roadmaps.",
+        "status": "NOT_APPLICABLE"
+      },
+      "skill_gap": {
+        "candidate_skills": [
+          "TypeScript",
+          "Front-End Development",
+          "Pengembangan Software",
+          "JavaScript",
+          "React.js",
+          "Next.js",
+          "Tailwind CSS",
+          "troubleshooting",
+          "computer networking",
+          "software installation",
+          "user technical support",
+          "Microsoft Excel",
+          "Google Sheets",
+          "Express.js",
+          "RESTful API development",
+          "database integration",
+          "Git/GitHub",
+          "web application deployment"
+        ],
+        "career_id": "C02",
+        "career_name": "Frontend Software Engineer",
+        "evidence_or_explanation": "The candidate demonstrates strong foundational expertise in modern frontend technologies such as TypeScript, JavaScript, React.js, Next.js, and Tailwind CSS, backed by project experience building responsive user interfaces. To fully meet senior expectations for a Frontend Software Engineer, additional proficiency in formal automated testing frameworks, advanced state management patterns, and deep web performance optimization would be beneficial.",
+        "expected_skills": [
+          "HTML5/CSS3",
+          "State Management",
+          "UI/UX Principles",
+          "Responsive Design",
+          "Web Performance Optimization",
+          "Testing Frameworks (Jest/Cypress)"
+        ],
+        "generating_method": "llm_internal_inference_without_okb",
+        "matched_skills": [
+          "TypeScript",
+          "Front-End Development",
+          "JavaScript",
+          "React.js",
+          "Next.js",
+          "Tailwind CSS",
+          "Git/GitHub"
+        ],
+        "missing_or_insufficient_skills": [
+          "HTML5/CSS3",
+          "State Management",
+          "UI/UX Principles",
+          "Responsive Design",
+          "Web Performance Optimization",
+          "Testing Frameworks (Jest/Cypress)"
+        ],
+        "unmatched_user_claims": [
+          "Pengembangan Software",
+          "troubleshooting",
+          "computer networking",
+          "software installation",
+          "user technical support",
+          "Microsoft Excel",
+          "Google Sheets",
+          "Express.js",
+          "RESTful API development",
+          "database integration",
+          "web application deployment"
+        ]
+      },
+      "verification": {
+        "reason": "This configuration does not run verification.",
+        "status": "NOT_APPLICABLE"
+      }
+    },
+    "configuration_id": "B0",
+    "errors": [],
+    "evidence_recheck_count": 0,
+    "final_status": "UNVERIFIED",
+    "first_pass_verification": null,
+    "first_pass_verification_status": null,
+    "input_extraction": {
+      "llm_model": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "method": "llm_cv_profile_extraction_b0/1.0",
+      "prompt_sha256": "57cef4e5928174c71a77faa8b551b1176c52a79c094839203e16f397a904ba61",
+      "source_sha256": "1e90d6b91bdafccec2cece08fa000f3f2aec5ad62e76745b02591dcf17653203"
+    },
+    "max_verification_revisions": 0,
+    "recommendations": [
+      {
+        "career_id": "C02",
+        "fit_score": null,
+        "rank": 1,
+        "rationale": "The candidate has strong experience and focus in frontend development, including roles as a Frontend Web Developer for a capstone project, certifications in React, and core skills in TypeScript, JavaScript, React.js, Next.js, and Tailwind CSS."
+      },
+      {
+        "career_id": "C03",
+        "fit_score": null,
+        "rank": 2,
+        "rationale": "The candidate participated in a Full Stack Web Development bootcamp covering React.js, Express.js, RESTful API development, database integration, Git/GitHub, and web application deployment, aligning well with full-stack roles."
+      },
+      {
+        "career_id": "C01",
+        "fit_score": null,
+        "rank": 3,
+        "rationale": "The candidate's full-stack bootcamp experience includes backend-adjacent skills such as Express.js, RESTful API development, and database integration, making backend engineering a viable adjacent path."
+      },
+      {
+        "career_id": "C10",
+        "fit_score": null,
+        "rank": 4,
+        "rationale": "The candidate has software development experience and IT support exposure involving troubleshooting, software installation, and testing concepts within web projects, providing a foundation for QA roles."
+      },
+      {
+        "career_id": "C08",
+        "fit_score": null,
+        "rank": 5,
+        "rationale": "The candidate has certifications in Python automation and Ansible for network engineers, plus experience with Git/GitHub and web application deployment, which relate to DevOps functions."
+      },
+      {
+        "career_id": "C09",
+        "fit_score": null,
+        "rank": 6,
+        "rationale": "The candidate's background in computer networking, server troubleshooting, and IT support at PT Bukit Asam Tbk provides a basic foundation for cybersecurity and infrastructure roles."
+      },
+      {
+        "career_id": "C05",
+        "fit_score": null,
+        "rank": 7,
+        "rationale": "The candidate has experience organizing and structuring data using Microsoft Excel and Google Sheets, alongside database integration experience from their full-stack bootcamp."
+      },
+      {
+        "career_id": "C04",
+        "fit_score": null,
+        "rank": 8,
+        "rationale": "The candidate utilized Microsoft Excel and Google Sheets to organize, update, classify, and monitor account data during their time at Kurma Group."
+      },
+      {
+        "career_id": "C07",
+        "fit_score": null,
+        "rank": 9,
+        "rationale": "The candidate holds a Python Learning for Network Engineers Automation Masterclass certification, though they lack deep machine learning frameworks or advanced data science modeling experience."
+      },
+      {
+        "career_id": "C06",
+        "fit_score": null,
+        "rank": 10,
+        "rationale": "While the candidate has general informatics studies and data handling skills via spreadsheets, they lack specialized statistical modeling, machine learning, or advanced data science coursework."
+      }
+    ],
+    "revision_count": 0,
+    "revision_guard_snapshot": null,
+    "revision_guard_violations": [],
+    "revision_target": null,
+    "roadmap": null,
+    "skill_gap": null,
+    "stage": "final_result",
+    "target_career_id": null,
+    "total_revision_count": 0,
+    "user_id": 1,
+    "verification": null,
+    "verification_completed": false,
+    "verification_history": [],
+    "verification_invoked": false,
+    "verification_revision_count": 0,
+    "verification_status": "NOT_APPLICABLE",
+    "verification_unavailable_reason": null
+  },
+  "record_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_b\\B0\\run_records\\cv-ec8255ea52b97b40\\ablation22-b-B0-20261221-010951\\B0.json",
+  "redacted_cv_sha256": "1e90d6b91bdafccec2cece08fa000f3f2aec5ad62e76745b02591dcf17653203",
+  "revision_count": 0,
+  "run_id": "ablation22-b-B0-20261221-010951",
+  "schema_version": "experiment_run/1.0",
+  "source_state_fingerprint": "65c67a4dc0c1f42c29d6264ef0a60881cf80452de72b2f5abdd3ec3c5217907c",
+  "start_timestamp_utc": "2026-12-20T19:12:24.526502Z",
+  "total_revision_count": 0,
+  "verification_completed": false,
+  "verification_invoked": false,
+  "verification_revision_count": 0,
+  "verification_status": "NOT_APPLICABLE",
+  "verification_unavailable_reason": null
+}

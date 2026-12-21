@@ -1,0 +1,607 @@
+{
+  "candidate_id": "Profile (40)",
+  "completed_at_utc": "2026-12-21T16:23:16.380228Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (40).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 4232,
+    "format": "pdf",
+    "page_count": 3,
+    "size_bytes": 57129
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "khafidhasukma",
+  "gt_candidate_name": "Khafidha Sukma Dewi",
+  "identity": {
+    "candidate_id": "Profile (40)",
+    "career_id": "C02",
+    "cv_filename": "Profile (40).pdf",
+    "cv_sha256": "90a8ef9fdb62648e9e5a7e3e80037b7981082a6b6b50c99ddd32412952820cbf"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 14,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 1,
+    "evidence_persisted": 1,
+    "evidence_rejected": 1,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Dasar Pemrograman Web"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Fundamental Aplikasi Web dengan React"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Introduction to Front-End Development"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Version Control"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Belajar Back-End Pemula dengan JavaScript"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": null,
+          "field_of_study": "Informatics Engineering",
+          "institution": "Universitas Dian Nuswantoro",
+          "start_date": "September 2023"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "UI Responsiveness",
+          "description": "Optimized UI performance and responsiveness, enhancing user engagement across multiple device types.",
+          "evidence_span": "Optimized UI performance and responsiveness, enhancing user engagement across multiple device types.",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "The Red Marker",
+          "description": "- Developed interactive 360° virtual tours featuring advanced hotspots and\ncustom pano-actions. \n- Optimized existing frontend codebases and resolved technical issues to\nensure seamless performance.\n- Developed automated systems and scripts to streamline internal workflows\nand improve efficiency.",
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Frontend Developer",
+          "start_date": "June 2026"
+        },
+        {
+          "company": "Leolit Games",
+          "description": "- Architected 5 dynamic web apps using React, Next.js, and Laravel, ensuring\nseamless RESTful API\nintegration and scalability.\n- Optimized UI performance and responsiveness, enhancing user engagement\nacross multiple device types.\n- Refined a Vue.js webview project, reducing bugs and improving UI\nconsistency for mobile platforms.",
+          "employment_type": null,
+          "end_date": "August 2026",
+          "role_title": "Frontend Developer",
+          "start_date": "June 2024"
+        },
+        {
+          "company": "Coding Camp powered by DBS Foundation",
+          "description": "- \"Graduate with Distinction\" Awarded top 10% honors among 2,800 selected\nparticipants out of 70,000+ national applicants .\n- Full-Stack Mastery Completed intensive training covering React, Node.js,\nRESTful APIs, AWS Cloud fundamentals, and database management.\n- Capstone Project (Spendly) Developed a financial management web\napplication integrating OCR, NLP, and time-series modeling for automated\nexpense tracking and forecasting.\n- Professional Development Achieved a 96% score in English for Business\nCommunication short course by TBI.",
+          "employment_type": null,
+          "end_date": "July 2026",
+          "role_title": "Full-Stack Web Developer Cohort",
+          "start_date": "February 2026"
+        },
+        {
+          "company": "CAN Creative",
+          "description": "- Delivered 30+ responsive products (marketplaces, dashboards, enterprise\nsystems) using Vue.js and\nNuxt.js.\n- Mentored junior developers on best practices and code quality, increasing\noverall team productivity.\n- Collaborated cross-functionally with UI/UX and Backend teams to ensure\nseamless feature integration.",
+          "employment_type": null,
+          "end_date": "January 2026",
+          "role_title": "Frontend Developer",
+          "start_date": "November 2022"
+        },
+        {
+          "company": "CAN Creative",
+          "description": "- Contributed to building a marketplace and two corporate profiles, focusing on\nuser-centered interface\ndesign.\n- Assisted in API integration and performance optimization for smoother web\noperations.",
+          "employment_type": "Internship",
+          "end_date": "October 2022",
+          "role_title": "Frontend Developer Intern",
+          "start_date": "May 2022"
+        },
+        {
+          "company": "Google Developer Student Clubs UDINUS",
+          "description": "- Organized 4+ events, including workshops and sharing sessions, attended by\n25-100 participants per event.\n- Collaborated with 3+ GDSC chapters and organizations/UKMs, both within\nand outside the university, to host joint events.\n- Managed event planning and ensured seamless execution.",
+          "employment_type": null,
+          "end_date": "September 2024",
+          "role_title": "Core Team - Event Organizer",
+          "start_date": "September 2023"
+        }
+      ],
+      "projects": [
+        {
+          "description": "Developed a financial management web application integrating OCR, NLP, and time-series modeling for automated expense tracking and forecasting.",
+          "role": null,
+          "title": "Spendly",
+          "url": null
+        }
+      ],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "UI Responsiveness",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "XML",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "3DVista",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "UI Responsiveness",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Security Incident Response",
+              "meets_threshold": false,
+              "similarity": 0.5116279069767442,
+              "skill_id": "S070"
+            },
+            {
+              "canonical_name": "Security Risk Assessment",
+              "meets_threshold": false,
+              "similarity": 0.43902439024390244,
+              "skill_id": "S073"
+            },
+            {
+              "canonical_name": "Data Warehousing",
+              "meets_threshold": false,
+              "similarity": 0.42424242424242425,
+              "skill_id": "S033"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S084"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "XML",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S024"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S058"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.21052631578947367,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "Model Deployment",
+              "meets_threshold": false,
+              "similarity": 0.21052631578947367,
+              "skill_id": "S052"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "3DVista",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S032"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Data Mining",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S023"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.3,
+              "skill_id": "S015"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 3,
+    "user_id": 355
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 4232,
+  "redacted_cv_sha256": "8b176d0de9d7aed30300e35eb7fe0a21406a5f96aadbc836c6816929f8df62ea",
+  "required_skill_ids": [
+    "S065",
+    "S002",
+    "S075",
+    "S060",
+    "S040",
+    "S085",
+    "S036",
+    "S079",
+    "S011",
+    "S077",
+    "S063",
+    "S087",
+    "S038",
+    "S004"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile does not yet demonstrate readiness for the Frontend Software Engineer career due to the absence of required skills.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S065",
+            "S002",
+            "S075",
+            "S060",
+            "S040",
+            "S085",
+            "S036",
+            "S079",
+            "S011",
+            "S077",
+            "S063",
+            "S087",
+            "S038",
+            "S004"
+          ],
+          "text": "The profile lacks the required skills of Programming, Algorithms, Software Architecture, OOP, Framework/Library Utilization, UI Implementation, Debugging, Software Testing, Code Review, Software Maintenance, Platform Compatibility, Web Performance Optimization, Environment Configuration, and Application Monitoring for the Frontend Software Engineer career."
+        }
+      ],
+      "strengths": [],
+      "summary": "An evaluation of the profile against the requirements for Frontend Software Engineer yields a career-fit percentage of 0.0. The analysis identifies several missing competencies without any currently matched evidenced or matched claimed-only skills in the profile. Additionally, the user has submitted several claims that could not be mapped to the knowledge base.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user reported claims for UI Responsiveness, XML, and 3DVista, which remain unmatched to any canonical skills in the knowledge base.",
+          "user_skill_ids": [
+            2434,
+            2435,
+            2436
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Frontend Software Engineer",
+      "career_id": "C02",
+      "domain": "Software Engineering",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Programming",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S065",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Algorithms",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S002",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Architecture",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S075",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "OOP",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S060",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Framework/Library Utilization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S040",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "UI Implementation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S085",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Debugging",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S036",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Code Review",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S011",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Maintenance",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S077",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Platform Compatibility",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S063",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Web Performance Optimization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S087",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Environment Configuration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S038",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Application Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S004",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 14,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 14,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 14.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 14.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "UI Responsiveness",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2434
+        },
+        {
+          "claimed_skill": "XML",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2435
+        },
+        {
+          "claimed_skill": "3DVista",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2436
+        }
+      ],
+      "user_id": 355
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:22:40.508419Z",
+  "status": "success",
+  "synthetic_user_id": 355,
+  "target_career_id": "C02",
+  "target_career_name": "Frontend Software Engineer",
+  "unmatched_user_claim_count": 3
+}

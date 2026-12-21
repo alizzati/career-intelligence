@@ -1,0 +1,23 @@
+config,cv_filename,candidate_id,career_id,agent_status,gt_units,aligned_units,excluded_units,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,matched_evidenced_support,matched_claimed_only_support,missing_support,metric_status
+F,Profile (27).pdf,Profile (27),C05,failed,15,0,15,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (28).pdf,Profile (28),C07,failed,21,0,21,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (29).pdf,Profile (29),C04,failed,9,0,9,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (30).pdf,Profile (30),C07,success,21,21,0,0.761905,0.253968,0.333333,0.288288,0.658945,4,1,16,DEFINED
+F,Profile (31).pdf,Profile (31),C04,failed,9,0,9,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (32).pdf,Profile (32),C05,failed,15,0,15,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (33).pdf,Profile (33),C07,failed,21,0,21,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (34).pdf,Profile (34),C07,success,21,21,0,0.523810,0.174603,0.333333,0.229167,0.360119,9,1,11,DEFINED
+F,Profile (35).pdf,Profile (35),C07,failed,21,0,21,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (36).pdf,Profile (36),C07,failed,21,0,21,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (37).pdf,Profile (37),C07,failed,21,0,21,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (38).pdf,Profile (38),C04,failed,9,0,9,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (39).pdf,Profile (39),C02,failed,14,0,14,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (40).pdf,Profile (40),C02,failed,14,0,14,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (41).pdf,Profile (41),C02,failed,14,0,14,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (42).pdf,Profile (42),C10,success,15,15,0,0.866667,0.288889,0.333333,0.309524,0.804762,0,2,13,DEFINED
+F,Profile (43).pdf,Profile (43),C10,failed,15,0,15,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (44).pdf,Profile (44),C10,failed,15,0,15,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (45).pdf,Profile (45),C10,success,15,15,0,0.933333,0.311111,0.333333,0.321839,0.901149,0,1,14,DEFINED
+F,Profile (46).pdf,Profile (46),C09,failed,12,0,12,,,,,,0,0,0,NO_ELIGIBLE_UNITS
+F,Profile (47).pdf,Profile (47),C08,success,15,15,0,0.866667,0.288889,0.333333,0.309524,0.804762,0,2,13,DEFINED
+F,Profile (48).pdf,Profile (48),C08,failed,15,0,15,,,,,,0,0,0,NO_ELIGIBLE_UNITS

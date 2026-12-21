@@ -1,0 +1,4 @@
+config,scope,n_samples,actual,matched_evidenced,matched_claimed_only,missing,row_total
+F,controlled_ground_truth_career,288,matched_evidenced,1,3,65,69
+F,controlled_ground_truth_career,288,matched_claimed_only,0,1,17,18
+F,controlled_ground_truth_career,288,missing,0,0,201,201

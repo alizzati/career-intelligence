@@ -1,0 +1,5 @@
+ground_truth_category,agent_category,mapping_status,semantic_validation,justification,included_in_metrics
+matched_evidence,matched_evidenced,EQUIVALENT_NORMALIZED,VALIDATED,Workbook rows contain CV Section/Source Text/Evidence Explanation for explicit demonstration; agent category denotes a canonical required skill linked to evidence. Only label normalization is applied.,YES
+claim_only,matched_claimed_only,EQUIVALENT_NORMALIZED,VALIDATED,Workbook label denotes an explicit claim without sufficient concrete evidence; agent category denotes a canonical user skill matched by claim only. It is not merged with missing.,YES
+missing,missing,EQUIVALENT_EXACT,VALIDATED,Identical label and meaning: required by the career but not demonstrated or claimed. Blank evidence fields are structurally expected and are not missing labels.,YES
+(no workbook category),unmatched_user_claims,OUT_OF_SCOPE_AGENT_ONLY,VALIDATED_EXCLUSION,"Agent-only category for user claims without a canonical KB skill ID. Workbook has no claim-level ground truth for these records; excluded, not mapped to missing.",NO

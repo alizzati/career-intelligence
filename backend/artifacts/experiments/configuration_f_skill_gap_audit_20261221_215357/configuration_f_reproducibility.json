@@ -1,0 +1,182 @@
+{
+  "schema_version": "configuration_f_skill_gap_audit_reproducibility/1.0",
+  "timestamp_local": "2026-12-21T21:57:11.062964+07:00",
+  "timestamp_utc": "2026-12-21T14:57:11.063117+00:00",
+  "output_directory": "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357",
+  "evaluation_script": "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/run_configuration_f_audit.py",
+  "evaluation_command": "& '.venv\\Scripts\\python.exe' 'backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/run_configuration_f_audit.py'",
+  "configuration": "F",
+  "repository": {
+    "root": "D:\\IZZATI\\Bismillah 2026 Sidang\\career-intelligence",
+    "commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+    "dirty_tree": true,
+    "status_porcelain": [
+      "M backend/app/evaluation/batch_runner.py",
+      " M data/ground_truth/Candidate_Profiles_Data.xlsx",
+      " M instruction.md",
+      "?? .vscode/",
+      "?? _tmp_mkdir.py",
+      "?? backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/",
+      "?? backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_20261221_204155/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_20261221_204627/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_20261221_211754/",
+      "?? data/ablation_inputs/",
+      "?? data/ground_truth/Skill_Classification.xlsx",
+      "?? docs/experiments/ABLATION_CV_SUBSET_ANOTHER_10CV_20261221.csv",
+      "?? docs/experiments/ABLATION_CV_SUBSET_ANOTHER_10CV_20261221.manifest.json",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261218.csv",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261218.manifest.json",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261221.csv",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261221.manifest.json"
+    ]
+  },
+  "environment": {
+    "python_version": "3.13.0",
+    "python_implementation": "CPython",
+    "platform": "Windows-11-10.0.22000-SP0",
+    "packages": {
+      "pandas": "3.1.0",
+      "openpyxl": "3.1.5",
+      "numpy": "2.5.4",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0"
+    }
+  },
+  "inputs": {
+    "ground_truth": {
+      "path": "data/ground_truth/Skill_Classification.xlsx",
+      "sha256_start": "1f145e45a401015dc703369e4617b27734380183c013d939ace385f5df28b122",
+      "sha256_end": "1f145e45a401015dc703369e4617b27734380183c013d939ace385f5df28b122",
+      "unchanged_during_evaluation": true,
+      "rows": 348,
+      "cv_count": 22,
+      "skill_id_count": 82,
+      "label_counts": {
+        "missing": 230,
+        "matched_evidence": 92,
+        "claim_only": 26
+      }
+    },
+    "experiment": {
+      "id": "ablation-22cv-F-first-20261221-010951",
+      "protocol": "ablation14-independent-inputs/1.0",
+      "root": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951",
+      "manifest_sha256": "633f1d447f0cede6812c01610c809ef690ce28ad0f91807e4517372fc3cde902",
+      "artifact_hashes_json_sha256": "f907d0f17919f08447a5ba3b7ebabc33b4802d1bc2d8f1b149dd63187000957f",
+      "okb_expected_snapshot_id": "",
+      "okb_snapshot_ids_observed": [
+        "okb-394ceb4c48467937"
+      ],
+      "okb_snapshot_fingerprints_observed": [
+        "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5"
+      ],
+      "run_ids_observed": [
+        "ablation22-a-F-20261221-010951",
+        "ablation22-b-F-20261221-010951"
+      ],
+      "case_artifact_count": 22,
+      "case_artifact_hashes": {
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__27_.json": "07dc9c1399847d9477995c38da838787d9988e714bf92091e1ad8d7514b8cc41",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__28_.json": "77c2849c5303af7e9001fcd1b7a6d6c3df324b7dcd4cbe8d7733e7e0d858864c",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__29_.json": "eb971e8ee8d169e2749477f72cf4d301653fc5de1dd895f12ad6131a4375bcf0",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__30_.json": "a40ed6827e919e86e87d944a5f79783d771bb5734fdcb705c93e9e1ecc01202d",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__31_.json": "063e2c4e84dad7d3d3463cdec0c7ae6da8aea60abcd4718400cf059f442c94bf",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__32_.json": "4f29de66a54e4833be733cc1252fbddbbaaab43a5e7f9f0f78b87f370a5dc081",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__33_.json": "b55ed5d4bf322c387a6db77e0d1dc948f07cbd71a7f3aee3fb4dfb8de2a8cd84",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__34_.json": "8d3ae523630974a2231b2b949c9e53987198c572ebf7babaf0d40fbc7fab3ca9",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__35_.json": "b0af97e8e5c5a0f118d045f6b3a2c585f8ba9a4d2ee6a6b612106a43e2b6239b",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__36_.json": "e1a5681e78c9870a51891509c402ed119ef39b32b379e08d0287f83ba419d5d4",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__37_.json": "eabba916d1e7e30390017091a74451387447e561b1c67cfd047b053fdd804a71",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/cases/Profile__38_.json": "c54ef2d7ae7b156000efa0e2efd1902982c531213c98d10d5ea0638bd540df43",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__39_.json": "15e0717a914f19c077f3cf8733c6fc57d41cec832864c7ec276cab10e7ed5105",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__40_.json": "50766afbe73a7926ea96446a00886c0900c1b3aeeac338680a63db4e428ed0b9",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__41_.json": "f8b65046735456407f1849397f458e46839780ff08728bbaeffd8cf40c47150a",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__42_.json": "bf5032a410a64cf863111f0fb0a6855336416e3a914dd9a58fdeb6ec3ea0fbad",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__43_.json": "25a705a7560c5e0853b20f1a6753700f7ba9fcb9e86a4abe7ea0b8178409b17e",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__44_.json": "20db45a8df5365a867763ffa97db9bd0e994a279ecc7bccc3af0c89800437232",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__45_.json": "8b7c6009e53ff549d03374f83e204781477e3ce7ea304f7d24cc37fa8e180de9",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__46_.json": "e5c4eb4364b90053724540f9704f1d8e5b045544359aecae5ed117dc8fd71dfc",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__47_.json": "eb44248709ddd1c166bdbe91d573baa4d3fc2ae41911342aa555f9fcaa55a128",
+        "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/cases/Profile__48_.json": "e2136f08dafd5bfed12ce5f103e3529937bff028ba06a5df84778afb145286f3"
+      }
+    },
+    "crosswalks": {
+      "docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261221.csv": "518ac95a7d6f37b004c4e699e1f619bfbb2caa28f571ee29bd6f2f90b9aacb24",
+      "docs/experiments/ABLATION_CV_SUBSET_ANOTHER_10CV_20261221.csv": "ab2a6a2761be95076ee85fc9eb5dd6928c7f3a76231fa5d457ec940ffcb31a84"
+    }
+  },
+  "evaluation": {
+    "objective": "intrinsic conditional skill-gap classification for Configuration F",
+    "evaluation_unit": "per required career skill (single-label multiclass)",
+    "label_set": [
+      "matched_evidenced",
+      "matched_claimed_only",
+      "missing"
+    ],
+    "category_mapping": {
+      "matched_evidence": "matched_evidenced",
+      "claim_only": "matched_claimed_only",
+      "missing": "missing"
+    },
+    "agent_only_category_excluded": "unmatched_user_claims",
+    "career_alignment_rule": "predicted career_id == workbook Career ID",
+    "n_total_cvs": 22,
+    "n_valid_skill_gap_cvs": 22,
+    "n_career_aligned_cvs": 4,
+    "n_career_mismatch_cvs": 18,
+    "n_evaluated_records": 54,
+    "n_evaluated_cvs": 4,
+    "n_excluded_records": 499,
+    "metrics": {
+      "implementation": "scikit-learn",
+      "implementation_version": "1.10.0",
+      "functions": [
+        "accuracy_score",
+        "precision_score",
+        "recall_score",
+        "f1_score",
+        "precision_recall_fscore_support",
+        "confusion_matrix"
+      ],
+      "accuracy": 0.46296296296296297,
+      "precision_macro": 0.41250000000000003,
+      "recall_macro": 0.38666666666666666,
+      "f1_macro": 0.29178743961352654,
+      "precision_weighted": 0.5405092592592593,
+      "recall_weighted": 0.46296296296296297,
+      "f1_weighted": 0.36017176596886746,
+      "zero_division_policy": "scikit-learn zero_division=0 for reported metrics; a separate diagnostic pass with zero_division=np.nan captured UndefinedMetricWarning messages instead of suppressing them. Undefined per-class values are reported as 0.0 and flagged in the report.",
+      "undefined_metric_warning_messages": [],
+      "undefined_metric_warning_count": 0,
+      "confusion_matrix_total_check": "OK"
+    }
+  },
+  "integrity_checks": {
+    "duplicate_cv_skill_pairs_in_workbook": 0,
+    "duplicate_full_rows_in_workbook": 0,
+    "duplicate_aligned_keys": 0,
+    "unknown_ground_truth_labels": [],
+    "skill_id_name_conflicts": 0,
+    "skill_name_id_conflicts": 0,
+    "workbook_cv_only": [],
+    "crosswalk_cv_only": [],
+    "workbook_crosswalk_career_id_mismatches": [],
+    "case_cv_hash_mismatches": [],
+    "live_llm_calls": 0,
+    "database_connections": 0,
+    "experiment_rerun": false,
+    "source_workbook_or_historical_artifact_modifications": 0
+  },
+  "artifact_hashes": {
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/__pycache__/run_configuration_f_audit.cpython-313.pyc": "b1e8d5d4ac10f15e5a4a68668904067c0e008f4cdd4b7ae0480277114be5b545",
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/configuration_f_aligned_predictions.csv": "a4a83c5e25e21338f056701fc9ba883613ef6e74c3692d9309b102d98e9b9275",
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/configuration_f_confusion_matrix.csv": "e1688825e863d9dae400476d7f4e63ffbc8b0a6c38b9766b4a89fcebea57f2cc",
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/configuration_f_coverage.csv": "37bca28f2ff8e6f1038166928f1a7e4c99f02e87bf5887cded44e1eeb036ecdc",
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/configuration_f_per_class_metrics.csv": "0d507c2fcda75eae2ceedc786ddf51b087643e89f63453ccacd94b290a832be9",
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/configuration_f_skill_gap_evaluation.md": "738481968bd3a0634fe0411208735a5876fc829a63a6c134c7f136562cbdebb5",
+    "backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/run_configuration_f_audit.py": "8f690060d191207e428a1ff15c505e06a5a42fa55ee68ce669afa992fcbccbc2"
+  },
+  "artifact_hash_note": "Hashes cover every generated file except configuration_f_reproducibility.json itself, to avoid a self-referential hash."
+}

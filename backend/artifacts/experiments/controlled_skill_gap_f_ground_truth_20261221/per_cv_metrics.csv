@@ -1,0 +1,23 @@
+config,cv_filename,candidate_id,career_id,agent_status,gt_units,aligned_units,excluded_units,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,matched_evidenced_support,matched_claimed_only_support,missing_support,metric_status
+F,Profile (27).pdf,Profile (27),C05,success,15,15,0,0.600000,0.200000,0.333333,0.250000,0.450000,6,0,9,DEFINED
+F,Profile (28).pdf,Profile (28),C07,success,21,21,0,0.952381,0.317460,0.333333,0.325203,0.929152,0,1,20,DEFINED
+F,Profile (29).pdf,Profile (29),C04,success,9,9,0,0.222222,0.074074,0.333333,0.121212,0.080808,5,2,2,DEFINED
+F,Profile (30).pdf,Profile (30),C07,success,21,21,0,0.761905,0.253968,0.333333,0.288288,0.658945,4,1,16,DEFINED
+F,Profile (31).pdf,Profile (31),C04,success,9,9,0,0.111111,0.041667,0.333333,0.074074,0.024691,8,0,1,DEFINED
+F,Profile (32).pdf,Profile (32),C05,success,15,15,0,0.733333,0.244444,0.333333,0.282051,0.620513,4,0,11,DEFINED
+F,Profile (33).pdf,Profile (33),C07,success,21,21,0,0.809524,0.447368,0.500000,0.471429,0.744218,3,2,16,DEFINED
+F,Profile (34).pdf,Profile (34),C07,success,21,21,0,0.523810,0.174603,0.333333,0.229167,0.360119,9,1,11,DEFINED
+F,Profile (35).pdf,Profile (35),C07,success,21,21,0,1.000000,0.333333,0.333333,0.333333,1.000000,0,0,21,DEFINED
+F,Profile (36).pdf,Profile (36),C07,success,21,21,0,0.523810,0.183333,0.333333,0.236559,0.371736,10,0,11,DEFINED
+F,Profile (37).pdf,Profile (37),C07,success,21,21,0,0.714286,0.566667,0.388889,0.369748,0.630652,6,1,14,DEFINED
+F,Profile (38).pdf,Profile (38),C04,success,9,9,0,0.888889,0.296296,0.333333,0.313725,0.836601,1,0,8,DEFINED
+F,Profile (39).pdf,Profile (39),C02,success,14,14,0,0.642857,0.214286,0.333333,0.260870,0.503106,4,1,9,DEFINED
+F,Profile (40).pdf,Profile (40),C02,success,14,14,0,0.428571,0.142857,0.333333,0.200000,0.257143,7,1,6,DEFINED
+F,Profile (41).pdf,Profile (41),C02,success,14,14,0,0.500000,0.166667,0.333333,0.222222,0.333333,6,1,7,DEFINED
+F,Profile (42).pdf,Profile (42),C10,success,15,15,0,0.866667,0.288889,0.333333,0.309524,0.804762,0,2,13,DEFINED
+F,Profile (43).pdf,Profile (43),C10,success,15,15,0,0.733333,0.533333,0.541667,0.506410,0.710256,8,1,6,DEFINED
+F,Profile (44).pdf,Profile (44),C10,success,15,15,0,0.800000,0.285714,0.333333,0.307692,0.738462,0,3,12,DEFINED
+F,Profile (45).pdf,Profile (45),C10,success,15,15,0,0.933333,0.311111,0.333333,0.321839,0.901149,0,1,14,DEFINED
+F,Profile (46).pdf,Profile (46),C09,success,12,12,0,0.666667,0.222222,0.333333,0.266667,0.533333,2,2,8,DEFINED
+F,Profile (47).pdf,Profile (47),C08,success,15,15,0,0.866667,0.288889,0.333333,0.309524,0.804762,0,2,13,DEFINED
+F,Profile (48).pdf,Profile (48),C08,success,15,15,0,0.133333,0.047619,0.333333,0.083333,0.033333,9,4,2,DEFINED

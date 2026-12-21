@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nContact\nwww.linkedin.com/in/nurul-\nfauziyah-arifin-395513218\n(LinkedIn)\ngithub.com/fauziyaharn (Other)\nTop Skills\nSoftware Development\nQuality Assurance Tester\nMachine Learning\nCertifications\nBelajar Dasar AI\nBelajar Machine Learning untuk\nPemula\nBelajar Fundamental Deep Learning\nMemulai Dasar Pemrograman untuk\nMenjadi Pengembang Software\nBelajar Dasar Git dengan GitHub\nNurul Fauziyah Arifin\nUndergraduate Student of Software Engineering | AI Engineer\nCohort at Coding Camp 2026 by DBS Foundation | Quality\nAssurance | UI/UX Designer\nBandung, West Java, Indonesia\nSummary\nI am a Software Engineering student at Universitas Pendidikan\nIndonesia with an interest in software development, software testing,\nand technology-based solutions. I have experience working on web\ndevelopment, data processing, and automation testing projects\nusing Playwright for enterprise web applications. Through these\nexperiences, I learned how to solve problems, collaborate with\nteams, and develop systems in a structured way. I enjoy learning\nnew technologies and continuously improving my technical and\nproblem-solving skills to prepare for a professional career in the\ntechnology industry.\nExperience\nPT. Neuronworks Indonesia\nQuality Assurance Tester\nMarch 2026 - Present (10 months)\nBandung, West Java, Indonesia\nEducation\nUniversitas Pendidikan Indonesia\nSoftware Engineering · (September 2023)\n \nPage 1 of 1\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-20T18:40:58.092122Z",
+  "candidate_id": "Profile (42)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (42).pdf",
+  "cv_sha256": "b41e2933235039c4d4ebb7a390afd58f7822d3893778524c3f4958f756b3371b",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "f7d027d971a33a6c0b8d183944e58b623a082b15e3771f4bacebbc0a54a1039a",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

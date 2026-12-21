@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nContact\nwww.linkedin.com/in/dimasrendyf\n(LinkedIn)\nTop Skills\nSwift (Programming Language)\nDesign\nProject Management\nCertifications\nWeb Developer with HTML, CSS,\nand JavaScript\nInformation Technology Specialist\nJavascript\nDimas Rendy Febianto\nFrontend Developer at MyEduSolve • Apple Developer Academy @\nIL Cohort 2026\nBatam, Riau Islands, Indonesia\nSummary\nSoftware Engineer with a background in IT Support and over 4 years\nof experience in Front-End Development since 2022. Experienced\nin building responsive and scalable web applications using modern\nJavaScript frameworks and continuously improving my technical and\nproblem-solving skills.Currently expanding my expertise through the\nApple Developer Academy, where I am learning iOS development,\nSwift, and Apple's development ecosystem. Passionate about\nsolving real-world problems with technology, I continuously seek\nopportunities to learn, build, and grow as a software engineer.\nExperience\nMyEduSolve\n4 years 7 months\nFrontend Developer\nDecember 2022 - Present (4 years 1 month)\nIndonesia\n- Migrated features from React to Next.js for improved performance and SEO.\n- Developed new features and resolved bugs in a Next.js application.\n- Redesigned the main landing page and blog for MyEduSolve to enhance\nuser experience.\n- Created landing pages for various programs, including the Conference of\nEducators, Bootcamps, Our Team, Our Mentors, Free Trial, and many more!\nFrontend Developer\nJune 2022 - December 2022 (7 months)\nIndonesia\n- Developed new small features and resolved bugs in a React.js application.\nPT. Swadharma Duta Data\nInformation Technology Support Engineer\nAugust 2019 - August 2020 (1 year 1 month)\nTanjung Pinang Kota, Riau Islands, Indonesia\n \nPage 1 of 2\n\n \n \n- Provided technical support for users experiencing computer and application\nissues.\n- Ensured all installed applications met office standards at Bank BTN.\n- Installed, maintained, and troubleshoot computers, laptops, and network\ndevices.\n- Monitored network performance to ensure stability and security.\nUniversitas Putera Batam\nInformation Technology Support Engineer\nAugust 2015 - August 2018 (3 years 1 month)\nBatam, Riau Islands, Indonesia\n- Provided technical support for users experiencing computer and application\nissues.\n- Ensured office computers, laptops, networks, and CCTV systems operated\nsmoothly.\nI- nstalled, maintained, and troubleshoot computers, laptops, CCTV, and\nnetwork devices.\nEducation\nApple Developer Academy @ Infinite Learning\n · (March 2026 - December 2026)\nState Polytechnic of Batam\nDiploma, Information Technology · (2015 - 2018)\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-20T19:14:57.964445Z",
+  "candidate_id": "Profile (41)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (41).pdf",
+  "cv_sha256": "71a2e7c3fb01a5344fb8c903e15cdd1c0043129403cc7124c9512d54f15633e5",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "784c2948d16750a2744dbd277e57e31d4f5e9e225d347731fe9c76710e47e7fe",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

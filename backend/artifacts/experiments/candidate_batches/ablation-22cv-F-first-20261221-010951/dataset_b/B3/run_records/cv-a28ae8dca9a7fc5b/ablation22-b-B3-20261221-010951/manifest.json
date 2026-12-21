@@ -1,0 +1,71 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "cv-a28ae8dca9a7fc5b",
+  "completion_timestamp_utc": "2026-12-20T19:35:04.549818Z",
+  "configuration_extraction_methods": {
+    "B3": "deterministic_cv_profile/1.0"
+  },
+  "configurations": [
+    "B3"
+  ],
+  "duration_ms": 166.31049999705283,
+  "failed_configurations": [],
+  "git_commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+  "git_diff_sha256": "63a2922a2f39e0bf1eea6031ea24c32a60f6f1d1f26550fd6bafe90970ce8b3e",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb",
+  "input_cv_fingerprint": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb",
+  "manifest_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_b\\B3\\run_records\\cv-a28ae8dca9a7fc5b\\ablation22-b-B3-20261221-010951\\manifest.json",
+  "metadata": {
+    "cv_sha256": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 74,
+    "evaluation_workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "d3c73f2454f7c0b6a64ea3b29b65722655057a931673e0ad8812714a90caad42",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "original_cv_sha256": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb",
+  "partial": false,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "records": [
+    {
+      "configuration_id": "B3",
+      "error_type": null,
+      "execution_status": "success",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_b\\B3\\run_records\\cv-a28ae8dca9a7fc5b\\ablation22-b-B3-20261221-010951\\B3.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    }
+  ],
+  "redacted_cv_sha256": "d3c73f2454f7c0b6a64ea3b29b65722655057a931673e0ad8812714a90caad42",
+  "run_id": "ablation22-b-B3-20261221-010951",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "source_state_fingerprint": "4d33055afffc3f43b59974a20640b57fce8447e2d3257acfd14ee858cf4cac28",
+  "start_timestamp_utc": "2026-12-20T19:35:04.383547Z",
+  "successful_configurations": [
+    "B3"
+  ]
+}

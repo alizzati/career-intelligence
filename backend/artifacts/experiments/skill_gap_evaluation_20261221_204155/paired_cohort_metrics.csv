@@ -1,0 +1,5 @@
+comparison_id,config_a,config_b,shared_cv_count,shared_cv_ids,shared_evaluation_units,accuracy_a,accuracy_b,delta_accuracy_a_minus_b,macro_f1_a,macro_f1_b,delta_macro_f1_a_minus_b,weighted_f1_a,weighted_f1_b,delta_weighted_f1_a_minus_b,interpretation_limit
+F_vs_B2,F,B2,1,Profile (31).pdf,9,0.2222222222,0.1111111111,0.1111111111,0.1481481481,0.0666666667,0.0814814815,0.2222222222,0.0222222222,0.2,Descriptive only; no statistical significance test; paired cohort is very small.
+F_vs_B3,F,B3,1,Profile (48).pdf,15,0.1333333333,0.1333333333,0.0,0.0833333333,0.0833333333,0.0,0.0333333333,0.0333333333,0.0,Descriptive only; no statistical significance test; paired cohort is very small.
+B2_vs_B3,B2,B3,1,Profile (29).pdf,9,0.4444444444,0.3333333333,0.1111111111,0.3333333333,0.3148148148,0.0185185185,0.3888888889,0.2098765432,0.1790123457,Descriptive only; no statistical significance test; paired cohort is very small.
+F_vs_B0,F,B0,0,,0,,,,,,,,,,Descriptive only; no statistical significance test; paired cohort is very small.

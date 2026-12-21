@@ -525,6 +525,25 @@ def manifest_workbook_sha256(subset_manifest_path: str | Path | None) -> str | N
     return value if isinstance(value, str) else None
 
 
+def manifest_subset_size(subset_manifest_path: str | Path | None) -> int | None:
+    """Return the declared subset size from a subset manifest, when present."""
+    if subset_manifest_path is None:
+        return None
+    path = Path(subset_manifest_path)
+    if not path.is_file():
+        return None
+    try:
+        record = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    if not isinstance(record, dict):
+        return None
+    value = record.get("subset_size")
+    if isinstance(value, int) and value > 0:
+        return value
+    return None
+
+
 def build_ground_truth_provenance(
     workbook_path: str | Path,
     subset_manifest_path: str | Path | None,
@@ -1844,11 +1863,12 @@ def main(argv: list[str] | None = None) -> int:
         subset_manifest_file = args.subset_manifest_file or DEFAULT_SUBSET_MANIFEST
         crosswalk = subset_crosswalk if args.subset_manifest else args.crosswalk
         if args.subset_manifest:
+            expected_count = manifest_subset_size(subset_manifest_file) or SUBSET_SIZE
             candidates = load_candidate_manifest(
                 crosswalk,
                 args.workbook,
                 args.cv_root,
-                expected_count=SUBSET_SIZE,
+                expected_count=expected_count,
                 allow_subset=True,
             )
         else:

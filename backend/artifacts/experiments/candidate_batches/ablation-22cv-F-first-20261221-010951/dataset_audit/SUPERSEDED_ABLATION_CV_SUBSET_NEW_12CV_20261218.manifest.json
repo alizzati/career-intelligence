@@ -1,0 +1,260 @@
+{
+  "schema_version": "ablation_subset_manifest/1.0",
+  "subset_version": "ablation-new-12cv-v1-20261218",
+  "generated_at_utc": "2026-12-18T02:43:15.524418Z",
+  "subset_origin": "researcher_defined",
+  "selection_procedure": "Researcher-defined NEW 12-CV ablation subset from data/ablation_inputs/ablation_new_12_cv (Profile (27).pdf through Profile (38).pdf). Candidate identities, workbook filenames, and both annotator labels were validated against the single authoritative ground-truth workbook. The same 12 original CVs are processed independently by B0, B2, B3, and F.",
+  "ground_truth_provenance": {
+    "workbook": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "authoritative_workbook": "data/ground_truth/Candidate_Profiles_Data.xlsx",
+    "is_authoritative_workbook": true,
+    "workbook_sha256": "67c60fcabdccf0a32fe7d83d1b4f64698a04734374163fe50a3d5595eec65dd7",
+    "workbook_candidate_count": 64,
+    "label_columns": [
+      "annotator_1",
+      "annotator_2"
+    ],
+    "subset_label_counts": {
+      "annotator_1": {
+        "C04": 3,
+        "C05": 2,
+        "C07": 7
+      },
+      "annotator_2": {
+        "C04": 3,
+        "C05": 2,
+        "C07": 7
+      }
+    },
+    "label_source": "Candidates Overview sheet of the single researcher-approved ground-truth workbook. annotator_1 and annotator_2 labels are evaluated independently and are never passed to inference agents.",
+    "labels_validated_against_workbook": true,
+    "labels_shared_identically_by_configurations": [
+      "B0",
+      "B2",
+      "B3",
+      "F"
+    ]
+  },
+  "source_cv_root": "data/ablation_inputs/ablation_new_12_cv",
+  "subset_size": 12,
+  "subset_category_counts": {
+    "C04": 3,
+    "C05": 2,
+    "C07": 7
+  },
+  "category_coverage_note": "This researcher-defined dataset contains the career categories present in its 12 workbook rows only; labels are preserved as recorded and no additional candidates or labels were invented.",
+  "configurations": [
+    "B0",
+    "B2",
+    "B3",
+    "F"
+  ],
+  "planned_runs": 48,
+  "labels_policy": "evaluator_only; never passed to profile, recommendation, gap, roadmap, or verification agents",
+  "same_candidates_for_all_configurations": true,
+  "shared_frozen_bundle_per_candidate": false,
+  "independent_original_cv_per_configuration": true,
+  "independent_extraction": {
+    "required": true,
+    "shared_extracted_profile": false,
+    "configurations": {
+      "B0": "B0-specific LLM extraction from the original CV",
+      "B2": "B2-specific LLM extraction from the original CV",
+      "B3": "B3-specific deterministic extraction from the original CV (no LLM)",
+      "F": "F-specific Profile Agent processing of the original CV"
+    }
+  },
+  "historical_supporting_artifacts": {
+    "previous_12cv_subset": {
+      "path": "docs/experiments/ABLATION_CV_SUBSET_12.csv",
+      "manifest": "docs/experiments/ABLATION_CV_SUBSET_12.manifest.json",
+      "role": "Previous researcher-defined 12-CV ablation dataset retained unchanged. It is not the source of this new dataset."
+    },
+    "crosswalk_43_candidates": {
+      "path": "docs/experiments/candidate_cv_career_crosswalk_draft.csv",
+      "role": "Separate historical 43-candidate crosswalk retained unchanged; not the source of this new dataset."
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "Profile (27)",
+      "workbook_file": "Profile (27).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (27).pdf",
+      "cv_sha256": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868",
+      "category_label": "Data Engineer",
+      "annotator_1_career_id": "C05",
+      "annotator_1_canonical_name": "Data Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Engineer",
+      "annotator_2_career_id": "C05",
+      "annotator_2_canonical_name": "Data Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (28)",
+      "workbook_file": "Profile (28).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (28).pdf",
+      "cv_sha256": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (29)",
+      "workbook_file": "Profile (29).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (29).pdf",
+      "cv_sha256": "fd91bdcc211eea18d87c50b29875b8beafa88154ab5bd290367d19a9beb26f7d",
+      "category_label": "Data Analyst",
+      "annotator_1_career_id": "C04",
+      "annotator_1_canonical_name": "Data Analyst",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Analyst",
+      "annotator_2_career_id": "C04",
+      "annotator_2_canonical_name": "Data Analyst",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (30)",
+      "workbook_file": "Profile (30).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (30).pdf",
+      "cv_sha256": "780199cf5bef2a9f1e5b9027cfe2c6e8a5c187fdd7ddde4c3a7d13444c786fe5",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (31)",
+      "workbook_file": "Profile (31).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (31).pdf",
+      "cv_sha256": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7",
+      "category_label": "Data Analyst",
+      "annotator_1_career_id": "C04",
+      "annotator_1_canonical_name": "Data Analyst",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Analyst",
+      "annotator_2_career_id": "C04",
+      "annotator_2_canonical_name": "Data Analyst",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (32)",
+      "workbook_file": "Profile (32).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (32).pdf",
+      "cv_sha256": "c895d33ee50fe0ba2d513e088f761c8f3526a75b59cb76a52e121c7f2a90a049",
+      "category_label": "Data Engineer",
+      "annotator_1_career_id": "C05",
+      "annotator_1_canonical_name": "Data Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Engineer",
+      "annotator_2_career_id": "C05",
+      "annotator_2_canonical_name": "Data Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (33)",
+      "workbook_file": "Profile (33).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (33).pdf",
+      "cv_sha256": "c53b55ff390226d06003cd65c4048a8622cdff5ccf1944ebb875dc65a9711a5a",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (34)",
+      "workbook_file": "Profile (34).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (34).pdf",
+      "cv_sha256": "a15d1ba417b1870295ef70eac5499ceae17894005b49e77c96728d1e9f8f9636",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (35)",
+      "workbook_file": "Profile (35).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (35).pdf",
+      "cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (36)",
+      "workbook_file": "Profile (36).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (36).pdf",
+      "cv_sha256": "683a250a567b068fec2c6eea4e386260bbe4a1ebbedca7b5033e9f365ca9ff1a",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (37)",
+      "workbook_file": "Profile (37).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (37).pdf",
+      "cv_sha256": "7439890b57124b55fb13f8e748aac2d326eaf77c76c8a1861763ade121e6ef56",
+      "category_label": "Machine Learning Engineer",
+      "annotator_1_career_id": "C07",
+      "annotator_1_canonical_name": "Machine Learning Engineer",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Machine Learning Engineer",
+      "annotator_2_career_id": "C07",
+      "annotator_2_canonical_name": "Machine Learning Engineer",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    },
+    {
+      "candidate_id": "Profile (38)",
+      "workbook_file": "Profile (38).pdf",
+      "proposed_cv_path": "data/ablation_inputs/ablation_new_12_cv/Profile (38).pdf",
+      "cv_sha256": "7bfa8d75ccd6228c98c3a7421fd800ba54cd5c6f22ddf45f6b3edb46874c0a94",
+      "category_label": "Data Analyst",
+      "annotator_1_career_id": "C04",
+      "annotator_1_canonical_name": "Data Analyst",
+      "annotator_1_mapping_status": "EXACT",
+      "annotator_2": "Data Analyst",
+      "annotator_2_career_id": "C04",
+      "annotator_2_canonical_name": "Data Analyst",
+      "annotator_2_mapping_status": "EXACT",
+      "selection_role": "researcher_selected"
+    }
+  ]
+}

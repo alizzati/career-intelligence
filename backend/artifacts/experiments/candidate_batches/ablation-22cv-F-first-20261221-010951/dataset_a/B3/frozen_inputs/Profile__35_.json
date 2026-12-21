@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nContact\nwww.linkedin.com/in/ilhamazhiim\n(LinkedIn)\nTop Skills\nManajemen Produk\nMicrosoft Excel\nFigma (Software)\nCertifications\nFundamentals of Digital Marketing\nHonors-Awards\n1st Winner Business Plan\nCompetition EBIFEST 2023\n1st Winner Business Plan\nCompetition MENTION 2023\nBest Presenter Business Plan\nCompetition MENTION 2023\n1st Winner Business Plan\nCompetition LIKMI 2024\n1st Winner Business Plan\nCompetition SEW XII 2024\nIlham Takbir A.\nBachelor of Computer Science | Marketing Specialist | Digital\nMarketing\nSidoarjo, East Java, Indonesia\nSummary\nFresh graduate in Information Systems from UPN Veteran Jawa\nTimur (GPA 3.88/4.00), recognized as Most Outstanding Student\n(2024) and Best Graduate (2026). Multi-disciplinary background\nspanning UI/UX design, web development, and digital marketing,\nwith proven leadership experience as a startup co-founder and\nmultiple award-winning competitor in national and international\nbusiness and design competitions. Adept at combining creative\nproblem-solving with data-driven strategy to deliver measurable\nresults in fast-paced, cross-functional environments.\nExperience\nIDN\nProduct Marketing\nNovember 2026 - Present (2 months)\nSparks Fashion Academy (SFA)\nMarketing Specialist\nAugust 2026 - November 2026 (4 months)\nCentral Jakarta, Jakarta, Indonesia\nCV Agri Growpure Mandiri\nChief Marketing Officer\nAugust 2023 - June 2026 (2 years 11 months)\nKota Surabaya, East Java, Indonesia\nRaih Asa\nProduct Development Specialist\nApril 2025 - November 2025 (8 months)\nPemerintah Kota Surabaya\nInformation Technology Intern\nMarch 2025 - July 2025 (5 months)\n \nPage 1 of 2\n\n \n \nDinas Pemberdayaan Perempuan dan Perlindungan Anak serta\nKependudukan dan Keluarga Berencana\nBloomative\nSocial Media Specialist\nMay 2024 - January 2025 (9 months)\nKota Surabaya, East Java, Indonesia\nNDesign\nFreelance Graphic Designer\nAugust 2020 - June 2022 (1 year 11 months)\nSidoarjo, East Java, Indonesia\nEducation\nUniversitas Pembangunan Nasional Veteran Jawa Timur\nBachelor's degree, Information System · (July 2022 - June 2026)\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-20T19:00:17.969287Z",
+  "candidate_id": "Profile (35)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (35).pdf",
+  "cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

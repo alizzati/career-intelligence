@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nContact\nwww.linkedin.com/in/rafi-zhevirgi\n(LinkedIn)\nrafizhe-portfolio.vercel.app/\n(Portfolio)\nTop Skills\nClient Relations\nMarket Research\nBusiness Strategy\nCertifications\nBelajar Dasar Cloud dan Gen AI di\nAWS\nUnleashing the Power of AI Agents\nIntelligent by Design: Build an AI\nAgent\nStaff Fasilitator - Pengenalan\nKehidupan Kampus Mahasiswa Baru\n(PKKMB) FILKOM 2025\nWeb Development with WordPress\nHonors-Awards\nSilver Medal - CNF Business Plan\nCompetition 2025\nSilver Medal - IDEA Festival\nBusiness Plan Competition 2025\nStaff Supervisor - Panitia RAJA\nBrawijaya 2026\nStaff Fasilitator - Panitia PKKMB\nFakultas Ilmu Komputer Universitas\nBrawijaya 2025\nStaff Fasilitator - Panitia Startup\nAcademy Fakultas Ilmu Komputer\nUniversitas Brawijaya 2025\nRafi Zhevirgi Alwafa\nInformation Technology Education | University of Brawijaya\nBanyumas, Central Java, Indonesia\nSummary\nHi, I’m Rafi Zhevirgi Alwafa, a student in the Information Technology\nEducation program at the Faculty of Computer Science, Brawijaya\nUniversity. I’m deeply passionate about software development and\ntechnology management. My main areas of expertise include Front-\nEnd and Full-Stack Web Development, and Project Management,\nwhich enable me not only to design user interfaces and execute\ncode from start to finish, but also to manage project workflows so\nthey run in a structured and goal-oriented manner. In addition to\nworking on a variety of general web development projects, I’m also\nactively applying these skills to create innovative digital learning\nresources and interactive educational platforms. I’m always open\nto collaborating, leading digital product development initiatives, and\nexploring new opportunities in the IT ecosystem.\nEducation\nUniversity of Brawijaya\nInformation Technology Education\nSMA NEGERI 1 PURWOKERTO\nMIPA · (July 2021 - July 2024)\n \nPage 1 of 1\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-20T18:21:36.782782Z",
+  "candidate_id": "Profile (28)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (28).pdf",
+  "cv_sha256": "6e1ac3991eff71e183c6eb1bae15412adb605bef56566b9881ea11baf7504cec",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "79aaabc3f97bd801b856f3dc460717eab0964f105732a0a46d2d7cb8b1c5892e",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

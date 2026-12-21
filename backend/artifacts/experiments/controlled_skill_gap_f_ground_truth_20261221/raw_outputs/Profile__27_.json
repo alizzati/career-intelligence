@@ -1,0 +1,1385 @@
+{
+  "candidate_id": "Profile (27)",
+  "completed_at_utc": "2026-12-21T16:33:31.467609Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (27).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 5449,
+    "format": "pdf",
+    "page_count": 3,
+    "size_bytes": 52623
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "wafiq-wardatul-khairani",
+  "gt_candidate_name": "wafiq Wardatul Khairani",
+  "identity": {
+    "candidate_id": "Profile (27)",
+    "career_id": "C05",
+    "cv_filename": "Profile (27).pdf",
+    "cv_sha256": "39251c71a3971d9efd0662cb3dff55ec8cf8a6542ca7124ce659848d752a1868"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 13,
+    "evidence_persisted": 13,
+    "evidence_rejected": 6,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": "Talent Scouting Academy",
+          "name": "Java"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": "Talent Scouting Academy",
+          "name": "Cloud"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": "Kominfo",
+          "name": "Oracle Cloud Infrastructure Foundation Associate I & II"
+        }
+      ],
+      "education": [
+        {
+          "degree": "S.kom",
+          "description": "GPA 3.76/4.00",
+          "end_date": "December 2025",
+          "field_of_study": "Sistem Informasi",
+          "institution": "Universitas Riau",
+          "start_date": "August 2022"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Software System Analysis",
+          "description": "Listed as a top skill in profile header",
+          "evidence_span": "Software System Analysis",
+          "evidence_type": "portfolio",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "CodeIgniter",
+          "description": "Listed as a top skill in profile header",
+          "evidence_span": "CodeIgniter",
+          "evidence_type": "portfolio",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Technical Support",
+          "description": "Listed as a top skill in profile header",
+          "evidence_span": "Technical Support",
+          "evidence_type": "portfolio",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "SQL",
+          "description": "Mentioned familiarity with SQL in summary",
+          "evidence_span": "I am familiar with SQL, MySQL, phpMyAdmin",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "MySQL",
+          "description": "Used PHP and MySQL to manage database registration for SBL",
+          "evidence_span": "Menggunakan bahasa pemrograman PHP dan MySQL untuk mengelola basis data pendaftaran secara terstruktur dan aman.",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "PHP",
+          "description": "Used PHP for web development tasks at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "CodeIgniter 4",
+          "description": "Used CodeIgniter 4 at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "PostgreSQL",
+          "description": "Used PostgreSQL at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "JavaScript",
+          "description": "Used JavaScript at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "HTML",
+          "description": "Used HTML at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "CSS",
+          "description": "Used CSS at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Git",
+          "description": "Used Git at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "GitHub",
+          "description": "Used GitHub at Badan Pusat Statistik",
+          "evidence_span": "Teknologi: PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, dan GitHub.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "Badan Pusat Statistik",
+          "description": "Berpartisipasi dalam program MagangHub 2026 sebagai Asisten Pranata Komputer di Badan Pusat Statistik (BPS), dengan fokus pada pengembangan, pemeliharaan, dan peningkatan kualitas sistem informasi berbasis web.",
+          "employment_type": "Magang",
+          "end_date": "Present",
+          "role_title": "Information Technology Assistant",
+          "start_date": "August 2026"
+        },
+        {
+          "company": "Riaupos",
+          "description": "Bertanggung jawab penuh dalam melakukan digitalisasi sistem kompetisi internal pada divisi Event Organizer.",
+          "employment_type": null,
+          "end_date": "April 2026",
+          "role_title": "Web Development",
+          "start_date": "March 2025"
+        },
+        {
+          "company": "Riaupos",
+          "description": "Bertindak sebagai crew operasional teknis di lapangan untuk memastikan kelancaran rangkaian acara berskala besar yang diselenggarakan oleh perusahaan.",
+          "employment_type": "Internship",
+          "end_date": "February 2025",
+          "role_title": "Event Operational Support Intern",
+          "start_date": "January 2025"
+        },
+        {
+          "company": "The University of Riau",
+          "description": "Berperan aktif dalam mendukung proyek riset teknologi dan pengembangan platform digital di Digital Innovation Hub (DIH) Ilmu Komputer FMIPA UNRI.",
+          "employment_type": null,
+          "end_date": "December 2025",
+          "role_title": "Research Assistant - Digital Innovation Hub",
+          "start_date": "August 2025"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Software System Analysis",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CodeIgniter",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Technical Support",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "SQL",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "MySQL",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "phpMyAdmin",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Postman",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "PHP",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CodeIgniter 4",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "PostgreSQL",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "JavaScript",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "HTML",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "CSS",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Git",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "GitHub",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Software System Analysis",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.5945945945945946,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Software Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.5909090909090909,
+              "skill_id": "S077"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.5106382978723404,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Software Quality Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.5098039215686274,
+              "skill_id": "S078"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "CodeIgniter",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.5454545454545454,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5185185185185185,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Technical Support",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Analytical Reporting",
+              "meets_threshold": false,
+              "similarity": 0.5405405405405406,
+              "skill_id": "S003"
+            },
+            {
+              "canonical_name": "Authentication",
+              "meets_threshold": false,
+              "similarity": 0.45161290322580644,
+              "skill_id": "S005"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Statistical Analysis",
+              "meets_threshold": false,
+              "similarity": 0.3783783783783784,
+              "skill_id": "S080"
+            },
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S030"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "SQL",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S084"
+            },
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.23529411764705882,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.2,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "MySQL",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.2222222222222222,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.2222222222222222,
+              "skill_id": "S024"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "phpMyAdmin",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.47619047619047616,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Data Mining",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S023"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S066"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Postman",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": false,
+              "similarity": 0.45454545454545453,
+              "skill_id": "S081"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Test Documentation",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S083"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S084"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S062"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "PHP",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "OOP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S060"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.21052631578947367,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Application Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.16,
+              "skill_id": "S004"
+            },
+            {
+              "canonical_name": "Platform Compatibility",
+              "meets_threshold": false,
+              "similarity": 0.16,
+              "skill_id": "S063"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "CodeIgniter 4",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.4827586206896552,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.4666666666666667,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.41379310344827586,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.41379310344827586,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "PostgreSQL",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S030"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.3448275862068966,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Software Quality Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.32432432432432434,
+              "skill_id": "S078"
+            },
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.32,
+              "skill_id": "S027"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "JavaScript",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S030"
+            },
+            {
+              "canonical_name": "Data Validation",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S031"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "HTML",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S024"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "Data Mining",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S023"
+            },
+            {
+              "canonical_name": "Predictive Modeling",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S064"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "CSS",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Statistical Analysis",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S080"
+            },
+            {
+              "canonical_name": "CI/CD",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S009"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S015"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Git",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.46153846153846156,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Debugging",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S036"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "CI/CD",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S009"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "GitHub",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Debugging",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S036"
+            },
+            {
+              "canonical_name": "Data Architecture",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S016"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.23529411764705882,
+              "skill_id": "S065"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 15,
+    "user_id": 365
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 5438,
+  "redacted_cv_sha256": "be292ca236858d7231a6cbcb4a7b114ecea33c0c17ecb89cd3c9bb7f011405c8",
+  "required_skill_ids": [
+    "S016",
+    "S020",
+    "S024",
+    "S033",
+    "S007",
+    "S051",
+    "S050",
+    "S028",
+    "S029",
+    "S019",
+    "S035",
+    "S034",
+    "S061",
+    "S015",
+    "S026"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "Based on the current evaluation, your profile does not yet align with the mapped requirements for the Data Engineer career. Addressing the missing competencies could improve future career alignment.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S016",
+            "S020",
+            "S024",
+            "S033",
+            "S007",
+            "S051",
+            "S050",
+            "S028",
+            "S029",
+            "S019",
+            "S035",
+            "S034",
+            "S061",
+            "S015",
+            "S026"
+          ],
+          "text": "The profile lacks all fifteen required core skills for the Data Engineer career, including Data Architecture, Data Integration, Data Modeling, Data Warehousing, Big Data Engineering, Metadata Management, Master/Reference Data Management, Data Quality Management, Data Storage Management, Data Infrastructure Management, Database Management, Database Design, Performance Optimization, Data Analysis, and Data Preparation."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap evaluation assesses your profile against the requirements for the Data Engineer career. Your current career-fit percentage is 0.0 percent, as none of the required canonical skills are currently matched with evidenced or claimed profile entries. Several missing required skills and various unmatched user claims have been identified.",
+      "unmatched_claim_observations": [
+        {
+          "text": "You have submitted several user claims such as Software System Analysis, CodeIgniter, Technical Support, SQL, MySQL, phpMyAdmin, Postman, PHP, CodeIgniter 4, PostgreSQL, JavaScript, HTML, CSS, Git, and GitHub that could not be automatically mapped to the knowledge base requirements for this career.",
+          "user_skill_ids": [
+            2475,
+            2476,
+            2477,
+            2478,
+            2479,
+            2480,
+            2481,
+            2482,
+            2483,
+            2484,
+            2485,
+            2486,
+            2487,
+            2488,
+            2489
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Data Engineer",
+      "career_id": "C05",
+      "domain": "Data",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Architecture",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S016",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Integration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S020",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Modeling",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S024",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Warehousing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S033",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Big Data Engineering",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S007",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Metadata Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S051",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Master/Reference Data Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S050",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Quality Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S028",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Storage Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S029",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Infrastructure Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S019",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S035",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Design",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S034",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Performance Optimization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S061",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S015",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 15,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 15.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 15.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Software System Analysis",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2475
+        },
+        {
+          "claimed_skill": "CodeIgniter",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2476
+        },
+        {
+          "claimed_skill": "Technical Support",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2477
+        },
+        {
+          "claimed_skill": "SQL",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2478
+        },
+        {
+          "claimed_skill": "MySQL",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2479
+        },
+        {
+          "claimed_skill": "phpMyAdmin",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2480
+        },
+        {
+          "claimed_skill": "Postman",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2481
+        },
+        {
+          "claimed_skill": "PHP",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2482
+        },
+        {
+          "claimed_skill": "CodeIgniter 4",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2483
+        },
+        {
+          "claimed_skill": "PostgreSQL",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2484
+        },
+        {
+          "claimed_skill": "JavaScript",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2485
+        },
+        {
+          "claimed_skill": "HTML",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2486
+        },
+        {
+          "claimed_skill": "CSS",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2487
+        },
+        {
+          "claimed_skill": "Git",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2488
+        },
+        {
+          "claimed_skill": "GitHub",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2489
+        }
+      ],
+      "user_id": 365
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:33:19.565502Z",
+  "status": "success",
+  "synthetic_user_id": 365,
+  "target_career_id": "C05",
+  "target_career_name": "Data Engineer",
+  "unmatched_user_claim_count": 15
+}

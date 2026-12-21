@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nHubungi\nwww.linkedin.com/in/fahmi-bahtiar-\nan (LinkedIn)\nCertifications\nBuild Real World AI Applications with\nGemini and Imagen\nHTML\nHTML & CSS\nGetting Started with Deep Learning\nPublications\nA Comparative Analysis of P-Value\nand Mutual Information Feature\nSelection Methods for Random\nForest-Based Phishing Detection\nFahmi Bahtiar Adi Nugroho\nBackend Developer | Data Scientist | Cyber Security Enthusiast\nKota Kudus, Jawa Tengah, Indonesia\nPengalaman\nPura Group\nSoftware Engineer\nSeptember 2026 - Present (4 bulan)\nKota Kudus, Jawa Tengah, Indonesia\nUniversitas Dian Nuswantoro\nInformation Technology Support Specialist\nJuni 2024 - Maret 2026 (1 tahun 10 bulan)\n• Provided on-site technical support for students, troubleshooting a wide\nrange of hardware and software problems to minimize disruption during\npractical sessions. • Performed preventive and corrective maintenance\non laboratory PCs, including diagnosing software and hardware issues,\nreplacing components, and applying necessary updates. • Handled laboratory\nadministration tasks by preparing monthly lab condition reports and conducting\nregular inspections of PCs and network infrastructure to ensure stable and\nreliable operations.\nIntelligent Distributed Surveillance and Security\nResearch Assistant\nJanuari 2025 - Juni 2025 (6 bulan)\n• Analyzed academic publication trends on machine learning–based phishing\ndetection to identify commonly used approaches, datasets, and evaluation\nmetrics. • Conducted research on phishing detection using a Random Forest\nclassifier combined with P-Value based feature selection to improve model\nperformance and reduce irrelevant features. • Collaborated within the Data\nSecurity division of the Intelligent Distributed Surveillance and Security (IDSS)\ngroup to explore how machine learning techniques can strengthen phishing\nattack prevention.\nAkademi Kepolisian Republik Indonesia\nInformation Technology Support Specialist\nSeptember 2024 - September 2024 (1 bulan)\n• Provided on-site IT support during the 2024 CATAR AKPOL selection,\nensuring computers, networks, and exam systems ran smoothly throughout\n \nPage 1 of 2\n\n \n \nthe assessment sessions. • Assisted candidates and staff with technical issues\nrelated to login, system access, and exam applications to minimize downtime\nand disruptions during tests. • Monitored and checked hardware, software, and\nnetwork connectivity in the exam area before and during sessions to maintain\na stable and secure testing environment.\nSMK Raden Umar Said\nWeb Developer\nJanuari 2021 - Juni 2021 (6 bulan)\n• Developed the RUS Reservation System, a web-based platform for\nmanaging guest visit bookings to SMK Raden Umar Said, helping the school\nstreamline visit scheduling and tracking. • Built and maintained the backend for\nan E-Learning application used by SMK RUS students, focusing on managing\nlearning content, user data, and access control to support digital learning\nactivities. • Collaborated with the Teaching Factory team to translate school\noperational needs into functional web features, ensuring the systems were\nreliable and easy for staff and students to use.\nPendidikan\nUniversitas Dian Nuswantoro\nBachelor's degree, Information Technology · (Juni 2022 - Februari 2026)\nSMK RADEN UMAR SAID\nInformatics Student, Computer Software Engineering · (2019 - 2022)\nBinar Academy\nFullstack Web · (Januari 2021 - Juli 2021)\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-20T18:55:09.319472Z",
+  "candidate_id": "Profile (37)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (37).pdf",
+  "cv_sha256": "7439890b57124b55fb13f8e748aac2d326eaf77c76c8a1861763ade121e6ef56",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "1f7809f6732cfcc0ae798f17d55545d009b11c2d7e0a3c27d4778b3da4807886",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

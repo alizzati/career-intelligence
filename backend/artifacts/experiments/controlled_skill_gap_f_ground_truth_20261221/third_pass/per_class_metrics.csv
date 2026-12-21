@@ -1,0 +1,4 @@
+config,class,precision,recall,f1,support,metric_status,zero_division_policy
+F,matched_evidenced,0.857143,0.069767,0.129032,86,DEFINED,scikit-learn zero_division=0 for reported metrics. A separate diagnostic pass uses zero_division=np.nan to mark undefined per-class metrics; undefined values are never reported as genuine zero performance.
+F,matched_claimed_only,0.200000,0.038462,0.064516,26,DEFINED,scikit-learn zero_division=0 for reported metrics. A separate diagnostic pass uses zero_division=np.nan to mark undefined per-class metrics; undefined values are never reported as genuine zero performance.
+F,missing,0.688474,1.000000,0.815498,221,DEFINED,scikit-learn zero_division=0 for reported metrics. A separate diagnostic pass uses zero_division=np.nan to mark undefined per-class metrics; undefined values are never reported as genuine zero performance.

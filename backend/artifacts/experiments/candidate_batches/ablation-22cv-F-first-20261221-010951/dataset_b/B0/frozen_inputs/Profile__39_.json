@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "certifications": [],
+    "education": [],
+    "experience": [],
+    "extracted_cv_text": " \n \nHubungi\nwww.linkedin.com/in/deni-\nhimawan-profile (LinkedIn)\nKeahlian Teratas\nTypeScript\nFront-End Development\nPengembangan Software\nCertifications\nPython Learning for Network\nEngineers Automation Masterclass\nMastering Ansible Automations for\nNetwork Engineers\nMenjadi React Web Developer\nExpert\nJunior Web Developer (Vocational\nSchool Graduate Academy)\nDeni Himawan\nFrontend Developer | Full Stack Web Developer Graduate at Coding\nCamp powered by DBS Foundation 2026 | IT Network Enthusiast\nBandar Lampung dan Sekitarnya\nRingkasan\nHi, I'm an Informatics student at Teknokrat Indonesia University\nwith interests in web development, software development, and\ninformation technology. I'm currently focusing on developing my\nfront-end development skills using JavaScript, React.js, Next.js,\nand Tailwind CSS.I also have experience as an IT Support Intern\nin a state-owned enterprise (BUMN), with a basic understanding of\ntroubleshooting, computer networking, software installation, and user\ntechnical support.I'm open to internships, project collaborations, and\ncareer development opportunities in the areas of Front-end Web\nDevelopment, Software Development, and IT Support.\nPengalaman\nKurma Group\nAccount Management Staff\nAgustus 2026 - November 2026 (4 bulan)\nManage and maintain TikTok accounts across various regions. Utilize\nMicrosoft Excel and Google Sheets to organize, update, classify, and monitor\naccount data, ensuring consistency and structured data documentation.\nResponsible for account registration, tracking account status, and maintaining\norganized records throughout the account management process. Collaborate\nwith cross-functional teams to facilitate the handover of account data and\nensure a smooth flow of information between departments.\nCoding Camp powered by DBS Foundation\n6 bulan\nFrontend Web Developer\nApril 2026 - Juli 2026 (4 bulan)\nContributed as a Frontend Web Developer in the development of Cholestify, a\nhealth-tech capstone project. My responsibilities included building responsive\nuser interfaces, implementing interactive page layouts, integrating API data,\nand improving the overall user experience across desktop and mobile devices.\n \nPage 1 of 2\n\n \n \nFull Sack Web Developer\nFebruari 2026 - Juli 2026 (6 bulan)\nParticipating in an intensive Full Stack Web Development bootcamp by\nDicoding and DBS Foundation. Learning front-end and back-end development\nthrough structured modules, coding submissions, and project-based\nassignments.\nFocus areas include React.js, Express.js, JavaScript, RESTful API\ndevelopment, database integration, Git/GitHub, and web application\ndeployment.\nPT Bukit Asam Tbk\nIT Support Specialist PT Bukit Asam Tbk. Unit Pelabuhan Tarahan\nOktober 2022 - Januari 2023 (4 bulan)\nI work as an IT Support Intern at Bukit Asam, supporting day-to-day IT\noperations and assisting employees with technical issues related to servers,\nCCTV systems, and LAN connectivity. I contribute to troubleshooting, network\nchecks, and basic technology maintenance to help ensure smooth operational\nworkflows.\nI also participate in community service activities by supporting a handicraft\nevent in a local village as part of the company's social contribution initiative.\nPendidikan\nUniversitas Teknokrat Indonesia\nGelar Sarjana, Informatics · (Juli 2023 - Mei 2027)\n \nPage 2 of 2\n",
+    "projects": [],
+    "skill_mentions": []
+  },
+  "cached_at_utc": "2026-12-20T19:00:46.839719Z",
+  "candidate_id": "Profile (39)",
+  "contains_redacted_cv_derived_data": true,
+  "cv_filename": "Profile (39).pdf",
+  "cv_sha256": "ec8255ea52b97b406a36e738e87c4037be9cd1feb5ee8d3e8a5f7b04a15638ac",
+  "extractor_prompt_sha256": "3b6efa8c0d71e200711b631ffda0ee4693ecdf8adf8bb54ec43db35ad6c0eedf",
+  "model": "gemini-3.5-flash-lite",
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "redacted_cv_sha256": "1e90d6b91bdafccec2cece08fa000f3f2aec5ad62e76745b02591dcf17653203",
+  "redaction_pipeline_version": "pii_redaction/1.0",
+  "schema_version": "independent_original_cv_cache/1.0",
+  "shared_input_llm_calls": []
+}

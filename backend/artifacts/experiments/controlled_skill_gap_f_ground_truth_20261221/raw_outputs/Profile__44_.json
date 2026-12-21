@@ -1,0 +1,743 @@
+{
+  "candidate_id": "Profile (44)",
+  "completed_at_utc": "2026-12-21T16:31:51.369527Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (44).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 5146,
+    "format": "pdf",
+    "page_count": 4,
+    "size_bytes": 56523
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "novalfatriand",
+  "gt_candidate_name": "Noval Fatriandiko",
+  "identity": {
+    "candidate_id": "Profile (44)",
+    "career_id": "C10",
+    "cv_filename": "Profile (44).pdf",
+    "cv_sha256": "d8aa2f32c9e5e87ca80952ddb62eeb04d0a8c6b740baf344c0610d84acb91588"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "predicted_skill_ids_order_matches_snapshot": false,
+  "profile_agent_result": {
+    "evidence_accepted": 1,
+    "evidence_candidates_persisted": 2,
+    "evidence_persisted": 2,
+    "evidence_rejected": 1,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [],
+      "education": [
+        {
+          "degree": "Bachelor's Degree",
+          "description": null,
+          "end_date": "2027",
+          "field_of_study": "Computer Science",
+          "institution": "Universitas Gunadarma",
+          "start_date": "2023"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Manual Testing",
+          "description": "Ensuring software quality through manual testing, hardware field testing, identifying defects",
+          "evidence_span": "ensuring software quality through manual testing, hardware field testing, identifying defects",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Database Design",
+          "description": "Developed projects to strengthen understanding of backend development and database design",
+          "evidence_span": "strengthen my understanding of backend development, database design, API implementation, and system architecture.",
+          "evidence_type": "self-report",
+          "proficiency": null,
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "Transjakarta",
+          "description": "Involved in ensuring software quality through manual testing, hardware field testing, identifying defects, and collaborating with engineers to deliver reliable applications.",
+          "employment_type": "Internship",
+          "end_date": "Present",
+          "role_title": "IT Quality Assurance Intern",
+          "start_date": "March 2026"
+        },
+        {
+          "company": "ATMOS TECH",
+          "description": "Monitored server and CCTV operations, logged incidents, and reported critical issues for prompt action. Installed and configured LAN and fiber optic CCTV networks for 116 cameras across 12 control panels. Troubleshot and resolved system and CCTV failures to ensure continuous surveillance.",
+          "employment_type": null,
+          "end_date": "October 2026",
+          "role_title": "Command Center Operator at YE LIVE IN JAKARTA 2026",
+          "start_date": "October 2026"
+        },
+        {
+          "company": "Java Festival Production",
+          "description": "Responsible for supporting IT operations at the artist hotel during myBCA International Java Jazz Festival 2026. Ensured reliability of event systems, provided technical support, monitored web-based platforms, and maintained data accuracy through system audits and reconciliation processes.",
+          "employment_type": null,
+          "end_date": "June 2026",
+          "role_title": "IT Engineer at myBCA Java Jazz Festival 2026",
+          "start_date": "May 2026"
+        },
+        {
+          "company": "BEM FTI UG",
+          "description": "Led the coordination of 143 volunteers across 60 mentoring groups and ensured the successful guidance of nearly 1,200 first-year students throughout the orientation program.",
+          "employment_type": null,
+          "end_date": "September 2025",
+          "role_title": "Head of Group Mentoring Division at PKKMB FTI UG 2025",
+          "start_date": "August 2025"
+        },
+        {
+          "company": "BEM FTI UG",
+          "description": "Responsible for managing internal organizational performance and supporting the growth of members through structured evaluation and coordination.",
+          "employment_type": null,
+          "end_date": "August 2025",
+          "role_title": "Staff of Human Resources Development",
+          "start_date": "November 2024"
+        },
+        {
+          "company": "Gunadarma Mengabdi X",
+          "description": "Led the Construction Division in a community service program, overseeing project planning, execution, and evaluation to ensure impactful and sustainable infrastructure development.",
+          "employment_type": null,
+          "end_date": "February 2025",
+          "role_title": "Head of Construction Division",
+          "start_date": "January 2025"
+        },
+        {
+          "company": "Java Festival Production",
+          "description": "Responsible for resolving hardware, software, and network issues, while ensuring smooth IT operations and providing direct support to end-users.",
+          "employment_type": null,
+          "end_date": "June 2025",
+          "role_title": "Technical Support at BNI Java Jazz Festival 2025",
+          "start_date": "May 2025"
+        },
+        {
+          "company": "Tristar Anugrah Perkasa",
+          "description": "Responsible for designing and developing a company profile website, focusing on both user experience and technical functionality.",
+          "employment_type": "Freelance",
+          "end_date": "May 2024",
+          "role_title": "Junior Web Developer",
+          "start_date": "April 2024"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Logging",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Communication",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Web Design",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S049",
+          "claimed_skill": "Manual Testing",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S034",
+          "claimed_skill": "Database Design",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S045",
+          "claimed_skill": "Troubleshooting",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Logging",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Debugging",
+              "meets_threshold": false,
+              "similarity": 0.625,
+              "skill_id": "S036"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.5555555555555556,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.43478260869565216,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S017"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Communication",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Authentication",
+              "meets_threshold": false,
+              "similarity": 0.6666666666666666,
+              "skill_id": "S005"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.6206896551724138,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Container Orchestration",
+              "meets_threshold": false,
+              "similarity": 0.5555555555555556,
+              "skill_id": "S012"
+            },
+            {
+              "canonical_name": "UI Implementation",
+              "meets_threshold": false,
+              "similarity": 0.5333333333333333,
+              "skill_id": "S085"
+            },
+            {
+              "canonical_name": "Model Optimization",
+              "meets_threshold": false,
+              "similarity": 0.5161290322580645,
+              "skill_id": "S056"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Web Design",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Database Design",
+              "meets_threshold": false,
+              "similarity": 0.64,
+              "skill_id": "S034"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.6153846153846154,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.5384615384615384,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.46153846153846156,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.43478260869565216,
+              "skill_id": "S024"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Manual Testing",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.7567567567567568,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.6666666666666666,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Analytical Reporting",
+              "meets_threshold": false,
+              "similarity": 0.5882352941176471,
+              "skill_id": "S003"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Manual Software Testing",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S049"
+        }
+      },
+      {
+        "claimed_skill": "Database Design",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Database Design",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S034"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Database Design",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S034"
+        }
+      },
+      {
+        "claimed_skill": "Troubleshooting",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Infrastructure Troubleshooting",
+              "meets_threshold": false,
+              "similarity": 0.6666666666666666,
+              "skill_id": "S045"
+            },
+            {
+              "canonical_name": "Data Warehousing",
+              "meets_threshold": false,
+              "similarity": 0.5161290322580645,
+              "skill_id": "S033"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.5161290322580645,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S084"
+            },
+            {
+              "canonical_name": "Software Compatibility Testing",
+              "meets_threshold": false,
+              "similarity": 0.4888888888888889,
+              "skill_id": "S076"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Infrastructure Troubleshooting",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S045"
+        }
+      }
+    ],
+    "skills_persisted": 6,
+    "user_id": 363
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 5146,
+  "redacted_cv_sha256": "9f2560bb03843ab604a0a26b934cc62264357e747bc528ecc86c77d07d933895",
+  "required_skill_ids": [
+    "S079",
+    "S066",
+    "S084",
+    "S082",
+    "S049",
+    "S081",
+    "S068",
+    "S037",
+    "S067",
+    "S078",
+    "S083",
+    "S076",
+    "S062",
+    "S074",
+    "S011"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile exhibits a 6.7% career fit with several missing skill requirements for the QA / Software Test Engineer role. Review the detailed findings above to understand the alignment of your evidenced and missing competencies.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S079",
+            "S066",
+            "S084",
+            "S082",
+            "S081",
+            "S068",
+            "S037",
+            "S067",
+            "S078",
+            "S083",
+            "S076",
+            "S062",
+            "S074",
+            "S011"
+          ],
+          "text": "The profile does not currently list corresponding canonical skills for Software Testing, QA Planning, Test Planning, Test Case Design, Test Automation, Regression Testing, Defect Management, Quality Metrics, Software Quality Evaluation, Test Documentation, Software Compatibility Testing, Performance Testing, Security Testing, and Code Review."
+        }
+      ],
+      "strengths": [
+        {
+          "skill_ids": [
+            "S049"
+          ],
+          "text": "You have demonstrated evidence for Manual Software Testing."
+        }
+      ],
+      "summary": "This skill-gap report evaluates your profile against the requirements for the QA / Software Test Engineer career, resulting in a career-fit percentage of 6.7%. The analysis reflects one matched and evidenced skill alongside several missing requirements from the knowledge base.",
+      "unmatched_claim_observations": [
+        {
+          "text": "Your claims regarding Logging, Communication, and Web Design could not be mapped to the knowledge base and are noted as profile claims without direct requirements linkage.",
+          "user_skill_ids": [
+            2458,
+            2459,
+            2460
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "QA / Software Test Engineer",
+      "career_id": "C10",
+      "domain": "Software Quality",
+      "fit_score": 0.0667,
+      "matched_claimed_only": [],
+      "matched_evidenced": [
+        {
+          "accepted_evidence": [
+            {
+              "accepted_evidence_id": 248,
+              "claimed_skill": "Manual Testing",
+              "cv_id": "2b108180b92b0bcb703c78e705e26828",
+              "skill_id": "S049",
+              "source_id": 771,
+              "source_table": "user_experience",
+              "source_type": "work_experience"
+            }
+          ],
+          "canonical_name": "Manual Software Testing",
+          "contribution": 1.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": {
+            "claimed_skill": "Manual Testing",
+            "evidence_count": 1,
+            "evidence_status": "linked",
+            "proficiency": null
+          },
+          "skill_id": "S049",
+          "status": "matched_evidenced",
+          "weight": 1.0
+        }
+      ],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "QA Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S066",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S084",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Case Design",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S082",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Automation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S081",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Regression Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S068",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Defect Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S037",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Quality Metrics",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S067",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Quality Evaluation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S078",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Documentation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S083",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Compatibility Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S076",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Performance Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S062",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S074",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Code Review",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S011",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 1,
+        "missing_count": 14,
+        "supporting_required_count": 0,
+        "total_contribution": 1.0,
+        "total_weight": 15.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 1.0,
+      "total_weight": 15.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Logging",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2458
+        },
+        {
+          "claimed_skill": "Communication",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2459
+        },
+        {
+          "claimed_skill": "Web Design",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2460
+        }
+      ],
+      "user_id": 363
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:31:29.452045Z",
+  "status": "success",
+  "synthetic_user_id": 363,
+  "target_career_id": "C10",
+  "target_career_name": "QA / Software Test Engineer",
+  "unmatched_user_claim_count": 3
+}

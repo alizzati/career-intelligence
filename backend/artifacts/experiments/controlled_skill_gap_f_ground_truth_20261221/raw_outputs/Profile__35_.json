@@ -1,0 +1,685 @@
+{
+  "candidate_id": "Profile (35)",
+  "completed_at_utc": "2026-12-21T16:19:25.835075Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (35).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 2068,
+    "format": "pdf",
+    "page_count": 2,
+    "size_bytes": 48522
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "ilhamazhiim",
+  "gt_candidate_name": "Ilham Takbir A.",
+  "identity": {
+    "candidate_id": "Profile (35)",
+    "career_id": "C07",
+    "cv_filename": "Profile (35).pdf",
+    "cv_sha256": "9d8f0c529af618546ef5c8989c559afafa5417d22a91cd1751620ba37d476e79"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 21,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 3,
+    "evidence_persisted": 3,
+    "evidence_rejected": 3,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Fundamentals of Digital Marketing"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": "June 2026",
+          "field_of_study": "Information System",
+          "institution": "Universitas Pembangunan Nasional Veteran Jawa Timur",
+          "start_date": "July 2022"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Manajemen Produk",
+          "description": "Top skills listed on profile",
+          "evidence_span": "Manajemen Produk",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Microsoft Excel",
+          "description": "Top skills listed on profile",
+          "evidence_span": "Microsoft Excel",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Figma (Software)",
+          "description": "Top skills listed on profile",
+          "evidence_span": "Figma (Software)",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "IDN",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Product Marketing",
+          "start_date": "November 2026"
+        },
+        {
+          "company": "Sparks Fashion Academy (SFA)",
+          "description": null,
+          "employment_type": null,
+          "end_date": "November 2026",
+          "role_title": "Marketing Specialist",
+          "start_date": "August 2026"
+        },
+        {
+          "company": "CV Agri Growpure Mandiri",
+          "description": null,
+          "employment_type": null,
+          "end_date": "June 2026",
+          "role_title": "Chief Marketing Officer",
+          "start_date": "August 2023"
+        },
+        {
+          "company": "Raih Asa",
+          "description": null,
+          "employment_type": null,
+          "end_date": "November 2025",
+          "role_title": "Product Development Specialist",
+          "start_date": "April 2025"
+        },
+        {
+          "company": "Pemerintah Kota Surabaya",
+          "description": null,
+          "employment_type": "Internship",
+          "end_date": "July 2025",
+          "role_title": "Information Technology Intern",
+          "start_date": "March 2025"
+        },
+        {
+          "company": "Bloomative",
+          "description": null,
+          "employment_type": null,
+          "end_date": "January 2025",
+          "role_title": "Social Media Specialist",
+          "start_date": "May 2024"
+        },
+        {
+          "company": "NDesign",
+          "description": null,
+          "employment_type": "Freelance",
+          "end_date": "June 2022",
+          "role_title": "Freelance Graphic Designer",
+          "start_date": "August 2020"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Manajemen Produk",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Microsoft Excel",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Figma (Software)",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Manajemen Produk",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.48484848484848486,
+              "skill_id": "S037"
+            },
+            {
+              "canonical_name": "Database Management",
+              "meets_threshold": false,
+              "similarity": 0.45714285714285713,
+              "skill_id": "S035"
+            },
+            {
+              "canonical_name": "Metadata Management",
+              "meets_threshold": false,
+              "similarity": 0.45714285714285713,
+              "skill_id": "S051"
+            },
+            {
+              "canonical_name": "Data Quality Management",
+              "meets_threshold": false,
+              "similarity": 0.41025641025641024,
+              "skill_id": "S028"
+            },
+            {
+              "canonical_name": "Data Storage Management",
+              "meets_threshold": false,
+              "similarity": 0.41025641025641024,
+              "skill_id": "S029"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Microsoft Excel",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Software Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.45714285714285713,
+              "skill_id": "S077"
+            },
+            {
+              "canonical_name": "Software Architecture",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S075"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.3870967741935484,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.3684210526315789,
+              "skill_id": "S049"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Figma (Software)",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.5641025641025641,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Software Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S077"
+            },
+            {
+              "canonical_name": "Software Architecture",
+              "meets_threshold": false,
+              "similarity": 0.43243243243243246,
+              "skill_id": "S075"
+            },
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.3870967741935484,
+              "skill_id": "S030"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 3,
+    "user_id": 350
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 2068,
+  "redacted_cv_sha256": "eff3a8e00918115cb44f65599fdbb6de0c6e8017a5c7f1a06818a81af8822e7b",
+  "required_skill_ids": [
+    "S065",
+    "S075",
+    "S015",
+    "S026",
+    "S017",
+    "S031",
+    "S048",
+    "S064",
+    "S053",
+    "S039",
+    "S052",
+    "S054",
+    "S025",
+    "S046",
+    "S055",
+    "S057",
+    "S058",
+    "S047",
+    "S056",
+    "S020",
+    "S024"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile readiness for the Machine Learning Engineer career path shows no matched skills at this time. Further documentation of relevant skills and evidence is required to align with the career requirements.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S065",
+            "S075",
+            "S015",
+            "S026",
+            "S017",
+            "S031",
+            "S048",
+            "S064",
+            "S053",
+            "S039",
+            "S052",
+            "S054",
+            "S025",
+            "S046",
+            "S055",
+            "S057",
+            "S058",
+            "S047",
+            "S056",
+            "S020",
+            "S024"
+          ],
+          "text": "The profile does not currently demonstrate or claim the required skills for this career path, resulting in identified gaps across all evaluated areas."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report evaluates the profile against the Machine Learning Engineer career requirements. The current career-fit percentage is calculated at 0.0 based on the available evidence and required knowledge base components.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user submitted claims such as Manajemen Produk, Microsoft Excel, and Figma (Software) that could not be mapped to the canonical knowledge base requirements for this career.",
+          "user_skill_ids": [
+            2392,
+            2393,
+            2394
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Machine Learning Engineer",
+      "career_id": "C07",
+      "domain": "AI/ML",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Programming",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S065",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Architecture",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S075",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S015",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Cleaning",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S017",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Validation",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S031",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Machine Learning",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S048",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Predictive Modeling",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S064",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Evaluation",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S053",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Feature Engineering",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S039",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Deployment",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S052",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Maintenance",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S054",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Pipeline Engineering",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S025",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "ML Pipeline Engineering",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S046",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S055",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Retraining",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S057",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Serving",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S058",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "ML System Architecture",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S047",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Model Optimization",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S056",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Integration",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S020",
+          "status": "missing",
+          "weight": 0.425
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Modeling",
+          "contribution": 0.0,
+          "evidence_class": "SUPPORTING/COMPOSITE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S024",
+          "status": "missing",
+          "weight": 0.425
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 0,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 21,
+        "supporting_required_count": 21,
+        "total_contribution": 0.0,
+        "total_weight": 8.924999999999999,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 8.924999999999999,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Manajemen Produk",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2392
+        },
+        {
+          "claimed_skill": "Microsoft Excel",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2393
+        },
+        {
+          "claimed_skill": "Figma (Software)",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2394
+        }
+      ],
+      "user_id": 350
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:19:16.057437Z",
+  "status": "success",
+  "synthetic_user_id": 350,
+  "target_career_id": "C07",
+  "target_career_name": "Machine Learning Engineer",
+  "unmatched_user_claim_count": 3
+}

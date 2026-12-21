@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-20T19:37:20.157905Z",
+  "status": "DESCRIPTIVE_ONLY_NO_GOLD_STANDARD",
+  "note": "No independent skill-gap gold-standard dataset is available. No Precision/Recall/F1 computed. Diagnostics would require per-case JSON inspection; see case artifacts.",
+  "groups": [
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "n_valid": 24,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "n_valid": 20,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "n_valid": 24,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "n_valid": 10,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "n_valid": 24,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "n_valid": 20,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "n_valid": 0,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "n_valid": 20,
+      "note": "Descriptive only; no independent skill-gap gold labels"
+    }
+  ]
+}

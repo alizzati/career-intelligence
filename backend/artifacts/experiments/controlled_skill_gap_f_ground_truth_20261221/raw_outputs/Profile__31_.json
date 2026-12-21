@@ -1,0 +1,879 @@
+{
+  "candidate_id": "Profile (31)",
+  "completed_at_utc": "2026-12-21T16:18:47.945797Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (31).pdf",
+  "dataset": "dataset_a",
+  "extraction_metadata": {
+    "character_count": 12038,
+    "format": "pdf",
+    "page_count": 6,
+    "size_bytes": 74584
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "verrenangelinasaputra",
+  "gt_candidate_name": "Verren Angelina Saputra",
+  "identity": {
+    "candidate_id": "Profile (31)",
+    "career_id": "C04",
+    "cv_filename": "Profile (31).pdf",
+    "cv_sha256": "007e5a1b69d1685972a0bde57500f5960e244e0d9d1e1f105ef4ec8b951f3be7"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 9,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 4,
+    "evidence_persisted": 4,
+    "evidence_rejected": 4,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": "Fresh Graduate in Computer Science from BINUS University, completing my degree in 3.5 years.",
+          "end_date": "2026",
+          "field_of_study": "Computer Science - Intelligence System",
+          "institution": "BINUS University",
+          "start_date": "2022"
+        },
+        {
+          "degree": "High School Diploma",
+          "description": null,
+          "end_date": "2022",
+          "field_of_study": "Natural Sciences",
+          "institution": "Kanaan Global School",
+          "start_date": "2019"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Python",
+          "description": "Python certification listed in the certifications section.",
+          "evidence_span": "Python",
+          "evidence_type": "certification",
+          "source_index": null,
+          "source_table": "user_certifications",
+          "url": null
+        },
+        {
+          "claimed_skill": "Elevating SQL Skills: Intermediate",
+          "description": "Elevating SQL Skills: Intermediate certification listed in certifications.",
+          "evidence_span": "Elevating SQL Skills: Intermediate",
+          "evidence_type": "certification",
+          "source_index": null,
+          "source_table": "user_certifications",
+          "url": null
+        },
+        {
+          "claimed_skill": "Technique for Data Analysis",
+          "description": "Technique for Data Analysis certification listed in certifications.",
+          "evidence_span": "Technique for Data Analysis",
+          "evidence_type": "certification",
+          "source_index": null,
+          "source_table": "user_certifications",
+          "url": null
+        },
+        {
+          "claimed_skill": "Samsung Knox Associate",
+          "description": "Samsung Knox Associate certification listed in certifications.",
+          "evidence_span": "Samsung Knox Associate",
+          "evidence_type": "certification",
+          "source_index": null,
+          "source_table": "user_certifications",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "Samsung Indonesia",
+          "description": "Working as an AI Developer & Consultant, driving the transformation of conventional processes into AI-driven solutions within a corporate environment as part of Business Innovation (PMO)",
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "AI Transformation Analyst",
+          "start_date": "Agustus 2026"
+        },
+        {
+          "company": "Grab",
+          "description": "Industry: Technology (Superapp)\n• Solely developed an automated leave quota and carryover management system (AIGentix+) for 150+ agents in the Core team, reducing processing time by 96.7% (from 3 hours to 5 minutes).\n• Queried and processed 30K+ records using Superset SQL and developed Power BI CRM dashboards for the JABODETABEK team to monitor operational KPIs of agents and 10K+ merchants.\n• Developed 6 monitoring tools for managers to track Team Leaders (TLs) and agents across the Telesales and Core teams, including TL Coaching, Break Schedule, PID (DSAT reduction), and Agent Availability. These tools enhanced productivity and compliance with operational responsibilities while detecting suspicious, idle, and late activities.\n• Developed an automation tool to split daily allocations (100 MEX) among 40 TAM agents using a predefined rotation for every GMM cycle. This reduced SMEs' operational workload and human error while maintaining call performance, achieving monthly targets, and increasing disbursement volume.\n• Processed and analyzed 25K+ records, created Excel reports for Steering Committee (SteerCo) meetings, and delivered audited insights on performance, lead allocation, conversion rates, and productivity trends for 40 agents.\n• Developed a short-term data analytics and automation solution called MCA Priority Call, serving as the primary reference for the Core TAM JABO team to prioritize escalations and follow-ups. Integrated data from more than 6 large data sources with automated daily refreshes, synchronized with every GMM cycle.",
+          "employment_type": null,
+          "end_date": "Juli 2026",
+          "role_title": "AI & Data Analytics",
+          "start_date": "Februari 2026"
+        },
+        {
+          "company": "Samsung R&D Institute Indonesia",
+          "description": "Industry: IT & Services\n• Delivered 45 strategic analytics reports on Samsung Knox for SEA, Oceania, and East Asia, covering product performance, EE vs Non-EE trends, license patterns, industry use cases, renewal potential, device lifecycle, MDM enrollment, partner certification, rugged device adoption, reseller insights, and customer onboarding health.\n• Created and optimized 3 executive business decks for Support Account Managers serving global enterprise clients across APAC, EMEA, and North America; enhanced monthly reporting with SRPOL and regional feedback teams.\n• Built 6 dynamic dashboards for the B2B Strategy Workshop 2025 (device replacement, KAI activation, license expiration, MDM enrollment, Knox performance, sell-in vs activation), presented in Manila.\n• Sole developer of the official B2B Strategy Workshop 2025 website, integrating data for 35+ participants across subsidiaries and research teams, with full-stack development (Laravel, XAMPP) and real-time tracking features.\n• Produced 52 weekly HTML-CSS newsletters summarizing Samsung’s latest mobile enterprise trends.\n• Monitored 35 weekly business opportunities across Indonesia, Vietnam, Thailand–Myanmar–Cambodia, Malaysia, and Singapore, and reported findings to HQ and BD teams.\n• Detected 5 critical issues in the Tableau-powered B2B Analytics dashboard, including data inconsistencies, missing subsidiaries, malfunctioning filters, ambiguous headers, and Android SS7 threat analysis.\n• Collaborated with R&D Operations to evaluate 31 government and 8 non-government AI development projects.",
+          "employment_type": null,
+          "end_date": "Februari 2026",
+          "role_title": "IT Business Analyst",
+          "start_date": "Maret 2025"
+        },
+        {
+          "company": "Terra AI",
+          "description": "Industry: AI / IT Services\nSelected as one of the AI Developer interns from over 2,100 applicants, with an acceptance rate of less than 0.14%, highlighting exceptional technical skills and potential in AI development.\nDeveloped and deployed a range of AI-driven chatbots using Smojo language on the AI4IMPACT platform, focusing on both educational and business applications:\n• AI Study Planner: Developed a comprehensive AI tool that generates personalized exam and daily study schedules. Added advanced features, including a learning style bot to help students identify their optimal learning approach and a Pomodoro-based focus booster to enhance concentration and productivity.\n• FortunoBot for Prudential Insurance: Created an AI chatbot aimed at enhancing the business profile and product offerings, improving connectivity between customers and agents. This bot was also presented to Kemenkraf (Indonesian Ministry of Tourism and Creative Economy) as a part of an initiative to showcase innovative tech solutions.",
+          "employment_type": null,
+          "end_date": "Februari 2025",
+          "role_title": "AI Developer",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "BINUS University",
+          "description": "Industry: Higher Education\n• Completed 6 months of intensive training and was selected as a Part-Time Software Laboratory Assistant for Generation 23-2 out of 96 candidates.\n• Managed teaching activities for Computer Science and Information Systems laboratory classes, encompassing over 330+ students across 20 classes through 2023-2024 academic year.\n- COMP6047001 Algorithms and Programming (using C)\n- COMP6178003 Introduction to Programming (using Java)\n- ISYS6200003 Data Warehouse (using SSMS, Visual Studio 2022, Excel)\n- COMP6800001 Human and Computer Interaction (using HTML, CSS, JavaScript, and Figma)\n- MATH6183001 Scientific Computing (using Python)\n- COMP6584001 Network and System Programming (Using Go)\n- COMP6122001 Framework Layer Architecture (Design Pattern Using Java)\n- COMP6799001 Database Technology (Using XAMPP)",
+          "employment_type": null,
+          "end_date": "Januari 2025",
+          "role_title": "Laboratory Assistant",
+          "start_date": "Agustus 2023"
+        },
+        {
+          "company": "SOKO FINANCIAL",
+          "description": "Industry: Education / Financial Literacy\n• Successfully selected as one of the Data Analyst interns from over 125 applicants, with an acceptance rate of 4.69%.\n• Collected and created a dataset with a total of 130+ rows of data about non-BUMN companies across Indonesia to help Soko Financial in exploring opportunities for new partnerships.\n- Scraped 10K+ YouTube data with Python using Google Apps Script from Google Sheets to analyze financial class types...\n• Developed a promotion strategy by collecting data from 4 online education platforms on LinkedIn...",
+          "employment_type": null,
+          "end_date": "Juli 2024",
+          "role_title": "Data Analyst",
+          "start_date": "April 2024"
+        },
+        {
+          "company": "BINUS University",
+          "description": "Industry: Higher Education\n• Fast and active to be intermediaries between students and marketing university, promoted daily events, and scholarship information in my personal social media.",
+          "employment_type": null,
+          "end_date": "September 2022",
+          "role_title": "Binus Ambassador",
+          "start_date": "Juli 2021"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Income Tax",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Retrieval-Augmented Generation (RAG)",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Machine Tools",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "English",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Indonesian",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S065",
+          "claimed_skill": "Python",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "SQL",
+          "proficiency": "Intermediate"
+        },
+        {
+          "candidate_skill_id": "S015",
+          "claimed_skill": "Technique for Data Analysis",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Samsung Knox Associate",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Income Tax",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "UI Implementation",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S085"
+            },
+            {
+              "canonical_name": "Test Documentation",
+              "meets_threshold": false,
+              "similarity": 0.35714285714285715,
+              "skill_id": "S083"
+            },
+            {
+              "canonical_name": "Performance Optimization",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S061"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Retrieval-Augmented Generation (RAG)",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.46153846153846156,
+              "skill_id": "S020"
+            },
+            {
+              "canonical_name": "Test Documentation",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S083"
+            },
+            {
+              "canonical_name": "Environment Configuration",
+              "meets_threshold": false,
+              "similarity": 0.4262295081967213,
+              "skill_id": "S038"
+            },
+            {
+              "canonical_name": "Model Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.4230769230769231,
+              "skill_id": "S053"
+            },
+            {
+              "canonical_name": "Software Quality Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.4126984126984127,
+              "skill_id": "S078"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Machine Tools",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.6206896551724138,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.4666666666666667,
+              "skill_id": "S069"
+            },
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.4375,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.41379310344827586,
+              "skill_id": "S013"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "English",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "Debugging",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S036"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Indonesian",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Database Design",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S034"
+            },
+            {
+              "canonical_name": "Environment Configuration",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S038"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S054"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Python",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Authentication",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S005"
+            },
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S027"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Data Warehousing",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S033"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S065"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Programming",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S065"
+        }
+      },
+      {
+        "claimed_skill": "SQL",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Test Planning",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S084"
+            },
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.23529411764705882,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.2,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Technique for Data Analysis",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.65,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Statistical Analysis",
+              "meets_threshold": false,
+              "similarity": 0.5531914893617021,
+              "skill_id": "S080"
+            },
+            {
+              "canonical_name": "Master/Reference Data Management",
+              "meets_threshold": false,
+              "similarity": 0.4406779661016949,
+              "skill_id": "S050"
+            },
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S017"
+            },
+            {
+              "canonical_name": "Metadata Management",
+              "meets_threshold": false,
+              "similarity": 0.391304347826087,
+              "skill_id": "S051"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Data Analysis",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S015"
+        }
+      },
+      {
+        "claimed_skill": "Samsung Knox Associate",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Software Architecture",
+              "meets_threshold": false,
+              "similarity": 0.37209302325581395,
+              "skill_id": "S075"
+            },
+            {
+              "canonical_name": "ML System Architecture",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S047"
+            },
+            {
+              "canonical_name": "Data Architecture",
+              "meets_threshold": false,
+              "similarity": 0.358974358974359,
+              "skill_id": "S016"
+            },
+            {
+              "canonical_name": "Security Policy and Procedure",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S072"
+            },
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.35,
+              "skill_id": "S032"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 9,
+    "user_id": 347
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 12038,
+  "redacted_cv_sha256": "20a7aecd73b27afa970f143a824f2afedb46209d2103866572279ed1e87e2e1b",
+  "required_skill_ids": [
+    "S015",
+    "S026",
+    "S032",
+    "S080",
+    "S003",
+    "S021",
+    "S018",
+    "S014",
+    "S035"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [
+        {
+          "skill_ids": [
+            "S015"
+          ],
+          "text": "Data Analysis is reported by the user as Data Analysis, but it is not yet supported by linked evidence."
+        }
+      ],
+      "conclusion": "The current profile exhibits a low career-fit percentage for the Data Analyst role due to a lack of demonstrated skills and several missing core requirements. Addressing the missing competencies and linking evidence to claims would help bridge the identified gaps.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S026",
+            "S032",
+            "S080",
+            "S003",
+            "S021",
+            "S018",
+            "S014",
+            "S035"
+          ],
+          "text": "The profile currently lacks required skills for the Data Analyst career, including Data Preparation, Data Visualization, Statistical Analysis, Analytical Reporting, Data Interpretation, Data Collection, Dashboard Development, and Database Management."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report evaluates the profile against the Data Analyst career requirements, resulting in a career-fit percentage of 5.6%. The profile contains some claimed skills and several unmatched claims, alongside multiple missing requirements needed for the career.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user claims several skills such as Income Tax, Retrieval-Augmented Generation (RAG), Machine Tools, English, Indonesian, SQL, and Samsung Knox Associate that could not be mapped to the knowledge base requirements.",
+          "user_skill_ids": [
+            2372,
+            2373,
+            2374,
+            2375,
+            2376,
+            2378,
+            2380
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Data Analyst",
+      "career_id": "C04",
+      "domain": "Data",
+      "fit_score": 0.0556,
+      "matched_claimed_only": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Analysis",
+          "contribution": 0.425,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": {
+            "claimed_skill": "Technique for Data Analysis",
+            "evidence_count": 0,
+            "evidence_status": "none",
+            "proficiency": null
+          },
+          "skill_id": "S015",
+          "status": "matched_claimed_only",
+          "weight": 0.85
+        }
+      ],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Preparation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S026",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Visualization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S032",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Statistical Analysis",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S080",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Analytical Reporting",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S003",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Interpretation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S021",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Collection",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S018",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Dashboard Development",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S014",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Database Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S035",
+          "status": "missing",
+          "weight": 0.85
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 9,
+        "matched_claimed_only_count": 1,
+        "matched_linked_count": 0,
+        "missing_count": 8,
+        "supporting_required_count": 0,
+        "total_contribution": 0.425,
+        "total_weight": 7.649999999999999,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.425,
+      "total_weight": 7.649999999999999,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Income Tax",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2372
+        },
+        {
+          "claimed_skill": "Retrieval-Augmented Generation (RAG)",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2373
+        },
+        {
+          "claimed_skill": "Machine Tools",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2374
+        },
+        {
+          "claimed_skill": "English",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2375
+        },
+        {
+          "claimed_skill": "Indonesian",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2376
+        },
+        {
+          "claimed_skill": "SQL",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": "Intermediate",
+          "user_skill_id": 2378
+        },
+        {
+          "claimed_skill": "Samsung Knox Associate",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2380
+        }
+      ],
+      "user_id": 347
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:18:38.935024Z",
+  "status": "success",
+  "synthetic_user_id": 347,
+  "target_career_id": "C04",
+  "target_career_name": "Data Analyst",
+  "unmatched_user_claim_count": 7
+}

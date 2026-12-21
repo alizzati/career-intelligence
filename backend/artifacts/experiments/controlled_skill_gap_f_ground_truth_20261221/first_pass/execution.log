@@ -1,0 +1,47 @@
+2026-12-21 15:54:13,509Z INFO Controlled evaluation started: 2026-12-21T15:54:13.509755Z
+2026-12-21 15:54:15,396Z INFO Preflight passed: 22 CVs, 348 GT units, snapshot okb-394ceb4c48467937, model gemini-3.5-flash-lite
+2026-12-21 15:54:22,712Z INFO Starting controlled inference for Profile (27) -> C05
+2026-12-21 15:55:19,514Z ERROR Controlled inference failed for Profile (27): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 15:55:20,039Z INFO Starting controlled inference for Profile (28) -> C07
+2026-12-21 15:56:28,362Z ERROR Controlled inference failed for Profile (28): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 15:56:28,460Z INFO Starting controlled inference for Profile (29) -> C04
+2026-12-21 15:57:08,396Z ERROR Controlled inference failed for Profile (29): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 15:57:08,646Z INFO Starting controlled inference for Profile (30) -> C07
+2026-12-21 15:57:35,793Z INFO Completed controlled inference for Profile (30)
+2026-12-21 15:57:36,115Z INFO Starting controlled inference for Profile (31) -> C04
+2026-12-21 15:57:55,228Z ERROR Controlled inference failed for Profile (31): RuntimeError: predicted required skill IDs differ from OKB snapshot order/set
+2026-12-21 15:57:55,407Z INFO Starting controlled inference for Profile (32) -> C05
+2026-12-21 15:58:43,451Z ERROR Controlled inference failed for Profile (32): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 15:58:43,573Z INFO Starting controlled inference for Profile (33) -> C07
+2026-12-21 15:59:39,501Z ERROR Controlled inference failed for Profile (33): RuntimeError: predicted required skill IDs differ from OKB snapshot order/set
+2026-12-21 15:59:39,861Z INFO Starting controlled inference for Profile (34) -> C07
+2026-12-21 15:59:58,392Z INFO Completed controlled inference for Profile (34)
+2026-12-21 15:59:58,558Z INFO Starting controlled inference for Profile (35) -> C07
+2026-12-21 16:01:26,273Z ERROR Controlled inference failed for Profile (35): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:01:26,595Z INFO Starting controlled inference for Profile (36) -> C07
+2026-12-21 16:02:25,207Z ERROR Controlled inference failed for Profile (36): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:02:25,415Z INFO Starting controlled inference for Profile (37) -> C07
+2026-12-21 16:03:06,788Z ERROR Controlled inference failed for Profile (37): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:03:06,895Z INFO Starting controlled inference for Profile (38) -> C04
+2026-12-21 16:03:57,107Z ERROR Controlled inference failed for Profile (38): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:03:57,359Z INFO Starting controlled inference for Profile (39) -> C02
+2026-12-21 16:04:36,823Z ERROR Controlled inference failed for Profile (39): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:04:36,941Z INFO Starting controlled inference for Profile (40) -> C02
+2026-12-21 16:05:23,180Z ERROR Controlled inference failed for Profile (40): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:05:23,305Z INFO Starting controlled inference for Profile (41) -> C02
+2026-12-21 16:07:15,675Z ERROR Controlled inference failed for Profile (41): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:07:15,840Z INFO Starting controlled inference for Profile (42) -> C10
+2026-12-21 16:07:20,708Z INFO Completed controlled inference for Profile (42)
+2026-12-21 16:07:20,868Z INFO Starting controlled inference for Profile (43) -> C10
+2026-12-21 16:07:55,399Z ERROR Controlled inference failed for Profile (43): RuntimeError: predicted required skill IDs differ from OKB snapshot order/set
+2026-12-21 16:07:55,504Z INFO Starting controlled inference for Profile (44) -> C10
+2026-12-21 16:08:43,386Z ERROR Controlled inference failed for Profile (44): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:08:43,533Z INFO Starting controlled inference for Profile (45) -> C10
+2026-12-21 16:09:25,083Z INFO Completed controlled inference for Profile (45)
+2026-12-21 16:09:25,330Z INFO Starting controlled inference for Profile (46) -> C09
+2026-12-21 16:10:18,073Z ERROR Controlled inference failed for Profile (46): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:10:18,238Z INFO Starting controlled inference for Profile (47) -> C08
+2026-12-21 16:10:31,832Z INFO Completed controlled inference for Profile (47)
+2026-12-21 16:10:31,937Z INFO Starting controlled inference for Profile (48) -> C08
+2026-12-21 16:10:56,140Z ERROR Controlled inference failed for Profile (48): RuntimeError: predicted required skill IDs differ from OKB snapshot order/set
+2026-12-21 16:10:56,901Z INFO Evaluation complete: successful_cvs=5, aligned_units=87, macro_f1=0.290043

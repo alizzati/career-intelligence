@@ -1,0 +1,71 @@
+{
+  "bundle_fingerprint_algorithm": "sha256",
+  "case_id": "cv-0d87606a47231cd5",
+  "completion_timestamp_utc": "2026-12-20T19:33:16.359428Z",
+  "configuration_extraction_methods": {
+    "B2": "llm_cv_profile_extraction_b2/1.0"
+  },
+  "configurations": [
+    "B2"
+  ],
+  "duration_ms": 33831.299700003,
+  "failed_configurations": [
+    "B2"
+  ],
+  "git_commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+  "git_diff_sha256": "7ccd3b284a0ae3842bb75d6b69f33769c29bd599d70840b575095f1b8a66947b",
+  "git_dirty": true,
+  "input_bundle_fingerprint": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd",
+  "input_cv_fingerprint": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd",
+  "manifest_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_b\\B2\\run_records\\cv-0d87606a47231cd5\\ablation22-b-B2-20261221-010951\\manifest.json",
+  "metadata": {
+    "cv_sha256": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd",
+    "deprecated_bundle_fallback": false,
+    "evaluation_label_source": "researcher_approved_ground_truth_workbook",
+    "evaluation_workbook_candidate_count": 74,
+    "evaluation_workbook_sha256": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "independent_input_provenance": true,
+    "input_cv_sha256": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd",
+    "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "okb_snapshot_id": "okb-394ceb4c48467937",
+    "protocol_id": "ablation14-independent-inputs/1.0",
+    "redacted_cv_sha256": "50e8162556f535cf69e0a5feaa1eebe2fc338e6fd192f3f5b27e5e187353a865",
+    "redaction_detected_types": [],
+    "redaction_replacement_count": 0,
+    "reference_source": "evaluator_only_researcher_defined_subset"
+  },
+  "notes": [
+    "UNRESOLVED_RESEARCH_DECISION: the 120 Lightcast TECHNOLOGY records remain in the OKB; their contribution to the career-recommendation percentage is unresolved and no weight or scoring formula is applied here.",
+    "Partial execution is explicit: a failed configuration is recorded as failed and does not erase successful records from other configurations."
+  ],
+  "okb_snapshot_id": "okb-394ceb4c48467937",
+  "original_cv_sha256": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd",
+  "partial": true,
+  "persisted": true,
+  "persistence_error_message": null,
+  "persistence_error_type": null,
+  "protocol_id": "ablation14-independent-inputs/1.0",
+  "records": [
+    {
+      "configuration_id": "B2",
+      "error_type": "LLMQuotaExceededError",
+      "execution_status": "model_api_failure",
+      "final_verification_status": "NOT_APPLICABLE",
+      "first_pass_verification_status": "NOT_APPLICABLE",
+      "okb_snapshot_fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+      "okb_snapshot_id": "okb-394ceb4c48467937",
+      "persisted": true,
+      "record_path": "..\\backend\\artifacts\\experiments\\candidate_batches\\ablation-22cv-F-first-20261221-010951\\dataset_b\\B2\\run_records\\cv-0d87606a47231cd5\\ablation22-b-B2-20261221-010951\\B2.json",
+      "revision_count": 0,
+      "verification_invoked": false,
+      "verification_revision_count": 0
+    }
+  ],
+  "redacted_cv_sha256": "50e8162556f535cf69e0a5feaa1eebe2fc338e6fd192f3f5b27e5e187353a865",
+  "run_id": "ablation22-b-B2-20261221-010951",
+  "schema_version": "experiment_manifest/1.0",
+  "shared_input_valid": true,
+  "source_state_fingerprint": "6f030ddaece5673ec8932e1cb8bdb663ad332a38bbc7e113db8412f1dccd2444",
+  "start_timestamp_utc": "2026-12-20T19:32:42.528239Z",
+  "successful_configurations": []
+}

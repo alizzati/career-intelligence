@@ -1,0 +1,27 @@
+2026-12-21 16:33:14,729Z INFO Controlled evaluation started: 2026-12-21T16:33:14.729845Z
+2026-12-21 16:33:16,476Z INFO Preflight passed: 22 CVs, 348 GT units, snapshot okb-394ceb4c48467937, model gemini-3.5-flash-lite
+2026-12-21 16:33:19,565Z WARNING Retrying failed/invalid raw output for Profile (27)
+2026-12-21 16:33:19,565Z INFO Starting controlled inference for Profile (27) -> C05
+2026-12-21 16:33:31,468Z INFO Completed controlled inference for Profile (27)
+2026-12-21 16:33:31,594Z INFO Resume: reusing successful raw output for Profile (28)
+2026-12-21 16:33:31,596Z INFO Resume: reusing successful raw output for Profile (29)
+2026-12-21 16:33:31,598Z INFO Resume: reusing successful raw output for Profile (30)
+2026-12-21 16:33:31,600Z INFO Resume: reusing successful raw output for Profile (31)
+2026-12-21 16:33:31,603Z INFO Resume: reusing successful raw output for Profile (32)
+2026-12-21 16:33:31,605Z INFO Resume: reusing successful raw output for Profile (33)
+2026-12-21 16:33:31,607Z INFO Resume: reusing successful raw output for Profile (34)
+2026-12-21 16:33:31,609Z INFO Resume: reusing successful raw output for Profile (35)
+2026-12-21 16:33:31,611Z INFO Resume: reusing successful raw output for Profile (36)
+2026-12-21 16:33:31,613Z INFO Resume: reusing successful raw output for Profile (37)
+2026-12-21 16:33:31,615Z INFO Resume: reusing successful raw output for Profile (38)
+2026-12-21 16:33:31,617Z INFO Resume: reusing successful raw output for Profile (39)
+2026-12-21 16:33:31,618Z INFO Resume: reusing successful raw output for Profile (40)
+2026-12-21 16:33:31,620Z INFO Resume: reusing successful raw output for Profile (41)
+2026-12-21 16:33:31,621Z INFO Resume: reusing successful raw output for Profile (42)
+2026-12-21 16:33:31,623Z INFO Resume: reusing successful raw output for Profile (43)
+2026-12-21 16:33:31,624Z INFO Resume: reusing successful raw output for Profile (44)
+2026-12-21 16:33:31,626Z INFO Resume: reusing successful raw output for Profile (45)
+2026-12-21 16:33:31,627Z INFO Resume: reusing successful raw output for Profile (46)
+2026-12-21 16:33:31,629Z INFO Resume: reusing successful raw output for Profile (47)
+2026-12-21 16:33:31,630Z INFO Resume: reusing successful raw output for Profile (48)
+2026-12-21 16:33:33,312Z INFO Evaluation complete: successful_cvs=22, aligned_units=348, macro_f1=0.332816

@@ -1,0 +1,913 @@
+{
+  "generated_at_utc": "2026-12-20T19:37:20.157905Z",
+  "status": "DESCRIPTIVE_ONLY_NO_INDEPENDENT_VERIFICATION_GOLD",
+  "note": "No independent verification gold labels. Counts are per unique execution (annotator_1 rows only to avoid double-counting).",
+  "outcome_counts_by_group": {
+    "dataset_a/F": {
+      "PASS": 12
+    },
+    "dataset_b/F": {
+      "PASS": 10
+    },
+    "dataset_a/B0": {
+      "NOT_APPLICABLE": 12
+    },
+    "dataset_a/B2": {
+      "NOT_APPLICABLE": 12
+    },
+    "dataset_a/B3": {
+      "NOT_APPLICABLE": 12
+    },
+    "dataset_b/B0": {
+      "NOT_APPLICABLE": 10
+    },
+    "dataset_b/B2": {
+      "NOT_APPLICABLE": 10
+    },
+    "dataset_b/B3": {
+      "NOT_APPLICABLE": 10
+    }
+  },
+  "rows": [
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (27)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (28)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (29)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (30)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (31)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (32)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (33)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (34)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (35)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (36)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (37)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "F",
+      "candidate_id": "Profile (38)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (39)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (40)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (41)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (42)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (43)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (44)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (45)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (46)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (47)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "F",
+      "candidate_id": "Profile (48)",
+      "verification_outcome": "PASS",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (27)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (28)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (29)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (30)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (31)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (32)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (33)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (34)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (35)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (36)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (37)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B0",
+      "candidate_id": "Profile (38)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (27)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValueError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (28)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValueError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (29)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (30)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValueError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (31)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (32)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (33)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (34)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValueError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (35)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValidationError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (36)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValueError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (37)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B2",
+      "candidate_id": "Profile (38)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "validation_failure",
+      "error_type": "ValueError",
+      "error_stage": "baseline_inference"
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (27)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (28)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (29)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (30)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (31)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (32)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (33)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (34)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (35)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (36)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (37)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_a",
+      "configuration": "B3",
+      "candidate_id": "Profile (38)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (39)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (40)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (41)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (42)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (43)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (44)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (45)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (46)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (47)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B0",
+      "candidate_id": "Profile (48)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (39)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (40)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (41)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (42)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (43)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (44)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (45)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (46)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (47)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B2",
+      "candidate_id": "Profile (48)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "False",
+      "execution_status": "model_api_failure",
+      "error_type": "LLMQuotaExceededError",
+      "error_stage": "profile_bundle_extraction"
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (39)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (40)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (41)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (42)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (43)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (44)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (45)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (46)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (47)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    },
+    {
+      "dataset": "dataset_b",
+      "configuration": "B3",
+      "candidate_id": "Profile (48)",
+      "verification_outcome": "NOT_APPLICABLE",
+      "prediction_valid": "True",
+      "execution_status": "success",
+      "error_type": "",
+      "error_stage": ""
+    }
+  ]
+}

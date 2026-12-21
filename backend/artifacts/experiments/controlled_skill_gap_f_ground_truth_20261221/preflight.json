@@ -1,0 +1,54 @@
+{
+  "cv_count": 22,
+  "db_identity": {
+    "host": "localhost",
+    "name": "career_intelligence_e2e_test",
+    "port": 5433,
+    "server_current_database": "career_intelligence_e2e_test"
+  },
+  "git": {
+    "commit": "87a8c3c8816446bbd9d414a7137a82ae46ba8d86",
+    "dirty": true,
+    "status_lines": [
+      "M backend/app/evaluation/batch_runner.py",
+      " M data/ground_truth/Candidate_Profiles_Data.xlsx",
+      " M instruction.md",
+      "?? .vscode/",
+      "?? _tmp_mkdir.py",
+      "?? backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/",
+      "?? backend/artifacts/experiments/configuration_f_skill_gap_audit_20261221_215357/",
+      "?? backend/artifacts/experiments/controlled_skill_gap_f_ground_truth_20261221/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_20261221_204155/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_20261221_204627/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_20261221_211754/",
+      "?? backend/artifacts/experiments/skill_gap_evaluation_F_reanalysis_20261221_220901/",
+      "?? data/ablation_inputs/",
+      "?? data/ground_truth/Skill_Classification.xlsx",
+      "?? docs/experiments/ABLATION_CV_SUBSET_ANOTHER_10CV_20261221.csv",
+      "?? docs/experiments/ABLATION_CV_SUBSET_ANOTHER_10CV_20261221.manifest.json",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261218.csv",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261218.manifest.json",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261221.csv",
+      "?? docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261221.manifest.json"
+    ]
+  },
+  "gt_units": 348,
+  "snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937"
+  },
+  "source_hashes": {
+    "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_a/F/run_records/_snapshots/ablation22-a-F-20261221-010951.json": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/experiment_manifest.json": "633f1d447f0cede6812c01610c809ef690ce28ad0f91807e4517372fc3cde902",
+    "backend/artifacts/experiments/controlled_skill_gap_f_ground_truth_20261221/run_controlled_evaluation.py": "f49ea1ef7cbcdcedacef437c64cfe1378799f6862649fbe9e892c1fc40ecdb29",
+    "data/ground_truth/Candidate_Profiles_Data.xlsx": "3c7e557ef1f561327706a1bad4f9c3231624952bf6e91587ce9ec1d7e4a7b3ca",
+    "data/ground_truth/Skill_Classification.xlsx": "1f145e45a401015dc703369e4617b27734380183c013d939ace385f5df28b122",
+    "docs/experiments/ABLATION_CV_SUBSET_ANOTHER_10CV_20261221.csv": "ab2a6a2761be95076ee85fc9eb5dd6928c7f3a76231fa5d457ec940ffcb31a84",
+    "docs/experiments/ABLATION_CV_SUBSET_NEW_12CV_20261221.csv": "518ac95a7d6f37b004c4e699e1f619bfbb2caa28f571ee29bd6f2f90b9aacb24"
+  },
+  "status": "PASSED",
+  "timestamp_utc": "2026-12-21T16:33:16.693666Z"
+}

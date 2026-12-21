@@ -1,0 +1,619 @@
+{
+  "candidate_id": "Profile (47)",
+  "completed_at_utc": "2026-12-21T16:10:31.831520Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (47).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 6549,
+    "format": "pdf",
+    "page_count": 4,
+    "size_bytes": 63189
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "vinniealvera",
+  "gt_candidate_name": "Vinnie Alvera",
+  "identity": {
+    "candidate_id": "Profile (47)",
+    "career_id": "C08",
+    "cv_filename": "Profile (47).pdf",
+    "cv_sha256": "c067332e985e708eb70de6086896e7e6f7be49286a69ffcaaa3e001a33086533"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 1,
+    "evidence_persisted": 1,
+    "evidence_rejected": 1,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [],
+      "education": [
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "2026",
+          "field_of_study": null,
+          "institution": "BINUS University",
+          "start_date": "2022"
+        },
+        {
+          "degree": "High School Diploma",
+          "description": null,
+          "end_date": "2022",
+          "field_of_study": "science",
+          "institution": "SMAK IPEKA TOMANG II",
+          "start_date": "2019"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "HTML5",
+          "description": "Joined courses for programming in languages such as HTML",
+          "evidence_span": "Join courses for programming in many languages such as C, Java, SQL, HTML, CSS",
+          "evidence_type": "work_experience",
+          "source_index": 11,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "Apple Developer Institute for DevOps in partnership with S-Quantum Engine",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "DevOps Engineer",
+          "start_date": "March 2026"
+        },
+        {
+          "company": "Blibli.com",
+          "description": null,
+          "employment_type": "Internship",
+          "end_date": "March 2026",
+          "role_title": "Fullstack Software Development Engineer Intern",
+          "start_date": "February 2025"
+        },
+        {
+          "company": "HIMTI BINUS University",
+          "description": "Oversee the planning, production, and distribution of all published content.",
+          "employment_type": null,
+          "end_date": "February 2025",
+          "role_title": "Vice Manager Publication & Marketing Greater Jakarta",
+          "start_date": "February 2024"
+        },
+        {
+          "company": "HIMTI BINUS University",
+          "description": "Lead and monitor the team for multiple social media",
+          "employment_type": null,
+          "end_date": "February 2024",
+          "role_title": "Activist - Publication & Marketing",
+          "start_date": "February 2023"
+        },
+        {
+          "company": "HIMTI BINUS University",
+          "description": "Lead the event, ensuring smooth transitions between segments such as speeches, performances, and special presentations.",
+          "employment_type": null,
+          "end_date": "September 2023",
+          "role_title": "Master of Ceremonies : HIMTI Anniversary 2023",
+          "start_date": "September 2023"
+        },
+        {
+          "company": "HIMTI BINUS University",
+          "description": "Lead and manage a team of staff and volunteers assigned to the Location & Consumption subdivision.",
+          "employment_type": null,
+          "end_date": "September 2023",
+          "role_title": "Head Coordinator of Event Subdivision (Location & Consumption): TECHNO 2023",
+          "start_date": "April 2023"
+        },
+        {
+          "company": "Slow Move Bazaar",
+          "description": "Develop creative and engaging content to promote the event.",
+          "employment_type": null,
+          "end_date": "September 2024",
+          "role_title": "Content Creator",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "Anton Hair Design",
+          "description": "Shoot and edit videos of the salon's key services, including styling sessions, product demonstrations, and staff introductions.",
+          "employment_type": null,
+          "end_date": "September 2024",
+          "role_title": "Content Creator",
+          "start_date": "July 2024"
+        },
+        {
+          "company": "LIT SOCIAL",
+          "description": "KOL and Influencer Management, Campaigns and Giveaways, Content Talent",
+          "employment_type": null,
+          "end_date": "September 2024",
+          "role_title": "Community Officer",
+          "start_date": "March 2024"
+        },
+        {
+          "company": "ICPC - International Collegiate Programming Contest",
+          "description": null,
+          "employment_type": null,
+          "end_date": "2023",
+          "role_title": "Participant - ICPC",
+          "start_date": "2023"
+        },
+        {
+          "company": "BINUS University",
+          "description": "Be a Pre-Training New Assistant Recruitment 23-1 participant",
+          "employment_type": null,
+          "end_date": "2022",
+          "role_title": "New Assistant Recruitment",
+          "start_date": "2022"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Formulation",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Google Workspace",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "HTML5",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Formulation",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Business Problem Formulation",
+              "meets_threshold": false,
+              "similarity": 0.5641025641025641,
+              "skill_id": "S008"
+            },
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": false,
+              "similarity": 0.5384615384615384,
+              "skill_id": "S081"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.5333333333333333,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.5185185185185185,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Model Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.5185185185185185,
+              "skill_id": "S053"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Google Workspace",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Model Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S054"
+            },
+            {
+              "canonical_name": "Container Orchestration",
+              "meets_threshold": false,
+              "similarity": 0.358974358974359,
+              "skill_id": "S012"
+            },
+            {
+              "canonical_name": "Software Maintenance",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S077"
+            },
+            {
+              "canonical_name": "Software Architecture",
+              "meets_threshold": false,
+              "similarity": 0.32432432432432434,
+              "skill_id": "S075"
+            },
+            {
+              "canonical_name": "Business Problem Formulation",
+              "meets_threshold": false,
+              "similarity": 0.3181818181818182,
+              "skill_id": "S008"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "HTML5",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S024"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Data Mining",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S023"
+            },
+            {
+              "canonical_name": "NLP",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S059"
+            },
+            {
+              "canonical_name": "Predictive Modeling",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S064"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 3,
+    "user_id": 342
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 6549,
+  "redacted_cv_sha256": "52141943f9f7bb996687be94f82f7c47534190d3cbcf90b6c642973cb4c41bd9",
+  "required_skill_ids": [
+    "S065",
+    "S079",
+    "S077",
+    "S038",
+    "S004",
+    "S009",
+    "S044",
+    "S042",
+    "S013",
+    "S012",
+    "S010",
+    "S043",
+    "S041",
+    "S006",
+    "S045"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "Review the identified missing requirements to understand the skills needed for the DevOps Engineer role. Addressing these areas will help align your profile with the career expectations.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S065",
+            "S079",
+            "S077",
+            "S038",
+            "S004",
+            "S009",
+            "S044",
+            "S042",
+            "S013",
+            "S012",
+            "S010",
+            "S043",
+            "S041",
+            "S006",
+            "S045"
+          ],
+          "text": "The skills Programming, Software Testing, Software Maintenance, Environment Configuration, Application Monitoring, CI/CD, Infrastructure Provisioning, Infrastructure Automation, Containerization, Container Orchestration, Cloud Infrastructure Management, Infrastructure Monitoring, High Availability Management, Backup and Recovery, and Infrastructure Troubleshooting are required for the DevOps Engineer career but are not present in your profile."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report analyzes your profile against the requirements for a DevOps Engineer role. The evaluation indicates a career-fit percentage of 0.0 based on the current deterministic classification of your skills. Several required competencies are identified as missing from your profile.",
+      "unmatched_claim_observations": [
+        {
+          "text": "Your profile includes claims for Formulation, Google Workspace, and HTML5 that could not be mapped to the knowledge base requirements for this career.",
+          "user_skill_ids": [
+            2354,
+            2355,
+            2356
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "DevOps Engineer",
+      "career_id": "C08",
+      "domain": "Infrastructure/Operations",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Programming",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S065",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Maintenance",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S077",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Environment Configuration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S038",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Application Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S004",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "CI/CD",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S009",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Provisioning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S044",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Automation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S042",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Containerization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S013",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Container Orchestration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S012",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Cloud Infrastructure Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S010",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S043",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "High Availability Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S041",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Backup and Recovery",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S006",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Troubleshooting",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S045",
+          "status": "missing",
+          "weight": 0.85
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 15,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 12.749999999999996,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 12.749999999999996,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Formulation",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2354
+        },
+        {
+          "claimed_skill": "Google Workspace",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2355
+        },
+        {
+          "claimed_skill": "HTML5",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2356
+        }
+      ],
+      "user_id": 342
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:10:18.238815Z",
+  "status": "success",
+  "synthetic_user_id": 342,
+  "target_career_id": "C08",
+  "target_career_name": "DevOps Engineer",
+  "unmatched_user_claim_count": 3
+}

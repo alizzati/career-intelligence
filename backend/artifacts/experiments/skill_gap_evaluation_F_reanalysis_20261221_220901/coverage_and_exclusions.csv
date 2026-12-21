@@ -1,0 +1,33 @@
+config,scope,section,metric,value,detail
+F,overall,population,total_cvs,22,
+F,overall,population,cvs_with_valid_f_output,22,
+F,overall,population,cvs_with_matching_career_targets,4,
+F,overall,population,cvs_with_different_career_targets,18,
+F,overall,skill_counts,ground_truth_required_skills,348,
+F,overall,skill_counts,f_output_required_skills,348,
+F,overall,skill_counts,shared_skill_ids_across_all_cvs,143,
+F,classification,eligibility,aligned_skill_records,54,
+F,classification,eligibility,aligned_cvs,4,
+F,coverage_only,unmatched,ground_truth_records_without_prediction,205,
+F,coverage_only,unmatched,prediction_records_without_ground_truth,205,
+F,coverage_only,unmatched,career_mismatch_records_with_shared_skill_ids,89,"Skill ID overlaps exist, but career targets differ, so these are not the same classification task."
+F,coverage_only,exclusions,all_excluded_records,499,
+F,coverage_only,exclusions,EXCLUDED_CAREER_MISMATCH,499,
+F,coverage_only,per_cv_career_mismatch,Profile (27).pdf,1,F=C01 (Backend Software Engineer); workbook=C05 (Data Engineer); shared_skill_ids=3; gt_without_pred=12; pred_without_gt=12
+F,coverage_only,per_cv_career_mismatch,Profile (28).pdf,1,F=C01 (Backend Software Engineer); workbook=C07 (Machine Learning Engineer); shared_skill_ids=2; gt_without_pred=19; pred_without_gt=13
+F,coverage_only,per_cv_career_mismatch,Profile (29).pdf,1,F=C06 (Data Scientist); workbook=C04 (Data Analyst); shared_skill_ids=7; gt_without_pred=2; pred_without_gt=14
+F,coverage_only,per_cv_career_mismatch,Profile (30).pdf,1,F=C03 (Full-Stack Software Engineer); workbook=C07 (Machine Learning Engineer); shared_skill_ids=2; gt_without_pred=19; pred_without_gt=16
+F,coverage_only,per_cv_career_mismatch,Profile (32).pdf,1,F=C01 (Backend Software Engineer); workbook=C05 (Data Engineer); shared_skill_ids=3; gt_without_pred=12; pred_without_gt=12
+F,coverage_only,per_cv_career_mismatch,Profile (33).pdf,1,F=C06 (Data Scientist); workbook=C07 (Machine Learning Engineer); shared_skill_ids=12; gt_without_pred=9; pred_without_gt=9
+F,coverage_only,per_cv_career_mismatch,Profile (34).pdf,1,F=C01 (Backend Software Engineer); workbook=C07 (Machine Learning Engineer); shared_skill_ids=2; gt_without_pred=19; pred_without_gt=13
+F,coverage_only,per_cv_career_mismatch,Profile (35).pdf,1,F=C01 (Backend Software Engineer); workbook=C07 (Machine Learning Engineer); shared_skill_ids=2; gt_without_pred=19; pred_without_gt=13
+F,coverage_only,per_cv_career_mismatch,Profile (36).pdf,1,F=C06 (Data Scientist); workbook=C07 (Machine Learning Engineer); shared_skill_ids=12; gt_without_pred=9; pred_without_gt=9
+F,coverage_only,per_cv_career_mismatch,Profile (37).pdf,1,F=C06 (Data Scientist); workbook=C07 (Machine Learning Engineer); shared_skill_ids=12; gt_without_pred=9; pred_without_gt=9
+F,coverage_only,per_cv_career_mismatch,Profile (38).pdf,1,F=C01 (Backend Software Engineer); workbook=C04 (Data Analyst); shared_skill_ids=1; gt_without_pred=8; pred_without_gt=14
+F,coverage_only,per_cv_career_mismatch,Profile (39).pdf,1,F=C09 (Cybersecurity Engineer/Analyst); workbook=C02 (Frontend Software Engineer); shared_skill_ids=2; gt_without_pred=12; pred_without_gt=10
+F,coverage_only,per_cv_career_mismatch,Profile (40).pdf,1,F=C01 (Backend Software Engineer); workbook=C02 (Frontend Software Engineer); shared_skill_ids=11; gt_without_pred=3; pred_without_gt=4
+F,coverage_only,per_cv_career_mismatch,Profile (41).pdf,1,F=C01 (Backend Software Engineer); workbook=C02 (Frontend Software Engineer); shared_skill_ids=11; gt_without_pred=3; pred_without_gt=4
+F,coverage_only,per_cv_career_mismatch,Profile (42).pdf,1,F=C06 (Data Scientist); workbook=C10 (QA / Software Test Engineer); shared_skill_ids=0; gt_without_pred=15; pred_without_gt=21
+F,coverage_only,per_cv_career_mismatch,Profile (45).pdf,1,F=C04 (Data Analyst); workbook=C10 (QA / Software Test Engineer); shared_skill_ids=0; gt_without_pred=15; pred_without_gt=9
+F,coverage_only,per_cv_career_mismatch,Profile (46).pdf,1,F=C01 (Backend Software Engineer); workbook=C09 (Cybersecurity Engineer/Analyst); shared_skill_ids=2; gt_without_pred=10; pred_without_gt=13
+F,coverage_only,per_cv_career_mismatch,Profile (47).pdf,1,F=C01 (Backend Software Engineer); workbook=C08 (DevOps Engineer); shared_skill_ids=5; gt_without_pred=10; pred_without_gt=10

@@ -1,0 +1,825 @@
+{
+  "candidate_id": "Profile (46)",
+  "completed_at_utc": "2026-12-21T16:26:34.669582Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (46).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 3282,
+    "format": "pdf",
+    "page_count": 3,
+    "size_bytes": 55468
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "ryoaditarta",
+  "gt_candidate_name": "Ryo Adi Tarta",
+  "identity": {
+    "candidate_id": "Profile (46)",
+    "career_id": "C09",
+    "cv_filename": "Profile (46).pdf",
+    "cv_sha256": "0d87606a47231cd5f1a61a3473650baf4afb2437320b93048b3916deed6ebffd"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 12,
+  "predicted_skill_ids_order_matches_snapshot": true,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 6,
+    "evidence_persisted": 6,
+    "evidence_rejected": 6,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "APIE CAMP"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": "Google",
+          "name": "Google Cybersecurity Certificate"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "APIE E-WORKSHOP"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Problem Solving Basic"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": "Juni 2026",
+          "field_of_study": "Computer Science",
+          "institution": "Universitas Brawijaya",
+          "start_date": "September 2022"
+        },
+        {
+          "degree": "Senior High School",
+          "description": null,
+          "end_date": "2022",
+          "field_of_study": "Science",
+          "institution": "SMA Negeri 1 Sukawati",
+          "start_date": "2019"
+        },
+        {
+          "degree": "Junior High School",
+          "description": null,
+          "end_date": "2019",
+          "field_of_study": null,
+          "institution": "SMP Negeri 3 Denpasar",
+          "start_date": "2016"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Cyberark",
+          "description": "Listed as a top skill on the profile.",
+          "evidence_span": "Cyberark",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": "www.linkedin.com/in/ryoaditarta"
+        },
+        {
+          "claimed_skill": "Crowdstrike Falcon",
+          "description": "Listed as a top skill on the profile.",
+          "evidence_span": "Crowdstrike Falcon",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": "www.linkedin.com/in/ryoaditarta"
+        },
+        {
+          "claimed_skill": "Google SecOps",
+          "description": "Listed as a top skill on the profile.",
+          "evidence_span": "Google SecOps",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": "www.linkedin.com/in/ryoaditarta"
+        },
+        {
+          "claimed_skill": "Linux",
+          "description": "Mentioned as an area of interest in the summary.",
+          "evidence_span": "Interest in Linux, Networking and\nCybersecurity",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Networking",
+          "description": "Mentioned as an area of interest in the summary.",
+          "evidence_span": "Interest in Linux, Networking and\nCybersecurity",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Cybersecurity",
+          "description": "Mentioned as an area of interest in the summary.",
+          "evidence_span": "Interest in Linux, Networking and\nCybersecurity",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "NTT DATA, Inc.",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "L1 IT Security Engineer",
+          "start_date": "September 2026"
+        },
+        {
+          "company": "Information Centric Networking",
+          "description": "Member of Cybersecurity Division. Collaborating on cybersecurity research, project and community service.",
+          "employment_type": null,
+          "end_date": "Mei 2026",
+          "role_title": "Member of Cybersecurity Division",
+          "start_date": "Desember 2023"
+        },
+        {
+          "company": "Information Centric Networking",
+          "description": "Supervising by doing monitoring and evaluation for project, research and community service.",
+          "employment_type": null,
+          "end_date": "Mei 2026",
+          "role_title": "Research Team",
+          "start_date": "Desember 2023"
+        },
+        {
+          "company": "Information Centric Networking Lab",
+          "description": "Intern on Information Centric Network Lab. Building topology with GNS3. Implementing subnetting, static routing, dynamic routing, vlan, access list. Working on real network device: crimping cable, configuring ruckus router.",
+          "employment_type": "Internship",
+          "end_date": "Desember 2023",
+          "role_title": "Intern",
+          "start_date": "Oktober 2023"
+        },
+        {
+          "company": "Faculty of Computer Science (FILKOM) University of Brawijaya",
+          "description": "Teaching Assistant for multiple courses from the 2nd to 4th academic year, supporting 200+ students in the following subjects: Basic Programming, Data Structures and Algorithms, Operating Systems, Computer Networks, Information Security",
+          "employment_type": null,
+          "end_date": "Mei 2026",
+          "role_title": "Laboratory Teaching Assistant",
+          "start_date": "Agustus 2023"
+        },
+        {
+          "company": "SOI Asia",
+          "description": "Serving as Teaching Assistant for the School on the Internet Asia (SOI Asia), supporting 7-day international camp program on computer networking and internet technologies. Coordinated with Asia-Pasific staff and APNIC representatives while assisting 20+ students in technical discussions and learning activities.",
+          "employment_type": null,
+          "end_date": "November 2025",
+          "role_title": "Teaching Assistant",
+          "start_date": "November 2025"
+        },
+        {
+          "company": "BCC Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": "Building competitive programming curriculum, coordinating competitive programming workshops, coordinating internal and external competitive programming contests",
+          "employment_type": null,
+          "end_date": "Desember 2024",
+          "role_title": "Vice Head of Competitive Programming Department",
+          "start_date": "Desember 2023"
+        },
+        {
+          "company": "BCC Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Desember 2023",
+          "role_title": "Member of Competitive Programming Department",
+          "start_date": "Maret 2023"
+        },
+        {
+          "company": "BCC Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": "Intership program for biggest Competitive Programming Community in Faculty of Computer Science Brawijaya University. 1st rank on offline competitive programming contest. Competing with 40+ participants.",
+          "employment_type": "Internship",
+          "end_date": "Maret 2023",
+          "role_title": "Competitive Programming Intern",
+          "start_date": "Februari 2023"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Cyberark",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Crowdstrike Falcon",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Google SecOps",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Linux",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Networking",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Cybersecurity",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Cyberark",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S048"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S017"
+            },
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.2727272727272727,
+              "skill_id": "S001"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Crowdstrike Falcon",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Model Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.47058823529411764,
+              "skill_id": "S053"
+            },
+            {
+              "canonical_name": "Container Orchestration",
+              "meets_threshold": false,
+              "similarity": 0.43902439024390244,
+              "skill_id": "S012"
+            },
+            {
+              "canonical_name": "Data Validation",
+              "meets_threshold": false,
+              "similarity": 0.42424242424242425,
+              "skill_id": "S031"
+            },
+            {
+              "canonical_name": "Infrastructure Automation",
+              "meets_threshold": false,
+              "similarity": 0.4186046511627907,
+              "skill_id": "S042"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Google SecOps",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S058"
+            },
+            {
+              "canonical_name": "OOP",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S060"
+            },
+            {
+              "canonical_name": "Data Collection",
+              "meets_threshold": false,
+              "similarity": 0.35714285714285715,
+              "skill_id": "S018"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Linux",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "QA Planning",
+              "meets_threshold": false,
+              "similarity": 0.375,
+              "skill_id": "S066"
+            },
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S017"
+            },
+            {
+              "canonical_name": "Data Labeling",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S022"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S024"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S058"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Networking",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5384615384615384,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Security Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.4827586206896552,
+              "skill_id": "S071"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.47619047619047616,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Analytical Reporting",
+              "meets_threshold": false,
+              "similarity": 0.4666666666666667,
+              "skill_id": "S003"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.46153846153846156,
+              "skill_id": "S048"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Cybersecurity",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.5517241379310345,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.5333333333333333,
+              "skill_id": "S069"
+            },
+            {
+              "canonical_name": "Security Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S071"
+            },
+            {
+              "canonical_name": "Security Risk Assessment",
+              "meets_threshold": false,
+              "similarity": 0.43243243243243246,
+              "skill_id": "S073"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.4166666666666667,
+              "skill_id": "S011"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 6,
+    "user_id": 359
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 3282,
+  "redacted_cv_sha256": "50e8162556f535cf69e0a5feaa1eebe2fc338e6fd192f3f5b27e5e187353a865",
+  "required_skill_ids": [
+    "S073",
+    "S069",
+    "S001",
+    "S005",
+    "S027",
+    "S086",
+    "S071",
+    "S070",
+    "S072",
+    "S045",
+    "S004",
+    "S079"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The profile currently demonstrates a career-fit of 0.0 percent for the Cybersecurity Engineer/Analyst career due to the absence of matched required skills. Additional documentation or skill development would be needed to address the identified missing requirements.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S073",
+            "S069",
+            "S001",
+            "S005",
+            "S027",
+            "S086",
+            "S071",
+            "S070",
+            "S072",
+            "S045",
+            "S004",
+            "S079"
+          ],
+          "text": "The profile lacks corresponding canonical skills for Security Risk Assessment, Security Controls, Access Control, Authentication, Data Protection, Vulnerability Assessment, Security Monitoring, Security Incident Response, Security Policy and Procedure, Infrastructure Troubleshooting, Application Monitoring, and Software Testing, which are required for the Cybersecurity Engineer/Analyst career."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report evaluates the profile against the requirements for the Cybersecurity Engineer/Analyst career. The analysis shows a career-fit percentage of 0.0, with no currently matched or evidenced skills from the required knowledge base. A total of twelve required skills are classified as missing, while six user claims remain unmatched to the knowledge base.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user reported claims for Cyberark, Crowdstrike Falcon, Google SecOps, Linux, Networking, and Cybersecurity that could not be mapped to the knowledge base. These unmatched claims are neither missing requirements nor evidence of lacking any career skill.",
+          "user_skill_ids": [
+            2441,
+            2442,
+            2443,
+            2444,
+            2445,
+            2446
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "Cybersecurity Engineer/Analyst",
+      "career_id": "C09",
+      "domain": "Cybersecurity",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Risk Assessment",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S073",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Controls",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S069",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Access Control",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S001",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Authentication",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S005",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Data Protection",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S027",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Vulnerability Assessment",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S086",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S071",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Incident Response",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S070",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Policy and Procedure",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S072",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Troubleshooting",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S045",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Application Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S004",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 12,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 12,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 12.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 12.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Cyberark",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2441
+        },
+        {
+          "claimed_skill": "Crowdstrike Falcon",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2442
+        },
+        {
+          "claimed_skill": "Google SecOps",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2443
+        },
+        {
+          "claimed_skill": "Linux",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2444
+        },
+        {
+          "claimed_skill": "Networking",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2445
+        },
+        {
+          "claimed_skill": "Cybersecurity",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2446
+        }
+      ],
+      "user_id": 359
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:25:40.233629Z",
+  "status": "success",
+  "synthetic_user_id": 359,
+  "target_career_id": "C09",
+  "target_career_name": "Cybersecurity Engineer/Analyst",
+  "unmatched_user_claim_count": 6
+}

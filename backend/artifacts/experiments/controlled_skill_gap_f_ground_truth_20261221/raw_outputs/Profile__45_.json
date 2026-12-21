@@ -1,0 +1,771 @@
+{
+  "candidate_id": "Profile (45)",
+  "completed_at_utc": "2026-12-21T16:09:25.083914Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (45).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 5941,
+    "format": "pdf",
+    "page_count": 4,
+    "size_bytes": 60727
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "thara-carissa-18991b285",
+  "gt_candidate_name": "Thara Carissa",
+  "identity": {
+    "candidate_id": "Profile (45)",
+    "career_id": "C10",
+    "cv_filename": "Profile (45).pdf",
+    "cv_sha256": "d8c82dfe78f4ed06e04118a2225cdea0ee0e372d10ca1266a435cb8f49820ba0"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "profile_agent_result": {
+    "evidence_accepted": 1,
+    "evidence_candidates_persisted": 2,
+    "evidence_persisted": 2,
+    "evidence_rejected": 1,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Information Technology Specialist in Data Analytics"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Responsive Web Design"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "Data Analyst & Business Intelligence Bootcamp Business Intelligence: Driving Growth Through Data Analytics Batch 1"
+        }
+      ],
+      "education": [
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "2027",
+          "field_of_study": "Information System, Computer Science",
+          "institution": "Universitas Pembangunan Nasional Veteran Jakarta",
+          "start_date": "2023"
+        },
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "July 2023",
+          "field_of_study": null,
+          "institution": "SMA Negeri 39 Jakarta Timur",
+          "start_date": "July 2020"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Data Analytics",
+          "description": "Information Technology Specialist in Data Analytics certification",
+          "evidence_span": "Information Technology Specialist in\nData Analytics",
+          "evidence_type": "certification",
+          "source_index": 0,
+          "source_table": "user_certifications",
+          "url": null
+        },
+        {
+          "claimed_skill": "Responsive Web Design",
+          "description": "Responsive Web Design certification",
+          "evidence_span": "Responsive Web Design",
+          "evidence_type": "certification",
+          "source_index": 1,
+          "source_table": "user_certifications",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "REDIKRU",
+          "description": null,
+          "employment_type": "Internship",
+          "end_date": "Present",
+          "role_title": "Quality Assurance Intern",
+          "start_date": "August 2026"
+        },
+        {
+          "company": "Alpha Omega | Events & Brand Activation Organizer",
+          "description": "Assisted the PIC in coordinating community participants throughout the event. Supported community registration and ensured participants were present and followed the event schedule. Communicated event briefings, updates, and community requirements between the EO team and participants.",
+          "employment_type": null,
+          "end_date": "September 2026",
+          "role_title": "Community Crew",
+          "start_date": "September 2026"
+        },
+        {
+          "company": "RISTEK Fakultas Ilmu Komputer Universitas Indonesia",
+          "description": "RISTEK SISTECH 2026 Portfolio Program",
+          "employment_type": null,
+          "end_date": "August 2026",
+          "role_title": "Product Management Mentee",
+          "start_date": "July 2026"
+        },
+        {
+          "company": "Alpha Omega | Events & Brand Activation Organizer",
+          "description": "Festival Burger Dunia, Chillax Sudirman. Assisted the Tenant Coordinator in supporting the operations of 18 tenant brands throughout the 3-day event. Supported tenant communication, logistics, and operational requirements from load-in to load-out. Assisted in resolving tenant requests and coordinating with internal event teams to ensure smooth event operations.",
+          "employment_type": null,
+          "end_date": "June 2026",
+          "role_title": "Tenant Crew",
+          "start_date": "June 2026"
+        },
+        {
+          "company": "KSM Multimedia UPNVJ",
+          "description": "Attended 9 mentorship sessions covering the core web development concepts. Completed hands-on assignments to strengthen technical skills in web development. Successfully completed a capstone/final project demonstrating the application of web development fundamentals.",
+          "employment_type": null,
+          "end_date": "February 2026",
+          "role_title": "Member of Website Development Study Club",
+          "start_date": "March 2025"
+        },
+        {
+          "company": "AIESEC",
+          "description": "Mantain strong partnerships and communication with IR partners from AIESEC across different countries by aligning supply and demand, regularly receive volunteer and internship opportunities update from partner and inform IR partner about potential exchange participant. Reached out to international partners to explore collaboration for IR events and campaign. Conduct mapping and segmentation to identify and build new potential partnership.",
+          "employment_type": null,
+          "end_date": "February 2026",
+          "role_title": "International Relations Manager",
+          "start_date": "February 2025"
+        },
+        {
+          "company": "AIESEC",
+          "description": "Planned event execution timeline and coordinated cross-functional stakeholders to ensure successful delivery. Identified and engaged a suitable speaker by conducting research and managing stakeholder communication to support successful program delivery. Developed presentation materials to ensure consistent communication and support seamless program delivery.",
+          "employment_type": null,
+          "end_date": "June 2025",
+          "role_title": "Organizing Committee Program Impact Circle 7.0",
+          "start_date": "March 2025"
+        },
+        {
+          "company": "AIESEC",
+          "description": "Ensured the implementation of Program Standard in Local Project Department based on guidelines and participated in developing Local Project performance and Quality. Managed internal data and prepared document for audit preparation to maintain accuracy. Tracked required documents to ensure compliance with quality standards.",
+          "employment_type": null,
+          "end_date": "February 2025",
+          "role_title": "Team Member of Quality Assurance",
+          "start_date": "February 2024"
+        },
+        {
+          "company": "AIESEC",
+          "description": "Conducted research on potential partnership opportunities to support project goals. Coordinated and led collaboration between Brand and Marketing teams from two different projects. Scheduled and organized physical marketing, including open booths for promoting both projects.",
+          "employment_type": null,
+          "end_date": "January 2025",
+          "role_title": "Supervisor of Brand and Marketing Local Project",
+          "start_date": "September 2024"
+        },
+        {
+          "company": "AIESEC in UPNVJ",
+          "description": "Alumni Gathering is an annual event conducted by AIESEC in UPNVJ where AIESEC in UPNVJ alumni gather with current members to reconnect, share experiences, and enjoy meaningful activities together. Crafted the detailed session rundown and developed the event theme to ensure an engaging flow of the event. Conducted and facilitated interactive games to foster connection and create collaborative activities between alumni and the current members. Created the Grand Slide for the main event materials",
+          "employment_type": null,
+          "end_date": "December 2024",
+          "role_title": "Organizing Committee Vice President Program of Alumni Gathering 2025",
+          "start_date": "November 2024"
+        },
+        {
+          "company": "AIESEC in UPNVJ",
+          "description": "VITATION is a Local Project initiated by AIESEC in UPNVJ which focused on Sustainable Development Goal Number 3. This program aims to promote and share awareness about health and well-being in Indonesia. Planned and defined session objectives for a one month program, successfully executing 20 sessions and collaboratively created materials for each session. Maintained the event rundown to ensure the session flow and time management throughout the project. Approached potential speakers and successfully brought two guest speakers for the webinar session, while also establishing a partnership with a school as a learning partner. Led a team consist of two members, ensuring effective teamwork, communication and collaboration throughout the project execution.",
+          "employment_type": null,
+          "end_date": "July 2024",
+          "role_title": "Organizing Committee Vice President Program of VITATION Local Project",
+          "start_date": "March 2024"
+        },
+        {
+          "company": "PT Bank Mandiri (Persero) Tbk.",
+          "description": "Validated, cleaned, and processed transactional data for Cash Management products using Microsoft Excel, ensuring high data accuracy and reliability. Collaborated with cross-functional stakeholders to validate and review over 5,000 transaction records, ensuring data completeness, consistency, and compliance with operational standards. Identified and resolved data inconsistencies to improve data quality.",
+          "employment_type": "Internship",
+          "end_date": "December 2025",
+          "role_title": "Cash Management Product Intern - Transaction Banking Wholesale",
+          "start_date": "September 2025"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Product Management",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Requirements Gathering",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Feature Prioritization",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Data Analytics",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Responsive Web Design",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Product Management",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.8,
+              "skill_id": "S037"
+            },
+            {
+              "canonical_name": "Database Management",
+              "meets_threshold": false,
+              "similarity": 0.7027027027027027,
+              "skill_id": "S035"
+            },
+            {
+              "canonical_name": "Metadata Management",
+              "meets_threshold": false,
+              "similarity": 0.7027027027027027,
+              "skill_id": "S051"
+            },
+            {
+              "canonical_name": "Data Quality Management",
+              "meets_threshold": false,
+              "similarity": 0.6829268292682927,
+              "skill_id": "S028"
+            },
+            {
+              "canonical_name": "Data Infrastructure Management",
+              "meets_threshold": false,
+              "similarity": 0.625,
+              "skill_id": "S019"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Requirements Gathering",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "UI Implementation",
+              "meets_threshold": false,
+              "similarity": 0.5641025641025641,
+              "skill_id": "S085"
+            },
+            {
+              "canonical_name": "Environment Configuration",
+              "meets_threshold": false,
+              "similarity": 0.5531914893617021,
+              "skill_id": "S038"
+            },
+            {
+              "canonical_name": "Test Documentation",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S083"
+            },
+            {
+              "canonical_name": "ML Pipeline Engineering",
+              "meets_threshold": false,
+              "similarity": 0.4888888888888889,
+              "skill_id": "S046"
+            },
+            {
+              "canonical_name": "Feature Engineering",
+              "meets_threshold": false,
+              "similarity": 0.4878048780487805,
+              "skill_id": "S039"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Feature Prioritization",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.5945945945945946,
+              "skill_id": "S027"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.5789473684210527,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Performance Optimization",
+              "meets_threshold": false,
+              "similarity": 0.5652173913043478,
+              "skill_id": "S061"
+            },
+            {
+              "canonical_name": "Infrastructure Automation",
+              "meets_threshold": false,
+              "similarity": 0.5531914893617021,
+              "skill_id": "S042"
+            },
+            {
+              "canonical_name": "Feature Engineering",
+              "meets_threshold": false,
+              "similarity": 0.5365853658536586,
+              "skill_id": "S039"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Data Analytics",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": true,
+              "similarity": 0.8888888888888888,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Statistical Analysis",
+              "meets_threshold": false,
+              "similarity": 0.6470588235294118,
+              "skill_id": "S080"
+            },
+            {
+              "canonical_name": "Data Validation",
+              "meets_threshold": false,
+              "similarity": 0.6206896551724138,
+              "skill_id": "S031"
+            },
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": false,
+              "similarity": 0.5925925925925926,
+              "skill_id": "S017"
+            }
+          ],
+          "method": "fuzzy-deterministic",
+          "normalized_name": "Data Analysis",
+          "outcome": "matched",
+          "score": 0.8888888888888888,
+          "skill_id": "S015"
+        }
+      },
+      {
+        "claimed_skill": "Responsive Web Design",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.5945945945945946,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.5128205128205128,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Predictive Modeling",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S064"
+            },
+            {
+              "canonical_name": "Database Design",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S034"
+            },
+            {
+              "canonical_name": "Feature Engineering",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S039"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 5,
+    "user_id": 340
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 5941,
+  "redacted_cv_sha256": "c532f922ef807d8baded17832655037928f7186ace7c48794f00c652105affc4",
+  "required_skill_ids": [
+    "S079",
+    "S066",
+    "S084",
+    "S082",
+    "S049",
+    "S081",
+    "S068",
+    "S037",
+    "S067",
+    "S078",
+    "S083",
+    "S076",
+    "S062",
+    "S074",
+    "S011"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current profile lacks evidence of the required skills for the QA / Software Test Engineer career. Addressing these missing areas is necessary to align with the career requirements.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S079",
+            "S066",
+            "S084",
+            "S082",
+            "S049",
+            "S081",
+            "S068",
+            "S037",
+            "S067",
+            "S078",
+            "S083",
+            "S076",
+            "S062",
+            "S074",
+            "S011"
+          ],
+          "text": "The profile does not currently show the required skills for Software Testing, QA Planning, Test Planning, Test Case Design, Manual Software Testing, Test Automation, Regression Testing, Defect Management, Quality Metrics, Software Quality Evaluation, Test Documentation, Software Compatibility Testing, Performance Testing, Security Testing, and Code Review."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap evaluation assesses your profile against the requirements for the QA / Software Test Engineer career, resulting in a career-fit percentage of 0.0. The evaluation identifies several missing requirements needed for this career path based on the knowledge base. Additionally, there are user claims that could not be mapped to the canonical knowledge base.",
+      "unmatched_claim_observations": [
+        {
+          "text": "User claims that could not be mapped to a canonical KB skill: 'Product Management', 'Requirements Gathering', 'Feature Prioritization', 'Responsive Web Design'. They were not evaluated against this career's requirements and do not count as unmet requirements; they are not evidence that the user does not have these skills.",
+          "user_skill_ids": [
+            2349,
+            2350,
+            2351,
+            2353
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm-partial",
+    "skill_gap": {
+      "canonical_name": "QA / Software Test Engineer",
+      "career_id": "C10",
+      "domain": "Software Quality",
+      "fit_score": 0.0,
+      "matched_claimed_only": [],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "QA Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S066",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S084",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Case Design",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S082",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Manual Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S049",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Automation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S081",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Regression Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S068",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Defect Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S037",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Quality Metrics",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S067",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Quality Evaluation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S078",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Documentation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S083",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Compatibility Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S076",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Performance Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S062",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S074",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Code Review",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S011",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 0,
+        "missing_count": 15,
+        "supporting_required_count": 0,
+        "total_contribution": 0.0,
+        "total_weight": 15.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.0,
+      "total_weight": 15.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Product Management",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2349
+        },
+        {
+          "claimed_skill": "Requirements Gathering",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2350
+        },
+        {
+          "claimed_skill": "Feature Prioritization",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2351
+        },
+        {
+          "claimed_skill": "Responsive Web Design",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2353
+        }
+      ],
+      "user_id": 340
+    },
+    "validation_notes": [
+      "dropped unmatched_claim_observations[0]: contains priority/prioritization language",
+      "unmatched_claim_observations: no valid LLM item survived; deterministic template used"
+    ]
+  },
+  "started_at_utc": "2026-12-21T16:08:43.533181Z",
+  "status": "success",
+  "synthetic_user_id": 340,
+  "target_career_id": "C10",
+  "target_career_name": "QA / Software Test Engineer",
+  "unmatched_user_claim_count": 4
+}

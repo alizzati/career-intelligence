@@ -1,0 +1,1100 @@
+{
+  "candidate_id": "Profile (43)",
+  "completed_at_utc": "2026-12-21T16:31:29.268461Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (43).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 7150,
+    "format": "pdf",
+    "page_count": 5,
+    "size_bytes": 66533
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "andhiniwidyap",
+  "gt_candidate_name": "Andhini Widyasari Putri",
+  "identity": {
+    "candidate_id": "Profile (43)",
+    "career_id": "C10",
+    "cv_filename": "Profile (43).pdf",
+    "cv_sha256": "a28ae8dca9a7fc5bb6124d911067ad40b241ec73d3cc04761413d838e77eb7fb"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "predicted_skill_ids_order_matches_snapshot": false,
+  "profile_agent_result": {
+    "evidence_accepted": 5,
+    "evidence_candidates_persisted": 5,
+    "evidence_persisted": 5,
+    "evidence_rejected": 0,
+    "evidence_revise": 0,
+    "extracted": {
+      "certifications": [],
+      "education": [
+        {
+          "degree": "Bachelor of Education - BEd",
+          "description": null,
+          "end_date": "Januari 2025",
+          "field_of_study": "Information Technology Education",
+          "institution": "University of Brawijaya",
+          "start_date": "Agustus 2021"
+        },
+        {
+          "degree": null,
+          "description": null,
+          "end_date": "April 2021",
+          "field_of_study": "Social Sciences",
+          "institution": "SMA Negeri 29 Jakarta",
+          "start_date": "Juni 2018"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Manual Testing",
+          "description": "Conducted manual testing across 8+ projects covering 20+ features",
+          "evidence_span": "Conducted manual testing across 8+ projects covering 20+ features using\nSmoke, SIT, Regression, and UAT testing, ensuring product readiness prior to\nrelease",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Regression Testing",
+          "description": "Used Regression testing for product readiness",
+          "evidence_span": "Smoke, SIT, Regression, and UAT testing",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Defect Tracking",
+          "description": "Identified, documented, and tracked 50+ defects using Jira",
+          "evidence_span": "Identified, documented, and tracked 50+ defects using Jira, collaborating with\ndevelopers, Team Leads, and Project Managers to achieve timely resolution\nand improved product stability",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Test Case Preparation",
+          "description": "Created and maintained 30+ test cases and test scenarios",
+          "evidence_span": "Created and maintained 30+ test cases and test scenarios, along with test\nreports using Microsoft Word and Excel",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Test Automation",
+          "description": "Executed basic automation testing using Playwright via VS Code",
+          "evidence_span": "Executed basic automation testing using Playwright via VS Code, automating\n10+ test scenarios to improve testing efficiency and coverage",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "PT Bank Syariah Indonesia Tbk.",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "Officer Development Program",
+          "start_date": "Februari 2026"
+        },
+        {
+          "company": "PT Astra International Tbk",
+          "description": "- Conducted manual testing across 8+ projects covering 20+ features using Smoke, SIT, Regression, and UAT testing, ensuring product readiness prior to release\n- Identified, documented, and tracked 50+ defects using Jira, collaborating with developers, Team Leads, and Project Managers to achieve timely resolution and improved product stability\n- Created and maintained 30+ test cases and test scenarios, along with test reports using Microsoft Word and Excel, and delivered testing results to Team Leads, Project Managers, and direct users\n- Executed basic automation testing using Playwright via VS Code, automating 10+ test scenarios to improve testing efficiency and coverage\n- Collaborated in 10+ sprint reviews, requirement discussions, and UAT sessions through Microsoft Teams and Outlook, ensuring alignment between business requirements and system behavior\n- Contributed to product quality improvements by providing actionable testing feedback that helped reduce post-release issues and rework cycles",
+          "employment_type": null,
+          "end_date": "Januari 2026",
+          "role_title": "Software Quality Assurance Tester",
+          "start_date": "Agustus 2025"
+        },
+        {
+          "company": "dibimbing.id",
+          "description": "- Supervised and evaluated the weekly performance of more than 12 Class Managers overseeing 11 existing bootcamp batches\n- Planned and managed scheduling and funding to ensure the efficient operation of the timeline 4 bootcamp product\n- Conducted monthly evaluations and analyzed issues within bootcamp classes to develop call-to-action strategies for existing bootcamp batches\n- Improved class manager service ratings and bootcamp student satisfaction by 30% compared to the previous month\n- Conducted competitor research and product development to enhance bootcamp quality and introduce future innovations, resulting in the development of 2 bootcamps within 2 quarters based on 2025 Indonesian industry research",
+          "employment_type": null,
+          "end_date": "September 2025",
+          "role_title": "Product Operation Officer",
+          "start_date": "Desember 2024"
+        },
+        {
+          "company": "dibimbing.id",
+          "description": "- Moderated both external and internal events with total participants reaching 1,000+ attendees.\n- Delivered event promotions and announcements to boost participant engagement.\n- Facilitated and supported students during live Zoom sessions, including providing information about tasks, attendance, and event flow.\n- Acted as the main liaison between students and mentors to ensure smooth communication and coordination.\n- Hosted and managed over 30 class events, consistently earning participant ratings above 4.9/5.",
+          "employment_type": null,
+          "end_date": "Februari 2025",
+          "role_title": "Event Moderator",
+          "start_date": "Januari 2024"
+        },
+        {
+          "company": "dibimbing.id",
+          "description": "- Managed daily class operations for 100+ students per batch, including attendance tracking, assessment processing, grading recap, report card preparation, certificate issuance, and direct coordination with mentors.\n- Provided 24/7 support to students throughout the bootcamp, serving as the main point of contact for academic and administrative inquiries to ensure consistent learning progress.\n- Facilitated weekly live sessions as class moderator by opening and closing classes, leading discussions, and managing Q&A to maintain active student engagement.\n- Monitored and documented 100% of student assessments, assignments, and final projects to ensure grading accuracy and performance transparency.\n- Conducted customer journey research and feedback analysis to identify improvement areas and enhance overall program effectiveness.",
+          "employment_type": null,
+          "end_date": "November 2024",
+          "role_title": "Data Science Class Manager",
+          "start_date": "Oktober 2023"
+        },
+        {
+          "company": "BIOS Filkom UB",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Februari 2025",
+          "role_title": "Secretary",
+          "start_date": "Februari 2024"
+        },
+        {
+          "company": "BEM Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Februari 2025",
+          "role_title": "Coordinating Minister of Social and Political Affairs",
+          "start_date": "Januari 2024"
+        },
+        {
+          "company": "BEM Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": "- Lead, planned, and managed the Ministry of Social Environment BEM FILKOM UB 2023.\n- Coordinated 9 staff in carrying out the work program of the Ministry of Social Environment BEM FILKOM UB 2023",
+          "employment_type": null,
+          "end_date": "Januari 2024",
+          "role_title": "Minister of Social Environment",
+          "start_date": "Januari 2023"
+        },
+        {
+          "company": "BEM Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": "- Lead, planned, and managed a waste management seminar with iLiterless, an environment-focused startup plan attended by 40+ students of the Computer Science Faculty.\n- Coordinated 31 members as a Head of Filkom Greeneration Committee to held and execute 2 environmental education events at the local elementary school in Malang City.\n- Published monthly Environment Educational content on BEM FILKOM UB Official Instagram Account with total of 10 contents.\n- Organizing files, preparing documents, and scheduling appointments as a Secretary of E-Cares (Environmental Cares Livestyles) Event",
+          "employment_type": null,
+          "end_date": "Desember 2022",
+          "role_title": "Staff of Social Environment",
+          "start_date": "Februari 2022"
+        },
+        {
+          "company": "BEM Fakultas Ilmu Komputer Universitas Brawijaya",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Januari 2022",
+          "role_title": "Intern Staff of Social Environment",
+          "start_date": "Oktober 2021"
+        },
+        {
+          "company": "CIMB Niaga",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Juli 2024",
+          "role_title": "Test Management",
+          "start_date": "Februari 2024"
+        },
+        {
+          "company": "Faculty of Computer Science (FILKOM) University of Brawijaya",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Desember 2023",
+          "role_title": "Algorithm and Data Structure Laboratory Assistant",
+          "start_date": "Agustus 2023"
+        },
+        {
+          "company": "DevGirls FILKOM",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Juli 2023",
+          "role_title": "Member",
+          "start_date": "Oktober 2021"
+        },
+        {
+          "company": "Kampus Indonesia - PT Inspirasi Mandiri Nusantara",
+          "description": null,
+          "employment_type": null,
+          "end_date": "Juni 2023",
+          "role_title": "Social Media Officer",
+          "start_date": "Februari 2023"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Educational Technology",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S015",
+          "claimed_skill": "Data Analysis",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Product Launch",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S049",
+          "claimed_skill": "Manual Testing",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Smoke Testing",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "SIT",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S068",
+          "claimed_skill": "Regression Testing",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "UAT",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S037",
+          "claimed_skill": "Defect Tracking",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S082",
+          "claimed_skill": "Test Case Preparation",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S081",
+          "claimed_skill": "Test Automation",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Educational Technology",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Application Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.45454545454545453,
+              "skill_id": "S004"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.45,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Data Mining",
+              "meets_threshold": false,
+              "similarity": 0.42424242424242425,
+              "skill_id": "S023"
+            },
+            {
+              "canonical_name": "Software Compatibility Testing",
+              "meets_threshold": false,
+              "similarity": 0.4230769230769231,
+              "skill_id": "S076"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.42105263157894735,
+              "skill_id": "S074"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Data Analysis",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S015"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Data Analysis",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S015"
+        }
+      },
+      {
+        "claimed_skill": "Product Launch",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Labeling",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S022"
+            },
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.41379310344827586,
+              "skill_id": "S027"
+            },
+            {
+              "canonical_name": "Infrastructure Automation",
+              "meets_threshold": false,
+              "similarity": 0.41025641025641024,
+              "skill_id": "S042"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.3870967741935484,
+              "skill_id": "S037"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Manual Testing",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.7567567567567568,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.6666666666666666,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.6,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Analytical Reporting",
+              "meets_threshold": false,
+              "similarity": 0.5882352941176471,
+              "skill_id": "S003"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Manual Software Testing",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S049"
+        }
+      },
+      {
+        "claimed_skill": "Smoke Testing",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.7586206896551724,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.6896551724137931,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.6451612903225806,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.625,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.6153846153846154,
+              "skill_id": "S058"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "SIT",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.3,
+              "skill_id": "S069"
+            },
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S032"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S068"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Regression Testing",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S068"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Regression Testing",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S068"
+        }
+      },
+      {
+        "claimed_skill": "UAT",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Authentication",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S005"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": false,
+              "similarity": 0.3333333333333333,
+              "skill_id": "S081"
+            },
+            {
+              "canonical_name": "Model Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S053"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S002"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Defect Tracking",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Model Retraining",
+              "meets_threshold": false,
+              "similarity": 0.5806451612903226,
+              "skill_id": "S057"
+            },
+            {
+              "canonical_name": "Security Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5294117647058824,
+              "skill_id": "S071"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.5161290322580645,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Defect Management",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S037"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.5,
+              "skill_id": "S058"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Defect Management",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S037"
+        }
+      },
+      {
+        "claimed_skill": "Test Case Preparation",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Preparation",
+              "meets_threshold": false,
+              "similarity": 0.7567567567567568,
+              "skill_id": "S026"
+            },
+            {
+              "canonical_name": "Test Case Design",
+              "meets_threshold": false,
+              "similarity": 0.7027027027027027,
+              "skill_id": "S082"
+            },
+            {
+              "canonical_name": "Test Documentation",
+              "meets_threshold": false,
+              "similarity": 0.6153846153846154,
+              "skill_id": "S083"
+            },
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": false,
+              "similarity": 0.6111111111111112,
+              "skill_id": "S081"
+            },
+            {
+              "canonical_name": "Data Protection",
+              "meets_threshold": false,
+              "similarity": 0.5555555555555556,
+              "skill_id": "S027"
+            }
+          ],
+          "method": "llm-assisted",
+          "normalized_name": "Test Case Design",
+          "outcome": "matched",
+          "score": null,
+          "skill_id": "S082"
+        }
+      },
+      {
+        "claimed_skill": "Test Automation",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S081"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "Test Automation",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S081"
+        }
+      }
+    ],
+    "skills_persisted": 11,
+    "user_id": 362
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 7150,
+  "redacted_cv_sha256": "d3c73f2454f7c0b6a64ea3b29b65722655057a931673e0ad8812714a90caad42",
+  "required_skill_ids": [
+    "S079",
+    "S066",
+    "S084",
+    "S082",
+    "S049",
+    "S081",
+    "S068",
+    "S037",
+    "S067",
+    "S078",
+    "S083",
+    "S076",
+    "S062",
+    "S074",
+    "S011"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [],
+      "conclusion": "The current readiness for the QA / Software Test Engineer career is partially supported by evidenced skills, with multiple required areas remaining missing.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S079",
+            "S066",
+            "S084",
+            "S067",
+            "S078",
+            "S083",
+            "S076",
+            "S062",
+            "S074",
+            "S011"
+          ],
+          "text": "The profile lacks required skills including Software Testing, QA Planning, Test Planning, Quality Metrics, Software Quality Evaluation, Test Documentation, Software Compatibility Testing, Performance Testing, Security Testing, and Code Review."
+        }
+      ],
+      "strengths": [
+        {
+          "skill_ids": [
+            "S082",
+            "S049",
+            "S081",
+            "S068",
+            "S037"
+          ],
+          "text": "The profile demonstrates evidenced competencies in Test Case Design, Manual Software Testing, Test Automation, Regression Testing, and Defect Management."
+        }
+      ],
+      "summary": "This report details the skill-gap analysis for the QA / Software Test Engineer career. The profile achieves a career-fit percentage of 33.3 based on matching evidenced skills against the required knowledge base. Several required skills are currently absent from the profile.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user reported additional claims such as Educational Technology, Product Launch, Smoke Testing, SIT, and UAT that could not be mapped to the knowledge base.",
+          "user_skill_ids": [
+            2447,
+            2449,
+            2451,
+            2452,
+            2454
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "QA / Software Test Engineer",
+      "career_id": "C10",
+      "domain": "Software Quality",
+      "fit_score": 0.3333,
+      "matched_claimed_only": [],
+      "matched_evidenced": [
+        {
+          "accepted_evidence": [
+            {
+              "accepted_evidence_id": 246,
+              "claimed_skill": "Test Case Preparation",
+              "cv_id": "5382a12211d47b0c8bbcdfbf35f68254",
+              "skill_id": "S082",
+              "source_id": 758,
+              "source_table": "user_experience",
+              "source_type": "work_experience"
+            }
+          ],
+          "canonical_name": "Test Case Design",
+          "contribution": 1.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": {
+            "claimed_skill": "Test Case Preparation",
+            "evidence_count": 1,
+            "evidence_status": "linked",
+            "proficiency": null
+          },
+          "skill_id": "S082",
+          "status": "matched_evidenced",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [
+            {
+              "accepted_evidence_id": 243,
+              "claimed_skill": "Manual Testing",
+              "cv_id": "5382a12211d47b0c8bbcdfbf35f68254",
+              "skill_id": "S049",
+              "source_id": 758,
+              "source_table": "user_experience",
+              "source_type": "work_experience"
+            }
+          ],
+          "canonical_name": "Manual Software Testing",
+          "contribution": 1.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": {
+            "claimed_skill": "Manual Testing",
+            "evidence_count": 1,
+            "evidence_status": "linked",
+            "proficiency": null
+          },
+          "skill_id": "S049",
+          "status": "matched_evidenced",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [
+            {
+              "accepted_evidence_id": 247,
+              "claimed_skill": "Test Automation",
+              "cv_id": "5382a12211d47b0c8bbcdfbf35f68254",
+              "skill_id": "S081",
+              "source_id": 758,
+              "source_table": "user_experience",
+              "source_type": "work_experience"
+            }
+          ],
+          "canonical_name": "Test Automation",
+          "contribution": 1.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": {
+            "claimed_skill": "Test Automation",
+            "evidence_count": 1,
+            "evidence_status": "linked",
+            "proficiency": null
+          },
+          "skill_id": "S081",
+          "status": "matched_evidenced",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [
+            {
+              "accepted_evidence_id": 244,
+              "claimed_skill": "Regression Testing",
+              "cv_id": "5382a12211d47b0c8bbcdfbf35f68254",
+              "skill_id": "S068",
+              "source_id": 758,
+              "source_table": "user_experience",
+              "source_type": "work_experience"
+            }
+          ],
+          "canonical_name": "Regression Testing",
+          "contribution": 1.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": {
+            "claimed_skill": "Regression Testing",
+            "evidence_count": 1,
+            "evidence_status": "linked",
+            "proficiency": null
+          },
+          "skill_id": "S068",
+          "status": "matched_evidenced",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [
+            {
+              "accepted_evidence_id": 245,
+              "claimed_skill": "Defect Tracking",
+              "cv_id": "5382a12211d47b0c8bbcdfbf35f68254",
+              "skill_id": "S037",
+              "source_id": 758,
+              "source_table": "user_experience",
+              "source_type": "work_experience"
+            }
+          ],
+          "canonical_name": "Defect Management",
+          "contribution": 1.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": {
+            "claimed_skill": "Defect Tracking",
+            "evidence_count": 1,
+            "evidence_status": "linked",
+            "proficiency": null
+          },
+          "skill_id": "S037",
+          "status": "matched_evidenced",
+          "weight": 1.0
+        }
+      ],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "QA Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S066",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Planning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S084",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Quality Metrics",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S067",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Quality Evaluation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S078",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Test Documentation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S083",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Compatibility Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S076",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Performance Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S062",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Security Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S074",
+          "status": "missing",
+          "weight": 1.0
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Code Review",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "high",
+          "matched_user_claim": null,
+          "skill_id": "S011",
+          "status": "missing",
+          "weight": 1.0
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 0,
+        "matched_linked_count": 5,
+        "missing_count": 10,
+        "supporting_required_count": 0,
+        "total_contribution": 5.0,
+        "total_weight": 15.0,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 5.0,
+      "total_weight": 15.0,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Educational Technology",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2447
+        },
+        {
+          "claimed_skill": "Product Launch",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2449
+        },
+        {
+          "claimed_skill": "Smoke Testing",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2451
+        },
+        {
+          "claimed_skill": "SIT",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2452
+        },
+        {
+          "claimed_skill": "UAT",
+          "evidence_count": 0,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2454
+        }
+      ],
+      "user_id": 362
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:30:19.557315Z",
+  "status": "success",
+  "synthetic_user_id": 362,
+  "target_career_id": "C10",
+  "target_career_name": "QA / Software Test Engineer",
+  "unmatched_user_claim_count": 5
+}

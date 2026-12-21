@@ -1,0 +1,59 @@
+2026-12-21 16:15:31,842Z INFO Controlled evaluation started: 2026-12-21T16:15:31.842047Z
+2026-12-21 16:15:58,060Z INFO Preflight passed: 22 CVs, 348 GT units, snapshot okb-394ceb4c48467937, model gemini-3.5-flash-lite
+2026-12-21 16:16:08,268Z WARNING Retrying failed/invalid raw output for Profile (27)
+2026-12-21 16:16:08,268Z INFO Starting controlled inference for Profile (27) -> C05
+2026-12-21 16:16:55,983Z ERROR Controlled inference failed for Profile (27): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:16:56,843Z WARNING Retrying failed/invalid raw output for Profile (28)
+2026-12-21 16:16:56,844Z INFO Starting controlled inference for Profile (28) -> C07
+2026-12-21 16:17:47,587Z INFO Completed controlled inference for Profile (28)
+2026-12-21 16:17:52,147Z WARNING Retrying failed/invalid raw output for Profile (29)
+2026-12-21 16:17:52,147Z INFO Starting controlled inference for Profile (29) -> C04
+2026-12-21 16:18:38,510Z INFO Completed controlled inference for Profile (29)
+2026-12-21 16:18:38,919Z INFO Resume: reusing successful raw output for Profile (30)
+2026-12-21 16:18:38,934Z WARNING Retrying failed/invalid raw output for Profile (31)
+2026-12-21 16:18:38,935Z INFO Starting controlled inference for Profile (31) -> C04
+2026-12-21 16:18:47,945Z INFO Completed controlled inference for Profile (31)
+2026-12-21 16:18:48,157Z WARNING Retrying failed/invalid raw output for Profile (32)
+2026-12-21 16:18:48,157Z INFO Starting controlled inference for Profile (32) -> C05
+2026-12-21 16:19:03,291Z INFO Completed controlled inference for Profile (32)
+2026-12-21 16:19:03,634Z WARNING Retrying failed/invalid raw output for Profile (33)
+2026-12-21 16:19:03,634Z INFO Starting controlled inference for Profile (33) -> C07
+2026-12-21 16:19:13,160Z INFO Completed controlled inference for Profile (33)
+2026-12-21 16:19:15,577Z INFO Resume: reusing successful raw output for Profile (34)
+2026-12-21 16:19:16,057Z WARNING Retrying failed/invalid raw output for Profile (35)
+2026-12-21 16:19:16,057Z INFO Starting controlled inference for Profile (35) -> C07
+2026-12-21 16:19:25,835Z INFO Completed controlled inference for Profile (35)
+2026-12-21 16:19:26,091Z WARNING Retrying failed/invalid raw output for Profile (36)
+2026-12-21 16:19:26,091Z INFO Starting controlled inference for Profile (36) -> C07
+2026-12-21 16:20:41,194Z INFO Completed controlled inference for Profile (36)
+2026-12-21 16:20:41,423Z WARNING Retrying failed/invalid raw output for Profile (37)
+2026-12-21 16:20:41,423Z INFO Starting controlled inference for Profile (37) -> C07
+2026-12-21 16:20:51,660Z INFO Completed controlled inference for Profile (37)
+2026-12-21 16:20:51,785Z WARNING Retrying failed/invalid raw output for Profile (38)
+2026-12-21 16:20:51,785Z INFO Starting controlled inference for Profile (38) -> C04
+2026-12-21 16:21:11,341Z INFO Completed controlled inference for Profile (38)
+2026-12-21 16:21:11,460Z WARNING Retrying failed/invalid raw output for Profile (39)
+2026-12-21 16:21:11,460Z INFO Starting controlled inference for Profile (39) -> C02
+2026-12-21 16:22:40,050Z INFO Completed controlled inference for Profile (39)
+2026-12-21 16:22:40,508Z WARNING Retrying failed/invalid raw output for Profile (40)
+2026-12-21 16:22:40,508Z INFO Starting controlled inference for Profile (40) -> C02
+2026-12-21 16:23:16,380Z INFO Completed controlled inference for Profile (40)
+2026-12-21 16:23:16,677Z WARNING Retrying failed/invalid raw output for Profile (41)
+2026-12-21 16:23:16,678Z INFO Starting controlled inference for Profile (41) -> C02
+2026-12-21 16:24:04,605Z INFO Completed controlled inference for Profile (41)
+2026-12-21 16:24:05,067Z INFO Resume: reusing successful raw output for Profile (42)
+2026-12-21 16:24:05,234Z WARNING Retrying failed/invalid raw output for Profile (43)
+2026-12-21 16:24:05,234Z INFO Starting controlled inference for Profile (43) -> C10
+2026-12-21 16:24:56,041Z ERROR Controlled inference failed for Profile (43): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:24:56,148Z WARNING Retrying failed/invalid raw output for Profile (44)
+2026-12-21 16:24:56,149Z INFO Starting controlled inference for Profile (44) -> C10
+2026-12-21 16:25:40,003Z ERROR Controlled inference failed for Profile (44): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:25:40,142Z INFO Resume: reusing successful raw output for Profile (45)
+2026-12-21 16:25:40,233Z WARNING Retrying failed/invalid raw output for Profile (46)
+2026-12-21 16:25:40,233Z INFO Starting controlled inference for Profile (46) -> C09
+2026-12-21 16:26:34,669Z INFO Completed controlled inference for Profile (46)
+2026-12-21 16:26:34,809Z INFO Resume: reusing successful raw output for Profile (47)
+2026-12-21 16:26:34,821Z WARNING Retrying failed/invalid raw output for Profile (48)
+2026-12-21 16:26:34,822Z INFO Starting controlled inference for Profile (48) -> C08
+2026-12-21 16:27:16,332Z ERROR Controlled inference failed for Profile (48): ServerError: Gemini provider request failed; submitted content omitted.
+2026-12-21 16:27:19,958Z INFO Evaluation complete: successful_cvs=18, aligned_units=288, macro_f1=0.316686

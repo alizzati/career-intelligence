@@ -1,0 +1,5 @@
+ground_truth_category,agent_category,mapping_status,justification
+matched_evidence,matched_evidenced,EQUIVALENT_NORMALIZED,Both denote a required career skill supported by CV evidence. The workbook supplies CV Section/Source Text/Evidence Explanation; the agent uses evidence_status='linked' from the deterministic engine. Label name normalized only; no semantic merging.
+claim_only,matched_claimed_only,EQUIVALENT_NORMALIZED,Both denote a required career skill claimed by the user without linked evidence. No evidence fields are populated for these workbook rows.
+missing,missing,EQUIVALENT_EXACT,"Identical label and meaning: required by the career, no matching canonical user skill."
+(no workbook category),unmatched_user_claims,OUT_OF_SCOPE_AGENT_ONLY,"Agent-only category for user claims with no canonical KB skill_id. The workbook has no claim-level ground truth and no rows for this category. It is excluded, not mapped to 'missing' and not counted as an error or a correct classification."

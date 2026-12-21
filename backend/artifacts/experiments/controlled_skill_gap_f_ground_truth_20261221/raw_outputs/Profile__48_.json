@@ -1,0 +1,1098 @@
+{
+  "candidate_id": "Profile (48)",
+  "completed_at_utc": "2026-12-21T16:32:38.600982Z",
+  "configuration_id": "F",
+  "cv_filename": "Profile (48).pdf",
+  "dataset": "dataset_b",
+  "extraction_metadata": {
+    "character_count": 2788,
+    "format": "pdf",
+    "page_count": 2,
+    "size_bytes": 48983
+  },
+  "generation_settings": {
+    "backoff_base_seconds": 2.0,
+    "backoff_max_seconds": 30.0,
+    "evidence_semantic_max_tokens": 400,
+    "extraction_max_tokens": 8192,
+    "historical_timeout_seconds": 300.0,
+    "max_retries": 4,
+    "minimum_request_interval_seconds": 3.0,
+    "response_mime_type": "application/json",
+    "skill_gap_narrative_max_tokens": 1500
+  },
+  "gt_candidate_id": "teukufazarizbasya",
+  "gt_candidate_name": "Teuku Fazariz Basya",
+  "identity": {
+    "candidate_id": "Profile (48)",
+    "career_id": "C08",
+    "cv_filename": "Profile (48).pdf",
+    "cv_sha256": "7ed488a27788f245c9c567ac61779251ae210eb8bbb6035b3d2b34f05fe0be54"
+  },
+  "model": "gemini-3.5-flash-lite",
+  "okb_snapshot": {
+    "artifact_path": "backend/artifacts/experiments/candidate_batches/ablation-22cv-F-first-20261221-010951/dataset_b/F/run_records/_snapshots/ablation22-b-F-20261221-010951.json",
+    "artifact_sha256": "789be724172ab659be33eb3278f112448271c437ecfa42a933658f5b6a654e03",
+    "fingerprint": "394ceb4c484679373b2705040a3fe5a70bdbda606ea15071a80c6195abbd60f5",
+    "snapshot_id": "okb-394ceb4c48467937",
+    "views_schema": "okb_snapshot_views/1.0"
+  },
+  "predicted_skill_count": 15,
+  "predicted_skill_ids_order_matches_snapshot": false,
+  "profile_agent_result": {
+    "evidence_accepted": 0,
+    "evidence_candidates_persisted": 11,
+    "evidence_persisted": 11,
+    "evidence_rejected": 6,
+    "evidence_revise": 1,
+    "extracted": {
+      "certifications": [
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "HCIA Artifical Intelligence V3.5"
+        },
+        {
+          "credential_url": null,
+          "description": null,
+          "expiry_date": null,
+          "issue_date": null,
+          "issuer": null,
+          "name": "IT Specialist - Networking"
+        }
+      ],
+      "education": [
+        {
+          "degree": "Bachelor's degree",
+          "description": null,
+          "end_date": "October 2026",
+          "field_of_study": "Computer Science",
+          "institution": "Universitas Multimedia Nusantara",
+          "start_date": "August 2022"
+        }
+      ],
+      "evidence": [
+        {
+          "claimed_skill": "Networking",
+          "description": "Listed as a top skill in profile.",
+          "evidence_span": "Networking",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "DevOps",
+          "description": "Listed as a top skill in profile.",
+          "evidence_span": "DevOps",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Cloud Services",
+          "description": "Listed as a top skill in profile.",
+          "evidence_span": "Cloud Services",
+          "evidence_type": "self-report",
+          "source_index": null,
+          "source_table": null,
+          "url": null
+        },
+        {
+          "claimed_skill": "Kubernetes",
+          "description": "Worked with Kubernetes at Apple Developer Institute for DevOps.",
+          "evidence_span": "where I work with Kubernetes, AWS, Terraform, and CI/CD.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "AWS",
+          "description": "Worked with AWS at Apple Developer Institute for DevOps.",
+          "evidence_span": "where I work with Kubernetes, AWS, Terraform, and CI/CD.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Terraform",
+          "description": "Worked with Terraform at Apple Developer Institute for DevOps.",
+          "evidence_span": "where I work with Kubernetes, AWS, Terraform, and CI/CD.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "CI/CD",
+          "description": "Worked with CI/CD at Apple Developer Institute for DevOps.",
+          "evidence_span": "where I work with Kubernetes, AWS, Terraform, and CI/CD.",
+          "evidence_type": "work_experience",
+          "source_index": 0,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Swift",
+          "description": "Used Swift at Apple Developer Academy at BINUS.",
+          "evidence_span": "Tools: Swift, SwiftUI, AVFoundation, Speech, Core ML, EventKit",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "SwiftUI",
+          "description": "Used SwiftUI at Apple Developer Academy at BINUS.",
+          "evidence_span": "Tools: Swift, SwiftUI, AVFoundation, Speech, Core ML, EventKit",
+          "evidence_type": "work_experience",
+          "source_index": 1,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Next.js",
+          "description": "Used Next.js at Minyma E-Invitation.",
+          "evidence_span": "Tools: Next.js, React, Tailwind CSS, jsQR",
+          "evidence_type": "work_experience",
+          "source_index": 2,
+          "source_table": "user_experience",
+          "url": null
+        },
+        {
+          "claimed_skill": "Tailwind CSS",
+          "description": "Used Tailwind CSS at Minyma E-Invitation.",
+          "evidence_span": "Tools: Next.js, React, Tailwind CSS, jsQR",
+          "evidence_type": "work_experience",
+          "source_index": 2,
+          "source_table": "user_experience",
+          "url": null
+        }
+      ],
+      "experience": [
+        {
+          "company": "Apple Developer Institute for DevOps in partnership with S-Quantum Engine",
+          "description": "• Building a Backstage-based developer portal at Nanovest with a team of four, covering about 50 services.\n• Deployed a microservice app to Amazon EKS with Helm, Argo CD, and canary releases through Argo Rollouts.\n• Cut a Rust backend's cold CI pipeline from 47:24 to 18:00 in GitLab CI.\n• Built Bitbucket Pipelines for a Go service with SonarQube, a 90% coverage gate, and one-command rollback.\n• Wrote Terraform, Packer, and Ansible for an app's databases, cache, and Grafana server.\n• Wrote Bash scripts that deploy a Go app onto two EC2 instances.\nTools: Kubernetes, Amazon EKS, Helm, Argo CD, Argo Rollouts, GitLab CI, Bitbucket Pipelines, Terraform, Ansible, Packer, Backstage, GKE",
+          "employment_type": null,
+          "end_date": "Present",
+          "role_title": "DevOps Engineer",
+          "start_date": "March 2026"
+        },
+        {
+          "company": "Apple Developer Academy at BINUS",
+          "description": "• RiSTOCK (on the App Store): Built the Mac upload flow for marketplace sales exports and the iPhone stock-input sheet.\n• COCO.CO: Built the group trip plan page and package voting in an existing snorkeling-booking app.\n• PercaTalk: Built recording, speech transcription, and a fluency score for a macOS speech practice app.\n• Swifter: Built the Calendar tab of an iOS jog planner.\nTools: Swift, SwiftUI, AVFoundation, Speech, Core ML, EventKit",
+          "employment_type": null,
+          "end_date": "December 2025",
+          "role_title": "iOS Developer",
+          "start_date": "March 2025"
+        },
+        {
+          "company": "Minyma E-Invitation",
+          "description": "• Built the company's first wedding invitation template in Next.js and Tailwind CSS.\n• With a teammate, built a client's invitation with phone-based RSVP.\n• Built the venue check-in dashboard's QR scanner and usher login.\nTools: Next.js, React, Tailwind CSS, jsQR",
+          "employment_type": null,
+          "end_date": "July 2025",
+          "role_title": "Frontend Developer",
+          "start_date": "January 2025"
+        }
+      ],
+      "projects": [],
+      "skills": [
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Networking",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "DevOps",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Cloud Services",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Kubernetes",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "AWS",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Terraform",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": "S009",
+          "claimed_skill": "CI/CD",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Swift",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "SwiftUI",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Next.js",
+          "proficiency": null
+        },
+        {
+          "candidate_skill_id": null,
+          "claimed_skill": "Tailwind CSS",
+          "proficiency": null
+        }
+      ]
+    },
+    "normalizations": [
+      {
+        "claimed_skill": "Networking",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Model Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.5384615384615384,
+              "skill_id": "S055"
+            },
+            {
+              "canonical_name": "Security Monitoring",
+              "meets_threshold": false,
+              "similarity": 0.4827586206896552,
+              "skill_id": "S071"
+            },
+            {
+              "canonical_name": "Programming",
+              "meets_threshold": false,
+              "similarity": 0.47619047619047616,
+              "skill_id": "S065"
+            },
+            {
+              "canonical_name": "Analytical Reporting",
+              "meets_threshold": false,
+              "similarity": 0.4666666666666667,
+              "skill_id": "S003"
+            },
+            {
+              "canonical_name": "Machine Learning",
+              "meets_threshold": false,
+              "similarity": 0.46153846153846156,
+              "skill_id": "S048"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "DevOps",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "OOP",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S060"
+            },
+            {
+              "canonical_name": "Dashboard Development",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S014"
+            },
+            {
+              "canonical_name": "Data Warehousing",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S033"
+            },
+            {
+              "canonical_name": "Model Evaluation",
+              "meets_threshold": false,
+              "similarity": 0.36363636363636365,
+              "skill_id": "S053"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.35294117647058826,
+              "skill_id": "S011"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Cloud Services",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.64,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Model Serving",
+              "meets_threshold": false,
+              "similarity": 0.5185185185185185,
+              "skill_id": "S058"
+            },
+            {
+              "canonical_name": "Data Structures",
+              "meets_threshold": false,
+              "similarity": 0.4827586206896552,
+              "skill_id": "S030"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.4827586206896552,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "ML System Architecture",
+              "meets_threshold": false,
+              "similarity": 0.4444444444444444,
+              "skill_id": "S047"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Kubernetes",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.4827586206896552,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.42857142857142855,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.38461538461538464,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Code Review",
+              "meets_threshold": false,
+              "similarity": 0.38095238095238093,
+              "skill_id": "S011"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.37037037037037035,
+              "skill_id": "S069"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "AWS",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Warehousing",
+              "meets_threshold": false,
+              "similarity": 0.3157894736842105,
+              "skill_id": "S033"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Data Analysis",
+              "meets_threshold": false,
+              "similarity": 0.25,
+              "skill_id": "S015"
+            },
+            {
+              "canonical_name": "Access Control",
+              "meets_threshold": false,
+              "similarity": 0.23529411764705882,
+              "skill_id": "S001"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.23076923076923078,
+              "skill_id": "S049"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Terraform",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Interpretation",
+              "meets_threshold": false,
+              "similarity": 0.42857142857142855,
+              "skill_id": "S021"
+            },
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.42857142857142855,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Algorithms",
+              "meets_threshold": false,
+              "similarity": 0.42105263157894735,
+              "skill_id": "S002"
+            },
+            {
+              "canonical_name": "Test Automation",
+              "meets_threshold": false,
+              "similarity": 0.4166666666666667,
+              "skill_id": "S081"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S013"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "CI/CD",
+        "mention_id": null,
+        "result": {
+          "exact_match": true,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "CI/CD",
+              "meets_threshold": true,
+              "similarity": 1.0,
+              "skill_id": "S009"
+            }
+          ],
+          "method": "exact-deterministic",
+          "normalized_name": "CI/CD",
+          "outcome": "matched",
+          "score": 1.0,
+          "skill_id": "S009"
+        }
+      },
+      {
+        "claimed_skill": "Swift",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.2857142857142857,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Security Controls",
+              "meets_threshold": false,
+              "similarity": 0.2727272727272727,
+              "skill_id": "S069"
+            },
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S032"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S068"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "SwiftUI",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Security Testing",
+              "meets_threshold": false,
+              "similarity": 0.34782608695652173,
+              "skill_id": "S074"
+            },
+            {
+              "canonical_name": "Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.34782608695652173,
+              "skill_id": "S079"
+            },
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.32,
+              "skill_id": "S032"
+            },
+            {
+              "canonical_name": "Regression Testing",
+              "meets_threshold": false,
+              "similarity": 0.32,
+              "skill_id": "S068"
+            },
+            {
+              "canonical_name": "Feature Engineering",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S039"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Next.js",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Performance Testing",
+              "meets_threshold": false,
+              "similarity": 0.3076923076923077,
+              "skill_id": "S062"
+            },
+            {
+              "canonical_name": "Quality Metrics",
+              "meets_threshold": false,
+              "similarity": 0.2727272727272727,
+              "skill_id": "S067"
+            },
+            {
+              "canonical_name": "Manual Software Testing",
+              "meets_threshold": false,
+              "similarity": 0.26666666666666666,
+              "skill_id": "S049"
+            },
+            {
+              "canonical_name": "Containerization",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S013"
+            },
+            {
+              "canonical_name": "Data Integration",
+              "meets_threshold": false,
+              "similarity": 0.2608695652173913,
+              "skill_id": "S020"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      },
+      {
+        "claimed_skill": "Tailwind CSS",
+        "mention_id": null,
+        "result": {
+          "exact_match": false,
+          "fuzzy_candidates": [
+            {
+              "canonical_name": "Data Cleaning",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S017"
+            },
+            {
+              "canonical_name": "Data Labeling",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S022"
+            },
+            {
+              "canonical_name": "Data Modeling",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S024"
+            },
+            {
+              "canonical_name": "Data Visualization",
+              "meets_threshold": false,
+              "similarity": 0.4,
+              "skill_id": "S032"
+            },
+            {
+              "canonical_name": "Vulnerability Assessment",
+              "meets_threshold": false,
+              "similarity": 0.3888888888888889,
+              "skill_id": "S086"
+            }
+          ],
+          "method": "unmatched",
+          "normalized_name": null,
+          "outcome": "unmatched",
+          "score": null,
+          "skill_id": null
+        }
+      }
+    ],
+    "skills_persisted": 11,
+    "user_id": 364
+  },
+  "protocol": "controlled-skill-gap/ground-truth-career/1.0",
+  "redacted_cv_characters": 2777,
+  "redacted_cv_sha256": "11d9d6c9e845739ed51230ed4a8b1b237c8ade8ed785daa34ba9e5b6d548c0bb",
+  "required_skill_ids": [
+    "S065",
+    "S079",
+    "S077",
+    "S038",
+    "S004",
+    "S009",
+    "S044",
+    "S042",
+    "S013",
+    "S012",
+    "S010",
+    "S043",
+    "S041",
+    "S006",
+    "S045"
+  ],
+  "run_id": "controlled-skill-gap-f-gt-20261221",
+  "schema_version": "controlled_skill_gap_raw_output/1.0",
+  "skill_gap_analysis": {
+    "llm_error": null,
+    "narrative": {
+      "claimed_only_observations": [
+        {
+          "skill_ids": [
+            "S009"
+          ],
+          "text": "The skill CI/CD is reported by the user but is not yet supported by linked evidence."
+        }
+      ],
+      "conclusion": "The current readiness for the DevOps Engineer career shows a low alignment percentage with multiple required skills missing and only a single claim lacking linked evidence.",
+      "missing_skill_observations": [
+        {
+          "skill_ids": [
+            "S065",
+            "S079",
+            "S077",
+            "S038",
+            "S004",
+            "S044",
+            "S042",
+            "S013",
+            "S012",
+            "S010",
+            "S043",
+            "S041",
+            "S006",
+            "S045"
+          ],
+          "text": "The profile lacks several core requirements for the DevOps Engineer career, including Programming, Software Testing, Software Maintenance, Environment Configuration, Application Monitoring, Infrastructure Provisioning, Infrastructure Automation, Containerization, Container Orchestration, Cloud Infrastructure Management, Infrastructure Monitoring, High Availability Management, Backup and Recovery, and Infrastructure Troubleshooting."
+        }
+      ],
+      "strengths": [],
+      "summary": "This skill-gap report evaluates the user profile against the requirements for a DevOps Engineer career, resulting in a career-fit percentage of 3.3. The analysis reviews evidenced skills, claimed skills without linked evidence, missing required skills, and unmatched user claims.",
+      "unmatched_claim_observations": [
+        {
+          "text": "The user profile contains claims for Networking, DevOps, Cloud Services, Kubernetes, AWS, Terraform, Swift, SwiftUI, Next.js, and Tailwind CSS that could not be mapped to the knowledge base requirements for this career.",
+          "user_skill_ids": [
+            2464,
+            2465,
+            2466,
+            2467,
+            2468,
+            2469,
+            2471,
+            2472,
+            2473,
+            2474
+          ]
+        }
+      ]
+    },
+    "narrative_source": "llm",
+    "skill_gap": {
+      "canonical_name": "DevOps Engineer",
+      "career_id": "C08",
+      "domain": "Infrastructure/Operations",
+      "fit_score": 0.0333,
+      "matched_claimed_only": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "CI/CD",
+          "contribution": 0.425,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": {
+            "claimed_skill": "CI/CD",
+            "evidence_count": 0,
+            "evidence_status": "none",
+            "proficiency": null
+          },
+          "skill_id": "S009",
+          "status": "matched_claimed_only",
+          "weight": 0.85
+        }
+      ],
+      "matched_evidenced": [],
+      "missing": [
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Programming",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S065",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Testing",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S079",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Software Maintenance",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S077",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Environment Configuration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S038",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Application Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S004",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Provisioning",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S044",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Automation",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S042",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Containerization",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S013",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Container Orchestration",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S012",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Cloud Infrastructure Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S010",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Monitoring",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S043",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "High Availability Management",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S041",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Backup and Recovery",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S006",
+          "status": "missing",
+          "weight": 0.85
+        },
+        {
+          "accepted_evidence": [],
+          "canonical_name": "Infrastructure Troubleshooting",
+          "contribution": 0.0,
+          "evidence_class": "CORE",
+          "kb_confidence": "medium",
+          "matched_user_claim": null,
+          "skill_id": "S045",
+          "status": "missing",
+          "weight": 0.85
+        }
+      ],
+      "score_breakdown": {
+        "core_required_count": 15,
+        "matched_claimed_only_count": 1,
+        "matched_linked_count": 0,
+        "missing_count": 14,
+        "supporting_required_count": 0,
+        "total_contribution": 0.425,
+        "total_weight": 12.749999999999996,
+        "weights_used": {
+          "claim_only_multiplier": 0.5,
+          "confidence_multiplier": {
+            "high": 1.0,
+            "low": 0.7,
+            "medium": 0.85
+          },
+          "core_weight": 1.0,
+          "proficiency_modifier": 0.1,
+          "supporting_weight": 0.5
+        }
+      },
+      "total_contribution": 0.425,
+      "total_weight": 12.749999999999996,
+      "unmatched_user_claims": [
+        {
+          "claimed_skill": "Networking",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2464
+        },
+        {
+          "claimed_skill": "DevOps",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2465
+        },
+        {
+          "claimed_skill": "Cloud Services",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2466
+        },
+        {
+          "claimed_skill": "Kubernetes",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2467
+        },
+        {
+          "claimed_skill": "AWS",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2468
+        },
+        {
+          "claimed_skill": "Terraform",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2469
+        },
+        {
+          "claimed_skill": "Swift",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2471
+        },
+        {
+          "claimed_skill": "SwiftUI",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2472
+        },
+        {
+          "claimed_skill": "Next.js",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2473
+        },
+        {
+          "claimed_skill": "Tailwind CSS",
+          "evidence_count": 1,
+          "evidence_status": "none",
+          "note": "Claim could not be normalized to a canonical KB skill_id; it is not evaluated against this career's requirements. This does NOT mean the user lacks the skill.",
+          "proficiency": null,
+          "user_skill_id": 2474
+        }
+      ],
+      "user_id": 364
+    },
+    "validation_notes": []
+  },
+  "started_at_utc": "2026-12-21T16:31:51.611515Z",
+  "status": "success",
+  "synthetic_user_id": 364,
+  "target_career_id": "C08",
+  "target_career_name": "DevOps Engineer",
+  "unmatched_user_claim_count": 10
+}
